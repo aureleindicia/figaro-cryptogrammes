@@ -1,0 +1,150 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Dimanche 1.1.1893
+Vendredi 6.1.1893
+Samedi 7.1.1893
+Mardi 10.1.1893
+Jeudi 12.1.1893
+Dimanche 22.1.1893
+Vendredi 27.1.1893
+Dimanche 12.2.1893
+Lundi 13.2.1893
+Vendredi 17.2.1893
+Dimanche 19.2.1893
+Dimanche 26.2.1893
+Dimanche 5.3.1893
+Lundi 6.3.1893
+Mercredi 8.3.1893
+Vendredi 17.3.1893
+Lundi 20.3.1893
+Samedi 1.4.1893
+Jeudi 13.4.1893
+Mardi 25.4.1893
+Jeudi 4.5.1893
+Dimanche 7.5.1893
+Dimanche 7.5.1893
+Mercredi 10.5.1893
+Jeudi 11.5.1893
+Jeudi 11.5.1893
+Vendredi 12.5.1893
+Samedi 13.5.1893
+Dimanche 14.5.1893
+Dimanche 14.5.1893
+Dimanche 14.5.1893
+Lundi 15.5.1893
+Mardi 16.5.1893
+Mercredi 17.5.1893
+Samedi 20.5.1893
+Lundi 22.5.1893
+Dimanche 28.5.1893
+Mardi 30.5.1893
+Jeudi 1.6.1893
+Vendredi 2.6.1893
+Dimanche 4.6.1893
+Mardi 6.6.1893
+Jeudi 8.6.1893
+Samedi 10.6.1893
+Mimi - Te prép[are] l[on]g[ue] let[tre]
+p
+mard[i] a pl lev. T[']ad[ore] j[ou]r e[t] nuit.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Dimanche 11.6.1893
+Vendredi 16.6.1893
+Jeudi 22.6.1893
+Dimanche 25.6.1893
+Jeudi 6.7.1893
+Vendredi 7.7.1893
+Dimanche 9.7.1893
+Mardi 11.7.1893
+Dimanche 16.7.1893
+Lundi 17.7.1893
+Vendredi 21.7.1893
+Mardi 25.7.1893
+Mercredi 26.7.1893
+Dimanche 30.7.1893
+Samedi 5.8.1893
+Vendredi 8.9.1893
+Mercredi 13.9.1893
+Jeudi 14.9.1893
+Lundi 18.9.1893
+Mardi 19.9.1893
+Samedi 23.9.1893
+Vendredi 29.9.1893
+Mercredi 4.10.1893
+Dimanche 8.10.1893
+Vendredi 13.10.1893
+Lundi 30.10.1893
+Jeudi 16.11.1893
+A quoi bon ...
+Puis-je, dois-je m'y résoudre (323,19) puisque je vous aime (10,51) pour toujours !
+(dm)
+Probablement un chiffre du livre, indiquant la page et la position du mot dans la page.
+Mais quel livre ? La dernière phrase (hypothétique) suggère un dictionnaire...
+Samedi 9.12.1893
+Mardi 19.12.1893
+Mercredi 27.12.1893
+Jeudi 28.12.1893
+75 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

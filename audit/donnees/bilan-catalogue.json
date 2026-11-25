@@ -1,0 +1,193 @@
+{
+  "annees": [
+    {
+      "annee": 1875,
+      "total": 51,
+      "resolu_selon_source": 34,
+      "resolu_source_sans_texte_clair": 1,
+      "sans_texte_clair_publie": 15,
+      "partiel_texte_publie": 1
+    },
+    {
+      "annee": 1876,
+      "total": 81,
+      "resolu_selon_source": 53,
+      "sans_texte_clair_publie": 23,
+      "partiel_texte_publie": 5
+    },
+    {
+      "annee": 1877,
+      "total": 96,
+      "resolu_selon_source": 67,
+      "sans_texte_clair_publie": 28,
+      "partiel_texte_publie": 1
+    },
+    {
+      "annee": 1878,
+      "total": 54,
+      "resolu_selon_source": 26,
+      "sans_texte_clair_publie": 26,
+      "partiel_texte_publie": 2
+    },
+    {
+      "annee": 1879,
+      "total": 175,
+      "resolu_selon_source": 88,
+      "sans_texte_clair_publie": 86,
+      "partiel_texte_publie": 1
+    },
+    {
+      "annee": 1880,
+      "total": 120,
+      "resolu_selon_source": 97,
+      "sans_texte_clair_publie": 21,
+      "partiel_texte_publie": 2
+    },
+    {
+      "annee": 1881,
+      "total": 181,
+      "resolu_selon_source": 143,
+      "sans_texte_clair_publie": 35,
+      "partiel_texte_publie": 3
+    },
+    {
+      "annee": 1882,
+      "total": 98,
+      "resolu_selon_source": 45,
+      "sans_texte_clair_publie": 50,
+      "partiel_texte_publie": 3
+    },
+    {
+      "annee": 1883,
+      "total": 81,
+      "resolu_selon_source": 29,
+      "sans_texte_clair_publie": 52
+    },
+    {
+      "annee": 1884,
+      "total": 162,
+      "resolu_selon_source": 79,
+      "sans_texte_clair_publie": 79,
+      "partiel_texte_publie": 4
+    },
+    {
+      "annee": 1885,
+      "total": 112,
+      "resolu_selon_source": 63,
+      "sans_texte_clair_publie": 47,
+      "partiel_texte_publie": 2
+    },
+    {
+      "annee": 1886,
+      "total": 127,
+      "resolu_selon_source": 42,
+      "resolu_source_sans_texte_clair": 1,
+      "sans_texte_clair_publie": 77,
+      "partiel_texte_publie": 7
+    },
+    {
+      "annee": 1887,
+      "total": 101,
+      "resolu_selon_source": 22,
+      "resolu_source_sans_texte_clair": 1,
+      "sans_texte_clair_publie": 78
+    },
+    {
+      "annee": 1888,
+      "total": 161,
+      "resolu_selon_source": 57,
+      "resolu_source_sans_texte_clair": 1,
+      "sans_texte_clair_publie": 101,
+      "partiel_texte_publie": 2
+    },
+    {
+      "annee": 1889,
+      "total": 248,
+      "resolu_selon_source": 133,
+      "sans_texte_clair_publie": 114,
+      "partiel_texte_publie": 1
+    },
+    {
+      "annee": 1890,
+      "total": 426,
+      "resolu_selon_source": 379,
+      "sans_texte_clair_publie": 37,
+      "partiel_texte_publie": 10
+    },
+    {
+      "annee": 1891,
+      "total": 158,
+      "resolu_selon_source": 138,
+      "sans_texte_clair_publie": 19,
+      "partiel_texte_publie": 1
+    },
+    {
+      "annee": 1892,
+      "total": 148,
+      "resolu_selon_source": 123,
+      "sans_texte_clair_publie": 24,
+      "partiel_texte_publie": 1
+    },
+    {
+      "annee": 1893,
+      "total": 268,
+      "resolu_selon_source": 193,
+      "sans_texte_clair_publie": 73,
+      "partiel_texte_publie": 2
+    },
+    {
+      "annee": 1894,
+      "total": 185,
+      "resolu_selon_source": 170,
+      "partiel_texte_publie": 1,
+      "sans_texte_clair_publie": 14
+    },
+    {
+      "annee": 1895,
+      "total": 86,
+      "resolu_selon_source": 66,
+      "sans_texte_clair_publie": 19,
+      "partiel_texte_publie": 1
+    },
+    {
+      "annee": 1896,
+      "total": 382,
+      "resolu_selon_source": 270,
+      "sans_texte_clair_publie": 111,
+      "partiel_texte_publie": 1
+    },
+    {
+      "annee": 1897,
+      "total": 235,
+      "resolu_selon_source": 220,
+      "sans_texte_clair_publie": 15
+    },
+    {
+      "annee": 1898,
+      "total": 178,
+      "resolu_selon_source": 155,
+      "sans_texte_clair_publie": 23
+    },
+    {
+      "annee": 1899,
+      "total": 80,
+      "resolu_selon_source": 55,
+      "sans_texte_clair_publie": 21,
+      "partiel_texte_publie": 4
+    },
+    {
+      "annee": 1900,
+      "total": 60,
+      "resolu_selon_source": 50,
+      "partiel_texte_publie": 4,
+      "sans_texte_clair_publie": 6
+    }
+  ],
+  "systemes": 109,
+  "systemes_erreurs": [],
+  "identifiants_erreurs": [],
+  "references_systeme": 2828,
+  "references_identifiant": 4051,
+  "systemes_hors_corpus": [],
+  "identifiants_hors_corpus": []
+}

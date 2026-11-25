@@ -1,0 +1,3419 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Dimanche 2.2.1879
+49 - A X toi X belle, bonne, toujours X amour X ardent,
+descendant X humble !
+(dm)
+A quoi servent les X ?
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 11.2.1879
+49 - Indispensable X te X voir X aujourd'hui, incident X ?franc heure?
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 25.2.1879
+49 - Lettre poste courage moi aimer toi et Pierre profondément. Confiance.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Dimanche 2.3.1879
+49 - Indispensable suivre mes conseils. Vendredi moi vu lui guetter
+passage. Désormais voir toi seulement chez Dupont. Amour fou !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 4.3.1879
+49 - Désormais, moi sage ! Toi, tâcher amener explication.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 25.3.1879
+49 - Courage, prudence, patience, fermeté ! Ne crains rien !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Jeudi 27.3.1879
+49 - Sois inflexible, et il deviendra humble !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Dimanche 13.4.1879
+49 - Quelle tristesse ! Ecris souvent. Dupont complètement sans danger.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Samedi 19.4.1879
+49 - Puisque ton mari veut faire de toi la maîtresse
+de cet homme, je suis de trop ! J'ai horreur de toi !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Dimanche 20.4.1879
+Pas invité dimanche minuit et demie probabl[ement]. 74
+(dm)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Mardi 22.4.1879
+49 - Vois ce que je souffre depuis un an, vois
+les preuves de mon amour ; et, si tu ne peux pas supporter de
+moi un mouvement de colère légitime, je plains toi sans cesser
+de aimer toi !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Jeudi 24.4.1879
+49 - Comme gage de paix envoie-moi portrait [de] Pierre. Fou !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Vendredi 25.4.1879
+27 - Désormais tu seras tranquille  ! A ce soir. Toujours !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 29.4.1879
+27 - Cette situation assurera toujours ta sécurité. Je n'abuse pas.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Jeudi 29.5.1879
+12 - Rien à craindre ! Je souffre pour toi. Je partirai. Tu es aimée !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Vendredi 30.5.1879
+23 - Pauvre vieux chien ! Ta souffrance serre mon coeur. Amour !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Dimanche 1.6.1879
+R19 - À toi toujours. Confiance, courage. T'adore.
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Vendredi 13.6.1879
+34 - Tu aimeras toujours avec passion, tendresse, fidélité. Quelle solitude !
+(dm/jc)
+erreur : lire 4144 au lieu de 4244
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Dimanche 15.6.1879
+R19 - Si croix manquait, doute pas. Soigne-toi p[our] moi. T'ido[lâtre].
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Mardi 1.7.1879
+R19 - Coeur saign
+r
+e. P[l]us [de] prud[e]nce. Doute jam[ais]. À t[oi]
+touj[ours]. T'ido[lâtre].
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Samedi 5.7.1879
+23 - Tu es adorée ! Je viendrai mercredi seulement, parce que voyage [à] Lisbonne. Montre
+ces lettres, dénonciation de ta domestique. Baiser [à] Pierre.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mercredi 16.7.1879
+34 - Je viendrai aujourd'hui, sauf temps horrible. Courage ! Ayons patience !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Jeudi 17.7.1879
+R19 - Reçu mer[credi]. P[ourquo]i silence aussi cruel ? Qu'à t[oi]
+touj[ours], à t[oi] seule.
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Mardi 22.7.1879
+R19 - Je souf[fre] le martyre. Prend[s] ma vie. Je t'aim[e] plu[s] q[ue] tout.
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Samedi 26.7.1879
+45 - Petit mensonge de date ! Pourquoi ? Mon plaisir a été gâté.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 29.7.1879
+R 2. Partira, imercredie, crisr, iomcle, rmont, gannat.
+R - 2. Partirai mercredi. Ecris Riom Clermont Gannat.
+(mb/dm)
+Riom est une commune du Puy-de-Dôme.
+Gannat est une commune de l'Allier.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+g
+f
+v
+t
+h
+i
+p
+k
+n
+o
+l
+m
+j
+q
+d
+a
+c
+b
+e
+h
+x
+y
+z
+Vendredi 1.8.1879
+R19 - Courag[e]. T'idolâ[tre]. Ser[ons] heure[u]x un jour. Te couv[re] d[e] bais[ers].
+(ae/dm)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Dimanche 3.8.1879
+56 - Courage, patience : tu es aimée !
+(dm)
+erreur : lire 759 pour 459
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mercredi 6.8.1879
+67 - Je viendrai vendredi, nouvelle cachette. Je vis pour toi.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Jeudi 14.8.1879
+DIA - Arri
+v
+é. Pense [à] toi touj[ours]. Te couvre de bais[ers].
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Vendredi 15.8.1879
+R19 - À t[oi], m[a] pensée partout, touj[ours]. Ne
+p
+our[rai] viv[re] si
+n'espèr[e]. T'ador[e].
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Dimanche 17.8.1879
+78 - Très inquiet ! Je suis venu hier ancienne cachette. J'écris.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 19.8.1879
+DIA - Retire let[tre] au h merci. Triste loin de toi.
+Quand réunis je te presse sur mon coeur (4e).
+(ae/dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Mercredi 20.8.1879
+89 - Anxiété folle ! Tu es malade, ou Pierre ou lui ? Vivre ?je ne suis pas?
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mercredi 20.8.1879
+DIA - (5e) La nuit, te vois, t[']embr[asse] ma chérie! Et toi?
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Mercredi 20.8.1879
+DIA - (6e) Une heure seuls te su
+pp
+lie! T[']aime tro
+p
+.
+(dm)
+7 au lieu de 7,
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Lundi 25.8.1879
+Dinard dim[anche] et lund[i]. Mil[le] tendress[es], cares[ses] et bais[ers]. 74
+(dm)
+Dinard est une commune dans le département d'Ille-et-Vilaine.
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Mardi 26.8.1879
+R19 - Merci. Quel mignon ! Partou[t] ?v? été avec moi. J[e] v[ous] ido[lâtre]. Conf[iance].
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Dimanche 31.8.1879
+R - 5 iraip, assui, sef, eraiu, npetit, toure, cresparis.
+R - 5, Irai pas [en] Suis[s]e. Ferai un petit tour. Ecris Paris.
+(mb/dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+g
+f
+v
+t
+h
+i
+p
+k
+n
+o
+l
+m
+j
+q
+d
+a
+c
+b
+e
+h
+x
+y
+z
+Dimanche 31.8.1879
+R19 - Te lire est m[on] seul bonh[eur]. Absenc[e] me tue, ingrate, à
+out
+e
+r[ance?].
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Lundi 1.9.1879
+S.B.K. - Merci long[ue] lettre. Dites-m[oi] quand je dois être
+définit[ivement] à P[aris]. T[']adore. Ma vie t[']
+a
+p[p]artien
+t
+- Mops.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 5.9.1879
+DIA - N[']aime que toi touj[ours]; chère fo
+ll
+e mais 8 l[ettres]
+égarées. Que faire? Ecris tous les jours.
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Dimanche 7.9.1879
+89 - Mensonge nouveau de chenille ignoble ! Exaspération ! Vendredi ancienne cachette.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Lundi 8.9.1879
+R19 - En dehor[s] de t[oi], rien. J[e] vi[s] d[e] souven[irs] et
+d'espér[ance]. T[e] voudr[ais]. T'ador[e].
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Mardi 9.9.1879
+R 7, arrivec, esoi, rpari, sbonne, santem, ileb, ai, sers.
+R - 7. Arrive ce soir [à] Paris. Bonne santé. Mil[l]e baisers.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+g
+f
+v
+t
+h
+i
+p
+k
+n
+o
+l
+m
+j
+q
+d
+a
+c
+b
+e
+h
+x
+y
+z
+Jeudi 11.9.1879
+S.B.K - Oui écr[is] ch[ez] Ferd[inand]. Y passerai dès arriv[é] - son
+concierge homme s
+û
+r connaîtr
+a
+mon adresse. - M[ops].
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 14.9.1879
+100 Pardonne-moi !
+(dm)
+6092 = Pardon
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 16.9.1879
+DIA - Enc[ore] let[tre] ég[arée]. Désolé t[']embr[asse] la e.euitu o; aimée.
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Mercredi 17.9.1879
+12 - Pauvre coeur ! Pardon encore. Tu es adorée calme ! Patience !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mercredi 17.9.1879
+R19 -  T'écrir[ai] d'ici avan[t] dépar[t], si t[u] veux. Dis [le] jour. J[e] meurs
+d[e] t'aim[er].
+(ae)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+g
+o
+b
+i
+r
+e
+t
+j
+l
+u
+p
+m
+s
+v
+q
+c
+x
+a
+n
+d
+h
+f
+p
+Jeudi 18.9.1879
+23 - Par prudence, je viendrai seul samedi, ancienne cachette. Baiser !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Vendredi 19.9.1879
+34 - Moi venir samedi. Toi écrire par poste avant si possible.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 23.9.1879
+S.B.K - Suis parti. Moi a
+u
+ssi n'ai pas voulu te
+laisser voir combien je t'aimais : je t'adore.
+Ecris - Mops.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mercredi 1.10.1879
+S.B.K - Suis Chez Ferd[inand]. Je ne vis que pour toi. Mops.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 3.10.1879
+DIA - Loin triste amour : fou. J[']embr[asse] ta bouche adorée.
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Dimanche 5.10.1879
+DIA - A toi seule touj[ours] mille bais[ers] partout mon amour.
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Mardi 7.10.1879
+R - 1, obli, gealle, rrue, dau
+p
+hine, ecr, isdem, ainmatin.
+R - 1. Obligé aller rue Dau
+p
+hine. Ecris demain matin.
+(mb/dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+g
+f
+v
+t
+h
+i
+p
+k
+n
+o
+l
+m
+j
+q
+d
+a
+c
+b
+e
+h
+x
+y
+z
+Samedi 11.10.1879
+Ai livre. Tâche aller [à] Paris. Courage. Je t[']adore. 47
+(dm)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Mardi 14.10.1879
+DIA - Où te voir ma J ? Dem[ain] midi demi préc[ise] att[ends] escal[ier].
+(dm)
+J est probablement l'initiale d'un prénom.
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Samedi 18.10.1879
+12 - Moi aimer toi !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 21.10.1879
+23 - J'ai très envie de toi. Excessivement !
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Mardi 21.10.1879
+R 6, rued, auphine, mercred, itador, ebai, sers, taime.
+R - 6. Rue Dauphine mercredi. T[']adore. Baisers. T[']aime.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+g
+f
+v
+t
+h
+i
+p
+k
+n
+o
+l
+m
+j
+q
+d
+a
+c
+b
+e
+h
+x
+y
+z
+Dimanche 26.10.1879
+L. A. 13 - Je t'aime plus que
+jamais. Ardents bais-
+ers. Puis-je écrire L. A. 13. pos-
+te Chambéry.
+(mb/dm)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+clair
+z
+y
+x
+w
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mardi 28.10.1879
+DIA - Ne sois plus triste je t[']aime. Un long bais[er] là.
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Mercredi 29.10.1879
+Perdu un peu. T[']adore. Brûle te prouver ?naris?. 47
+(dm)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Mercredi 29.10.1879
+DIA - B[ien] triste aussi. Ma vie c[']est te voir ma J et t[']avoir.
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Jeudi 30.10.1879
+34 - Ma bataille est engagée ! Toi et Pierre deux amours.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Jeudi 30.10.1879
+DIA - C[et]te nuit av[ec] toi quel rêve. Q[ue] la réal[ité] te b[aise?] part[out].
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Vendredi 31.10.1879
+DIA - Touj[ours] repr[?] ! Aie donc confiance et esp[ère]. J[e] t[']aim[e].
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Samedi 1.11.1879
+L. A. 13. - Recu lettre suis bien heureux. Bais-
+ers ardents. Je t'adore.
+(mb)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+clair
+z
+y
+x
+w
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 2.11.1879
+DIA - M[ar?]di rentrée si poss[ible]. Serai 2h. b[ien] poiss[?]. Je t[']ad[ore].
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Dimanche 9.11.1879
+56 - Courage et confiance triomphent d[e] tout ! Adorée
+tu es. Triompher nous ?406? ! Je perdrai tout.
+(dm)
+Benoît Brunswik,
+Dictionnaire pour la correspondance télégraphique secrète
+, 1869
+Soustraire 300 aux nombres de l'annonce.
+Dimanche 9.11.1879
+L. A. 13. - Reçu lett[re]. Ecrirai lundi chez T[oi?]. T'em-
+brasse comme t'aime.
+(mb)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+clair
+z
+y
+x
+w
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mercredi 12.11.1879
+T. - T[r]ès affl[igé] des nouv[elles] ici. En tous cas ign[ore]
+tout. Ne pa
+s
+?ecil? pou[r] le moment.
+(mb/dm)
+chiffré
+1
+2
+3
+4
+5
+6
+clair
+u
+o
+i
+e
+a
+m
+Jeudi 13.11.1879
+C.C. - Suis pou[r] toi p[r]end[r]e imméd[iatement] bateau ang[lais?] du
+quinze. Ai dit pa[r]ti p[our] Allema(gne). Env[oyez-]moi ad[r]esse.
+(mb)
+r supprimés...
+chiffré
+1
+2
+3
+4
+5
+6
+clair
+u
+o
+i
+e
+a
+m
+Lundi 17.11.1879
+7 - par[is?] - bonbon - res
+t
+-
+er - jusq[u'au] - 26 - t[']ador[e]
+(dm)
+49 -> 19
+chiffré
+8
+10
+12
+14
+15
+16
+17
+18
+19
+20
+21
+23
+24
+25
+26
+27
+29
+30
+31
+32
+clair
+a
+b
+c
+d
+e
+u
+f
+t
+g
+s
+r
+i
+q
+j
+p
+o
+l
+n
+m
+Mercredi 19.11.1879
+A samedi vilaine. Je t[']enlace et t[']adore. Mil[le] b[aisers]. 74
+(dm)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Jeudi 20.11.1879
+7 - sui[s] - Jur
+a
+- 1 - déç[u] - beau?
+ai - reç[u] - 2 - let[tres] - ador[e].
+(dm)
+9 -> 8
+chiffré
+8
+10
+12
+14
+15
+16
+17
+18
+19
+20
+21
+23
+24
+25
+26
+27
+29
+30
+31
+32
+clair
+a
+b
+c
+d
+e
+u
+f
+t
+g
+s
+r
+i
+q
+j
+p
+o
+l
+n
+m
+Mercredi 3.12.1879
+4747 - Ecris au nom de 4747. Malade.
+(mb)
+Jeudi 4.12.1879
+L. A. 13 - Pas prudent [d']écrire comme [vous] dites. Crains
+lettre c[omte?]sse ouverte. Avisez. Tendres b-
+aisers.
+(mb)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+clair
+z
+y
+x
+w
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 7.12.1879
+L. A. 13 - Mystification. [Ce] n'est pas moi
+qui ai écrit hier. Change L. A.
+13, mettrai AVRIL.
+(mb)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+clair
+z
+y
+x
+w
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Lundi 15.12.1879
+3 et 9 - L[']aut[re] jo[ur] ay tant à te d[ire], cb, ne t[']ai r[ien] dit ; excès
+du bonh[eur] et de l[']adoration ! M[']as[-]tu aut[orisé?] ? As[-]tu ta c
+h
+amb[re] ?
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Jeudi 18.12.1879
+No. 50 - Recu
+l
+et[tre] 14 v. Merci santé bonne,
+amour de p
+l
+us e
+n
+p
+l
+us  e
+n
+p
+l
+us fort. Envoi
+initial p. e. n. I. 50 g.  avant
+l
+et[tre] avait disposé
+de 50 g. Ecri[s] san[s] crainte
+l
+ettre[s] seu
+l
+[es] me f
+o
+n[t]
+vivre. Horrible séparation!...
+(mb/dm)
+Erreur de typographie : h = k
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+Dimanche 21.12.1879
+R 2. parti, rai, mardi, esper, finir, bai, lcetes, emaine.
+R - 2. Partirai mardi. Espèr[e] finir bail cet[t]e semaine.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+g
+f
+v
+t
+h
+i
+p
+k
+n
+o
+l
+m
+j
+q
+d
+a
+c
+b
+e
+h
+x
+y
+z
+Samedi 27.12.1879
+49 - Pa[s de] nou
+v
+elle. Suis inquiète. Ecris mon bien-
+aimé. Voudrais t'écrir[e] longuement. Suis malhe-
+ureuse. Aime trop. Bonne année! Mille baise
+r
+s.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+Dimanche 28.12.1879
+DIA - Loin de ma b[ien]-aimée la vois touj[ours] la dév[ore] de bais[ers].
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Mardi 30.12.1879
+DJA - Tu es ma belle maîtresse adorée. Moi je s[uis] fou.
+(dm)
+chiffré
+0
+1
+1,
+2
+2,
+3
+3,
+4
+4,
+5
+5,
+6
+6,
+7
+7,
+8
+8,
+9
+9,
+d
+e
+i
+j
+n
+clair
+r
+e
+v
+t
+l
+n
+h
+c
+y
+i
+x
+u
+f
+d
+p
+o
+j
+b
+q
+m
+g
+z
+s
+a
+Mercredi 31.12.1879
+No 48 - Pas [de] nouvelles [de] ta pauvre amie. Triste jusqu'à
+mourir. Es-tu malade ? Es-tu changé ? Impossible
+nom tu m'aimes toujours. Ecris, Ecris. T'e
+n
+prie. Il
+faut que je t'écrive.
+A
+ffaire très importante.
+15 jours sans lettre... Y songe[s]-tu ? Malgré tout je
+t'aime. S
+u
+is heureux...
+(dm)
+Pas très clair..
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+a
+88 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

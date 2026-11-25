@@ -1,0 +1,317 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Mardi 14.1.1879
+Mercredi 15.1.1879
+Jeudi 23.1.1879
+Jeudi 30.1.1879
+Jeudi 13.2.1879
+Jeudi 20.2.1879
+Vendredi 21.2.1879
+Samedi 22.2.1879
+Dimanche 23.2.1879
+Mardi 25.2.1879
+Jeudi 27.2.1879
+Jeudi 27.2.1879
+Mardi 4.3.1879
+Jeudi 6.3.1879
+Samedi 8.3.1879
+Dimanche 9.3.1879
+Dimanche 9.3.1879
+Dimanche 9.3.1879
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Mardi 11.3.1879
+Mardi 11.3.1879
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Jeudi 13.3.1879
+Mardi 18.3.1879
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Jeudi 20.3.1879
+Vendredi 28.3.1879
+Jeudi 3.4.1879
+Dimanche 6.4.1879
+Lundi 7.4.1879
+Mardi 8.4.1879
+Jeudi 10.4.1879
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+b
+f
+g
+h
+i
+k
+l
+m
+n
+o
+q
+s
+v
+x
+y
+z
+clair
+r
+m
+o
+d
+a
+l
+b
+s
+i
+u
+n
+o
+p
+j
+q
+v
+h
+e
+g
+r
+z
+x
+t
+y
+f
+c
+Vendredi 11.4.1879
+Samedi 12.4.1879
+Dimanche 13.4.1879
+Dimanche 13.4.1879
+Mardi 15.4.1879
+Jeudi 24.4.1879
+Vendredi 2.5.1879
+Mercredi 7.5.1879
+Samedi 10.5.1879
+Lundi 12.5.1879
+Mardi 13.5.1879
+Vendredi 16.5.1879
+Samedi 17.5.1879
+Mardi 3.6.1879
+Vendredi 6.6.1879
+Mercredi 25.6.1879
+Jeudi 3.7.1879
+Jeudi 10.7.1879
+Jeudi 17.7.1879
+Vendredi 18.7.1879
+Jeudi 24.7.1879
+Jeudi 24.7.1879
+Dimanche 27.7.1879
+Mercredi 30.7.1879
+Jeudi 31.7.1879
+Jeudi 7.8.1879
+Vendredi 8.8.1879
+Samedi 9.8.1879
+Dimanche 10.8.1879
+Mardi 12.8.1879
+Jeudi 14.8.1879
+Samedi 16.8.1879
+Samedi 16.8.1879
+Mardi 19.8.1879
+Vendredi 29.8.1879
+Vendredi 29.8.1879
+Mardi 2.9.1879
+Jeudi 4.9.1879
+Jeudi 11.9.1879
+Lundi 15.9.1879
+Lundi 15.9.1879
+Mardi 16.9.1879
+Mercredi 17.9.1879
+Jeudi 18.9.1879
+Mercredi 24.9.1879
+Jeudi 25.9.1879
+Dimanche 5.10.1879
+Dimanche 5.10.1879
+Mardi 7.10.1879
+Mercredi 15.10.1879
+Mercredi 15.10.1879
+Mardi 21.10.1879
+Mardi 25.11.1879
+4747 - Ecris. Je suis....
+()
+Mercredi 3.12.1879
+Mercredi 10.12.1879
+Dimanche 14.12.1879
+Vendredi 19.12.1879
+Mardi 30.12.1879
+87 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

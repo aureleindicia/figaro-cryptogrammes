@@ -1,0 +1,558 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Jeudi 13.1.1887
+23 - Impos[sible] maint[enant d']arr[iver] av[ant] sam[edi] 5 h. Désolé. Je t[']ado[re].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+Dimanche 24.4.1887
+.
+(dm)
+Procédé stéganographique classique.
+Vendredi 6.5.1887
+CH - Toujours mal dispo
+sé
+. Cependant espère que temps
+le chang[era]. Attends lettr[e] de v[ous] impat[iemment]. Mille amit[iés].
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Vendredi 27.5.1887
+Marie - N[ous] n[ous] prom[enons] t[ous] les j[ours] apr[ès] midi s[i] f[ait] beau d[an]s
+[l']Av[enue] Gabr[iel]. S[i] autr[e] lieu n[ou]s est pl[us] favora[ble], n[ou]s l'ind[i]q[uer].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Dimanche 29.5.1887
+Marie - Q[ue] c'ét[ait] char[mant] c[ette] vie presq[ue] commu[ne] ! O[h] l[e]s b[eau]x j[ou]rs ! V.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Dimanche 26.6.1887
+Marie - Samed[i] troi[s] heu[res] ch[e]z notr[e] ami A[?], rue du S[?].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Samedi 9.7.1887
+Marie - Sans v[ou]s rien n'a pl[us] de charme p[ou]r moi. V.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Lundi 22.8.1887
+10 - Let[tres] ren ti vu ?almcote?. Parlé présen[t et] avenir tj
+e seul pensé[e] t[']aim[e] plu[s] foll[ement] toi envier ?cjtr? am[our?].
+(dm)
+Reste obscur...
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+Samedi 10.9.1887
+Marie - Marie souv[enez]-vo[us] ; v[os] con[seils?] m[']attach[ent], m[e] dévou[ent] ;
+m[e] const[?] ; exauc[ez] m[on] voe[u] ; n[e] m[']aband[onnez] p[as] ; je s[e]rais tro[p]
+malh[eureux] et v[ou]s-m[ême] v[ous] éprou[veriez] p[eut-]êt[re] quelq[ue] regr[et]. V.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Dimanche 11.9.1887
+Marie. Vous ouli[er] oh non ! Ja[mais]. J[e] n[e] vi[s] q[ue] p[ou]r v[ou]s. Cet[te]
+situat[ion] n'au[ra] d[on]c j[amais] de f[in]. Di[tes] ce q[ue] j[e] d[ois] f[aire] p[ou]r êtr[e]
+réun[is]. Passe[rai] d[e]v[ant] ch[ez] v[ou]s lu[n]d[i] d[e] 4 à 5.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Lundi 12.9.1887
+V.E. - Maria
+g
+e quatre, resterai sept.
+(ae/dm)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Dimanche 18.9.1887
+Marie - Non, ch[ère] am[ie] ! C[e] n'es[t] p[a]s d[e] l'amit[ié] q[ue] j'[ai] p[ou]r v[ou]s, c'es[t]
+l[a] p[lus] prof[onde] d[e] t[outes] l[e]s aff[ections]. J[e] n[e] s[ais] com[men]t f[aire]. Ind[iquez]-m[oi] où j[e] p[our[rai]
+v[ou]s vo[i]r, v[ou]s pa[rle]r. J[e] s[uis] désol[é] d[e] c[ette] situat[ion] et pourt[ant] n[ou]s som[mes]
+f[or]cé[s] d[e] part[ir] p[our] 8 j[ours] p[our] la nouv[elle] dem[ande] q[ui] es[t] l[a] v[ôtre]. F[ai]tes t[ous]
+v[os] effo[rts] p[our] ven[i]r. S[i] v[ou]s n[e] sav[ez] p[a]s, fai
+t
+[e]s[-]v[ou]s ind[iquer] p[ar] q[ui]
+v[ou]s sav[ez]. F[aites] écr[ire] p[ou]r annonc[er] v[otre] venu[e].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Lundi 19.9.1887
+01 - Tout va bien. Lettre mardi. Je bise Suzon.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mardi 20.9.1887
+Marie - Voy[age] retard[é]. Part[ez] merc[redi] t[ou]j[ours] p[our] 8 ou 10 j[ou]rs. N'es[t-ce]
+p[a]s ? Q[uand] v[ou]s viend[rez] n[e] m[e] ref[usez] p[a]s. J[e] sui[s] si malh[eureux]. Dire s[i] on
+d[oit] v[ou]s att[en]dre. Att[en]d[s] répo[nse] demain.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Mercredi 21.9.1887
+10 - Reçu l[ettre]. Merci. Deven[ais] fou. Eté Fontiès. Aime.
+(dm)
+Fontiès-d'Aude est une commune française, dans le département de l'Aude.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+Jeudi 22.9.1887
+01 - Let[tre] vendr[edi]. Merci du f[ond] d[e l']âme, ma femme adorée.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Samedi 24.9.1887
+Marie - Q[uel] bonh[eur] d[e] retrouv[er] v[otre] délici[eux] sourir[e] ! Une
+soirée maudit[e] n[e] pouv[ai]t p[as] v[ous] f[ai]re oubl[ier] t[ou]t un passé
+d'aff[ection] et d[e] dévoue[ment] s[an]s born[es] ! Pers[on]ne a[u] mond[e] n[e] saur[ai]t
+être à v[ous] com[me] m[oi] qui s[ui]s à v[ou]s co[rps] et âm[e]. V.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Mardi 27.9.1887
+01 - Courage, mon enfant aimée. Je t[']adore. Bise.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mardi 1.11.1887
+V.E. - Serai jeudi, sept heures, au club.
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Samedi 26.11.1887
+10 - Heur[eux] savoir voyage agréa[ble]. Attends let[tre] impat[iemment].
+Voudrais te voir. Te manger d[e la] têt[e] o pie[ds].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Vendredi 2.12.1887
+10 - J[e] n[e] pens[e] r[ien qu'] à t[oi]. J[e] n[e] vi[s] q[ue] pour t[oi]. Si cet[te] vi[e] n[e] ?dete?
+pa[s] bie[n]tô[t] finir, j[e] deviendr
+é
+[ai] fou. J[e] t[']em[brasse]. J[e] t[e] veu[x].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+Samedi 17.12.1887
+Marie - Q[ue] j[e] s[ui]s heur[eux] q[uan]d j[e] pui[s] v[ous] voi[r], caus[er] av[ec] v[ous] ! Que
+n'est-c[e] pl[us] souv[ent] ! Touj[ours] ! Et libr[emen]t ! J[e] v[ous] a[ime] e[t] j[e] v[eux] v[ous] a[imer] t[oute] m[a] v[ie]. V.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Vendredi 30.12.1887
+Marie - Ch[ère] am[ie] j[e] v[ou]s souh[aite] b[on]ne année, b[on]ne s[anté], prompt rét[ablissement].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+23 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

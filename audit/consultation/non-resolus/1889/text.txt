@@ -1,0 +1,183 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Mardi 1.1.1889
+Vendredi 4.1.1889
+Dimanche 6.1.1889
+Dimanche 6.1.1889
+Mercredi 9.1.1889
+Mercredi 9.1.1889
+Vendredi 11.1.1889
+Vendredi 18.1.1889
+Dimanche 20.1.1889
+Dimanche 20.1.1889
+Mercredi 23.1.1889
+Dimanche 27.1.1889
+Dimanche 27.1.1889
+Mardi 29.1.1889
+Vendredi 1.2.1889
+Samedi 2.2.1889
+Jeudi 7.2.1889
+Jeudi 7.2.1889
+Vendredi 8.2.1889
+Mercredi 20.2.1889
+Lundi 11.2.1889
+Mardi 12.2.1889
+Jeudi 14.2.1889
+Mardi 19.2.1889
+Mercredi 20.2.1889
+Vendredi 22.2.1889
+Vendredi 22.2.1889
+Dimanche 24.2.1889
+Mercredi 27.2.1889
+Jeudi 28.2.1889
+Samedi 2.3.1889
+Dimanche 3.3.1889
+Mardi 5.3.1889
+Jeudi 7.3.1889
+Samedi 9.3.1889
+Lundi 11.3.1889
+Samedi 16.3.1889
+Dimanche 17.3.1889
+Mardi 19.3.1889
+Jeudi 21.3.1889
+Samedi 23.3.1889
+Jeudi 28.3.1889
+Samedi 30.3.1889
+Vendredi 5.4.1889
+Vendredi 5.4.1889
+Samedi 6.4.1889
+Lundi 8.4.1889
+Mardi 9.4.1889
+Jeudi 11.4.1889
+Vendredi 12.4.1889
+Dimanche 14.4.1889
+Mercredi 17.4.1889
+Jeudi 18.4.1889
+Vendredi 19.4.1889
+Jeudi 25.4.1889
+Samedi 27.4.1889
+Samedi 27.4.1889
+Vendredi 3.5.1889
+Vendredi 10.5.1889
+Vendredi 17.5.1889
+Vendredi 24.5.1889
+Jeudi 6.6.1889
+Vendredi 7.6.1889
+Mercredi 19.6.1889
+Vendredi 21.6.1889
+Samedi 22.6.1889
+Dimanche 23.6.1889
+Jeudi 27.6.1889
+Mardi 2.7.1889
+Samedi 6.7.1889
+Samedi 6.7.1889
+Samedi 6.7.1889
+Dimanche 7.7.1889
+Mardi 9.7.1889
+Samedi 13.7.1889
+Samedi 13.7.1889
+Jeudi 18.7.1889
+Mardi 23.7.1889
+Vendredi 26.7.1889
+Mercredi 7.8.1889
+Jeudi 8.8.1889
+Mardi 3.9.1889
+Samedi 7.9.1889
+Dimanche 8.9.1889
+Mercredi 11.9.1889
+Vendredi 13.9.1889
+Lundi 16.9.1889
+Mercredi 2.10.1889
+Jeudi 3.10.1889
+Samedi 5.10.1889
+Jeudi 10.10.1889
+Mercredi 16.10.1889
+Jeudi 17.10.1889
+Samedi 19.10.1889
+Mardi 22.10.1889
+Mercredi 23.10.1889
+Mercredi 23.10.1889
+Jeudi 24.10.1889
+Jeudi 31.10.1889
+Vendredi 1.11.1889
+Vendredi 8.11.1889
+Vendredi 8.11.1889
+Vendredi 8.11.1889
+Lundi 11.11.1889
+Mercredi 13.11.1889
+Vendredi 15.11.1889
+Mercredi 20.11.1889
+Mercredi 20.11.1889
+Jeudi 28.11.1889
+Mercredi 4.12.1889
+Mercredi 11.12.1889
+Mercredi 11.12.1889
+LILI - Retrouv[ons-nous?] p[lace?] mai[ri?]e. Tr[ès] trist[e] imp[ortan]ce voud[rais] v[ous voir?]
+(dm)
+chiffré
+1
+2
+3
+4
+5
+a
+c
+d
+e
+g
+h
+i
+k
+l
+m
+n
+o
+q
+r
+s
+t
+u
+w
+x
+y
+z
+clair
+a
+e
+i
+o
+u
+z
+b
+c
+d
+f
+g
+h
+j
+k
+l
+m
+n
+p
+q
+r
+s
+t
+v
+w
+x
+y
+Mercredi 18.12.1889
+Mercredi 25.12.1889
+Mardi 31.12.1889
+115 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

@@ -1,0 +1,173 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Vendredi 1.1.1886
+Dimanche 3.1.1886
+Lundi 4.1.1886
+Vendredi 8.1.1886
+Samedi 9.1.1886
+Dimanche 10.1.1886
+Lundi 18.1.1886
+Jeudi 21.1.1886
+Vendredi 22.1.1886
+Vendredi 22.1.1886
+Dimanche 24.1.1886
+Mercredi 27.1.1886
+Jeudi 28.1.1886
+Samedi 30.1.1886
+Mardi 2.2.1886
+Dimanche 7.3.1886
+Samedi 13.3.1886
+Mardi 23.3.1886
+Dimanche 28.3.1886
+Mardi 30.3.1886
+Jeudi 1.4.1886
+Samedi 3.4.1886
+Samedi 3.4.1886
+Lundi 5.4.1886
+Mardi 6.4.1886
+Jeudi 8.4.1886
+Samedi 10.4.1886
+Dimanche 11.4.1886
+52 - Pen[se] S[ans] cess[e] à T[oi]. Ne m'oub[lie] pas. Att[ends] av[ec] imp[atience] mo[t]
+ven[dredi?] don[ner] nouv[elles] B[?] R[?] com[me] D[ernière?] fois. N[e] dou[te] pa[s] D[e] m[oi].
+R[ien] ne pourra M[e] faire chang[er].
+(dm)
+Jeudi 15.4.1886
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Vendredi 23.4.1886
+52 - Un mot B res R C ce sil[ence] par T L[ettre] ai eue nou[velles]
+Croi[s] bien suis oub[lié] entiè[rement] par T[oi] tout ma pour M.
+(dm)
+Jeudi 6.5.1886
+Samedi 8.5.1886
+Samedi 15.5.1886
+Samedi 29.5.1886
+Lundi 31.5.1886
+Mercredi 2.6.1886
+Vendredi 4.6.1886
+Samedi 5.6.1886
+Mardi 8.6.1886
+Jeudi 10.6.1886
+Dimanche 13.6.1886
+Mardi 29.6.1886
+CH - Tâchez [d']éviter sans refuser. Tac[hez] le ?hujpy?
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Mardi 29.6.1886
+Mardi 13.7.1886
+Samedi 17.7.1886
+Dimanche 18.7.1886
+Lundi 19.7.1886
+Mercredi 21.7.1886
+Mardi 27.7.1886
+Samedi 31.7.1886
+Mercredi 4.8.1886
+Dimanche 8.8.1886
+Samedi 14.8.1886
+Dimanche 15.8.1886
+Samedi 28.8.1886
+Mercredi 1.9.1886
+Vendredi 3.9.1886
+Lundi 6.9.1886
+Mardi 7.9.1886
+Mercredi 8.9.1886
+Vendredi 10.9.1886
+Vendredi 17.9.1886
+Jeudi 7.10.1886
+.
+(dm)
+Cette annonce est parue trois jours du suite...
+Mardi 19.10.1886
+Dimanche 24.10.1886
+Lundi 1.11.1886
+90 - Sem[aine] long[ue] s[sans] let[tre]. J[']at[tends] p[our] éc[rire] cr[?] nouv[eau] en ? ? p[?] j[?].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Jeudi 4.11.1886
+90 - Qu'arr[ive]-t-il ? J[e] ne sai[s] q[ui?] cro[ire]. J[e] cra[ins?] t[?] sui[s?] b[?] tr[?] b[?] inq[uiet].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Vendredi 26.11.1886
+Samedi 27.11.1886
+Mardi 30.11.1886
+Jeudi 2.12.1886
+Jeudi 2.12.1886
+Samedi 4.12.1886
+Mercredi 15.12.1886
+Vendredi 17.12.1886
+Vendredi 17.12.1886
+Samedi 18.12.1886
+Dimanche 19.12.1886
+Jeudi 23.12.1886
+Dimanche 26.12.1886
+Mardi 28.12.1886
+Jeudi 30.12.1886
+Vendredi 31.12.1886
+90 - Com[] an[née] der[nière] entr[] s[] cr[] main[] d[] mi[]; pl[us] q[ue] ja[mais] v[ous] don[ne] t[out].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Vendredi 31.12.1886
+JN22 - Env[oie] ses v[oeux] d[e] b[onne] a[nnée] à son enf[ant]. Att[ends] sa vis[ite]...
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+84 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

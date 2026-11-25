@@ -1,0 +1,194 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Mercredi 2.2.1881
+Samedi 9.4.1881
+Jeudi 14.4.1881
+Dimanche 24.4.1881
+Dimanche 24.4.1881
+Mardi 17.5.1881
+Lundi 23.5.1881
+Mardi 7.6.1881
+Jeudi 9.6.1881
+Samedi 18.6.1881
+Vendredi 1.7.1881
+Vendredi 29.7.1881
+Dimanche 31.7.1881
+Mardi 16.8.1881
+Jeudi 18.8.1881
+Samedi 20.8.1881
+7 - over mor pars XX O y rest[e] esp[ère] t[e] voir. Aim[e]
+(dm)
+chiffré
+8
+10
+12
+14
+15
+16
+17
+18
+19
+20
+21
+23
+24
+25
+26
+27
+29
+30
+31
+32
+clair
+a
+b
+c
+d
+e
+u
+f
+t
+g
+s
+r
+i
+q
+j
+p
+o
+l
+n
+m
+Mardi 30.8.1881
+Vendredi 2.9.1881
+Dimanche 18.9.1881
+Samedi 24.9.1881
+7 - g et t mieu[x] cous[ine?] morte inq[uiet] tris[te] repent[ir]
+com[ment] va et M ? r[ien] d[e] nouv[eau] B rest[e] ici soign[e] p[ar] toi.
+(dm)
+chiffré
+8
+10
+12
+14
+15
+16
+17
+18
+19
+20
+21
+23
+24
+25
+26
+27
+29
+30
+31
+32
+clair
+a
+b
+c
+d
+e
+u
+f
+t
+g
+s
+r
+i
+q
+j
+p
+o
+l
+n
+m
+Mardi 27.9.1881
+Mercredi 28.9.1881
+Jeudi 29.9.1881
+Vendredi 30.9.1881
+Vendredi 7.10.1881
+Mercredi 12.10.1881
+Jeudi 13.10.1881
+Dimanche 16.10.1881
+Mardi 18.10.1881
+Mardi 18.10.1881
+Dimanche 23.10.1881
+Lundi 24.10.1881
+Lundi 7.11.1881
+Samedi 19.11.1881
+ZZ - Ai lettre mer
+c
+i mais écris l[ettre] se
+c
+rète ou des
+?ains?. T'adore. I[l] s'ennuie ?do?. J[e] baise tes lèvres ma
+chérie.
+(mb/dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+t
+r
+s
+j
+d
+n
+e
+o
+f
+b
+a
+c
+g
+i
+v
+u
+m
+p
+l
+q
+z
+Samedi 3.12.1881
+Mardi 6.12.1881
+Jeudi 8.12.1881
+Samedi 10.12.1881
+38 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

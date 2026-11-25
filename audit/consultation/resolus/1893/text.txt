@@ -1,0 +1,14787 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Dimanche 1.1.1893
+43 - Triste j[our] de l'an s[ans] t[oi]. Mon coeur ne t'a pas
+quitté. Rapporte[-]le vite. Tendres voeux! Baisers
+partout, partout. Désespéré att[ends] 1 mois.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Dimanche 1.1.1893
+J.S.9. - Aime et embrasse sur sa bouche sa Jean[ne?].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+a
+Dimanche 1.1.1893
+Y7 - Mes voeux les pl[us] tendr[es] pour chèr[e] pet[ite]. Y.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Lundi 9.1.1893
+J.S.9. - Serai [à] Paris le quatorze matin. Aime.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+a
+Mardi 17.1.1893
+43 - N'écris plus au faubourg. Portier change.
+Dirai nouv[elle] adr[esse] sem[aine] proch[aine]. Tendresses.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 24.1.1893
+43 - Ecris même nom 157 Boul[ev]ard Haussmann.
+Reviendrai d'Angers le 26. Tendresses. T[out] à m[?] D[?].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 31.1.1893
+QA - Au lit 1 mois. Pas gr[ave]. Dès que guér[i] écrir[ai]. Aim[e].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+Mercredi 8.2.1893
+43 - Ai b[ien] besoin t'avoir enfin près de moi. T[out] à t[oi].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Dimanche 5.3.1893
+43 - Enfin ! Let[tre] reç[ue]. T'att[ends] avec provis[ions]. Baisers.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 11.3.1893
+43 - Tu as let[tre] p[oste] r[estante]. Ancien bureau, anc[iennes] initiales.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 11.3.1893
+541 - Jam[ais] rien envoyé, nom[mé?] malg[ré] moi - Nev[?] - O
+rléans. Que faire p[ou]r abonnement. Amitié.
+(dm)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+clair
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+Jeudi 16.3.1893
+43 - Tu as let[tre] p[oste] r[estante]. Ancien bureau, anc[iennes] initiales.
+Com[ment] te v[oir] ? Tu ne reg[ardes] jam[ais] à ta fenêtre. Je t'aime.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 18.3.1893
+Y7 - Par consien[ce] v[ou]s prévien[s] reçu 2 let[tres] anonym[es]
+tr[ès] grav[es] et inquiétan[tes] p[ou]r v[ou]s - Méfiez[-]v[ou]s et
+profit[ez] avi[s]. Communiq[uez] en main prop[re] si désir[ez].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mardi 21.3.1893
+43 - As nouv[elle] let[tre] (c.l.c.t.). Ignorais aff[reuse] miss[ion?]. T[out] à t[oi].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Lundi 27.3.1893
+Y7 - Prie prend[re] p[oste] r[estante] let[tre] urg[ente] et gr[ave] p[ou]r v[ou]s ou fix[er]
+r[en]d[ez]-v[ou]s pour explicat[ions] dans vot[re] intérêt.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Mardi 28.3.1893
+43 - As let[tre] Marcu[s] (init[iales] à traduire - A.j.a.R). T[out] à t[oi].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 30.3.1893
+9A - Inquiète. Avez donc pas eu let[tres] ? Rép[onse] par F[igaro]. Ten[dresses].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+a
+Jeudi 6.4.1893
+43 - As-tu let[tre] ?cn? Marc[e]au ? Si pas ai autre moyen.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 14.4.1893
+43 - Dis[-]moi jour et maison où tu iras. Placerai
+let[tre] sous t
+a
+pis 3e marche du 2e ét[age] côté mur.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 21.4.1893
+43 - Inq[uiet]. Si mieux mets fleurs à dr[oite] sur f[enêtre] chérie.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 26.4.1893
+Mimi - Ici jusq[u'à] vend[redi]. Honf[leur] dima[nche]. Lett[re] rar[e]. T[']ai
+m
+e.
+(dm)
+Honfleur est une ville du département du Calvados.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Vendredi 28.4.1893
+Loui[s] - Pas changé. A toi pour touj[ours]. N[']écri[s] pa[s] - Al[?]
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mercredi 3.5.1893
+Mimi - Ado[rée] reç[u] let[tre] q t ro guér[ir] vit[e] tâche éc[rire] let[tre] saun[a?]
+Bonh[eur] ne vi[t] q[ue] par toi. Ret[our] prob[able] dim[anche]. T[']embr[asse] toute.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Vendredi 5.5.1893
+43 - A tes let[tres]. N'ose cherch[er] à te voir. Bien triste. 157
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 6.5.1893
+Mimi - R[eçu] 3 let[tres] dep[uis] dim[anche]. Ec[ris] ?bonap? irai [à la] mer sam[edi]. T[']ado[re].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Vendredi 12.5.1893
+Nic. - Tu sai[s] où [j']étais. Ai eu let[tre] au retour mer[credi]. O[h!] q[ue] j[e]
+t[']aim[e] et q[ue] l[e]s j[our]s sont long[s]. Sant[é] exc[ellente]. On parl[e] s[ouve]nt d[e] toi
+ici. On t[']aim[e] bien. [Tu] aura[s] c[e] q[ue] t[u] désir[es] p[ou]r abrite[r] M. M.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Samedi 13.5.1893
+M.M. - R[eçu] tout[es les] let[tres]. Soi[s] p[a]s inq[uiet]. Prom[enade?] d'un j[our]. Nic.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Mardi 16.5.1893
+TR5 - Je t[']adore. Ton regard me charme et m[']enivre. Serai
+prob[ablement à] Nantes mercr[edi] à 5 h. et pourrais aller ensuite
+seul au Pré Catelan. T[']en[lace] tendr[ement]. Peut être aussi
+dem[ain] mat[in] nouv[el] endroit. J'espère.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mercredi 17.5.1893
+TR5 -  A moins imposs[ible] convenu Nantes de-
+main mercre[di] heure ind[iquée]. Tâche que puiss[ions] n[ou]s
+voir ensuite Pré Catelan s'il fait beau ou
+Trocadero couvert s'il pleut. En causant tu
+diras où tu iras en quittant Nantes et je te
+retrouverai. Je compte sur ta tendr[esse]. Je t[']
+a
+dore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Jeudi 18.5.1893
+43 - Espère b[ien] t'embrasser avant t[on] départ. T[out] à t[oi].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 23.5.1893
+TR3 - Tu m'as mis la joie d[ans] l[e] coeur. Je te pro-
+mets que t[u] n'auras p[as] un chagrin par ma
+faute. N[ou]s n'aurons plus jam[ais] que de douces choses
+à nous dire. J'attendr[ai] t[a] lettre indiq[uée] où et quand
+n[ou]s pourr[ons] n[ou]s voir avant de proposer une promenade
+à pied à qui tu sais. Reviendrons de Dieppe
+mercredi pour dîner. Tâche choisir p[ou]r n[ou]s renc[o]ntrer
+un endroit où n[ou]s serons bien entre n[ou]s. Plus
+que jam[ais] je t[']adore. Sois heur[euse] et conf[iante].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 24.5.1893
+J.E. - Pense const[amment] à vous. Vous adore. Vous adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Vendredi 26.5.1893
+J.E. - Comb[ien le] temps [est] long sans v[ou]s voir. Oubliez pas
+ami qui vous adore tendre
+m
+ent. Obs[ession?] incess[ante].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Vendredi 26.5.1893
+TR3 - Moi aussi je t[']aime ma chérie et ta tendres
+s
+e
+adoucit séparat[ion]. Le petit tr[?] ne m'a p[as] quitté
+plus que ta pensée. Télégraphie[-]moi aussitôt
+ceci si sera samedi matin ou p[ou]r l'après-midi ou
+p[ou]r l'un et l'autre. Je chercherais à me rendre
+libre dans la journée. Indiq[ue] bien heure et où
+et prévois pluie. J'aurai b[ien] des choses à te mon-
+trer. Quelle joie de revoir adorée.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 30.5.1893
+TRC - Que tu as été gentille p[our] m[oi] et quel
+bonh[eur] m[e] donne ta tendresse. T[oute] m[a] vie t[e]
+prouvera m[a] sinc[érité] et m[a] recon[naissance]. Je s[uis] bien à t[oi] p[ou]r
+touj[ours]. T[u] devines si t[on] mot est impat[iemment] attendu. Serai
+libre mardi après[-]midi seulement et mercredi
+matin et après[-]midi. Espère t[e] voir à la séance
+demain lundi m[ais] de trop loin. Je te chéris de
+toute mon âme.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 2.6.1893
+TR - Quelle délic[ieuse] journ[ée] et que d'inoubl[iables] souv[enirs].
+N'oublie p[as de] me prévenir la veille du jour où
+tu seras libre toute la journée. Je m'arran-
+gerai. Il est question de faire la partie de bateau
+samedi. Serai vendr[edi] 10 h[eures] où tu sais. N'ou-
+blierai p[as] vendr[edi] minuit. Je suis fou de toi
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 3.6.1893
+3717 - Reçu lettre. T'adore. Ma vie est à toi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 4.6.1893
+3717 - Je cherche endroit sûr et trouverai. Suis
+parti hier pour pas pleurer. Je t[']aime.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 4.6.1893
+TR - Ca n'a p[as] été une fête puisq[ue] tu n'étais p[as]
+là. J'ai bien embrassé le petit tr[?] à minuit.
+N'oubl[ie] jam[ais] que mon bonh[eur] et même m[a] vie sont
+entre t[es] mains. Ta tendre
+s
+se est ma seule joie.
+La partie de bateau avec ?calmon? est fixée à
+vendredi. Espère te voir dimanche dix heures. SI
+non j'attends un mot de toi. Je t[']adore
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 6.6.1893
+3717 - Crois avoir trouvé. Ecris. Je t[']aime.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mercredi 7.6.1893
+TR - Je puis être libre mercredi matin et
+soir. C'est samedi qu'il vaut mieux venir à
+la chambre. Je puis être libre jeudi matin et
+soir si tu me préviens mercredi. Télégraphie
+où et quand n[ou]s n[ou]s verrons. Il faut que nos
+dernières entrevues soient les plus long[ues] et les
+pl[us] douces. Je t[']adore et suis h
+e
+ureux parce q[ue]
+j'ai foi en toi
+a
+p[ou]r touj[ours].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 8.6.1893
+3717 - Inquiet de maladie. Pense à toi, chérie.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 9.6.1893
+3717 - Désolé savoir souffrante. Ecris si tu
+peux chérie. Ai besoin de tes nouvelles.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 9.6.1893
+TR - Si tu veux ap[aise]r mon désespoir de ce matin
+que je puisse demain vendredi me contenir et
+sourire, dis-moi en arrivant : Que dites[-]vous du
+temps ? Cela voudra dire que tu m[']aimes
+a
+encore
+et je serai heureux. A toi p[ou]r touj[ours].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 10.6.1893
+TR - Il y a mainten[ant] entre n[ou]s des liens que rien
+ne brisera, des souv[enirs] que rien n'effacera. Sois
+heur[euse] du bonh[eur] que tu donnes à cel[ui] qui est à toi
+p[ou]r touj[ours]. J'ai tant de ch[oses] à te dire. J'attends ton
+mot av[ec] impat[ience]. Ne me préviens pas trop tard et
+choisis bien l[']endroit. Toute mon âme est à
+toi p[ou]r touj[ours]. N'oubl[ie] jam[ais] que ma vie est entre
+tes mains. Je te le jure
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Dimanche 11.6.1893
+3717 - J'envoie tendresses à ta chère Mimi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 11.6.1893
+TR - Il faut que je te revoie seule, il faut que
+que je te dise la joie que tes gentillesses
+m[']ont donnée et comb[ien] t[on] souv[enir] me sera né
+c
+essaire
+pour s[u]pporter la séparation. Et toi tu me le di-
+ras.
+q
+Après ce qui s[']est passé entre nous je ne
+peux perdre ton amour car tu m'as montré par là
+combien tu m[']aimes. Mon sort est entre tes mains.
+Je te le jure encore mon coeur te sera à jamais
+fidèle
+a
+. Ne puis vivre que p[ou]r toi et par toi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 13.6.1893
+TR - Que tu es bon[ne] être ven[ue] à Nantes. Joie et
+aussi tristess[e] de te voir ainsi sans pouvoir
+parler. J[']irai malgré tout che[z] toi mercredi. Le
+mieux serait entre une et trois, que tu ni
+sois pas et m'indiq[uer] vers cette même heure
+o
+ù
+te trouverai ailleurs. Si recev[ais] autres idic[ations]
+de toi se croisant av[ec] ceci m'y conformerais. Je
+t'en supplie arrange[-toi] que je te voie seule et
+longt[emps]. Vais être si malheureux sans toi. Oh
+ma bien[-]aimée que t[on] souv[enir] me soutienne. T[out] m[on]
+coeur est b[ien] à toi et p[ou]r touj[ours]. Je t[']adore
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 15.6.1893
+43 - B[ien] tris[te]. Fais tout p[ou]r me don[ner] 1 h[eure] av[ant] t[on] départ. At[?]
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 15.6.1893
+TR - Convenu. Je n'ai jam[ais] goûté de joie si
+douce que celle qui me vient de toi. Sois
+heur[euse] du bonh[eur] que tu me donnes. Vendredi
+deux heures
+a
+. A toi p[ou]r touj[ours].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 16.6.1893
+J.E. - Pas même un mot. Irai 10h30 allée Tir[on?].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Vendredi 16.6.1893
+TR - Reçu tes deux dépêches. Explique-m[oi] ce
+qui s'est passé et dis t[oute] la vérité. Si quelq[ue] ch[ose]
+peut me consol[er] de ne pas te revoir avant t
+o
+n
+départ, c'est ta tendresse et l'assur[ance] que j'aurai
+touj[ours] t[es] pens[ées] et souv[ent] un souvenir par un mot de
+toi. Tu me l'as promis. J'ai foi en toi. Dis[-]le
+moi que ton coeur me demeur[e] fidèle et que n[ou]s
+n[ou]s reverrons. Je deviendrai[s] fou de douleur si
+j'en doutais. Je suis à t[oi] p[ou]r touj[ours]. Sout[iens-]moi par
+pitié. Serai tout de même vendredi deux heures
+a
+sous tes fenêtres
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 17.6.1893
+TR - Au revoir mon adorée. Tu empor[t]es
+a
+t[out] m[on]
+coeur mais je serai touj[ours] auprès de t[oi] par la
+pensée. C'est t[on] souv[enir] qui va me dirig[er] et me souten[ir].
+N'oublie jam[ais] que je ne p[eux] vivre que par toi. A bientôt.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Dimanche 18.6.1893
+J.E. - Bien inquiet. Serai mardi rue Og[?] dix heures
+Venez ou au moins écrivez. Ai si grand amour
+que souf[re] affr[eusement]. Ayez pitié de moi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Dimanche 18.6.1893
+TR - Je voudr[ais] trouv[er] p[ou]r te les dire des paroles
+qui rendent ce que je sens et qui te soient
+douces. Pardonne-moi tout ce qui, bien malgré
+moi, a pu te peiner. Tu peux par toi[-]même devi-
+ner ce que je souffre et tu feras comme m[oi] p[ou]r toi,
+ce que tu pourras p[ou]r adouc[ir] ma doul[eur]. Je t[']adore.
+Je te chéris de toute mon âme pour toujours
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Lundi 19.6.1893
+J.S.9. - Pa[s] reçu lettre. Peiné. Aime touj[ours]. Ecrivez.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+a
+Mardi 20.6.1893
+TR - Il m'est doux mon adorée de pleurer p[ou]r toi.
+Vivons de n[os] souv[enirs]. Que de tendresse tu m'as
+donnée. J[']embrasse tes cheveux, ton regard me
+pénètre au fond du coeur. Oh je te jure que je
+ne t'ai jam[ais] menti et que tout mon être est à
+toi. J'irai mercredi 10 h Trocadero
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 21.6.1893
+J.E. - Merci beauc[oup]. Etais mala[de]. Irai ce matin
+mercredi 11 h[eures] allée Tir[on?]. Tâchez venir suis seul
+Tâchez venir jeudi. Comb[ien] inquiet de vous.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Jeudi 22.6.1893
+TR - J[']ai reçu une visite qui m'a f[ait] plaisir
+puisq[ue] j[']ai entendu parler de toi. Mes regards
+te cherchent en vain m[on] souv[enir] te trouve
+part[out] et toujours. Après ce que t[u] as fait p[ou]r moi j'ai
+en toi foi inébranlable et p[ou]r toi un amour
+tel que je ne puis vivre que par toi. Au rev[oi]r adorée
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 23.6.1893
+TR - Ecoute[-]moi te disant
+à
+toi hier je t[']aime
+je t[']aime. T[outes] m[es] pens[ées], t[out] m[on] coeur, t[out] m[on] être s[on]t à t[oi] p[our]
+touj[ours]. Vend[redi] 10 h m[atin] serai d[ans] t[a] rue sous ta fenêtre
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+Samedi 24.6.1893
+Mimi - P[ou]r jam[ais] insép[arables]. P[ou]r patr[ie?] t[']éparg[ner] chag[rin]. Emb[rasse] t[ou]te.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Dimanche 25.6.1893
+TR - C'est à toi que je dois les heures l[es] pl[us] douces
+de m[a] vie. Tu comprends, tu devines t[out] ce que je
+pense et t[out] ce que je sens. Oh que ce dernier rende[z-]
+vous a été bon et que j[']adore celle
+a
+à qui je me
+s[uis] donné p[ou]r touj[ours] et qui est à moi p[ou]r touj[ours].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+Mardi 27.6.1893
+TR - Bonjour m[on] adorée. Je pense à t[oi] et t[']aime de
+toute mon âme. Tu sais où [je] serai mercredi
+quatre heures songeant à t[on] c[?] touj[ours] et part[out]. Mardi
+10 h. passerai s[ous] t[a] fenêtr[e]. Que j'y aie t[es] pens[ées].
+Mercredi cinq juillet j[']irai à la campagne
+a
+voir
+dame de Nantes. T[u] as t[out] m[on] coeur et le garderas touj[ours].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+Mercredi 28.6.1893
+TR - Dis-moi t[es] projets, dis que t[u] pourras p[ou]r que
+je puisse compt[er] l[es] heu[res] q[ui] n[ou]s sépar[ent] et assur[ent]
+m[a] liber[té]. Serai probabl[ement] absent samedi et
+dimanche allant che[z] amis que n[ou]s aimons tant.
+Même la doul[eur] est chère qu'elle vient de celle
+poor laquelle on vit. J[']emb
+r
+asse tes cheveu[x]
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+Vendredi 30.6.1893
+TR - Tu sais où j'étais mercredi 4 heures et si
+m[es] prières ont été p[ou]r toi. P[ou]r pouv[oir] supp[orter] la
+tristess[e] d
+e
+la séparation il faut que je sente
+que t[on] souv[enir] est av[ec] moi et que j[']ai tout ton
+coeur comme tu as le mien. Oui, c'est p[our]
+touj[ours] que n[ou]s sommes l'un à l'autre. Quand une
+lettre, quand n[ou]s verrons n[ou]s. Je t[']adore
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+Samedi 1.7.1893
+TR - T[on] petit mot m'a bien fait pleurer. Quand je
+te vois p[as] je me demande pourquoi je gis Ici
+défiance et mauvaise humeur mais t[on] souv[enir] me
+console de tout et c'est de toi qu'il dép[end] que je
+sois heur[eux]. On reste ici et on ira la revue. Tâche
+venir bientôt j[?] m[?] le cinq. Tu es m[a] seule joie,
+tu es t[out] p[ou]r moi mon adorée. J'ai foi en t[oi]. A t[oi] p[ou]r
+touj[ours]. Je t[']aime je t[']aime de t[oute] m[on] âme
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+Dimanche 2.7.1893
+TR - Que tu es
+g
+entille et quelle tendre pensée
+de m[']écrire ainsi. Ecris ici au sujet de la
+revue et du dîner puisque on sera ici hélas
+a
+.
+M[es] yeux te cherch[ent] en vain m[ais] t[on] souv[enir] est part[i] et
+touj[ours] au f[ond] d[e] m[on] coeur et m'inspire t[out] ce que j[e] pense,
+t[out] ce que je fais. Quand n[ou]s verrons[-]n[ou]s ?
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 4.7.1893
+TR - Pourrai malgré tout étant prévenu me
+rendre libre l'après-midi. Si tu pouv[ais] venir
+jeudi six ou vendredi sept quelle joie. Les jours
+s[ont] si trist[es] et si longs s[ans] toi. T[u] es le soleil qui
+m'éclaire et l'air q[ue] je respire. Oh! oui t[u] p[eux] être
+sûr d[e] m[oi] et toi auss[i] t[u] es à m[oi] p[ou]r touj[ours] adorée
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 5.7.1893
+APDM - Pardon.
+J
+e souffre trop sans nouvelles.
+Par grâce, donnez seul[e] fois
+ad[r]esse con[n]ue. Ami.
+(ae)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+p
+s
+o
+n
+c
+e
+g
+i
+d
+r
+m
+q
+t
+v
+o
+z
+u
+x
+b
+l
+d
+a
+f
+k
+h
+w
+l
+y
+j
+Jeudi 6.7.1893
+TR - Ta 1ère dép[êche] arriv[ée] midi passé. L'ai eue à 2 h.
+La secon[de] m'a f[ait] bien du mal et t[u] sais ce que
+me f[ait] souffrir [le] mal qui vient de toi. T[u] l'as compris
+et d[an]s ta dern[ière] dép[êche] je retrou[ve] t[out] t[on] coeur. Suis tr[ès]
+occupé et n[']ai pu partir. Je t[']en supp
+l
+ie viens
+vendredi ou lundi et préviens-moi par lettre. Te
+sav[oir] ici et ne pouv[oir] te voir qu[elle] torture ! On a reçu
+ta lettre. Je ne l'ai p[as] vue. Parlais[-]tu du dîner ?
+N[ou]s ne pourrions ce jour[-]là n[ou]s voir que là. Je
+quitterai probabl[ement] Paris le dix[-]sept ou le dix[-]
+huit. Oui surt[out] matin 10 h. Somm[es] l'un à l'au[tre]
+p[ou]r touj[ours]. QUe de doux souv[enirs]. Je t[']adore
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 7.7.1893
+TR - Tu comprendras ne puis être libre lundi.
+J'espère demain ou mardi mais si au dern[ier] mo-
+ment, suis retenu par circonstances graves
+comprends m[a] torture et n'ajoute rien à ce que je
+souffrirai. J'ai été hier m[atin] 10 h. sur banc [du] square
+où étions la dern[ière] fois. Viens je t'en suppl[ie] mon
+adorée
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 8.7.1893
+Mimi - Hier ?biev? souv[enir] ?triomf? prud[en]ce. A lund[i]. T[']adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Dimanche 9.7.1893
+TR - Suis resté vendredi longt[emps] sous t[a] fenêtr[e]
+sans pouv[oir] m'en arrach[er]. Espère mardi. Ne dis
+pas parc Monceau c'est b[ien] grand pour se retrouver.
+Partirai pas avant le vingt mais on restera
+exp[r]ès jusqu'au bout. Tu es mon adorée
+a
+. Toute ma
+pens[ée] et p[ou]r touj[ours]. T[out] m[on] coeur à t[oi].
+(TR)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 11.7.1893
+TR - Dis[-]moi je t'en conjure que n[ou]s n[ou]s verrons
+seuls avant la grande séparation. Suis si
+malh[eureux] loin de t[oi] et ai tant de chos[es] à t[e] dire. Laisse[-]
+moi me pénétrer de t
+o
+n regard et entendre ta
+voix chérie. Viens t
+o
+i que j[']ad
+o
+re. Viens mercredi.
+Si tu ne peux mardi ou entre le 14 et le 18. Pré -
+viens[-]moi à temps et reçois les tendresses
+ardentes d[']un coeur plein
+a
+de toi.
+(TR)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 12.7.1893
+APDM - Très ému par vos deux envois. J'obéirai.
+Merci. J'écris mon journal. Ne
+[l']enverrai poste
+restante, [en] privé, que si [vous] demandez à [le] revoir.
+Ami.
+(ae)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+p
+s
+o
+n
+c
+e
+g
+i
+d
+r
+m
+q
+t
+v
+o
+z
+u
+x
+b
+l
+d
+a
+f
+k
+h
+w
+l
+y
+j
+Jeudi 13.7.1893
+TR - Je voudrais trouver p[ou]r toi des paroles qui
+n'ont jam[ais] été dites. Quel affreux moment ce-
+lui où il faut s'arracher l'un à l'autre, mais espé-
+rer, se souvenir et même pleurer quelle douceur!
+Viens mardi mon adorée
+a
+. J'ai bien failli man-
+quer mon train. Pour touj[ours] toujours à toi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+Vendredi 14.7.1893
+TR - Lundi serait le meilleur jour pour nous
+voir seuls. Mardi imposs[ible]. N'oublie
+s
+jam[ais] que
+tu es p[ou]r moi le souffle de la vie, qu'il dépend de
+toi seul que je sois heur[eux]. Je n'ai d[']ambition que
+p[ou]r toi mon adorée
+a
+. T'écrirai de Bordeaux.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+Dimanche 16.7.1893
+TR - Puisse c[e]lle que j[']adore entendre ce cri
+de douleur. Si tu m[']abandonnes veux[-]tu que
+j[']en finisse avec la vie p[ou]r que tu saches bien
+que ma vie était p[ou]r toi. Souv[iens-]toi de t[ou]t ce que
+n[ou]s n[ou]s somm[es] dit ; souv[iens-]toi près de ta fenêtre.
+Viens ma bien[-]aimée je t'en prie à genoux. Viens
+me dire que tu m[']aimes et je ne pleurerai plus.
+Oui je te soutiendrai et m[on] coeur sera touj[ours] près
+de toi. Viens lundi et ne déchire
+s
+pas mon
+coeur. Partirai pas avant le vingt[-]deux. Ecris
+vite p[ou]r me faire oublier ta lettre qui me dése-
+spère. Aie pitié de celui que tu aimes
+a
+et d[on]t
+tu as t[out] le coe[ur]. Pas pu insérer hier à cause de fête.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Lundi 17.7.1893
+J.E. - Irai mardi pas lundi même endroit et heure
+que dern[ière] fois. Comb[ien] temps long. Vous adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Mardi 18.7.1893
+TR - Ne puis plus cacher ici ma douleur et fais
+le malade. Si tu me voyais tu aurais pitié.
+Si tu viens pas aujourd[']hui c'est jeudi ou ven-
+dredi que puis espérer être libre. Ne pourrai
+me contenir m
+e
+r
+c
+redi si n'ai p[as] l'assur[ance] de te re-
+voir seule. Soutiens de ta tendresse celui qui
+t[']a donné t
+o
+ut son être et qui ne vivra p[as] s[ans] soi[n?].
+Dis[-]m[oi] que j[']ai t
+o
+n coeur; n[']abandonne jam[ais] celui
+que tu as charmé et qui s'est donné p[ou]r touj[ours] et de
+t[oute] s[on] âme. Souviens[-]toi c[omme] moi de t[out] le passé. Je t[']adore
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 19.7.1893
+TR - J'ai passé une h[eure] lundi sous tes fenêtres
+dont trois étaient ouvertes. Mercredi sera
+presq[ue] une torture si je n'ai pas certit[ude de] te revoir
+seule. Tu parleras du jour où tu écriras à
+Thérèse ça voudra dire le jour où nous nous
+verrons. Tâche vendredi. Trains imposs[ibles] autre
+jour. Si tu dis que tu as mal à la tête cela
+voudra dire que tu m[']aimes encore, que tu te
+souviens de nos tendresses et de nos baisers.
+Je te donnerai [une] petite médaille. Je prie et je[
+pleur
+e
+, c'est toi que j[']adore
+a
+qui peux seul[e] me consol[er].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 20.7.1893
+TR - Je prévois ne pourrai être libre que sa-
+medi ou lundi. Te préviendrai dès que pour-
+rai. Te supplie, mon adorée de nous revoir
+seuls. Quoique je souffre ai foi en toi.
+Quand je travaille redis[-]m[oi] c'est p[ou]r toi et que
+suis souten[u] p[ar] t[a] pensée. Mon bonh
+e
+ur, ma vie sont
+entre t
+e
+s mains. Je suis bien sûr d[']être à toi pour
+toujours. Ne t'est-il pas doux que je te le jure
+a
+?
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 21.7.1893
+TR - Si tout est fini samedi resterai jusqu[']à
+lundi soir pour te voir. Si pas fini
+samedi imposs[ible] être libre lundi. Cette
+éventual[ité] quoiq[ue] peu prob[able] me torture. Où
+que tu sois tu auras m[on] souv[enir] fid[èle] et tout
+mon coeur. T[out] ce que pourrai faire tant
+que vivrai p[ou]r te témoigner tendresse et
+amour sans bornes je le ferai. Un souv[enir]
+de t[oi] parfois et ne pleurerai plus. Donne[-]
+le à celui qui t[']adore
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 22.7.1893
+TR - J'étais jeudi à dix heures sous tes fenê-
+tres et y suis resté près d'une heure. A peu
+près certain être libre lundi. Te suppl[ie] envoyer
+lettre ou dépêch[e] indiqu[ant] heure et lieu. Tu m'as
+permis de t[']ouvrir mon coeur, je te l'ai donné
+tout entier. Ne rends p[as] malheureux celui
+que t[u] peux si facil[ement] sout[enir] et consol[er]. Je t[']en
+supplie mon adorée souviens[-]t[oi] et aie pitié de
+moi
+a
+. Il est nécess[aire] que je te parle.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Dimanche 23.7.1893
+TR - Serai libre lundi. Tu [ne] refuseras ni une
+parole ni un regard à celui qui t[']implore.
+Il faut [que] t[u] saches ce qui s
+e
+passe en moi et que
+tu viennes à mon aide. Tu peux p[as] vouloir faire
+malheur de ma vie toi qui peux en être le charme.
+Rappel[le-]t[oi] et rec[on]n[a]is toutes les tendresses que
+peut donner un coeur éternellement attaché.
+Crois[-]moi suis malheureux et maladia.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 26.7.1893
+APDM - Vos chers petits mots ont un peu calmé ma
+tristesse. Merci du fond de
+l'âme. J'enverrai mon
+journal après ?e? août. Toujours tant, tant. Si
+ceci
+vous arrive, prière [de] faire savoir. Ami.
+(ae)
+e est un nombre. Lequel ? 5 ?
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+p
+s
+o
+n
+c
+e
+g
+i
+d
+r
+m
+q
+t
+v
+o
+z
+u
+x
+b
+l
+d
+a
+f
+k
+h
+w
+l
+y
+j
+Vendredi 28.7.1893
+LG - Let[tre] chéri 15 résign[é] prie. Reçu pension.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 28.7.1893
+TR - Je souhaite que ce mot tombe sous t[es] yeux,
+qu'il t'app[orte] mon fidè
+l
+e et tendre souvenir.
+Grâce à t[oi] vais un peu mieux mais ne puis être
+heur[eux] qu'auprès de toi. Gent[ille] lettre reçue.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 28.7.1893
+X - Téléphonez[-]moi samedi matin 11 heures
+1/2 au ministère.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+o
+m
+l
+t
+p
+i
+r
+a
+d
+e
+h
+n
+z
+s
+u
+Dimanche 30.7.1893
+TR - Lettre av[ec] pensée bien arrivée aussi. Oh! que ta
+tendr[esse] m'est douce et que t[u] me fais de bien.
+Que deviendrais-je loin de toi sans t[on] souv[enir]. Serai
+seul à Paris lundi et libre de quatre [et] demie à
+six [et] demie. Adresse à mon nom p[ou]r ce jour-là
+l
+e
+ttre ou dépêche. Je t[']adore
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 1.8.1893
+TR - Ta pensée ne me quitte pas. Je vis de t[on]
+souv[enir] et de t[es] tendresses. Serai seul à
+Paris lundi et libre de quatre [et] demie à
+six [et] demie. Adresse à mon nom p[ou]r ce jour-là
+l
+e
+ttre que dépêche. Je t[']adore
+a
+.
+(dm)
+que = ou ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 2.8.1893
+TR - J'ai passé lundi 1 heure sous tes
+fenêtres et ne pouv[ais] m'en arracher. Voudr[ais]
+sav[oir] où tu es p[ou] te suivre d[an]s m[es] pensées. T[on] souv[enir]
+est ma seule joie, si puis av[oir] de la joie loin de toi.
+Aime[-]moi comme je t[']aime et goûtons ensemb[le] les
+douc[eurs] d'une conf[iance] sans bornes et d'un amour sans fin
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 4.8.1893
+LpfG - Bonheur. Soignez 8 j[ours au] calm[e]. Vu abbé. Dir[e]
+proch[aine] let[tre] si louer. Belvu[e?] 1150 impos[sible] trouv[er] mil[le].
+(dm)
+Identifiant LpfG = LG ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 4.8.1893
+TR - Je vais souvent là où j'ai cueilli la pet[ite]
+fleur et m'assois d[an]s le coin que t[u] aimes en
+songeant trist[ement] à toi. Que de doux mom[ents] j'ai pass[és]
+près de t[oi]. Que ta tendresse et t[on] souv[enir] me s[on]t doux.
+N'oublie p[as] cel[ui] qui pleure et qui a foi en t[oi] et
+qui t[']adore
+a
+. Quand n[ou]s verrons[-]n[ou]s ?
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 5.8.1893
+TR - Mon coeur me dit que c'est à toi que je
+dois d[']avoir reçu des nouvelles. Merci mon
+adorée. C'est un rayon de soleil en attend[ant] de
+toi un mot qui me dise toujours
+a
+c[omme] te le dit
+cel[ui] qui est tout à t[oi].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 8.8.1893
+TR - Je ne doute p[as] de t[oi] mais je suis si malh[eureux] loin
+de t[oi] et il me serait si doux d'avoir un mot
+tendre. J'ai peur que n[ou]s ne n[ou]s retrouvions p[as] à
+Lyon. Ma seule joie est de penser à t[oi] et de re-
+vivre par les souven[irs] les heures délicieuces
+passées à côté de t[oi]. Ne m'oublie p[as] et et m'aband[onne]
+jam[ais] mon adorée
+a
+. C'est t[on] coeur qui me fait vi-
+vre; c'est par t[oi] et p[ou]r t[oi] que je pense.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 10.8.1893
+Isabelle 97. - Je suis horriblement triste. Tu as
+été souffrante et je n'étais pas là pour te
+soigner. Qu'a
+i
+vais-tu ? La vie sans toi est un
+supplice intolérable. Je t'aime. J'écris au
+précepteur que j'arriverai vers le 16. Je ne
+t'écris pas afin d'éviter soupçon. Méfie[-]toi du
+commandant.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Jeudi 10.8.1893
+MAC - Souf[f]rances absence
+commencent. Pensée avec
+toi. Envoie portrait
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Vendredi 11.8.1893
+Système voyelles trop long.
+Ecrirai demain par abréviati-
+on com[m]ençant. C.A.
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Vendredi 11.8.1893
+TR - Est[-]ce en vain que triste et malade j'ap-
+pellerai ma bien aimée ? Ne sait[-]elle p[as] qu'un
+mot de tendresse me remettrait et me donnerait
+tout ce que je puis avoir de joie loin d'elle ? Je
+t[']aime je t[']adore
+a
+et serai touj[ours] à toi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Samedi 12.8.1893
+C.A. - Reç[u] chè[e] let[tre] consol[ation]. Pense qu'à toi. ?Artoi
+smulterm? envoient meilleur souvenir.
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Dimanche 13.8.1893
+C.A. - Peux écr[ire poste] restante Trouvi[lle]. Continuerai
+correspond[ance].
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Mardi 15.8.1893
+C.A. - Dovil. Attend[s] let[tre]. Triste séparat[ion].
+(dm)
+Dovil = Deauville ?
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Mercredi 16.8.1893
+APDM - J[']ai expédié ?c? enveloppes contenant jour-
+nal. Puisse[-]t[-]il vous exprimer toute ma tendre-
+sse et toute
+ma
+souffrance - Plus que jamais tant
+tant. - Prière me fa
+r
+i
+r
+e savoir quand vous
+rentrez [à] Paris [et] combien
+v
+ous
+y
+restez - Ami.
+(dm)
+c est un nombre. Lequel ? 3 ?
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+p
+s
+o
+n
+c
+e
+g
+i
+d
+r
+m
+q
+t
+v
+o
+z
+u
+x
+b
+l
+d
+a
+f
+k
+h
+w
+l
+y
+j
+Mercredi 16.8.1893
+C.A. - Quelle joie te revoir. Pas mi-
+nute sans penser à toi.
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Jeudi 17.8.1893
+TR - Tu me fais bien souffrir. Qu[']ai[-]je fait
+p[ou]r que tu me rendes si malheureux. Un peu
+de tendresse me serait si doux. Mon coeur est
+et sera touj[ours] à t[oi]. Quand t[oute] ma vie t'aura prouvé
+que je t[']aime à en devenir fou n'auras[-]t[u] pas
+quelque regret de m[']avoir fait tant de mal ?
+Souviens[-]t[oi] et aie pitié. Quoi que tu fasses je
+t'appart[iens] t[out] ent[ier] mon adorée
+a
+. J'espère et j'attends.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Lundi 21.8.1893
+J.E. - Comb[ien] triste sans nouv[elles]. Ecrivez [rue] Og[?]. Vous adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Mardi 22.8.1893
+43 - Profonde douleur. Ai perdu mon père. S[uis] d[an]s
+désolation. T'envoie tristes souvenirs.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 22.8.1893
+LnPG - Tou t b Dunk[erke] N 8 Sept[embre] 6 j[ours]. Affec[tion]. Prud[ent] chass[e].
+(dm)
+Identifiant LnPG = LG ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 23.8.1893
+TR - Je ne sais même plus si tu lis ces lignes,
+s'il t'est doux ou pénible d'avoir m[on] souv[enir]. Tu
+brises mon coeur et ma vie. On s’en aperçoit ici
+et je ne puis plus ni cacher ni supporter ce que
+je souffre. Toi qui as été si tendre pourq[uoi] es[-]tu
+si dure ? Il t'en coûterait si peu de me rendre le
+bonh[eur]. Tu me fais bien du mal et je t[']adore
+a
+et
+quoi q[ue] t[u] fass[es] m[on] coeur s'est donné à t[oi] p[ou]r touj[ours].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 24.8.1893
+CA - Reç[u] chèr[e] let[tre]. Grand plaisir. Continue écr-
+ire jusque samedi. Amitiés.
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Jeudi 24.8.1893
+TR - Quelle joie je te dois et que tu es gentille
+et tendre. Je n’ai jam[ais] douté de toi. Qu'aurais[-]
+tu pensé toi si j’avais été aussi longt[emps] sans écrire ?
+Je suis si triste loin de toi, si malh[eureux] quand je
+n'ai p[as] t[on] souv[enir]. Moi aussi du f[ond] de m[on] âme, je te
+dis je t[']aime je t[']aime. J[']ai assez souffert p[ou]r
+pouv[oir] être sûr de moi et ne jam[ais]
+t
+e f[aire] de peine.
+Au revoir adorée
+a
+. Où vas[-]tu mainten[ant] ?
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 25.8.1893
+J.E. - Merci- Comb[ien] tris[te] de sép[arati]on. Serai samedi
+deux Paris. Tâchez venir rue Og[?] dix heures.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Samedi 26.8.1893
+LG - Par[ents] pai[ent] voya[ge] Lou[rdes]. Bel[le]v[ue]. Bonn[e] 20 f. pens[e à] v[ous] com[me] 3.
+(dm)
+Il existe un Domaine Bellevue à Lourdes.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Dimanche 27.8.1893
+TR - Oh ! que j[e] voudrais te voir, être auprès de
+toi et te regarder dans le fond des yeux et te
+tenir par la main. Tâche [de] me prévenir quelq[ues] jours
+d'avance si tu vas [à] Paris. Merci enc[ore] de t[on] souven[ir].
+Je n[']ai d[']ambition que parce q[ue] tu en as p[ou]r moi.
+C'est t[oi] qui m'insp[ires] tout. Je te chéris et t[']adore
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Lundi 28.8.1893
+Mme Paris - Ecrivez Contrexéville puis je vous
+écrire. Désir fou [de] vous voir. Quel amour.
+(dm)
+Contrexéville est une ville thermale située dans le département des Vosges.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Lundi 28.8.1893
+Loui[s] - BoOnne fête, meilleurs voeux - déses-
+péré aussi. Courage et résignation, des-
+tinée atroce. Changerai jamais, à toi
+pour toujours. Par pitié sois raison-
+nable ne me désobéis pas, [tu] sais ce que
+[je] veux dire. Souff[rance] affreuse. Ne sais où tu
+es ni ce que [tu] fais. Tendress[e]. Pensée.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mardi 29.8.1893
+TR - C’est ton souvenir qui m'a valu la lettre que
+j'ai reçue. Merci mon adorée. Je puis ainsi te
+suivre par la pensée. J[']irai deux ou trois fois [à]
+Paris en octobre et espère t'y voir. Si tu écris ici
+ou à Lyon parle du plaisir que tu auras à venir
+ici en automne p[ou]r que cela reste bien convenu. T[outes]
+mes pens[ées] t[oute] mon âme p[ou]r touj[ours] à toi. Je t[']aime je
+te chéris je t'envoie tendre baiser
+a
+.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 30.8.1893
+CA - Lu adorable let[t]r[e] de vendredi.
+Plaisir immense continue.
+Ton af[f]ection est ma vie.
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Jeudi 31.8.1893
+CA - Reçu charm[ante] let[t]r[e]. Suis heureux
+ton amour si pars pas. Donnerai
+demain nouvelle adresse.
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Vendredi 1.9.1893
+Mme Paris - Sans nouv[elles] pend[ant] 10 j[ours]. Comb[ien] souff[re] J.E.
+(dm)
+Mme Paris = J.E.
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Samedi 2.9.1893
+TR - Je t'env[oie] ce souv[enir] de Lyon. Tu comprends
+que j'y suis trise ay[ant] en l'esp[oir] de t'y trouver.
+Irai bientôt [à] Paris et te préviendr[ai]. N[ou]s n[ou]s y verrons
+n'est[-]ce p[as] mon adorée ? J[']embra
+ss
+e tes cheveux
+chéris et t[']aime de t[oute] mon âme
+a
+et p[ou]r touj[ours].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Dimanche 3.9.1893
+LG - Anémi[e]. Cheveu[x] tomb[ent]. Méd[e]cin ord[onne?] ras[er?] ? Rép[onse] le 15.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 5.9.1893
+CA - Paris. Encore rien reçu. Aurait été si heu-
+reux. Arriverai mercredi.
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Mardi 5.9.1893
+TR - Lettre reçue. Lilas. Même motif a failli
+m'empêcher aussi. Moi que tu as accusé dou-
+ter j’ai trop foi en toi
+a
+p[ou]r croire tu ne veux
+plus penser
+a
+à moi
+a
+. T[']arracher
+a
+de m[on] coeur je
+ne le puis ni le veux. Courage mon adorée
+a
+. Les
+pl[us] vil[ains] jours s[on]t passés. N[ou]s n[ou]s verrons à Poitiers
+et à Paris
+a
+j'esp[ère] avant. Il m[e] semble que malg[ré]
+les dures souffr[ances] de la séparat[ion], tu serais presq[ue]
+heur[euse], si tu savais bien quel amour
+a
+quelle
+passion
+a
+j'ai pr[ié] toi, comb[ien] je t[']appartiens
+a
+t[out]
+entier et p[ou]r touj[ours]. Moi je pleure aussi mais je
+suis sûr de ma bien aimée
+a
+et je l[']adore. Vais
+écrire. Toi aussi dis projets qui régleront l[es] miens.
+(dm)
+Plusieurs chiffres de César: modifie le décalage après la nulle claire "a".
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mercredi 6.9.1893
+APDM - Vos d
+eu
+x lettres m'ont fait terriblement
+de mal. - Vous êtes encore
+souffrante et votre
+pauvre amitié pour moi diminue. - Je veux tout,
+tout souffrir, mais par grâce promettez-moi de soig-
+ner la chère idole. - Envoyez-moi, par lettre chargé-
+e, adresse habituelle, le ticket
+d'abonnement. J'ai le
+moyen d'obtenir ma correspondance. Bien malhe-
+ureux et aimant ami.
+(ae)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+p
+s
+o
+n
+c
+e
+g
+i
+d
+r
+m
+q
+t
+v
+o
+z
+u
+x
+b
+l
+d
+a
+f
+k
+h
+w
+l
+y
+j
+Mercredi 6.9.1893
+CA - Paris. Reçu avec joie. A ce soir.
+(dm)
+Pour chiffrer, on insère une voyelle entre les lettres.
+Pour déchiffrer, lire une lettre sur deux.
+Mercredi 6.9.1893
+Mme Paris - Rien reçu. Suis venu. Repars navré.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Samedi 9.9.1893
+Mme Paris - Esp[ère] un mot été p[ou]r v[ou]s Paris mardi. Serez[-]
+vous Paris jeudi quatorze ? Suis fou. V[ous] a[ime]. V[ous] a[ime].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Samedi 9.9.1893
+TR - Bonjour ma chérie
+a
+. Irai probabl[ement] paris fin
+semaine prochaine
+a
+. Choisirais jour où pour-
+rais te voir. Quelle joie ce serait. Que le
+temps est long loin de t[oi]. Le petit tr[ain?] me suit
+part[out] c[omme] t[a] pensée. Soutiens[-]moi. Tu as mon
+adorée toute ma tendresse
+a
+et t[out] m[on] coeur.
+(dm)
+Chiffre de César multiple : décalage de 3, puis 2, puis 4.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 10.9.1893
+Isabelle 97. - Ai été à Marchenoir. Impossible.
+J'écris en Bourgogne de venir de suite et de
+vous écrire. Mon ami de Gironde me demande
+d'y aller, je refuse. Tergnier était une blague.
+Je m'ennuie tant après toi. Je suis très triste
+et je t'adore
+f
+ollement.
+(dm)
+Marchenoir est une commune située dans le Loir-et-Cher.
+Tergnier est une commune située dans le département de l'Aisne.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mardi 12.9.1893
+Mme Paris - Depuis 3 ans j[']adore la plus adorable
+des fe
+mm
+es. Le bandeau est[-]il tombé ? Vous en prie,
+venez jeudi dix heures rue Og[?] Si absente, que j
+e
+tro[u]ve un mot. Je souffre trop. J.E.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Mercredi 13.9.1893
+Isabelle 97. Bourguignon arrive seul à Paris. Suis
+furieux vais chercher à faire venir sa femme.
+Sans cela partirai chez toi car je ne
+peux vivre sans toi. Je n'ai plus de courage
+mon adorée.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mercredi 13.9.1893
+Mme Paris - Merci. V[ou]s prie. Venez jeudi Og[?]. V[ous] a[ime].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Jeudi 14.9.1893
+TR - Toi qui m'a[s] donné des heures si douc[e], toi
+qui m'as laissé des souv[enirs] si chers, mesure
+au plaisir que te font ces lignes la joie que
+me ferait un mot de toi. Je n'ai p[as] encore
+arrêté mes projets
+a
+espérant [que] n[ou]s pourr[ions]
+nous voir
+a
+[à] Paris
+a
+vendredi
+a
+proch. ou
+jeud[i] vend[redi] ou sam[edi] semaine prochaine
+c
+.
+T[out] m[on] coeur est à t[oi] mon adorée
+a
+.
+(dm)
+Chiffre de César multiple : décalages successifs de 2, 3, 4, 1, 2
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Vendredi 15.9.1893
+Isabelle 97. Te supplie venir Paris de suite.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 15.9.1893
+Isabelle 97. Ai tout arrangé avec Bourguino[n].
+Sa femme t'écrira pour venir ici. Je suis bien
+triste et je t[']adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Samedi 16.9.1893
+TR - N'ay[ant] rien reçu de toi j[']ajourne mon
+a
+voyage
+a
+. N[ou]s pourr[ions] n[ou]s voir jeudi ou
+samedi
+a
+. Tâche me donner cet[te] joie. Je la mérite
+mon adorée
+a
+et mon pauvre coeur en a bien besoin.
+Je te chéris
+a
+de t[oute] mon âme.
+(dm)
+Chiffre de César multiple : décalages successifs de 2, 1, 3, 2
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mercredi 20.9.1893
+LG - Mieu[x] com[me] 18. Aur[ez] let[tre] 24. Ir[ai] R[ode?]z 30 j[ours] seul[e]. J[?] amit[iés].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 20.9.1893
+TR — Rien reçu
+a
+. Serai [à] Paris samedi
+a
+et irai
+à une heure et demie
+a
+au bout de la rue
+en bois. Tu sais quel[le] sera ma joie ou mon désesp[oir].
+Si imposs[ible] écris[-]moi un mot, je t'en conj[ure] p[ou]r me dire
+que tu aimes celui qui t[']adore
+a
+p[ou]r touj[ours].
+(dm)
+Décalages : 3, 2, 2, 2
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Lundi 25.9.1893
+TR - J[']ai bien pleuré
+a
+. Pourq[uoi] p[as] un mot ? Je
+serais si malh[eureux]  moi si tu av[ais] un chagrin qu'il
+dépendit de moi de t'épargner. Ne dois-tu pas
+au moins quelque pitié
+a
+à celui auquel tu as
+ouvert ton coeur
+a
+et qui t'a donné le sien tou[t]
+ent[ier] et p[ou]r touj[ours]. Je ne doute p[as] de t[a] tendr[esse], mais
+les jours s[on]t si longs loin de t[oi] et il me
+me
+ser[ait]
+si doux d'avoir quelq[ue] ch[ose] de ma bien aimée
+a
+. Souv[iens-]
+t[oi] de t[out] ce que tu m'as dit, de t[out] ce que tu m[']as
+d
+onné de
+toi[-]mêm
+e
+. Inoubl[iable] et chas[te?] souv[enir]. Je les adore
+a
+. A toi.
+(dm)
+Décalages : 2, 1, 3, 2, 1, 2
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Jeudi 28.9.1893
+TR - Je ne sais ni où tu es ni si tu lis et comprends
+ce que je t'écris. Quelq[ue] malh[eureux] que je sois mon
+coeur ne changera pas. Il est pour toujours à
+toi
+a
+. Serai [à] Paris mercredi quatre
+a
+et irai à une
+heure et demie
+a
+au bout de la rue en bois. Mon
+coeur y battra bien fort. Je t[']adore
+a
+.
+(dm)
+Chiffre de César multiple : décalages successifs de 2, 3, 4, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 1.10.1893
+J.S.9. - Serai le 9 [à] Dijon. Ecrivez si [vous] pouvez venir.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+a
+Mardi 3.10.1893
+TR - C. je te l'ai dit serai [à] Paris mercredi
+a
+et à
+une heure demie
+a
+au bout rue en bois. Le
+petit tr[ain?] me portera-t-il enfin bonh[eur]. J'y serai heur[eux]
+ou malh[eureux] mais mon coeur
+a
+quoiq[u']il arriv[e] est plein
+de toi
+a
+et te sera à jam[ais] fidèle. Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 3, 2, 1, 2
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Samedi 7.10.1893
+TR - Longue et triste attente mais j'ai du
+moins l'espoir de te voir bientôt à Mar-
+seille. Merci mon adorée
+a
+. N'écris plus
+notre intermédiaire est absent
+a
+. T[endres] et
+fid[èles] souvenirs.
+(dm)
+Décalages : 2, 3
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mercredi 11.10.1893
+K. H. Lett[re] 7 préfèr[e] p[ou]r t[e] don[ner] adresse à Amiens.
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Mercredi 11.10.1893
+TR - Tu peux être sûre que nous nous
+verrons
+a
+à Marseille et tu devines ma
+joie
+a
+. Je t[']aime à la folie
+a
+.
+(dm)
+Décalages : 2, 3, 1
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Jeudi 12.10.1893
+54 - Pens[es]-tu à moi ? M'aime
+s
+-tu aut[ant] que je
+t'aime ? Bai
+s
+er.
+(ae)
+Vigenère avec la clef CD. Pas de W dans l'alphabet.
+Samedi 14.10.1893
+MAB 27 - Avons loué. Suis trop malheureux.
+Reviens le plus tôt possible. Mon adorée.
+(dm)
+Typo : 9 = q
+chiffré
+1
+2
+3
+4
+5
+a
+b
+c
+e
+f
+g
+i
+j
+k
+l
+m
+o
+p
+q
+r
+s
+u
+v
+w
+x
+y
+clair
+a
+e
+i
+o
+u
+b
+c
+d
+f
+g
+h
+j
+k
+l
+m
+n
+p
+q
+r
+s
+t
+v
+w
+x
+y
+z
+Dimanche 15.10.1893
+54 - ?Ajd9? Ennuyée. Ai besoin arg[ent]. T'aime. Bai
+s
+ers.
+(ae)
+Vigenère avec la clef CD. Pas de W dans l'alphabet.
+Mercredi 18.10.1893
+Y7 - Tr[ès] inq[uiet] de sil[ence] persis[tant]. Veuil[lez] en don[ner] explic[ation].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Jeudi 19.10.1893
+54 - Voud[rais] être [à] L
+o
+nd[res],
+m
+ais prend[s] tous les bai
+s
+er[s].
+(ae)
+Vigenère avec la clef CD. Pas de W dans l'alphabet.
+Jeudi 19.10.1893
+LG - ?RK? Merci. Aime maison impossi[ble] voudr[ais] écri[re].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 19.10.1893
+TR - Quelle joie je te dois, trop courte
+a
+hé-
+las. Je me sens si seul et si malh[heureux] loin de t[oi]. Tu
+l'as compr[is] et je ne songe qu[']à vendredi
+a
+. Oui
+tu as mon coeur et moi le tien
+a
+p[ou]r touj[ours]. Je le
+sais m[ais] quand t[u] me le dis je suis le pl[us] heur[eux] des h[ommes].
+(dm)
+Décalages : 2, 3, 1
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Samedi 21.10.1893
+TR - Je tremblais en ouvrant ta dépêche. Merci mon
+adorée samedi quatre heures
+a
+aux Batignolles
+a
+.
+Tu me rends b[ien] heur[eux]. Je te chéris
+a
+.
+(dm)
+Décalages : 1, 3, 2
+Le quartier des Batignolles est situé dans le 17ème arrondissement de Paris.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mercredi 25.10.1893
+TR - Je t[']aime je t[']aime
+a
+je n'entends plus que
+ces mots
+a
+délicieux résonner
+a
+à m[es] oreilles
+a
+et moi aussi d[u] f[ond] de m[on] â[me] je l
+e
+s répète
+a
+à
+c[elle] que j[']adore
+a
+à c[elle] p[ou]r qui je pense, p[ou]r qui
+je vis, p[ou]r qui j'espère.
+(dm)
+Décalages : 2, 1, 2, 3, 2, 4
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Jeudi 26.10.1893
+TR - Bonjour ma bien aimée
+a
+. Ne pourrai être
+libre p[ou]r Marseille qu[']après le vingt
+a
+et désire
+tant y aller. A bientôt adorée
+a
+. T[ou]s mes regards
+a
+t[outes] m[es] pens[ées] seront p[ou]r t[oi]. Du sept au dix
+a
+irai
+[à] Privas et te préviendrai p[ou]r n[ou]s voir au bout de
+la rue. Je te chéris
+a
+.
+(dm)
+Décalages : 3, 2, 3, 1, 1, 2
+Privas est une commune du Sud-Est de la France chef-lieu du département de l'Ardèche.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 29.10.1893
+LG - Loue S Cl suiv[ant] v[os] désir[s] instal[le] 31 p[?] Bl[?]
+inform[e] dir 15 Duf ou Establ sub tut. Com[me] 2 tend[rement].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 3.11.1893
+TR - Ce que je sens et souffre tu le devines
+mon adorée
+a
+. Que de choses impo[r]tantes j[']ai
+a
+à te dire
+a
+. Convenu p[ou]r vendredi dix quatre
+heures
+a
+dans la petite rue en face
+a
+le bout de
+la rue
+a
+en bois. Je serai en voiture
+a
+. Tu as
+été délicieusement tendre
+a
+. Ma reconn[aissance et] mon
+amour sont sans bornes
+a
+. Serai l
+e
+huit
+a
+à Pri-
+vas. L'intermédiaire y sera le 4. C[omme] je serais heur[eux]
+d'av[oir] un mot un souv[enir] de toi. Je te chéris
+a
+.
+(dm)
+Décalages : 2, 3, 1, 2, 3, 2, 1, 2, 4, 2, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Samedi 4.11.1893
+TR - Je m'attach[e] à ton souvenir
+a
+comme un
+désespéré
+a
+. J'ai foi en t[oi]. Tu me sauveras
+a
+.
+Si t[u] aimes mieux mercredi ou jeudi quatre
+heures endroit indiqué
+a
+hier dis[-]le[-]m[oi] p[ar] un
+mot adress[é] à moi rue de Nantes. J[']y serai seul
+a
+.
+Mais n'écris p[as] trop tard. Si reçois rien convenu
+vendredi quatre heures
+a
+. Ai p[ou]r bien d[es] raisons
+besoin te voir
+a
+. Je t[']aime
+a
+comme un fou
+mon adorée
+a
+.
+(dm)
+Décalages : 2, 3, 1, 2, 1, 2, 3, 2, 1
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 5.11.1893
+TR - Suis si malh[eureux] de te savoir inquiète
+a
+.
+T'envoie mon adorée mes souhaits
+a
+les
+pl[us] ardents
+a
+et toute la tendresse
+a
+que
+peut donner un coeur
+a
+p[ou]r touj[ours] et t[out]
+ent[ier] à toi. A bientôt chérie
+a
+.
+(dm)
+Décalages : 2, 3, 1, 2, 1, 4
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mardi 7.11.1893
+TR - Intermédiaire
+a
+encore absent. Si c[omme] espère
+tu m'écris, écris[-]moi rue
+a
+[de] Nantes. Je compte
+les jours
+a
+et t[']adore
+a
+.
+(dm)
+Décalages : 2, 3, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Vendredi 10.11.1893
+TR - Merci de t[a] gentille lettre
+a
+. Je recevrai
+av[ec] reconn[aissance] et joie tout souvenir de toi
+a
+mais
+quand n[ou]s verrons[-]n[ou]s ? Moi qui compt[e] sur vend-
+redi
+a
+. J'irai quatre heures
+a
+en face la rue en
+bois. Serai en voiture
+a
+. Ai besoin te voir et
+te parler
+a
+et serai bientôt peu libre
+a
+. Veux[-]tu
+lundi même heure ? Tu peux tout m[']écrire rue [de]
+Nantes. Je t[']adore
+a
+. Comment faire p[ou]r la dépêc-
+he
+a
+à t'envoyer le quator
+z
+e
+a
+?
+(dm)
+Décalages : 2, 1, 2, 3, 1, 2, 1, 3, 1, 2, 2, 1
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Vendredi 10.11.1893
+TR - J'ai reçu ta seconde lettre. Sois bénie
+a
+. Tu
+m'arraches à trist[esse] affr[euse]. Je t[']aime je te chéris
+je t[']adore
+a
+. Je te remerc[ie] d[e] t[oute] m[on] âme. Serai
+samedi quatre heures numéro indiqué rue
+Condorcet
+a
+. Tiens p[ou]r non avenues indicat[ions]
+antérieur[es] données. Reçois t[outes] les tendresses
+d[']un cour[tisan?]
+a
+qui est ard[emment] à t[oi]. Lettres me seront
+remises dès retour interméd[iai]re.
+(dm)
+Décalages : 1, 2, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mardi 14.11.1893
+TR - Oh ! joie de m[on] coeur sois heur[euse] du bonh[eur]
+que t[u] m[e] donnes. Je suis auprès d[e] t[oi] je te
+couvre
+a
+de caresses
+a
+. Je n'avais p[as] tes let-
+tres quand j'ai écrit ce que tu as lu. Tu éclaires
+m[a] vie. Je te chéris
+a
+. A samedi six heures
+a
+.
+(dm)
+Décalages : 2, 3, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Jeudi 16.11.1893
+TR - Je t[']envoie tendres
+a
+et ardents baisers
+a
+.
+Espère bien être libre samedi six heures
+a
+.
+Serai en voiture. Quelle joie de retrouv[er]
+mon adorée
+a
+.
+(dm)
+Décalages : 3, 2, 1, 3, 2
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Vendredi 17.11.1893
+TR - Espère être libre samedi cinq et demie
+a
+et t[']attendrai en voiture où tu sais
+a
+. Quelles
+joies tu m[']as
+a
+déjà données
+a
+. Suis heur[eux] p[ar]
+t[on] souven[ir] et t[es] promesses. Toi seule
+a
+, toi
+toujours, toi adorée
+a
+.
+(dm)
+Décalages : 2, 1, 3, 2, 1, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Samedi 18.11.1893
+Mimi - N[ou]s rev[oir] est prép[aré?]. Aven[ir] épouv[antable]. Sup[p]li[e] coura[ge]
+o
+.
+(dm)
+Typo : q = g ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Mardi 21.11.1893
+TR - Tu m[']aimes
+a
+trop p[ou]r ne p[as] être heureuse du
+bonheur
+a
+que tu me donnes
+a
+. J'ai changé
+a
+se-
+lon t[on] désir et c'est à toi que je penserai en lis-
+ant mardi deux heures et demie
+a
+. Pensons s[ans] cesse
+l'un à l'aut[re]. Ay[ons une] foi inébranl[able]. N'oublie pas de me-
+ttre une autre robe
+a
+. Tu souris. Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 1, 3, 3, 1, 2, 1
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Jeudi 23.11.1893
+TR - Le jour où
+t
+u passeras par
+a
+Privas envoie
+dépêche
+a
+si pouv[ons] nous voir soit
+a
+vers six
+heures soir soit len
+d
+emain matin
+a
+et où. D[an]s t[ou]s les
+cas écris tendresses
+a
+et projets ultér[ierus]. Que de ch[oses je]
+voud[rais] te dire, que de baisers te donner amour adoré
+a
+.
+(dm)
+Décalages : 1, 2, 3, 1, 2, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Vendredi 24.11.1893
+TR - Reçu t[endre] et délic[ieuse] lettre. Suis sûr être libre
+demain vendredi dix heures [du] matin
+a
+. Serai à
+l[']endroit où j[']étais en voiture
+a
+. Si tu ne
+peux, chercherai m[']y trouver six heures
+a
+mais
+te supplie venir matin. Je t[']adore de toute
+mon âme
+a
+.
+(dm)
+Décalages : 2, 1, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Samedi 25.11.1893
+Mimi - Sans énerg[ie] p[ou]r te résist[er]. Serai lund[i] aut[?]
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Dimanche 26.11.1893
+TR - Le coeur plein
+a
+de toi je veux dès ce
+matin
+a
+t'envoyer m[on] pl[us] t[endre] et fid[èle] souven[ir]. Tu
+sais où s[on]t t[outes] m[es] pensées. Sois heur[euse] par moi c[omme] je
+le suis p[ar] toi. Ne doute jam[ais] de celui qui t[']adore
+a
+.
+Crois[-]moi hélas p[ou]r le voy[age] à Marseille. J'ai reçu
+le joli couteau
+a
+. Que de baisers je voudrais
+te donner ma chérie
+a
+. A bientôt.
+(dm)
+Décalages : 2, 1, 3, 2, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mardi 28.11.1893
+TR - Tes dépêches
+a
+et ta lettre sont adorables
+a
+com[me] toi. Tu me rends fou de joie. Samedi
+minuit j[']étais da
+n
+s toi par la pensée
+a
+.
+Je t[']adore
+a
+. Serai à moins circonst[ances] que suis
+oblig[é de] prévoir coin de la rue demain mardi
+avant dix heures
+a
+. Viens, viens et [ne] sois p[as] en
+retard. Tu verras si je te chéris
+a
+.
+(dm)
+Décalages : 1, 2, 3, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Jeudi 30.11.1893
+TR - Reçu ta dépêche adorable chérie
+a
+. Malgré
+m[es] occup[ations], t'ai attendu mardi matin
+a
+pend[ant]
+une heure. Quel supplice
+a
+p[ou]r n[ou]s deux que cette
+journée manquée
+a
+. Ne m[']écris plus directement
+a
+.
+C'est toi ton amour qui me soutient
+a
+. Ferai
+tout poss[ible] p[ou]r suivre tes conseils
+a
+et espère.
+Quand viendras-tu à Privas ? Je te chéris je te
+veux
+a
+. Tâche vendredi ou samedi
+a
+. Si ne reçois
+rien irai samedi dix heures
+a
+là où j'étais en voit[ure].
+Je te couvre de baisers
+a
+.
+(dm)
+Décalages : 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Samedi 2.12.1893
+TR - Je t'en suppl[ie] ne me gronde pas. Toi seule
+peut me soutenir, me donner du courage, me
+rendre
+a
+digne de toi. Redis[-]m[oi] que j'ai toute ta
+tendresse tout ton am
+o
+ur
+a
+com[me] tu as p[ou]r touj[ours] t[out]
+m[on] coeur t[oute] m[on] âme. Je veux te voir. Je te dirai
+pou[r]quoi je la fai
+s
+et tu m[']approuveras
+a
+. J'es-
+père samedi dix heures
+a
+. Aimes[-]t[u] mieux dimanche
+cinq heures
+a
+ou mardi matin
+a
+. Serai tous les
+jours à Privas. Il m[e] semble que si tu savais
+comb[ien] je t[']adore
+a
+t[u] ser[ais] moins triste. Je te
+couvre de baisers ma chérie
+a
+.
+(dm)
+Décalages : 2, 1, 3, 1, 2, 1, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 3.12.1893
+TR - De t[out] m[on] coeur merci de ta lettre. Je ferai
+l'imposs[ible] p[ou]r te voir mardi
+a
+. Serai où j'ét[ais] en
+voit[ure] dix heures précis[es]
+a
+. Si je ne puis ou que tu
+n'y sois p[as] retournerai six heures
+a
+. P[ou]r touj[ours] t[out] à
+t[oi]. Je te chéris, je t[']adore
+z
+.
+(dm)
+Décalages : 2, 1, 2, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Vendredi 8.12.1893
+LG - Pense [à] v[ou]s mais énerv[ée]. Besoin [de] changer [de] vie.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 8.12.1893
+TR - Oh! oui mon adorée
+a
+c'est la journée du
+bonh[eur] compl[et], de la joie sans mélange, de
+l[']amour sans nuage. Je te chéris
+a
+plus encore.
+Merci de ta t[endre] et délic[ieuse] dépêche
+a
+. Comptons les
+jours aimons[-]nous comme des fous
+a
+.
+(dm)
+Décalages : 1, 2, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 10.12.1893
+TR - Bonjour ma bien aimée
+a
+. Tu es mon sonven[ir]
+ma joie, ma pensée, mon espér[ance]. Mardi cinq
+heures trois quarts dans l[']autre rue
+a
+. Ferai
+l'imposs[ible] p[ou]r cela. Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mardi 12.12.1893
+LG - Ir[ai] Montm[artre] mard[i]. ?ktppl? laiss[e] écr[is] dans Télég[ramme?]
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 12.12.1893
+TR - Comme tu es gentil[le] de m'av[oir] écrit. J'ai sans
+cesse pensé à toi. J'av[ais] le petit tr[ain?] dans ma
+poche
+a
+. J'esp[ère] encore mardi cinq heures trois
+quarts
+a
+. Si ne puis serai mercredi
+a
+touj[ours] d[an]s l'autre
+rue à dix heures
+a
+. Bonsoir amour adoré
+a
+.
+(dm)
+Décalages : 1, 2, 3, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Vendredi 15.12.1893
+TR - Ma chérie
+a
+, que de regrets de n'av[oir] pu
+sortir m[e]cr[e]di soir
+a
+et de ne t'av[oir] p[as] trouvé
+mercredi matin
+a
+. J'ai passé sous tes fenêtres.
+M[']as[-]tu vu m[']a[-]t[-]on vu
+a
+? Que le temps est long
+loin de toi. Oh! que je te voudrais
+a
+oh! que
+je t[']aime
+a
+. Le vendredi est un des meilleurs
+jours
+a
+. Ecris[-]moi et dis[-]m[oi] à bientôt. Es[-]tu cont[ente]
+de moi ? Je t[']adore
+a
+et ne p[uis] vivre sans te voir.
+Ce sera enc[ore] une fois dans l'autre rue.
+(dm)
+Décalages : 1, 2, 3, 2, 1, 3, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 17.12.1893
+TR - T[outes] m[es] pensées, pl[us] que jam[ais] et p[ou]r touj[ours] à
+toi. Je refuse chasse pour vendredi
+a
+avec l'esp[oir]
+de te voir. C'est t[on] souven[ir] ton amour
+a
+qui me
+sout[ient] et m'inspir[e] en tout. Je voudrais que tu
+puisses être fière de celui qui t[']adore
+a
+. Tu
+peux écrire à l[']intermédiaire à l[']ancienne
+adresse
+a
+. Je te chéris
+a
+. Ce serait d[an]s l'autre rue
+soir ou mat[in]. Préviens[-]m[oi] à temps. Si je ne re-
+çois rien y serai six heures soir
+a
+.
+(dm)
+Décalages : 1, 2, 3, 2, 1
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mardi 19.12.1893
+TR - Tu es ici et je n'ai rien reçu de toi. Suis
+triste mais sûr de toi c[omme] de moi[-]m[ême]. Vendredi
+six heures précis[es]
+a
+autre rue. Oh! dis[-]moi oui
+toi que je chéris avec passion toi que j[']adore
+toi qui es si belle et si tendre
+a
+. Que de chos[es]
+à t[e] dire.
+(dm)
+Décalages : 3, 2, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mercredi 20.12.1893
+LG - Merci. Vai[s] mieu[x]. Trist[e] de v[ous voir] trist[e]. Ecr[ivez] Télég[ramme?]
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mercredi 20.12.1893
+TR - Tu me consoleras vendredi six heures
+a
+de
+n'av[oir] eu qu'un petit mot si court. Que je se-
+rais malh[eureux] si je ne te trouvais p[as] dans l'autre
+rue. J'ai foi en toi, suis à t[oi] p[ou]r touj[ours]
+t[']adore de toute mon âme
+a
+.
+(dm)
+Décalages : 2, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Jeudi 21.12.1893
+TR - J[']ai lu dans tes yeux que tu m[']aimes
+a
+touj[ours].
+N’as-tu pas lu dans
+a
+les miens que je t[']adore
+a
+?
+J'av[ais] eu ta dépêche av[ant] le dîner. Serai vendredi
+six heures
+a
+d[an]s l'autre rue. Suis sûr que tu y se-
+ras si tu peux. Si ne te vois p[as], moi qui suis à t[oi]
+t[out] ent[ier] et p[ou]r touj[ours] douterai p[as] de toi qui m[']a donné
+ton coeur
+a
+mais serai bien malh[eureux] et ne pouv[ais] tout
+dire ici irai porter à la concierge
+a
+numéro cinq
+rue
+a
+B[?] une lettre que te supplie aller chercher.
+Je retournerais touj[ours] autre rue lundi même heure
+a
+.
+Je t'esp[ère] je te veux adorable chérie
+a
+.
+(dm)
+Décalages : 1, 2, 2, 3, 2, 1, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Vendredi 22.12.1893
+TR - Tes 2 dép[êches] arriv[ent] heureus[ement] ensemble. J'oublie
+la 1ère qui m'aur[ait] désesp[éré], puisq[ue] tu as mis t[oute] ta t[endresse?]
+et t[out] ton coeur d[an]s la 2nde. Te confirme pour vendredi
+et lundi
+a
+et pour lettre. Jam[ais] tu n'auras un cha-
+grin par m[a] faute. Je t[']adore
+a
+et p[ou]r touj[ours].
+(dm)
+Décalages : 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Mercredi 27.12.1893
+TR - Parti heur[eux] à la pensée de te voir suis re-
+venu, après une heure d'attente, bien triste. Tu
+as dû. l'être aussi. Ne recevras ceci que mercredi.
+Je ne serai pas libre vendredi
+a
+. N[ou]s pourrons
+n[ou]s voir touj[ours] rue G[?] samedi cinq heures précis[es]
+a
+mais
+c'est b[ien] long et si tu étais jeudi cinq heures
+précis[es]
+a
+d[an]s la rue où j'étais et où tu es passé en
+voit[ure] l'autre jour n[ou]s pourr[ions] au moins n[ou]s dire
+que nous nous aimons et nous embrasser
+a
+.
+Fais cela je t[']en supplie mon adorée
+a
+.
+(dm)
+Décalages : 2, 1, 3, 2
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Samedi 30.12.1893
+Mimi - J[e] lut[te] cont[re] dest[in] mai[s] am[our] pl[us] for[t] q[ue] t[ou]t. T[']emb[rasse] t[ou]te.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+Samedi 30.12.1893
+TR - Plus tu me connaîtras et plus tu compren-
+dras ce qui se passe d[an]s m[o]n coeur. Ch[aque] jour
+m'att[ache] à t[oi] davant[age]. Je te chéris, je t[']adore de
+toutes les forces de mon être
+a
+. Je compte les
+heu[res] qui n[ou]s sépar[ent]. Convenu samedi cinq heures
+a
+rue
+G. Oh! oui j'irai sous tes fenêtres lundi
+a
+p[ou]r
+t'envoy[er] un baiser
+a
+et voir c[elle] à qui j'appart[iens] p[ou]r touj[ours].
+(dm)
+A chaque partie chiffrée, l'alphabet se décale d'un cran.
+Le "a" supplémentaire indique la fin de la partie chiffrée.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+clair 4
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 31.12.1893
+Y7 - Désol[é], malad[e]. Nos meil[leurs] voeu[x] p[ou]r v[ou]s et ché[ri?]. Y.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+193 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

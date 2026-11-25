@@ -1,0 +1,120 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Lundi 5.1.1885
+Jeudi 15.1.1885
+Samedi 7.2.1885
+Lundi 9.2.1885
+Lundi 9.2.1885
+Mercredi 11.2.1885
+Jeudi 12.2.1885
+Vendredi 13.2.1885
+Samedi 14.2.1885
+Dimanche 15.2.1885
+Lundi 16.2.1885
+Mardi 17.2.1885
+Mercredi 18.2.1885
+Vendredi 1.5.1885
+Lundi 4.5.1885
+Lundi 4.5.1885
+Lundi 4.5.1885
+Mardi 5.5.1885
+Jeudi 28.5.1885
+Samedi 30.5.1885
+Dimanche 31.5.1885
+Mercredi 3.6.1885
+Samedi 6.6.1885
+Samedi 6.6.1885
+Dimanche 7.6.1885
+Mardi 9.6.1885
+Mercredi 10.6.1885
+Mardi 16.6.1885
+Jeudi 18.6.1885
+Vendredi 19.6.1885
+Samedi 20.6.1885
+Dimanche 21.6.1885
+Mardi 23.6.1885
+Jeudi 25.6.1885
+Vendredi 3.7.1885
+Jeudi 16.7.1885
+Samedi 18.7.1885
+Vendredi 18.9.1885
+Mardi 20.10.1885
+22 - J'ét[ais] ?r riv à 3 mil reg?. Att[ends] mar[di] 4 à 6 ou
+mer[credi]. Dép[art] 1. T'ad[ore].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+Samedi 28.11.1885
+Dimanche 29.11.1885
+Lundi 30.11.1885
+Mardi 1.12.1885
+Jeudi 3.12.1885
+Samedi 5.12.1885
+Mardi 8.12.1885
+52 - Pas re[çu] L[ettre]. Suis I[nquiet]. Ecrire P[oste?] pour VSFRR oe 15 j[ours] T B.
+(dm)
+Lundi 14.12.1885
+Vendredi 18.12.1885
+Mardi 22.12.1885
+49 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

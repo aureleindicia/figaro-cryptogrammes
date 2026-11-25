@@ -1,0 +1,730 @@
+[
+  {
+    "annee": 1875,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1875,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1876,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1876,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1877,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1877,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": false
+  },
+  {
+    "annee": 1878,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1878,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1879,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1879,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": false
+  },
+  {
+    "annee": 1880,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1880,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": false
+  },
+  {
+    "annee": 1881,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1881,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1882,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1882,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1883,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1883,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1884,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1884,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1885,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1885,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1886,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1886,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1887,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1887,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": false
+  },
+  {
+    "annee": 1888,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1888,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1889,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1889,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1890,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1890,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1891,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1891,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1892,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1892,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": false
+  },
+  {
+    "annee": 1893,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1893,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1894,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1894,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1895,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1895,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": false
+  },
+  {
+    "annee": 1896,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1896,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1897,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1897,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": false
+  },
+  {
+    "annee": 1898,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1898,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": false
+  },
+  {
+    "annee": 1899,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1899,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1900,
+    "statut": "resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  },
+  {
+    "annee": 1900,
+    "statut": "non-resolus",
+    "comparaison_web": {
+      "original.html": true
+    },
+    "comparaison_android": {
+      "original.html": true,
+      "text.txt": true,
+      "tables.json": true
+    },
+    "texte_corrige": true,
+    "tables_corrigees": true
+  }
+]

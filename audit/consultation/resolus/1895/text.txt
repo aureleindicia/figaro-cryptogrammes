@@ -1,0 +1,7046 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Mardi 1.1.1895
+TR - Tu sais tout ce que je pense et tout ce que
+je souhaite. Aujourd'hui plus que jam[ais] je veux
+te dire que je suis
+a
+à toi pour toujours
+a
+. Je
+veux t[']avoir
+a
+et les événements ne seront
+a
+plus
+plus forts que mon amour
+a
+. Je te couvre de
+baisers
+a
+. Aie soin de toi.
+(dm)
+Décalages : 3, 2, 1, 1, 2, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Vendredi 4.1.1895
+Mille fois merci. Mardi lettre. Baisers. Jeby
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+u
+f
+a
+s
+t
+p
+c
+l
+v
+b
+e
+i
+j
+o
+m
+n
+h
+d
+r
+Vendredi 4.1.1895
+TR - Mercredi 5 h. Je viens de recevoir
+a
+ton
+télégramme
+a
+. Hélas je souffre enc[ore] de n[otre] dern[ière]
+entrev[ue] et une de m[es] lettres l'a laissé voir parc[e] q[ue]
+je ne te mentirai jam[ais]. Je souffre loin de t[oi] et
+voudrais ne trouver auprès de toi que confiance
+baisers
+a
+et espoir. Tu me l'as souv[ent] promis et
+l'autre jour enc[ore] tu m'as f[ait] du mal. Mon coeur
+est fidèle mais il est brisé
+a
+. Je t'impl[ore] en
+vain et ne sais plus que dire ni que faire. Mon
+amour durera
+a
+touj[ours] m[ais] mes forces s[on]t à bout. Je
+te le redis encore
+4
+je t[']adore et ne suis qu[']à
+toi
+a
+. Si je ne sav[ais] p[as] comb[ien] t[u] m[']aimes je ne
+souffrirais
+a
+pas ce que je souffre.
+(dm)
+Décalages : 1, 2, 1, 3, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 6.1.1895
+TR - Il te sera doux de penser que tu m'as rendu
+l'esp[oir], le repos du coeur et presq[ue] le bonh[eur]. Plus
+que jam[ais] à toi p[ou]r touj[ours].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Mercredi 9.1.1895
+Indispos[i]tion finie. Reçu fl[eurs]. Baisers. Jeby
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+u
+f
+a
+s
+t
+p
+c
+l
+v
+b
+e
+i
+j
+o
+m
+n
+h
+d
+r
+Mercredi 9.1.1895
+LG - Rien [de] nouv[eau] chéri. Tris[te] d[']absen[ce]. Sage. Bien à t[oi].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 10.1.1895
+TR - De toute mon âme je te chéris
+a
+. Je fais re-
+faire un pet[it] souven[ir] sembl[able] à celui que tu as
+perdu
+a
+. Ce qui est au f[ond] de t[on] coeur, ce qui est au f[ond]
+de m[on] coeur y est p[ou]r touj[ours]. C'est la foi en toi
+a
+qui me soutient. Je ne puis être heur[eux] que si en
+t[']adorant je te fais
+a
+un peu de bien.
+(dm)
+Décalages : 2, 1, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Vendredi 18.1.1895
+TR - Merci mon adorée de ta tendresse
+a
+et de t[es]
+baisers
+a
+. Tu vois comb[ien je suis
+a
+à
+toi
+a
+. Tu es sûr[e] maint[enant] d'être aimée
+comme tu aimes
+a
+. Je te chéris de
+toute mon âme
+a
+.
+(dm)
+Décalages : 1, 2, 2, 3, 2, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Lundi 21.1.1895
+LG - Calm[e]. Travail[le] chap[itre] 2. M'ennui[e de] toi. Tendress[es].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 24.1.1895
+TR - Je te chéris ma bien aimée
+a
+et mon coeur
+n[']est qu[']à toi
+a
+. Les mauvais jours ne sont
+pas encore
+a
+passés mais le soleil reviendra et
+l'étoile est touj[ours] au ciel. Touj[ours] et tout à toi. Tu
+peux quand il n'y a pas urgence écrire par
+notre intermédiaire ordinaire
+a
+.
+(dm)
+Décalages : 3, 2, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 27.1.1895
+TR - Merci de t[a] gent[ille] lettre. J[']irai te voir
+lundi cinq heures
+a
+. Je t[']aime plus que
+jamais
+a
+et te couvre de baisers
+a
+.
+(dm)
+Décalages : 3, 2, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Vendredi 1.2.1895
+TR - Tu devines
+a
+à quoi je pense et ce que j[']e-
+spère
+a
+. Tout m[on] coeur, tout mon corps sont
+a
+à
+toi et je voudr[ais] couvrir le tien de baisers.
+Je t[']adore
+a
+.
+(dm)
+Décalages : 1, 2, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Lundi 4.2.1895
+TR - Lettre reçue. Donne vite nouvelles
+a
+. De-
+vines-tu bien ce que je souffre
+a
+. Redis-moi
+que t
+u
+seras bientôt
+a
+à moi
+a
+et touj[ours]. J'ai besoin
+de te l'entendre dire. Souv[iens]-toi de tout ce que je
+t'ai dit. Je ne vis que pour toi. Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 1, 1, 2,
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 10.2.1895
+TR - T[outes] m[es] pensées s[on]t. p[ou]r toi. Dimanche
+a
+onze
+heures et demie soir
+a
+. Je t[']adore
+a
+et te
+voudrais
+a
+.
+(dm)
+Décalages : 2, 1, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mardi 12.2.1895
+TR - Mets si possible tes lettres
+a
+à un autre
+bureau
+a
+. Je te chéris et
+a
+te désire
+a
+. De t[oute] m[on]
+âme et p[ou]r touj[ours] à toi. Tors souvent
+a
+et d[an]s
+quelques jours achèteh
+a
+ce que tu sais.
+4
+Tendres baisers partout
+a
+.
+(dm)
+Décalages : 2, 1, 3, 2, 2, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 17.2.1895
+TR - Merci mon adorée de ta lettre reçue jeudi
+a
+.
+Ce que je voudrais ce serait
+4
+avoir des
+nouvelles chaque jour
+a
+mais c'est hélas imposs[ible].
+4
+écris une fois
+a
+à la
+4
+nouvelles adresse
+a
+en
+ne mettant pas à
+5
+ton bureau
+a
+. Tu sais n'est-ce
+p[as] que je te chéris. Toujours.
+(dm)
+Décalages : 2, 1, 3, 2, 1, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Jeudi 21.2.1895
+TR -
+4
+Irai te voir mardi quatre et demie
+a
+.
+Serait impruden
+t
+a
+avant. Je t[']adore
+a
+et
+t[']aurai bientôt
+a
+. Plus que jamais toujours.
+(dm)
+Décalages : 2, 3, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Vendredi 22.2.1895
+TR -
+4
+Irai te voir mardi quatre et demie
+a
+.
+Serait impruden
+t
+a
+avant. Je t[']adore
+a
+et
+t[']aurai bientôt
+a
+. Plus que jamais toujours.
+(dm)
+Même texte que le jour précédent.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 3.3.1895
+TR -
+4
+J'ai trouvé. J'irai te voir les jour et
+heure convenus
+a
+mais je préfère ne pas te
+trouver
+a
+et je serai une demie heure
+a
+plus tard en voiture
+6
+au même endroit que
+a
+l'autre jour. Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 1, 3, 2, 3, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Vendredi 8.3.1895
+TR - Nous avions le coeur gros
+a
+en n[ou]s quittant
+mais quels délicieux souvenirs
+a
+. De t[out]
+mon coeur je te chéris et te couvre
+a
+comme hier 4 de baisers ardents
+a
+.
+Vendr[edi] Troyes et demie
+a
+.
+(dm)
+Décalages : 3, 1, 2, 3, 2.
+Troyes = trois
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Jeudi 14.3.1895
+TR - Quel délicieux souv[enir] me reste de nos der-
+niers entretiens. Soyons touj[ours] ainsi. Je
+4
+t[']adore plus que jamais
+a
+et me sens heureux
+grâce
+a
+à toi. Du f[ond] du c[oeur] je t[']envoie de
+tendres et ardents baisers
+a
+.
+(dm)
+Décalages : 2, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mercredi 20.3.1895
+TR - Je suis très peiné et tourmenté
+a
+. C'est
+lundi soir que j'écris ces lignes
+4
+s
+e
+rai jour convenu tu sais où
+a
+mais je n'ose espérer.
+Pl[us] q[ue] jam[ais] et p[ou]r touj[ours].
+(dm)
+Décalages : 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mardi 2.4.1895
+TR - J[']ai le coeur bien gros et de cruels
+remords. Pardonne
+a
+[-]moi. Plus que
+jam[ais] t[outes] m[es] pensées s[on]t p[ou]r toi et je
+t[']aime
+a
+de toutes les forces de
+m
+on
+âme
+a
+.
+(dm)
+Décalages : 2, 1, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mercredi 3.4.1895
+TR - Mes pensées ne te quitt[ent] pas et je suis
+t
+rè
+s malheureu[x]
+a
+. Je te prie inst[amment] de
+4
+venir
+là[-]bas trois et demie le surlendemain du
+jour
+a
+où n[ou]s n[ou]s serons vus.
+Je t[']adore
+a
+.
+(dm)
+Décalages : 3, 2, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Samedi 6.4.1895
+TR - Quelque malheureux que je sois
+a
+tu me fais
+goûter des joies infinies
+a
+et tu seras
+heur[euse] que je te le dise, je sais tout ce que
+je promets en te promettant que je t[']aime
+comme tu m[']aimes mon adorée
+a
+.
+(dm)
+Décalages : 1, 2, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 7.4.1895
+TR - Merci de ta lettre mon adorée
+a
+. J'irai lundi
+te voir heure
+a
+ordinaire mais pourrai-je te
+voir
+a
+? Tu pourras
+4
+m[']écrire là[-]bas en dissi-
+lant ton écriture sur l[']enveloppe et
+a
+en fai-
+sant touj[ours] partir avant
+a
+quatre heures. Je te
+chéris de toute mon âme
+a
+et suis p[ou]r touj[ours] à toi.
+(dm)
+Décalages : 1, 2, 3, 2, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Jeudi 11.4.1895
+LG - Eté malad[e]. Vu abbé. Tr[ès] énerv[é]. Pens[e] pourt[ant] b[ien?] à t[oi].
+(dm)
+bien ou beaucoup ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Jeudi 18.4.1895
+TR -
+4
+Je n[']ai pas encore de lettre dimanche
+a
+mon adorée
+a
+. C'est long. Je ne pense qu[']à toi
+et ai envie de toi
+a
+. Je voudrais être
+a
+à quatre
+heures le jour
+a
+que tu sais. Je te couvre de
+baisers
+a
+. Tout ent[ier] et toujours.
+(dm)
+Décalages : 2, 1, 3, 2, 3, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 21.4.1895
+LG - Trist[e], agit[é]. Voudr[ais] ton retour. Coeur à toi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Mardi 30.4.1895
+TR - Tu devines mes regrets mon adorée
+a
+. Je
+4
+serai mardi quatre heure
+s
+là où nous étions
+la dernière fois
+a
+. Quel délic[ieux] souven[ir].
+(dm)
+Décalages : 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mercredi 8.5.1895
+TR - Je veux que ceci te porte le
+4
+plus tendre
+des baisers
+a
+. N'oublie pas mon adorée
+a
+ce que
+tu m'as promis de répondre
+a
+. J'ai foi en toi.
+Tout mon coeur toute ma vie sont pour
+toujours
+a
+à toi.
+(dm)
+Décalages : 1, 2, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 26.5.1895
+M. M. Cont. - Merci affectueuses let[tres]. [Je] vous adore.
+M. M. Cont. - Serai [à] Paris vendredi trois jours.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Samedi 8.6.1895
+TR - Ta lettre était bien et g
+en
+tille et
+tendre
+a
+mais que les jours seront
+4
+longs
+et tristes sans
+t
+oi
+a
+. Demain j[']irai
+a
+tu sais
+où
+4
+prolonger pour un mois
+a
+. Je suis
+triste mais je t[']adore
+a
+.
+(dm)
+Décalages : 2, 1, 3, 2, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 16.6.1895
+KP - Je t[']aime ma fanj adorée mon anef chéri. Mon coeur
+est enveloppé d[']une vapeur d[']amour et d[']adoration
+pour toi. Je ne suis triste qu[']en pensant à toi
+et joyeux aussi en disant ton nom chéri et
+toute ma vie tent don[n]e jusqu[']à mon dernier so
+u
+ffle.
+Mon coeur t[']envoie toutes les caresses qu[']il pense
+et qu[']il ressent dans mes
+b
+aisers que je donne
+à ces lignes que je t[']envoie.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+s
+t
+u
+v
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+Mercredi 10.7.1895
+Roc. - Mon coeur battait bien fort lundi
+a
+à cinq et sept et quart. Touj[ours] toujours.
+44 I love you
+a
+.
+(dm)
+Décalages : 2, 1.
+Roc = TR ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Vendredi 19.7.1895
+ROC. - Je n'av[ais] p[as] réfléchi que la seconde
+fois
+a
+c'est-à-dire le deuxième sept
+a
+je ne serai libre qu[']à trois heures et
+demie
+a
+. J'espère pour le six
+a
+. Je
+4
+suis
+bien triste
+a
+et plus que jam[ais] t[out] à t[oi]
+que j[']adore
+a
+.
+(dm)
+Décalages : 2, 3, 1, 2, 1, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Samedi 20.7.1895
+ROC. - J[']espère pour le six
+a
+. Je pourrai aussi
+le prochain deux même heure
+a
+. Je
+4
+te
+désire et t[']adore
+a
+.
+(dm)
+Décalages : 1, 2, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 21.7.1895
+ROC. - Tu devines ma souffrance je devine
+a
+la tienne. J'espère le
+4
+proc
+h
+ain deux même
+heure et le prochain sept trois heures
+a
+. T[outes]
+m[es] pens[ées], tout mon coeur pour toujours
+a
+à t[oi]. Je t[']adore
+a
+.
+(dm)
+Décalages : 3, 1, 2, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Samedi 27.7.1895
+ROC. - Je suis très triste
+a
+. Plus que jamais mon
+coeur est
+s
+à toi que j[']adore
+a
+. Je veux
+4
+espérer
+le sept trois [heures] et demie. Tâche [d']être seule
+a
+.
+(dm)
+Décalages : 2, 1, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Lundi 29.7.1895
+XUM - Qu'y a-t-il, mon amour ? Écr[is]-m[oi] à E. p[ou]r l[e] 8. Rép[onse]
+p[ar] F[igaro].
+(ae)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+u
+d
+f
+g
+y
+h
+j
+k
+a
+l
+m
+n
+p
+q
+e
+r
+s
+t
+v
+x
+i
+z
+b
+o
+c
+Mardi 30.7.1895
+XUM - À Genève, ma chérie, le 8 et apr[ès]. Av[ant], écr[is]. hr. R.l.l.
+(ae)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+u
+d
+f
+g
+y
+h
+j
+k
+a
+l
+m
+n
+p
+q
+e
+r
+s
+t
+v
+x
+i
+z
+b
+o
+c
+Mercredi 31.7.1895
+ROC. - Oh quels délicieux moments tu m[']as
+fais passer
+a
+. Mon c
+o
+eur est plein
+de toi adorée
+a
+. N'oublie pas
+4
+la
+clef
+a
+. J'esp[ère] p[ou]r le quatre. Plus que
+jam[ais] et p[ou]r t[oujours] à toi.
+(dm)
+Décalages : 2, 1, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 4.8.1895
+Roc. - Le plus tôt que je puis je veux t’envoy[er] un
+fid[èle] et t[endre] souv[enir]. Dis[-]m[oi] b[ien] exactem[ent] comm[ent] t[u] vas. J'ai eu
+du mal à cacher mes larmes
+a
+. Touj[ours] je t[']adore
+a
+.
+(dm)
+Décalages : 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mercredi 7.8.1895
+ROC. - Si je pouvais tout dire dans mes
+lettres elles
+a
+seraient plus tendres et
+a
+plus long[ues] encore. Je pleurs m[ais] j'espère et ma f
+o
+i
+en toi est
+a
+indestruct[ible] comme mon amour
+a
+. Je t[']adore.
+Veux[-]tu
+a
+samedi proch[ain] onze heures un quart ici ?
+(dm)
+Décalages : 3, 2, 1, 2, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mardi 13.8.1895
+XUM - J[e] s[ui]s malh[eureux]. Écr[is]-m[oi] enc[ore]. Et dis tout. À
+Genèv[e]. À t[oi]. M.
+(ae)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+u
+d
+f
+g
+y
+h
+j
+k
+a
+l
+m
+n
+p
+q
+e
+r
+s
+t
+v
+x
+i
+z
+b
+o
+c
+Mercredi 14.8.1895
+ROC. - N'ajoute auc[une] préoccup[ation] à nos trist[esses]. Je suis
+tout
+a
+à toi mon adorée
+a
+. Le temps passe bien
+a
+lentem[en]t m[ais]
+4
+notre amour ne passera jamais
+a
+.
+(dm)
+Décalages : 2, 1, 2, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mercredi 21.8.1895
+ROC. - Si dans mes lettres ou ici je pouvais
+tout dire
+a
+. Tu devin[es] adorée ce que je voud-
+rais
+a
+. Ne crains jam[ais] que
+4
+loin de toi une par-
+celle  de ma te
+n
+dresse aille
+y
+ailleurs. Je te
+désire, je t[']adore
+a
+. T[a] let[tre] m['e]st b[ien] douc[e]. Merc[i] d[e] t[out] m[on] coe[ur].
+(dm)
+Décalages : 2, 1, 3, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mardi 27.8.1895
+Mme Paris - Irai Paris le deux. Vous prie venez
+le 3 rue Og[?]. Ecri[vez] nouv[elles] Og[?]. Abs[olue] aff[ection]. Vous aime.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Jeudi 29.8.1895
+ROC. - Com[me] t[on] souv[enir], le pet[it] tr[ain?] ne m'a p[as] quitté
+une minute. Moi aussi je sens plus que jamais
+que je suis
+a
+à toi pour toujours
+a
+. Courage mon
+adorée le temps le plus cruel touche
+a
+à sa
+fin
+a
+. Veux-tu Mardi proch[ain] onze et quart ici ?
+4
+Tu
+me rends fou de désirs
+a
+. Ecris bien proj[ets] et dates.
+(dm)
+Décalages : 2, 1, 3, 2, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Samedi 31.8.1895
+ROC. - Que
+4
+de regrets pour mercredi
+a
+.
+Mon coeur battait si fort en passant sous
+tes fenêtres
+a
+. Pend[ant] que t[u] le peux je te
+suppl[ie] de
+4
+nous chercher un nid
+a
+. Moi
+aussi j[']ai envie de toi. Je t[']adore
+a
+.
+(dm)
+Décalages : 3, 1, 2, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Lundi 2.9.1895
+LG - T[rès] trist[e] av[ec?] t[oi] ser[ai] dign[e de] ta conf[iance]. Ver[rai] abb[é] lund[i].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+Vendredi 6.9.1895
+ROC. Ta long[ue] lettre de sam[edi] et dim[anche] m'a fait
+bien plaisir. Je
+4
+regrette que tu n[']aies pas
+cherché un nid
+a
+et n[ou]s le regretterons bientôt
+t[ou]s les deux. Je ne puis
+4
+attendre un mois
+pour te voir
+a
+.
+44
+I will go the eleventh or
+the twelfth
+a
+. Que préfères-tu ? Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 3, 2, 1.
+Ecrit en anglais après 44
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mardi 10.9.1895
+Mme Paris - Paris merci esp[ère] mardi Og[?] 10 h[eures] touj[ours] même.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Mardi 10.9.1895
+XUM - Tu m'oub[lies] - Écrirai par journal du samedi.
+(ae)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+u
+d
+f
+g
+y
+h
+j
+k
+a
+l
+m
+n
+p
+q
+e
+r
+s
+t
+v
+x
+i
+z
+b
+o
+c
+Samedi 14.9.1895
+ROC. - J'esp[ère] que nous
+4
+nous verrons enfin le
+prochain six
+a
+. Malheur[eu]s[emen]t ce ne sera pas
+comme je l[']aurais voulu
+a
+et toi aussi j'en suis
+sûre.
+4
+Je
+t
+e désire tant
+a
+. Dis[-]moi l[']heure où
+je te trouverai et tâche que nous
+a
+soyons
+44
+alone
+a
+. J'ai tant de
+2
+baisers
+a
+à
+3
+te donner adorée
+a
+.
+(dm)
+Décalages : 2, 1, 2, 1, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Jeudi 19.9.1895
+Mme Paris - Serai lundi dix heures rue Og[?]. Partirai
+le soir long voyage au désespoir.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Dimanche 29.9.1895
+ROC. - Que j[']ai été heureu[x], que tu as été
+délicieuse
+a
+. Je devine tout ce que tu [ne] peux p[as]
+écrire et toi aussi t[u] sens ce qui se passe au fond
+mon coeur
+a
+. Je compte bien que nous
+4
+nous
+verrons le prochain six ou sept
+a
+. Au rev[oi]r je t[']adore
+a
+.
+(dm)
+Décalages : 3, 2, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Lundi 30.9.1895
+Mme Paris - Merci. Oublie pas ami qui nou
+s
+aime.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Mardi 1.10.1895
+ROC - Reçu samedi lettre de toi sans date et
+bien triste. Moi non plus
+4
+ne puis vivre
+ainsi loin
+a
+de toi. Plus que jamais
+4
+suis
+pour toujours
+a
+à mon adorée
+a
+. Quels souven[irs],
+quels regrets pour
+4
+le six et le sept je
+chercherai nid
+a
+sans conclure et t'indiquerai.
+(dm)
+Décalages : 2, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Mardi 8.10.1895
+ROC - Dis-moi d[an]s une de t[es] lettres si
+4
+ma
+visite
+a
+a
+4
+étonné l[']un ou l[']autre
+a
+et ce
+qu'on t'en a dit. Il y a encor[e] de bien trist[es]
+parol[es] qui résonn[ent] à mes oreill[es] mais tu te
+souviendra[s] que tu ne t'appart[iens] pas, tu me le di-
+ras et je couvrirai de baisers la bouche
+a
+qui
+a dit de si vilain[es] choses. Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 1, 2, 1.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Dimanche 13.10.1895
+ROC - J'ai bien reçu t[a] lettre de lundi et mardi.
+De t[out] m[on] coeur merci. C'est à
+4
+cinq et demie
+que je serai où tu sais le jour
+a
+que tu
+m'indiqueras. N'oublie pas de m'aviser en
+tem[p]s utile. Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Samedi 19.10.1895
+Mme Paris - Vevenu vous prie don[ner] nouv[elles de] Ph[ilippe?]. V[ous] m'oubli[ez].
+(dm)
+Vevenu est un nom de famille ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+Vendredi 25.10.1895
+ROC - C[']es
+t
+moi qui implore mon pardon
+a
+car
+j'ai été nerveu[x] et pas assez tendre
+a
+p[ou]r ta
+tendresse
+a
+. Dis[-]m[oi] que tu me pardon[nes]. Rece-
+vras tem[p]s à autre
+4
+enveloppes pas mon écriture
+et timbre
+a
+à
+4
+gauche
+a
+. Je t[']adore
+a
+.
+(dm)
+Décalages : 2, 1, 3, 2, 1, 2.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Samedi 2.11.1895
+ROC - Si c. espère
+4
+vais Paris dimanche soir
+a
+.
+Je te l[']écrirai
+v
+endredi ou samedi
+a
+. Je vou-
+drais
+4
+te retrouver cinq heures où
+a
+tu diras.
+Ecris samedi ou dimanche che
+z
+moi Paris
+a
+. Je
+t[']aime
+a
+de t[oute] m[on] âme.
+(dm)
+Décalages : 2, 1, 3, 1, 2
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Samedi 9.11.1895
+ROC - Je suis malheureux de voir ce que tu
+souffres
+a
+. Je ne puis être heur[eux] que de t[on]
+bonh[eur]; je croyais av[oir] fait le poss[ible] p[ou]r te le donner.
+Il te sera b[ien] fac[ile] d[']effacer ce triste souvenir
+a
+il en est tant d'autres qui s[on]t si doux. Je t[']ad
+o
+re
+a
+.
+(dm)
+Décalages : 2, 3, 1
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+Lundi 18.11.1895
+ROC - De quels souv[enirs] m[on] coeur est plein! Il y a
+4
+deux ans une vie nouvelle
+a
+a commencé
+pour nous
+a
+. Nous avons vécu l[']un par l[']autre
+a
+.
+N[ou]s vivrons conf[iants] et fid[èles] soutenus par un amour
+qui ne fait d
+e
+nous qu[']un seul être
+a
+. Je te dis
+tou
+j
+ours je t[']adore
+a
+.
+(dm)
+Décalages : 2, 3, 2, 1, 3.
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair 1
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+clair 2
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+clair 3
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+De plus, après un chiffre nul, les mots sont écrits en miroir.
+66 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

@@ -1,0 +1,91 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Dimanche 21.2.1892
+Dimanche 10.4.1892
+Jeudi 9.6.1892
+Samedi 11.6.1892
+Mardi 14.6.1892
+Jeudi 21.7.1892
+Samedi 30.7.1892
+Jeudi 4.8.1892
+Lundi 8.8.1892
+Jeudi 8.9.1892
+43 - Let[tre] reç[ue]. Nom le Derling. Tit[?] du r[?] lettres.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+Mardi 25.10.1892
+Jeudi 3.11.1892
+Dimanche 27.11.1892
+Mardi 29.11.1892
+Mercredi 30.11.1892
+Vendredi 2.12.1892
+Samedi 3.12.1892
+Mercredi 7.12.1892
+Samedi 10.12.1892
+Mardi 13.12.1892
+Jeudi 15.12.1892
+Vendredi 16.12.1892
+Vendredi 16.12.1892
+Dimanche 18.12.1892
+Vendredi 30.12.1892
+25 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

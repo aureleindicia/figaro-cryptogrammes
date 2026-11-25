@@ -1,0 +1,87 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Samedi 7.1.1882
+Vendredi 20.1.1882
+AIM - ?Gelée pas châsse x côtier?. Serai vendredi ?d? neuf
+?r? demie et quatre
+> ?m? demie. Faites votre
+possible. — R. Y.
+(ae)
+incompréhensible
+Petit dictionnaire des dictionnaires français illustré
+page.entrée  = no du mot en gras dans la colonne de gauche de cette page
+page a.entrée  = no du mot en gras dans la colonne de droitede cette page
+Vendredi 3.2.1882
+Jeudi 9.2.1882
+Samedi 11.2.1882
+Jeudi 16.2.1882
+AIM - V[ou]s pensée pour? petit m merci pour? pâté d
+terrine m vous b ajustement x
+ bidet r tendrement
+p baiser m lèvres b partout. — R. Y.
+(ae/dm)
+b = pour ?
+Petit dictionnaire des dictionnaires français illustré
+page.entrée  = no du mot en gras dans la colonne de gauche de cette page
+page a.entrée  = no du mot en gras dans la colonne de droitede cette page
+Samedi 4.3.1882
+Mardi 7.3.1882
+Jeudi 9.3.1882
+Samedi 11.3.1882
+Dimanche 2.4.1882
+Mercredi 5.4.1882
+Jeudi 6.4.1882
+Vendredi 7.4.1882
+Vendredi 7.4.1882
+Jeudi 13.4.1882
+Samedi 15.4.1882
+Mardi 18.4.1882
+Jeudi 27.4.1882
+Vendredi 28.4.1882
+Dimanche 30.4.1882
+Samedi 6.5.1882
+Samedi 20.5.1882
+Jeudi 1.6.1882
+Dimanche 4.6.1882
+Mercredi 7.6.1882
+Jeudi 8.6.1882
+Samedi 10.6.1882
+Mardi 13.6.1882
+Jeudi 15.6.1882
+Samedi 17.6.1882
+Samedi 1.7.1882
+Dimanche 2.7.1882
+Samedi 8.7.1882
+Samedi 8.7.1882
+Vendredi 14.7.1882
+Mardi 18.7.1882
+Samedi 22.7.1882
+Samedi 12.8.1882
+Mardi 22.8.1882
+Vendredi 8.9.1882
+Mardi 10.10.1882
+Jeudi 12.10.1882
+Lundi 23.10.1882
+Jeudi 26.10.1882
+Lundi 30.10.1882
+Samedi 11.11.1882
+CH - Suis bien triste. Pense toujours à vous.
+Ecrivez longuement. XGRDMKCLNQUURGEGZFIAXGPX
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Mardi 14.11.1882
+Samedi 9.12.1882
+Mardi 12.12.1882
+Vendredi 15.12.1882
+Dimanche 17.12.1882
+Dimanche 24.12.1882
+53 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

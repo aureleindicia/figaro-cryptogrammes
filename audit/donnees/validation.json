@@ -1,0 +1,66 @@
+{
+  "collectes": {
+    "collecte-complements.jsonl": {
+      "reponses": 22,
+      "succes": 20
+    },
+    "collecte-identifiants.jsonl": {
+      "reponses": 423,
+      "succes": 423
+    },
+    "collecte-muller.jsonl": {
+      "reponses": 87,
+      "succes": 87
+    },
+    "collecte-ouvrages.jsonl": {
+      "reponses": 11,
+      "succes": 5
+    },
+    "collecte-ressources.jsonl": {
+      "reponses": 59,
+      "succes": 27
+    },
+    "collecte-supplements.jsonl": {
+      "reponses": 8,
+      "succes": 8
+    },
+    "collecte-systemes.jsonl": {
+      "reponses": 109,
+      "succes": 109
+    }
+  },
+  "reponses_recontrolees_par_sha256": 679,
+  "pdf_nombre_de_pages": {
+    "sources/bibliographie/etudes/Lehning-Figaro-1890.pdf": 2,
+    "sources/bibliographie/etudes/HistoCrypt-2024-Figaro.pdf": 8,
+    "sources/bibliographie/etudes/HistoCrypt-Sittler.pdf": 11,
+    "sources/bibliographie/etudes/HistoCrypt-2024-Tartu.pdf": 268,
+    "sources/bibliographie/etudes/Clay-Agony-Column.pdf": 328,
+    "sources/bibliographie/etudes/Lehning-ARCSI-rencontres.pdf": 25,
+    "sources/bibliographie/etudes/Lehning-CIJM-2016.pdf": 113,
+    "sources/bibliographie/etudes/Emergence-cryptomilitaire.pdf": 12,
+    "sources/bibliographie/etudes/DECODE-2019.pdf": 143,
+    "sources/bibliographie/etudes/HistoCrypt-2024-Article-Tartu.pdf": 8,
+    "sources/bibliographie/codes/ARCSI-Sittler.pdf": 2,
+    "sources/bibliographie/codes/Boucherville-1889.pdf": 993,
+    "sources/bibliographie/codes/Sittler-1886-Archives-diplomatiques-inventaire.pdf": 2,
+    "sources/bibliographie/codes/Sudre-1866-Langue-musicale-universelle.pdf": 308,
+    "sources/bibliographie/traites/Bazeries-1901.pdf": 302,
+    "sources/bibliographie/traites/Viaris-De-la-cryptographie.pdf": 407,
+    "sources/bibliographie/traites/Kerckhoffs-1883.pdf": 85,
+    "sources/bibliographie/traites/Delastelle-1893.pdf": 110,
+    "sources/bibliographie/traites/Delastelle-1902.pdf": 172,
+    "sources/bibliographie/traites/Guillot-Chiffrement-traditionnel.pdf": 4,
+    "sources/bibliographie/lexiques/Landais-Petit-dictionnaire.pdf": 618
+  },
+  "archives_zip_crc_verifie": {
+    "sources/bibliographie/langue/ELTeC-fra-v1.0.1.zip": 212,
+    "sources/bnf/Le-Figaro-OCR-1875-1900.zip": 6762
+  },
+  "empreintes_archives_bnf": {
+    "le_figaro.zip": "14c48e187626570b607ae27ba295c01aa8f31fc8c0a452df8df5cb1abd7554ce",
+    "Le-Figaro-OCR-1875-1900.zip": "eea3605e17ae658a14966b0122372d400f36c15d95103698661524072ed6528f"
+  },
+  "liens_images_valides_par_copie": 4054,
+  "fichiers_verifies_dans_les_deux_copies": 899
+}

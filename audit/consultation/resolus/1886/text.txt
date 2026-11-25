@@ -1,0 +1,1638 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Mercredi 27.1.1886
+CH - De jeudi libre seulem[ent] jusq[u'à] 4 1/2.
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Dimanche 31.1.1886
+Rl - Suis heur[eux] appr[écies] voy[age] qui te reposera.
+J
+e compr[ends]
+que
+t
+u ne p[eux] pas écr[ire] mais penses à m
+o
+i
+?souhu? J
+e
+t'aime ma jolie. R. C.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Lundi 15.2.1886
+CH - On n'a rien entend[u] dire par personne. On le
+tâtera. On me fera dire. Soy[ez] calme. Mille tendr[esse].
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Mardi 2.3.1886
+22 - A jeud[i] 2 à 4. Où as-tu été dim[anche] ? Tâch[e] m[']écr[ire]. Je t[']ado[re].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+Mardi 23.3.1886
+22 - Je v[ou]s deman[de] pard[on] à g[e]no[u]. Je v[ou]s jure que m[on] coeur
+m[es] pens[ées] et m[on] corps n'ont p[as] cessé un inst[ant] d[']être à
+v[ou]s seule. V[ou]s suppl[ie de me] pard[onner]. Ta lett[re] me rend fou.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+Jeudi 25.3.1886
+22 - Pard[on]. V[otre] chagr[in] m[e] tue. Don[nez] moy[en] répon[dre] à cruel[le] let[tre].
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+Samedi 3.4.1886
+22 - Ai une cart[e] p[ou]r toi. Te la donn[erai] dim[anche]. Tout à toi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+Vendredi 16.4.1886
+YA - Je souffre. Tu le regardes, lui, avec tes yeux
+bons. Rien pour moi. Si tu m[']aimes encore, caresse
+tes cheveux. Je t[']aime tant, tite reine, et je ne puis,
+hélas comme lui, te câliner. Aime[-]moi. Amie.
+(dm)
+tite = petite
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 18.4.1886
+YA - Pardonne. J[']étais fou d[']amour, jaloux de lui. Tu
+es toute ma vie, bien[-]aimée, je t[']adore, bise[-]moi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Jeudi 22.4.1886
+YA - J[']espace visites par raison. N[']accuse pas ce coeur
+tout à toi. Pour me dire je t[']aime, ferme tes yeux
+charmants. Je t[']adore et je te pleure, amie.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 25.4.1886
+YA - Je ne pense q
+u
+[']à toi. Aime[-]moi, ma vie. Pourrai[-]je
+te biser avant ton départ ? Je souffre. Je t[']adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mardi 27.4.1886
+YA - Pas entendu tes paroles. S'il faut que je vienne
+moins, touche ton oeil droit. Je t[']adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 30.4.1886
+22 - Ser[ai] vend[redi] 10 et sam[edi] 5 h r[ue?] bois[?], imp[ossible] hier. Je t[']adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+a
+b
+Samedi 1.5.1886
+YA - Tu veux que ?M? vienne de bonne heure. Je ne te
+verrai presque plus, n[']osant aller seul. C[']est
+affreux, car je t[']adore plus que jamais, amie.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mercredi 5.5.1886
+YA - Ton mot chéri, plus doux qu[']un baiser, m[']a rendu
+la vie. Je suis à toi seule. Je t[']adore, amie divine.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 9.5.1886
+YA - Reçu lettre, amie, je ne vis que pour t[']aimer et
+te bénir. Compte sur moi jusqu[']à la mort. Quand te
+voir ? Ecris instructions si tu peux. Je t[']adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 16.5.1886
+Quen[tin?] J[']at[tends] imp[atiemment?] pl[us] d'am[our] esp[oir] et conf[iance]. Dunk[erque] 18 Lil[le] 21 et 27.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Mardi 18.5.1886
+YA - Mon âme, ma vie, je t[']aime follement. Un million
+de baisers à mes deux amours. Tu es borné d[']aller si
+bien. J[']adore tite ?s?. J[']ai soif de toi, bienaimée.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Samedi 22.5.1886
+YA - Il va vouloir te reprendre, mon adorée. Garde[-]
+moi mon cher trésor. Je souffre plus que jamais,
+je te désire, je t[']adore. Fais[-]moi une bise chérie.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mardi 25.5.1886
+YA - Ta bise chérie me brûle encore. Seras[-]tu à moi
+avant départ ? Je suis fou d[']amour et de jalousie.
+Pardonne[-]moi, je t[']adore tant, ma tite reine rose.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 28.5.1886
+YA - Que je te voudrais, mie. Il ne viendra donc pas
+ce jour béni où tu seras à ton amant ? Si tu savais
+comme je t[']adore, et quelle soif de retrouver en
+toi, amie, l[']ivresse perdue et tant pleurée. Bise.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Mercredi 2.6.1886
+YA - Amie aimée, viens, je t[']espère. Il faut que je
+t[']aie à moi, bientôt, ou je deviens fou. Déteste[-]le,
+bise[-]moi, ma femme chérie. Notre ?s? est un amour.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Jeudi 3.6.1886
+52 - Ai été b[ien] mala[de] vu sile[nce] et indif[férence] prolo[ngés]. Vai[s] parti[culièrement?]
+considé[rer] lib[rement] certai[ns] engag[ements] av[ons] fai[ts]. Sois heur[eux,euse?]. T[on]
+derni[er] adi[eu] ai tro[p] souf[fert].
+(dm)
+variante : ...vais partir. Considérons...
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Samedi 5.6.1886
+YA - Amie, i
+l
+est encor[e] moins jaloux que moi, ce que
+je souffre est sans nom. Je meurs d[']amour, mais je
+serai prudent. Compte sur moi, bienaimée. Tâche de
+venir. J[']irai chez nous à chaque heure. Ne sois pas à
+lui. Ton amant te pleure, t[']espère et t[']adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Lundi 7.6.1886
+YA - Si tu ne peux venir avant départ, tu recevras
+samedi paquet parfumé contenant ce qu[']il faut.
+Je t[']adore. Je donnerais ma vie pour te posséder.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Jeudi 10.6.1886
+YA - Chère âme, je passe mes journées à t[']attendre,
+t[']espérant toujours, derrière la porte close. Je
+suis fou d[']amour, je te veux, viens, mon adorée.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 18.6.1886
+01 - J[']ai tes deux chères lettres. Mie je te pleure,
+je t[']adore, je ne rêve qu[']à toi, mon seul
+b
+onheur.
+Soigne[-]toi, ma vie, bise notre tite amour aimée.
+(dm)
+tite = petite ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Samedi 19.6.1886
+01 - Tite reine, je ne pense qu[']à mon Suzon. Aime[-]moi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Dimanche 20.6.1886
+01 - Merci, amour d[']amie, d[']être à moi seul. Je t[']adore.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Vendredi 25.6.1886
+52 - Part[i] san[s] avo[ir] donné [de] nouv[elles]. N[']aur[ais] jam[ais] cru ça. T[oi]
+part[i]. Sui[s] b[ien] malh[eureux?] de cet aband[on]. Ne vai[s] pa[s] enco[re]
+bie[n]. Pen[se] tou[jours] à toi.
+(dm)
+malheureux ou malheureuse ?
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Samedi 24.7.1886
+01 - Ma tendresse vous suit en ce jour, mes chères
+aimées. Mille baisers à ma femme, à mon enfant.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+Lundi 26.7.1886
+CH - Suis à Ragatz. Mieux mais très décour[agé] de
+dern[ière] entrev[ue]. Mille amit[iés]. Serai bientôt à Fou.
+(ae)
+Ragatz : station thermale réputée du village suisse de Bad Ragaz ?
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Vendredi 30.7.1886
+AVRIL - J[e] s[uis] f[ou] d[e] v[ous] e[t] j[e] l[e] d[is] c[omme] j[e] d[ois?].
+(dm)
+Une interprétation plausible, mais pas certaine.
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Lundi 16.8.1886
+SE - Heureuse n'oublie pas pauvre fou qui t'adore.
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Vendredi 20.8.1886
+CH - Esp[ère] lettre p[ar] mon frère. Tâche écr[ire] [à] nouveau parl[er] d[e]
+n
+os affaires. Mille amit[iés]. E
+m
+brasse t
+o
+u
+s
+deux.
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Vendredi 10.9.1886
+CH - Frère part le quinz
+e
+. Tâch[erai] écr[ire]. Suis inq[uiet].
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Mercredi 27.10.1886
+MARIE - J'av[ais] éc[rit] di[manche], [le] Fi[garo] [n']a p[as] ins[éré]. Ar. H.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Lundi 1.11.1886
+.
+(dm)
+Erratum du Figaro
+Jeudi 4.11.1886
+N[ous] jouon[s] d[e] malh[eur], [le] F[igaro] a suppr[imé le] lang[age] chiff[ré]. T[out] à t[oi]. Ar. H.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Dimanche 7.11.1886
+J[e] n'oub[lie] p[as] le 7 n[ovembre], ni le 19 o[ctobre], dat[es] bén[ies] d[e] chérie. T[out] à [toi]. Ar. H.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Samedi 13.11.1886
+J[e] n[e] m'expliq[ue] p[as] t[on] sil[ence]. Suis trist[e], inquiet. Ar. H.
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Dimanche 19.12.1886
+CH - Ser[ai] heur[eux] si exéc[ution] proj[et]. Pens[e] à v[ous]. Peut[-]être
+ser[ai là] vendredi. Ecriv[ez] à quelle heure.
+(ae)
+Vigenère avec la clef CEAD. Pas de W dans l'alphabet.
+Jeudi 23.12.1886
+90 - J[e] tr[ouve le] temps b[ien] long ; j[e] voud[rais] conn[aître] exact[ement] v[os] proj[ets].
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+43 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

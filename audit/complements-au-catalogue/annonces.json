@@ -1,0 +1,16 @@
+[
+  {
+    "date": "1890-01-12",
+    "identifiant": "LILI",
+    "fichier": "18900112-LILI-Lehning.png",
+    "statut": "solution publiée pour le passage chiffré",
+    "provenance": "Reproduction BnF dans Lehning, page 1, puis commentaire et solution publiés page 2.",
+    "source_etude": "https://www.arcsi.fr/doc/jeux_mathematiques_2020/Les_messages_chiffres_du_Figaro_en_1890.pdf",
+    "source_gallica": "https://gallica.bnf.fr/ark:/12148/bpt6k281003q",
+    "extrait_OCR": "ILI. Vot pens ne me quitte pas est tout mon i bonh. voud. vs y. 32. u. 13. n2. 1 II. — Ai écrit 2 fois. Ma pensée ne varie pas. Tout à vous de cœur. Supplie répondre.",
+    "correspondance_muller": "Aucune fiche LILI à cette date",
+    "autres_images_du_jour": [
+      "1890/18900112-Bleuet.jpg"
+    ]
+  }
+]

@@ -1,0 +1,81 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Dimanche 29.2.1880
+Mardi 2.3.1880
+Vendredi 5.3.1880
+Lundi 22.3.1880
+Lundi 5.7.1880
+Jeudi 22.7.1880
+Samedi 7.8.1880
+7 - Merci - let[t]r[e] - souf[f] -
+r[e] - ado[re] - bon[ne] - sant[é] - toi - ?r.
+(dm)
+chiffré
+8
+10
+12
+14
+15
+16
+17
+18
+19
+20
+21
+23
+24
+25
+26
+27
+29
+30
+31
+32
+clair
+a
+b
+c
+d
+e
+u
+f
+t
+g
+s
+r
+i
+q
+j
+p
+o
+l
+n
+m
+Samedi 28.8.1880
+Dimanche 5.9.1880
+Vendredi 10.9.1880
+Dimanche 12.9.1880
+Dimanche 19.9.1880
+Dimanche 26.9.1880
+Dimanche 3.10.1880
+Dimanche 10.10.1880
+Samedi 16.10.1880
+Samedi 16.10.1880
+Mardi 19.10.1880
+Mardi 26.10.1880
+Vendredi 5.11.1880
+Jeudi 25.11.1880
+Vendredi 3.12.1880
+Samedi 11.12.1880
+896-739 comprends pas! ni 11 ni 12, n[e] v[enez] pas ???????
+()
+23 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

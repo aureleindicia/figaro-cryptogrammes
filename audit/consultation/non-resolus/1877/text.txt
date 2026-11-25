@@ -1,0 +1,100 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Vendredi 5.1.1877
+Mercredi 10.1.1877
+Jeudi 12.4.1877
+Dimanche 10.6.1877
+Mercredi 20.6.1877
+Jeudi 21.6.1877
+Dimanche 26.8.1877
+Mardi 28.8.1877
+Samedi 1.9.1877
+Vendredi 14.9.1877
+Mardi 18.9.1877
+Jeudi 27.9.1877
+Mercredi 3.10.1877
+Jeudi 4.10.1877
+Samedi 6.10.1877
+Mardi 9.10.1877
+Mardi 9.10.1877
+Vendredi 12.10.1877
+Mercredi 17.10.1877
+Samedi 20.10.1877
+Mardi 23.10.1877
+Mercredi 31.10.1877
+Mardi 6.11.1877
+Jeudi 8.11.1877
+R - 4, bon, nesno, uvle, lesv, oyageav, ec, Bses, ditv,
+enai, sportugal.
+R - 4. Bonnes nouv
+el
+les. Voyage avec ?Uses? dit
+venais Portugal.
+(jc)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+y
+s/z
+v
+t
+x
+e/q
+p
+n
+o
+l
+m
+j
+d
+a
+c
+b/h
+e
+h
+g
+i
+f
+Vendredi 9.11.1877
+Dimanche 11.11.1877
+Vendredi 7.12.1877
+Jeudi 20.12.1877
+Samedi 22.12.1877
+29 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

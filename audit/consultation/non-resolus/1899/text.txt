@@ -1,0 +1,208 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Mercredi 22.2.1899
+Jeudi 23.2.1899
+Mercredi 8.3.1899
+Dimanche 2.4.1899
+Lundi 17.4.1899
+Mercredi 10.5.1899
+Lundi 29.5.1899
+Jeudi 22.6.1899
+Vendredi 23.6.1899
+Samedi 1.7.1899
+Tr[ès] inq[uiet] dd t[u] es dd q[ui] rest[e] dd à Brux[elles]. Ser[ai] ?itu? t[e] voir. T[']em[brasse]. P.
+(dm)
+bizarre ces "ii" dans la petite annonce...
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+Mercredi 2.8.1899
+S.B.26 - Hie[r] t[u] sor[s] d[e] t[on] li[t] t[ou]t frai[s] et pard[on] j[e] t[e]
+fleur[e] c[o]m[me] un fr[ais?] sav[on] q[ue] j'aur[ais] b[ien] voul[u] mor[dre]
+et j[e] s[?] pa[s] en ?p dea?
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+a
+Vendredi 4.8.1899
+Jeudi 24.8.1899
+Samedi 16.9.1899
+Vendredi 22.9.1899
+Mardi 3.10.1899
+Samedi 7.10.1899
+Samedi 14.10.1899
+S[']aim[e]. Env[oie] suit[e] ?ce tai? de[ ]n[']av[oir] nouv[elles] sant[é]. M[ille] bais[ers]. P.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+v
+w
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+Vendredi 20.10.1899
+Mardi 24.10.1899
+D.M. - ?rllyd cridn? M[ ]me tr[ou]b[le]. Te dés[ire] fol[lement]. Mil[le] amit[iés].
+(dm)
+Samedi 11.11.1899
+Samedi 2.12.1899
+Lundi 18.12.1899
+Mardi 26.12.1899
+Dimanche 31.12.1899
+25 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

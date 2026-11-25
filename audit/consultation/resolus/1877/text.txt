@@ -1,0 +1,2913 @@
+Petites annonces du Figaro
+Conventions :
+erreur
+, [lettres manquantes], ?incompréhensible?,
+nulle
+, (décrypteur),
+commentaire
+Lundi 1.1.1877
+25 - Souhai[t] du c[o]eur. Baiser. Esp-
+o
+i
+r se perd. Af[f]ection touj-
+our[s]. ?Lascase?. D.
+(mb)
+chiffré
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+17
+18
+19
+20
+24
+25
+28
+30
+33
+37
+41
+57
+clair
+r
+e
+m
+u
+a
+s
+o
+i
+t
+n
+b
+p
+g
+v
+q
+c
+d
+?
+?
+f
+y
+h
+j
+l
+Jeudi 11.1.1877
+24 J - Quel[le] souff[rance] ma b[ien] a[imée]. En suis mal, m[ai]s bient[ôt] reviend[rai?] - 13 O
+(dm)
+Pas de chiffrement. Les mots sont seulement plus ou moins abrégés.
+Mercredi 31.1.1877
+R - 28, part irais amediou dimanch ematina river
+ailend em ainmatine nver aid epech edema
+rseilea drese etam erepar isaime
+R - 28. Partirai samedi ou dimanche matin. Ar[r]iverai
+lendemain matin. Enver[r]ai dépêche de
+Marseil[l]e adres[s]ée [à] ta mère [à] Paris. Aime.
+(jc)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+y
+s/z
+v
+t
+x
+e/q
+p
+n
+o
+l
+m
+j
+d
+a
+c
+b/h
+e
+h
+g
+i
+f
+Jeudi 8.2.1877
+Vannina - Je t'adore chéri(e), et tu me manques
+bien. Pense à moi qui pense à toi sans cesse, et à
+la joie du retour.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+x
+y
+z
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+Dimanche 25.2.1877
+CITA - Vais bien - qu'a eu ton ?legtal? avec de b...
+Donne détails - à quand - à toi
+o
+toujours.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mardi 10.4.1877
+JEVA - Nou
+s
+allons bien tou
+s
+[les] trois. Vous embrassons.
+Faisons courir souvent [les] chevaux. Ils résistent.
+(dm)
+chiffré
+3
+5
+6
+7
+8
+9
+o
+clair
+d
+u
+o
+i
+e
+a
+m
+Dimanche 15.4.1877
+SOL - Ta lettre n'est pas arrivée trop tôt. J'étais bien
+inquiet. Attendre en juin,
+in
+c'est long car je ne vis
+que pour toi. Je renouvellerai ton abo[nnemen]t pour [le] 1 mai.
+A bientôt.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Samedi 21.4.1877
+XYZ - Adorable. Merci de vos lettres. Voudrais vous
+voir. Que faire ? Que pensent [les] parents ? Aidez-moi.
+Pensez à moi. 1000 b[aisers].
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Mercredi 25.4.1877
+XYZ - Appuyée par votre mère exprimez vos désirs. Q
+u
+e
+j
+[e] vous a
+u
+rais embrassé[e] au bois ! I love y
+ou
+and y
+ou
+?
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Jeudi 26.4.1877
+XYZ - Avez-vous compris hier ? 0
+ù
+devrons-nous nous
+voir diman
+c
+he ? Devrais-je vous causer ? I love you
+and you ?
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Dimanche 29.4.1877
+XYZ - Merci. J'irai. Soyez seules s.v.p. You are
+very pretty.
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Mercredi 2.5.1877
+KISS- Quels regrets ?... Mais à lundi 7. - Loulou
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Jeudi 3.5.1877
+XYZ - C'est loin vendredi ! Forget me not please ? I love you.
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Dimanche 20.5.1877
+SOL - Rien reçu depuis 28 mars - Te croya
+i
+s malade,
+t'ayant vu dimanche, je suis rassuré - Est-ce
+rupture que tu veux ? Dis franchement - Tout plutôt que
+i
+ncertitude - Réponse, t'en supplie, de suite.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 10.6.1877
+BAY - Serais chez toi vi
+n
+gt-trois juin de 3 à 4
+he[u]res. Réponds si jour et he[u]res te conviennent - A toi.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 24.6.1877
+OUI - Irai trente si ne pouvais [pas], sept ou quatorze.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mercredi 11.7.1877
+204 - Tu vois que je ne tarde pas à te
+montre
+r
+que je pense bien à toi. Rien
+n[']est cha
+ng
+é ici si ce n[']est que je suis bien se
+u
+le.
+Je vais peindre et lire et pensera[i] [à] t[o]i. Quant t[u]
+le pourras, répon[d]s par la même voie. C[']est
+si trist[e] de rester sans écho ! - 420
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Vendredi 13.7.1877
+420 - Séparation bien dure. Allons[-]nous
+vers le moment le plus heureux ou
+le plus cruel de l[']année ? N[']oublie pas celui qui
+t[']aime tant. Viens. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Samedi 14.7.1877
+420 - Lu Figa
+r
+o. Merci, cela m[']a rendu un peu
+de courage. Je suis si
+t
+riste. La
+lettre d[']Edouar[d] reçue hier m[']a inquiété. Il
+semblait moins décidé à ve[n]ir. Si tu ne
+v
+iens
+pas
+se
+rai au désespoir. Je ne vis que par
+la pensée que je t[']attends. Adieu chérie. Ecris
+souvent. - 204
+(jc/dm)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Mardi 17.7.1877
+420 - Je pense écrire à Loui
+s
+e une longue
+lettre mais je
+t
+iens à ce que tu sache[s]
+que je pense bien à toi et que je demande tou-
+jours à Dieu de te rendre heure
+u
+x. Je pense te
+rejoindre au commencement d[']août. Soi[s] sûr
+que tu n[']es pas oublié. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Vendredi 20.7.1877
+420 - Je suis inquiète de la lettre de Louis.
+Ne prendras[-]tu pas cette ?aniine?
+Rassure[-]moi. Edouard est de bonne hum
+m
+e
+u
+r.
+Il a parlé de Beaumont et je crois que nous
+irons. Compte sur moi pour faire mon possible
+dans cette affaire. Je
+t
+[']aime bien. - 204
+(jc)
+Beaumont semble être une ville belge en Wallonnie.
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Samedi 21.7.1877
+R - 5, rest, eraip, arisi, railu, ndih, av, rer, etour,
+mer, credi, am, our.
+R - 5. Resterai [à] Paris. Irai lundi [au] Havre. Retour
+mercredi. Amour.
+(jc)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+y
+s/z
+v
+t
+x
+e/q
+p
+n
+o
+l
+m
+j
+d
+a
+c
+b/h
+e
+h
+g
+i
+f
+Dimanche 29.7.1877
+204 - Crois pouvoir assurer un séjour à
+Beaumon[t] mal
+g
+ré ce terrible jury qui m[']a-
+vait effrayé. Je lis beaucoup te
+s
+livres et
+suis bien près de toi par la pensée. Dis[-]moi
+quelquefois bonjour par Fi
+g
+aro. Cela me montre
+plus directemen[t]
+q
+ue tu pense[s] à ta petite
+amie. - 420
+(jc/dm)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Mardi 31.7.1877
+420 - Tu me laisses sans nouvelles. Tu
+n[']es pas gentille. Je suis triste et
+inquiet. Il y a aujourd['h]ui un an que tu arrivais
+ici. Viens donc ! Tu me fais souffrir. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Mercredi 1.8.1877
+420 - Lu Figaro. Fâché [de] t[']avoir gro[n]dée hier.
+Quel bonheur de t[']avoir. J[']ai eu si peur.
+Tu es mon unique et constante pensée. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Vendredi 3.8.1877
+420 - J[']ai bien pensé à ces beaux jours de Beau-
+mont sans pouvoir encore être sûr
+e
+d[']y aller. J[']y com[p]te cependant. Ton frère est
+v
+e-
+nu hier. Je ne l[']ai pas vu seul et ne le verrai
+pas. Je ne vois personne. Tu peux être sûre de
+m
+a
+tendresse et de mon souvenir. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Jeudi 9.8.1877
+204 - Edouar[d] revenu hier. [I]l fini[t] son affaire.
+Somme
+s
+encore ici pour dix jours a-
+près quoi espère et crois en Beaumont. Ton frère
+es
+t
+parti. Ne l[']ai pas vu se
+u
+l. Il ne me fera pas
+oublier qui j[']aime. - 420
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Dimanche 12.8.1877
+420 - Sois bénie du bien que tu fais et du
+bonheur que tu donnes. Je vois que tu
+comprends que ton amour est ma vie et que
+je mourrais si tu en aimais un autre. Tâche
+de venir. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Mardi 14.8.1877
+204 - Ta visite ne m[']a pas rendue heureuse.
+Pauvre ami, que puis[-]je faire pour
+toi sinon prier que Dieu te
+g
+a
+r
+de et me
+d
+onne
+la force de t[']aimer bien malgré
+t
+oi ? - 420
+(jc/dm)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Samedi 18.8.1877
+420 - Je te sou[h]aite tendrement ta fête avec
+un pauvre coeur auquel tu ne peu[x]
+reprocher que de trop te chérir. Faut[-]il donc
+renoncer à tout espoir de te voir ? Ce serait
+cruel. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Jeudi 23.8.1877
+204 - Merci mille fois. Ce souvenir m[']a été au
+coeur. Que ne puis[-]je aller près de vous ? Ce
+ne sera qu[']un rêve cette année mais obtenez de
+Louise qu[']elle ne parte pas avant que nous n[']al-
+lions à Arville. Il faut nous y rencontrer.
+N
+ous
+serions trop malhe
+u
+reux sans cela. - 420
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Mercredi 29.8.1877
+204 - J[']ai manqué jeudi le père Delcour. Je
+suis bien trist[e] et bien seule ici sans
+rien qui rappelle ta présence. Vais m[']occuper à
+écrire et à peindre - Pense t[']écrire bientôt
+d
+irecte-
+ment - Pense bien à toi. - 420
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Jeudi 30.8.1877
+204 - Mardi Bruxelle[s]. Quel crève[-]coeur [d']être ici
+sans toi et voir ta maison vide.
+Espère Arville de Carlepont. Figaro bien lent.
+Tâche [de] trouver mieu[x]. Suis bien uni à toi par
+[les] prières et [la] tendresse. Ne m[']oublie pas. Ai prié
+hier pour vous [à] Notre[-]Dame[-des-]Victoires à
+Paris. Je t[']aime. - 420
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Jeudi 30.8.1877
+VV - Tes voeux sont accomplis depuis ce m
+a
+t
+i
+n chère
+petite je t'envoie mon coeur dans un ba
+i
+ser.
+(mb)
+chiffré
+1
+2
+3
+4
+5
+clair
+a
+e
+i
+o
+u
+Vendredi 31.8.1877
+420 - Prié pour toi hier à Saint[-]Bavon. A
+Gand ce matin à Sainte[-]Gudule à
+notre place habituelle. Je repar[s] tantôt [à] Beau-
+mont. Tâche [de] me donner [des] nouvelles. Il est
+possible que j[']aille seul bientôt à En
+g
+hien.
+Nous pourrions nous écrire librement. Adieu.
+Je t[']aime bien. - 204
+(jc)
+Cathédrale Saint-Bavon à Gand, en Belgique, puis
+cathédrale Saints-Michel-et-Gudule de Bruxelles.
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Mercredi 5.9.1877
+204 - Bien pensé à vous. Espère réunion à Arville.
+Suis heureuse si puis écrire à Eng
+h
+ien.
+E
+s
+père aussi fera du bien. Temps bien long
+ici sans sou
+v
+enirs. Suis pl
+u
+s fatiguée qu[']à Br
+u
+-
+xelles. Vous aime bien et prie bien pour
+vous. - 420
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Mardi 11.9.1877
+420 -
+S
+erai probablement Paris lundi soir. Te
+préviendrai par livre ou autrement.
+Irai tous les matins à Enghien chercher
+lettres poste restante qui me feront plus
+de bien que les eaux. Je t[']écris de Bruxelles.
+[Ai] été hier [à] Bruges. Retourne tantôt [à] Beaumont.
+Pourquoi es[-]tu fatiguée ? Cela me tour-
+mente. - 204
+(jc/dm)
+Enghien-les-Bains et ses thermes : "les eaux"
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Samedi 15.9.1877
+MARIKA - Je t'
+a
+ime. Je souffre sans vous. Ecrivez-moi.
+(mb/dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+n
+a
+d
+s
+o
+j
+m
+z
+p
+h
+u
+f
+x
+i
+t
+v
+e
+c
+r
+Mardi 18.9.1877
+204 - Avais écrit à Enghien mais votre le-
+ttre à Edouard m[']a fait craindre
+de l[']en
+nu
+yer si longtemps
+d
+[']avance; d
+o
+nnes[-]
+moi vite le sig
+n
+al d[']écrire, le temps est
+si long, j[']aimerais tant à écrire un peu
+franchement et libremen
+t
+a
+vec toi. J[']écris à
+Louise - Je t[']aime bien - Ai prié à la Sarthe
+pour toi. - 420
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Mercredi 19.9.1877
+MARIKA - Ne peux vivre sans vous. Revenez. Dites
+heure.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+n
+a
+d
+s
+o
+j
+m
+z
+p
+h
+u
+f
+x
+i
+t
+v
+e
+c
+r
+Mercredi 19.9.1877
+R - 2, mal, adetr, oisjour, sguerim, ainten, antvais,
+sor, tir, bai, sers.
+R - 2. Malade trois jours. Guéri maintenant. Vais
+sortir. Baisers.
+(jc)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+y
+s/z
+v
+t
+x
+e/q
+p
+n
+o
+l
+m
+j
+d
+a
+c
+b/h
+e
+h
+g
+i
+f
+Jeudi 20.9.1877
+204 - Comme je bénis le bon Dieu cher ami
+à la pensée qu[']au pied du lit de votre
+cher petit vous ne puissiez voir en sa
+mala
+d
+ie qu[']une épreuve et non une punition.
+En voyant que Dieu nous a enlevé à tous
+deux le
+i
+s angoisses du remords i
+l
+me vient
+la certitude qu[']il exaucera nos prières et que
+nous pourrons bient
+ô
+t le rem
+m
+ercier
+ensemble après avoir souffert ensemble, cher
+et pauvre aimé. - 420 lundi.
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Vendredi 21.9.1877
+R - 5, part, irai, dimanch, eserai, mardib, eziersb,
+onnesa, nteadore.
+R - 5. Partirai dimanche. Serai mardi [à] Béziers.
+Bonne santé. Adore.
+(jc)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+y
+s/z
+v
+t
+x
+e/q
+p
+n
+o
+l
+m
+j
+d
+a
+c
+b/h
+e
+h
+g
+i
+f
+Samedi 22.9.1877
+204 - Je n[']ose écrire ce que je sens, mon pauvre
+ami, mais Dieu sait que j[']ai prié
+pour que le calice s[']éloigne comme quand mon
+bébé étai
+t
+mourant - Maintenant c[']est pour
+vous que je prie, nous allons nous revoir
+bien tristement mais avec une conscience
+calme et des coeurs unis. Ecrivez[-]moi
+directe
+m
+ent des nouvelles de Louise. - 420
+mercredi soir.
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Samedi 22.9.1877
+MARIKA - Rien de vous. Je désespère.
+V
+ous aime à mo
+u
+rir.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+n
+a
+d
+s
+o
+j
+m
+z
+p
+h
+u
+f
+x
+i
+t
+v
+e
+c
+r
+Mercredi 26.9.1877
+VV - Je
+n
+e puis te dire ma tri
+s
+tesse. Seule tu peux
+la compre
+n
+dre. Si ton coeur comme le mien n'
+est plus en toi mais avec l'être aimé, écris-moi souvent.
+C'est ma seule consolation dans mon exil.
+(mb)
+chiffré
+1
+2
+3
+4
+5
+clair
+a
+e
+i
+o
+u
+Samedi 29.9.1877
+420 - Tu as compris tout ce que je n[']ai pu
+te dire. Je te remercie et te bénis. Ton
+amour me donne de la force. N[']es[t-]ce pas que
+nous
+n
+ous aimerons toujours ainsi
+jus[qu'à] ce que
+n
+ous soyons réunis dans le sein
+de Dieu. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Samedi 29.9.1877
+M.M. - Reçu t
+a
+ch
+a
+rmante lettre ma petite chérie. Je
+crois dangereux ce
+qu
+e tu demandes. Je ne pourrais
+qu
+e t'écrir
+e
+q
+ue [j]e
+t
+'aime de toutes les forces de mon âme.
+(mb)
+erreur de typographie : 9 = q
+chiffré
+1
+2
+3
+4
+5
+clair
+a
+e
+i
+o
+u
+Dimanche 30.9.1877
+CRY - Si tu peux, pars le dix-huit - pas libre plus tôt
+- te précéderai ou accompagnerai. Réponse de suite.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 30.9.1877
+CRY - Retarde départ - ne serai libre qu'à partir du dix
+-sept ou dix-huit. - A toi. - Réponse de suite.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mardi 2.10.1877
+420 - [Ai] communié hier. [Ai] bien parlé de toi avec
+le père Delcour. J[']ai besoin de pouvoir
+me reposer avec une entière confiance sur ton
+affection - nos projets [ne sont] pas encore fix
+s
+és
+mais [je ne] crois pas que [nous] partirons avant le 15.
+Je t[']aime. - 204
+(jc)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Dimanche 7.10.1877
+Je ne veux point partir quand arrivent tes roses,
+Des dernières, hélas! je n'ai pas vu les fleurs!...
+Dans mon exil amer, dont j'ignore les causes,
+Leur parfum, souviens-toi, clamerait mes douleurs?...
+MANOU. Answer I die! DARLING.
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Dimanche 7.10.1877
+JAK - Pars dix-huit ou dix-neuf. Obstacles peut-être plus
+tard. Ecris-
+m
+oi jeudi pour que [je] te réponde. A toi.
+Merci.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Mardi 9.10.1877
+VIOLETTE - Ne puis t’éloigner u[n] s[eul] instant d[e] m[a]
+pensée. Vais [à la ] messe ch[aque] d[imanche] prier dieu q[u']i[l] t[e] rende à
+m[on] amour. Yours.
+(mb/dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Dimanche 14.10.1877
+Brik. 16 impossible. Je préférerais vi
+n
+gt-cinq ou
+vingt-six. Toutefois, si tu ne peux, pars vingt-neuf.
+Serai à ?Thobug? jour convenu. Irons à Paris. Réponse
+de suite.
+(mb)
+Thobug n'existe pas... Peut-être Troyes ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 21.10.1877
+ESPOIR. Chaque mois 1er et 3e mardi, obligé d'être
+ici ainsi 17 impossible choisis un jeudi, si possible
+et préviens-moi dix jours d'avan
+c
+e au moins.
+(mb)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Samedi 27.10.1877
+204 - Nous partons demain vendredi.
+Je suis bien malheureux. Ne m'oublie
+pas. Tâche de venir nous retrouver. Soi
+n
+gne-
+toi bien. - 420
+(mb)
+chiffré
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+20
+30
+40
+50
+60
+70
+80
+90
+clair
+i/j/y
+p
+c/q
+e
+b
+r
+f
+l
+n
+s/x/z
+h
+o
+t
+g
+d
+m
+a
+u/v
+Dimanche 28.10.1877
+Ah! n'irrite plus Dieu par l'outrageant blasphème,
+Que tu viens rétracter! Dis! Comment l'osais-tu?
+Quand on peut sans mourir, écraser ce qu'on aime,
+Le coeur ne sait plus plaindre, un pauvre être abattu!
+MANOU. Darling que doit dire... ? DARLING!
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Mardi 30.10.1877
+M.M. - Mon coeur est e
+n
+core rempli d
+e
+s dou
+x
+moments
+passés près de toi et en gardera un éternel souvenir
+mai
+s
+quel vide aujourd'hui. Combien les gages que tu m'as
+laissés sont peu en présence de la délicieuse créature qui
+vient de me qu
+i
+tter. Et cependant ce bouquet c'est ton
+parfum, ce ruban c'est ta t
+o
+ilette, ces
+c
+heve
+u
+x vivaient dans
+toi. ?p? t'aime.
+(mb/dm)
+erreur de typographie : 9 = q
+chiffré
+1
+2
+3
+4
+5
+clair
+a
+e
+i
+o
+u
+Dimanche 4.11.1877
+Sans ton beau Palmier vert, alors que tu reposes,
+Un sylphe aux ailes d'or vient garder ton sommeil!
+Il vit parmi tes fleurs, et laisse au sein des roses...
+Son haleine d'encens qui t'enivre au réveil!
+MANOU do You feel it ?
+(dm)
+Lire les lettres et/ou les mots de droite à gauche.
+Mardi 6.11.1877
+R - Z, mer, dilet, tres, suivra, iiti, nerair, eserai,
+par, isai, memoi.
+R - Z. Mer
+c
+i lettres. Suivrai itinéraire. Serai
+4 [à] Paris. Aime[-]moi.
+(jc)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+y
+s/z
+v
+t
+x
+e/q
+p
+n
+o
+l
+m
+j
+d
+a
+c
+b/h
+e
+h
+g
+i
+f
+Mardi 13.11.1877
+R - 7, suist, resoc, cupe, club, cernet, etpered,
+evoreb, aisers.
+R - 7. Suis très occupé club Cernet et père
+Dévore [de] baisers.
+(jc)
+club Cernet ?
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+clair
+r
+u
+s
+y
+s/z
+v
+t
+x
+e/q
+p
+n
+o
+l
+m
+j
+d
+a
+c
+b/h
+e
+h
+g
+i
+f
+Jeudi 15.11.1877
+M.M. - Lu tes trois lettres. Le contraste n'est pas grand. Les
+unes et les autres respirent les mêmes sentiments
+qui me sont si chers et que je partage si profondément. Tu
+peux compter sur moi toujours et en tout. Ne crois pas ce
+que on te dit. On exploite ta faiblesse. Sois calme et pro-
+t
+e
+ste. Reçois aussi toutes les tendresses dont mon coeur est
+plein pour toi.
+(mb/dm)
+chiffré
+1
+2
+3
+4
+5
+clair
+a
+e
+i
+o
+u
+Dimanche 18.11.1877
+ESPOIR. Qu
+a
+n
+d
+? Impati[e]nt. Réponse de suite.
+(mb/dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 25.11.1877
+LITA - Compte sur moi mardi 1 heure 1/2. A bientôt.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 25.11.1877
+LITA - Pu partir. Ai mardi même train que toi.
+(dm)
+chiffré
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m/3
+n
+o
+p
+q
+r
+s
+t
+u
+v
+x
+y
+z
+clair
+z
+y
+x
+v
+u
+t
+s
+r
+q
+p
+o
+n
+m
+l
+k
+j
+i
+h
+g
+f
+e
+d
+c
+b
+a
+Dimanche 16.12.1877
+Soir. Triste, découragé depuis retour écris[-]moi. T'en prie.
+(jc)
+chiffré
+1
+6
+7
+8
+9
+f
+g
+s
+v
+x
+clair
+r
+o
+i
+e
+a
+t
+s
+g
+d
+c
+67 occurrences
+Crédit/Source :
+Archives du Figaro sur Gallica (Bibliothèque nationale de France)
+Didier 
+      Müller

@@ -1,0 +1,65 @@
+{
+  "total": 4054,
+  "web": 4054,
+  "android_conformes": 4054,
+  "web_conformes": 4054,
+  "erreurs_decodage": [],
+  "formats": {
+    "JPEG": 4054
+  },
+  "min_max": {
+    "largeur": [
+      546,
+      1548
+    ],
+    "hauteur": [
+      43,
+      623
+    ],
+    "taille": [
+      18330,
+      404232
+    ]
+  },
+  "contraste_min": 206,
+  "doublons_octets": 0,
+  "doublons_pixels": 0,
+  "proches": [],
+  "dates_divergentes": [
+    {
+      "image": "1885/18850402-22.jpg",
+      "date_source": "1885-02-22",
+      "date_nom": "18850402"
+    },
+    {
+      "image": "1886/18860624-52.jpg",
+      "date_source": "1886-06-25",
+      "date_nom": "18860624"
+    },
+    {
+      "image": "1889/18890210-MIG.jpg",
+      "date_source": "1889-02-20",
+      "date_nom": "18890210"
+    },
+    {
+      "image": "1891/18910103-M.jpg",
+      "date_source": "1891-02-03",
+      "date_nom": "18910103"
+    },
+    {
+      "image": "1895/18950110-Loute.jpg",
+      "date_source": "1895-01-19",
+      "date_nom": "18950110"
+    },
+    {
+      "image": "1897/18970122-70-71.jpg",
+      "date_source": "1897-11-22",
+      "date_nom": "18970122"
+    },
+    {
+      "image": "1900/19000625-2.jpg",
+      "date_source": "1900-06-26",
+      "date_nom": "19000625"
+    }
+  ]
+}

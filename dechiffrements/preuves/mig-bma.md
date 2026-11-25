@@ -30,6 +30,16 @@ Le 29 janvier 1889, une annonce demande une réponse par voie de presse sur le �
 
 Le 25 décembre 1887, « Tu comprendras musicien » apparaît entre les groupes 3.111 et 55.111. La musique constitue une piste supplémentaire. Le passage ne permet pas d’attribuer une note à chaque chiffre. La valeur littérale de 1, 5 et des répétitions reste ouverte. Les interprétations de 2, 3 et 9 restent hors du décompte des lectures confirmées. [25 décembre 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18871225-MIG.jpg)
 
+## Longueur des répétitions et place du 5
+
+Deux encarts ouvrent sur un accusé de réception, puis `111`, puis « Bientôt ». Celui du 12 juin 1887 imprime ensuite `5`. Celui du 5 juillet imprime `555`, suivi de « for ever » et de `111`. Le 5 février 1890, sous BMA, on lit « oui 5 beaucoup 5 et beaucoup 111 ». Ces trois constructions permettent de comparer `5` et `555` dans le même cadre syntaxique. La répétition pourrait modifier l’intensité ou la durée d’une formule. La valeur du 5 reste ouverte. L’encart du 28 mars 1889 mêle dans la même ligne « le 5 », qui indique un jour, et « mais 5 11 ». Les occurrences ont donc besoin de leur contexte imprimé. [12 juin 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870612-MIG.jpg) · [5 juillet 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870705-MIG.jpg) · [5 février 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900205-BMA.jpg) · [28 mars 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890328-MIG.jpg)
+
+Le 20 février 1890, « et même » se place entre `555` et `9`. Le 2 avril, « oui » s’intercale entre `9` et `99`. Ces deux encarts permettent d’isoler les chiffres par la syntaxe, sans décider si chaque longueur a son propre sens. La ligne du 23 janvier 1889 contient « mais 5 égar. ou faus. dest. 5 11111 », qui rend aussi plausible un emploi lié à un envoi. [20 février 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900220-BMA.jpg) · [2 avril 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900402-BMA.jpg) · [23 janvier 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890123-MIG.jpg)
+
+On peut mesurer la persistance de ces cadres en filtrant les annonces qui utilisent uniquement 1, 3, 5 et 9, avec au plus un 3, placé en tête. Sur les 104 MIG et les 23 BMA qui passent ce filtre, la suppression du 3 initial et la réduction de chaque répétition donnent `151` dans respectivement 43 et 11 annonces et `15951` dans 10 et 5. Cela laisse plusieurs patrons de base et montre que le plus fréquent traverse le changement de signature.
+
+Le rapport de 1867 sur la langue musicale de Sudre décrit un système à sept notes. Leur numérotation directe de 1 à 7 ne permet pas de lire les occurrences de 9 attestées ici, dont celles du 20 février et du 2 avril. Une adaptation musicale à symboles réattribués reste possible. [Rapport de 1867](https://education.persee.fr/doc/baip_1254-0714_1867_num_7_137_24423) · [Édition de Sudre de 1866](https://ccfr.bnf.fr/portailccfr/ark%3A/16871/0014490813)
+
 ## Reproduction des mesures
 
 ```python
@@ -63,4 +73,12 @@ assert [row["image"] for row in rows
         if re.sub(r"\D", "", row["groupes"]) == "3111155551111"] == [
     "18880604-MIG", "18880609-MIG", "18900129-BMA",
 ]
+for serie, total, base, etendue in (("MIG", 104, 43, 10), ("BMA", 23, 11, 5)):
+    retenues = [s for s in par_serie[serie]
+                if s and set(s) <= set("1359")
+                and "3" not in s.removeprefix("3")]
+    sans_repetitions = Counter(re.sub(r"(\d)\1+", r"\1", s.removeprefix("3"))
+                               for s in retenues)
+    assert len(retenues) == total
+    assert (sans_repetitions["151"], sans_repetitions["15951"]) == (base, etendue)
 ```

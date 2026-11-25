@@ -221,7 +221,7 @@
 | [19000821-FL](https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000821-FL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k285239r) | FL-1895 | Rentré. | Un seul mot chiffré. Il s’insère dans « Suis rentré. Att[d] nouv[elles] avec impat[ience]. » |
 | [19000905-FL](https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000905-FL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k285254j) | FL-1895 | Pars / mercredi / avec / elle / la / faire / partir / vendredi / matin. | Les deux phrases donnent le jour du départ et celui où le correspondant espère faire partir « elle ». |
 
-## Lectures partielles (202)
+## Lectures partielles (204)
 
 | Annonce | Clé | Lecture | Réserve ou précision |
 |---|---|---|---|
@@ -375,6 +375,8 @@
 | [18940909-25](https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940909-25.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283024b) | 25-alterne-3 | zg emzdgbs cien finie t’aime mikle baisers. | Abréviations, caractères ou segmentation encore ouverts. |
 | [18950810-FL](https://www.apprendre-en-ligne.net/crypto/Figaro/1895/18950810-FL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283364n) | FL-1895 | Bon / Ron / F. | L’encart explique le remplacement de R par B dans le premier groupe. F désigne un lieu. |
 | [18950913b-FL](https://www.apprendre-en-ligne.net/crypto/Figaro/1895/18950913b-FL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2833986) | FL-1895 | Reçu / lettre / fixer / ta / retard / tout / man[q]ue. | Le dernier groupe donne « maniue ». Le texte autour de « ta » est abrégé. |
+| [18960624-P](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960624-P.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283687d) | P-1896-YMS | … obtenu renseign[ement] Grouchy … | La table YMS donne exactement GROUCHY à la suite de « obtenu renseign. ». Le groupe sdagotk revient le 9 juillet. Le rôle de Grouchy reste inconnu. |
+| [18960709-P](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960709-P.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2837022) | P-1896-YMS | … Renseign[ement] Grouchy … | Même groupe sdagotk que le 24 juin et même voisinage avec le mot renseign. La table donne GROUCHY sans correction. |
 | [18960715](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960715.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283708b) | 35 | tres reconnaissant de tout vous attends toujours ou et comment envoyer bouquin desire repondez par annales aimess rysck. | Abréviations, caractères ou segmentation encore ouverts. |
 | [18960805-V](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960805-V.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283729d) | V-1896 | … mercredi … | ACO figure au deuxième rang du texte, le mercredi 5 août. |
 | [18960806-V](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960806-V.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283730b) | V-1896 | Jeudi, … en route … | Le premier groupe donne jeudi. Le décalage de +6 donne ENROUTE pour yhliony. Les groupes syllabiques du corps restent ouverts. |
@@ -428,7 +430,7 @@
 | [19000523-13](https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000523-13.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k285149s) | abrégé | Écrivons [par le] journal. Compr[ends], m[ais] p[as] fac[ile]. [Baisers] lon[gs], fo[us], [aux] y[eu]x. | Le développement de by en baisers est étayé par mil by le 23 juin 1899 et ni by ni car le 10 mai 1899. Le journal est nommé dans l’encart du 9 juin 1900. |
 | [19000829-FL](https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000829-FL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k285247b) | FL-1895 | Pa / part / cinq / pour / Paris / partir / ai / avec / elle / te / dr / ai / par / jouranl. | La fin est obscure. La suite « avec elle » est indépendante des groupes douteux. |
 
-## Hypothèses à contrôler (34)
+## Hypothèses à contrôler (36)
 
 | Annonce | Clé | Lecture | Réserve ou précision |
 |---|---|---|---|
@@ -460,6 +462,8 @@
 | [18930908-Mm](https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930908-Mm.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2826526) | Mm-alternance | pvsnowatuiaxjvpr / pdkovjntegrqsir | Annonce témoin de la même série. L’alternance appliquée au 18 septembre ne fournit ici aucun segment que l’on puisse valider. |
 | [18930918-Mm](https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930918-Mm.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18930918) | Mm-alternance | […] t’adore. Jam[ais] vu [?] […] | En lisant les rangs impairs à l’endroit et les pairs à rebours, le premier brin se termine par TADORE. Le reste ne donne pas de lecture suivie. |
 | [18960622-Iy](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960622-Iy.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283685n) | voyelles-Iy | tesouvie. nstudelasoireedueejoin? | Quelques groupes sont plausibles. La lecture suivie et le rattachement restent à contrôler. |
+| [18960707-Jean](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960707-Jean.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2837009) | P-1896-YMS | … surtout … / Merci deux lettres reçues … T’envoie plus tendres amit[iés]. | Deux encarts P. signés C. se trouvent sur le même recadrage, dans cet ordre. Le décalage YMS suggéré par les annonces du 24 juin et du 9 juillet donne CONQHERI dans le premier. Le sens reste ouvert. |
+| [18960708-P](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960708-P.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283701p) | P-1896-YMS | … première impression [marquisat ?] très fav[orable] … | Avec YMS, le groupe ymdcquemf donne MARQEISAT. « Marquisat » est une correction possible d’une lettre. Le corps utilise encore d’autres groupes opaques. |
 | [18960811b-V](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960811b-V.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2837357) | V-1896 | [Lundi ?] … | AKO suit AJO dans la suite des consonnes. Il ouvre le second encart du mardi 11 août et revient dans le corps de l’encart du dimanche 13 septembre. Le sens proposé reste à confirmer. |
 | [18960915-V](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960915-V.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283770q) | V-1896 | Samedi, … | Le premier groupe donne samedi. L’encart paraît mardi. Les groupes syllabiques du corps restent ouverts. |
 | [18960920-V](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960920-V.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283775m) | V-1896 | [Dimanche ?] … | Le fac-similé imprime tjo un dimanche. Une coquille pour AJO est possible. BIVU revient aussi le 15 septembre. |

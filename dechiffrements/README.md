@@ -1,6 +1,6 @@
 # Déchiffrements des annonces du Figaro, 1875–1900
 
-La campagne documente **452 annonces** que Müller classe comme non décryptées. Huit avaient déjà un clair partiel dans son recensement. Le catalogue donne **216 lectures confirmées**, **202 lectures partielles** et **34 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-quatre hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
+La campagne documente **456 annonces** que Müller classe comme non décryptées. Huit avaient déjà un clair partiel dans son recensement. Le catalogue donne **216 lectures confirmées**, **204 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
 
 | Fichier | Contenu |
 |---|---|
@@ -70,7 +70,7 @@ python dechiffrements/preparer_r.py |
   "$TMPDIR/figaro-substitution" "$TMPDIR/figaro-quad.bin" 70 9000
 ```
 
-Sur les 1 253 annonces non décryptées du recensement Müller, **1 037** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 801 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et 13 encarts numériques de 1887–1888 disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
+Sur les 1 253 annonces non décryptées du recensement Müller, **1 037** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 797 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et 13 encarts numériques de 1887–1888 disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
 
 ## Correspondance V. T. A. de 1877
 
@@ -101,6 +101,10 @@ L’examen du premier mot sur les 54 encarts de 1896 confirme la fonction calend
 Les groupes qui commencent par ba, be, bi et bo progressent dans le temps. Avec l’ordre des consonnes b c d f g j k l m n p r s t v x z et un écart de 17 entre deux préfixes, la suite bafo, bago, bajo, bako, balo donne des rangs consécutifs. Plusieurs rangs suivent la date de parution à un jour près et certains encarts en contiennent plusieurs. C’est compatible avec une série de dates ou de lettres reçues. La signification précise de ces rangs reste ouverte. Le corps chiffré reste à résoudre. [8 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960808-V.jpg) · [1er septembre](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960901-V.jpg) · [Observations antérieures de Müller et du forum Bibm@th](https://www.bibmath.net/forums/d/15108/2)
 
 La transcription intégrale des 54 encarts permet de distinguer les jours, les groupes ordonnés en B et des mots chiffrés par substitution alphabétique. Un décalage de +6 donne FER, FRISEUR, CHAUD et DOIGTS le 20 août. Le même décalage donne ENROUTE le 6 août, NEIGE le 28 août et REPOS le 1er octobre. Les groupes syllabiques qui entourent ces mots restent à lire. [Relevé des 54 encarts](preuves/v-corps.tsv) · [Reproduction du décalage](preuves/v-corps.md) · [20 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960820-V.jpg)
+
+## Correspondance P.–C. de 1896
+
+Le relevé de 21 encarts sur 20 images identifie deux occurrences de `sdagotk` près de « renseign. ». La table YMS donne GROUCHY à chaque fois. Les groupes BAJO, BALO, BAMO et BARO apparaissent aussi dans la série V. Les deux textes de l’image nommée Jean le 7 juillet portent P. en tête et C. en finale. Les passages incertains sont signalés dans le catalogue. [Transcriptions et preuves](preuves/p-c-1896.md) · [24 juin](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960624-P.jpg) · [9 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960709-P.jpg)
 
 ## Rapprochement des séries 77 et 90
 

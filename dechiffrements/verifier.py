@@ -122,6 +122,7 @@ V_JOURS = {
 }
 
 V_CESAR = frozenset("yhliony muay zuvly zyl zlcmyol wbuox xicanm hycay pcyh vihbyom lyjim".split())
+P_CESAR = frozenset(("sdagotk", "oazctqdu", "ymdcquemf"))
 
 
 def decode(cle, chiffre):
@@ -163,18 +164,24 @@ def decode(cle, chiffre):
     if cle == "V-jours":
         return " ".join(V_JOURS.get(token, f"⟨{token}⟩")
                         for token in chiffre.lower().split())
-    if cle == "V-1896":
-        alphabet = "abcdefghijklmnopqrstuvwxyz"
-        decalage = str.maketrans(alphabet, alphabet[6:] + alphabet[:6])
+    if cle in ("V-1896", "P-1896-YMS"):
+        if cle == "V-1896":
+            alphabet = "abcdefghijklmnopqrstuvwxyz"
+            correspondances = dict(zip(alphabet, alphabet[6:] + alphabet[:6], strict=True))
+            mots, calendrier = V_CESAR, V_JOURS
+        else:
+            correspondances = mapping("YMS")
+            mots, calendrier = P_CESAR, {}
+        decalage = str.maketrans(correspondances)
 
         def lire_mot(match):
             mot = match[0]
             if mot.startswith("⟦"):
                 return mot[1:-1]
             code = mot.lower()
-            if code in V_JOURS:
-                return V_JOURS[code]
-            if code in V_CESAR:
+            if code in calendrier:
+                return calendrier[code]
+            if code in mots:
                 return code.translate(decalage)
             return f"⟨{mot}⟩"
 

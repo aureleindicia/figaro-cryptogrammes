@@ -4,6 +4,20 @@ Le relevé [mig-bma-numeros.tsv](mig-bma-numeros.tsv) couvre les 147 encarts du 
 
 Les chiffres 1, 3, 5 et 9 constituent 1 578 des 1 594 caractères numériques relevés, soit 99,0 %. Dans 135 des 144 annonces où un chiffre apparaît, la dernière position numérique est un 1. Dans 66 annonces, la première position numérique est un 3. Si chaque répétition contiguë est ramenée à un seul chiffre, 30 annonces donnent le motif 3151 et 25 le motif 151, en ignorant la ponctuation et les mots intermédiaires. Le plus long groupe homogène relevé compte onze 1. Une conversion de chaque suite imprimée en une seule lettre Morse ne couvre pas ces groupes. Ces mesures étayent un usage conventionnel en position initiale et finale, ainsi qu’un rôle possible de la répétition. [5 janvier 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880105-MIG.jpg) · [13 novembre 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18891113-BMA.jpg)
 
+## Reprises entre MIG et BMA
+
+En retirant la ponctuation et les passages en lettres, la même suite de treize chiffres **3111155551111** apparaît dans deux encarts MIG de juin 1888 et dans un encart BMA de janvier 1890. Le filet et les caractères ont été contrôlés sur les trois images. La suite se retrouve sous les deux signatures. Les coupures imprimées et les insertions françaises se placent à des endroits différents au milieu des quatre 5. Cela fournit un témoin pour tester une même lecture des deux séries. [4 juin 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880604-MIG.jpg) · [9 juin 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880609-MIG.jpg) · [29 janvier 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900129-BMA.jpg)
+
+| Encart | Début numérique | Français imprimé | Fin numérique |
+|---|---|---|---|
+| MIG, 4 juin 1888 | 3.111155 | Souvenirs, espoirs | 551111 |
+| MIG, 9 juin 1888 | 3.1111.5555 | Devise, promesses | 1111 |
+| BMA, 29 janvier 1890 | 311115 | même soif | 5551111 |
+
+Parmi les encarts comportant des chiffres, 111 sur 120 finissent sur 1 sous MIG et 24 sur 24 sous BMA. Le 3 ouvre la partie numérique dans 43 encarts MIG sur 120 et 23 encarts BMA sur 24. La différence de fréquence appuie la fonction d’ouverture de 3, tandis que le sens exact de 3 et des répétitions finales reste indéterminé.
+
+Le fac-similé du 12 avril 1889 donne « 32 personnel double envelop. ». « Personnel » est au masculin. Les questions « adresser où ? » du 11 avril et « quel jour ? » du 13 juillet soutiennent l’interprétation de **2 comme un courrier à remettre personnellement**. La formule exacte reste inconnue. Le 2 décembre 1888 imprime aussi « Espace 2. 6. », où le rôle de ces chiffres demeure incertain. [11 avril 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890411-MIG.jpg) · [12 avril 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890412-MIG.jpg) · [13 juillet 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890713-MIG.jpg) · [2 décembre 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18881202-MIG.jpg)
+
 ## Indices de sens
 
 | Chiffre | Cas contrôlés | Lecture soutenue par les contextes |
@@ -35,4 +49,18 @@ assert (len(rows), len(suites), freq.total(), sum(freq[c] for c in "1359")) == (
 assert sum(s.endswith("1") for s in suites) == 135
 assert sum(s.startswith("3") for s in suites) == 66
 assert (motifs["3151"], motifs["151"]) == (30, 25)
+par_serie = {
+    serie: [re.sub(r"\D", "", row["groupes"]) for row in rows
+            if row["image"].endswith("-" + serie)]
+    for serie in ("MIG", "BMA")
+}
+for serie, total, debut, fin in (("MIG", 120, 43, 111), ("BMA", 24, 23, 24)):
+    sequences = [s for s in par_serie[serie] if s]
+    assert len(sequences) == total
+    assert sum(s.startswith("3") for s in sequences) == debut
+    assert sum(s.endswith("1") for s in sequences) == fin
+assert [row["image"] for row in rows
+        if re.sub(r"\D", "", row["groupes"]) == "3111155551111"] == [
+    "18880604-MIG", "18880609-MIG", "18900129-BMA",
+]
 ```

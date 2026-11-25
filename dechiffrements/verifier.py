@@ -100,6 +100,10 @@ def mapping(cle):
         return dict(zip("0123456789", "ulmnrsaeio", strict=True)) | {c: c for c in "bcdfghjpstvxz"}
     if cle == "42bis":
         return mapping("42b") | {"a": "g", "o": "l"}
+    if cle == "42bis-q":
+        return mapping("42bis") | {"q": "s"}
+    if cle == "42bis-18820309":
+        return mapping("42bis") | {"9": "y", "b": "e"}
     if cle == "Y7-nov":
         alphabet = ALPHABET_SANS_W
         return {c: alphabet[(i+14) % len(alphabet)] for i, c in enumerate(alphabet)} | {"3": "m"}

@@ -42,6 +42,8 @@ def mapping(cle):
     if cle == "DJA-point-virgule":
         table = mapping("DJA")
         return table | {"2;": table["2,"], "8;": table["8,"]}
+    if cle == "DJA-o":
+        return mapping("DJA") | {"o": "r"}
     if cle == "4747":
         signes = "24 11 7 16 21 8 17 23 6 18 20"
         return dict(zip(signes.split(), "ecrisfoudpr", strict=True))

@@ -26,7 +26,7 @@ image	niveau	lecture_editee	note
 18840304-H	confirme	Ser[ai à] Par[is] sam[edi], [8 heures du] mat[in]. T’ad[ore], ma femm[e] bien aimée, mon ang[e].	Le signe 8 isolé entre SAM et MAT se comprend comme l’heure en clair, tandis que la table produit M. Le dernier groupe donne ANGP.
 18820415	confirme	Je brûle de te le prouver enc[ore] à coups de bais[ers].	La table DJA couvre le corps entier. La graphie suit les abréviations enc et bais.
 18820812	confirme	Je vais bien. Je t’a… trop, te désire plus encore.	Les trois points sont imprimés. La table DJA conserve la forme enncore dans le clair littéral.
-18830327	partiel	Parti à reg[ret] sans te rev[oir]. Mardi N. D. H. Mille bais[ers].	La table DJA donne « partiareg⟨o⟩ sansterev mardi n d h millebais ». L’expansion de « reg » est une proposition et le signe o reste sans valeur établie.
+18830327	confirme	Parti à regr[et] sans te rev[oir]. Mardi N. D. H. Mille bais[ers].	Le o rond donne R dans REGR et se retrouve dans COUVRE et D’ARD le 7 avril 1882. L’encart de 1883 fournit un troisième témoin pour ce signe.
 18800322	confirme	M’aimes-tu b[ien] ? Moi, [j]e suis tout à fait fou de ma D. J. A.	DJA est en capitales à la fin de la ligne. Le passage de « moi, je suis » donne littéralement « moio.esuis ». Le point après le 8 est conservé dans la transcription.
 18810414	confirme	Comme si je t’avais là, Madja, te vois, t’ad[ore], te baise.	La table DJA se vérifie sur toutes les lettres. La contraction TAD est conservée dans la sortie littérale.
 18831115	confirme	Je brûle de te revoir. Ah ! Que je t’aime. [Q]uand écris ?	Le fac-similé porte 96n37, soit buand. La table DJA donne quand avec 9,6n37 et l’omission d’une virgule suffit à expliquer l’écart.
@@ -168,13 +168,13 @@ image	niveau	lecture_editee	note
 18860608-M	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18861126-E	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18861127-P	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
-18861130-I	partiel		Abréviations, caractères ou segmentation encore ouverts.
+18861130-I	confirme	Bonj[our]. Ma prem[ière] p[e]ns[ée]. T’env[oie] bon bais[er], m[e] levant.	« Ma levant » s’interprète comme « me levant » dans ce mot du matin. La sortie littérale conserve MA.
 18861202-N	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18861217-G	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18861217-U	confirme	Enf[in], ma brav[e] pet[ite] fe[mme]. Non, non, part[s] pas s[ans] te v[oir], et t’ad[ore].	Le texte littéral conserve part et s te v. La table explique tous les groupes.
 18861218-E	confirme	Te verr[ai] où, quand voudr[as], m[a]ison ou rue, ma fem[me] ad[orée].	La table 42bis donne m ison. Maison rétablit le A entre les deux groupes, en parallèle avec « ou rue ».
 18861219-T	confirme	Vi[ens] lund[i], quart to five. Que lett[re] ! [Ç]a fait [du] bien. Ad[ore].	La clé donne littéralement QA dans le passage sur la lettre. QUART TO FIVE est écrit sans abréviation.
-18861223-1	partiel		Abréviations, caractères ou segmentation encore ouverts.
+18861223-1	confirme	Merc[i]. 2 let[tres] reç[ues à] I heur[e]. Te bénis, t’ad[ore], ma fem[me]. À vend[redi].	Le 2 isolé donne le nombre de lettres reçues. L’heure est écrite avec I de la clé, comme devant OCLO dans l’encart du 17 février 1885.
 18861230-1	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18870101-2	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18870104-3	partiel		Abréviations, caractères ou segmentation encore ouverts.
@@ -208,7 +208,7 @@ image	niveau	lecture_editee	note
 18860515-2F	hypothese		Quelques groupes sont plausibles. La lecture suivie et le rattachement restent à contrôler.
 18791203	confirme	Courag[e]. Bientô[t] nos cares[ses], bais[ers], enlacem[ents]. T’ad[ore]. S. A.	Les mots abrégés et les initiales ressortent directement de la table 47.
 18790810	confirme	All your Jack. All his [w]ishes, all his kisses. A. S.	Le j donne K dans H4zj et dans j 877m7. Le groupe l87 se lit HIS aux deux occurrences. Le groupe k 87l m7 donne littéralement VISHES.
-18870107-F	partiel		Abréviations, caractères ou segmentation encore ouverts.
+18870107-F	confirme	Pren[e]z [l]et[tre] post[e] res[tante], bur[e]au Mad[e]lain[e], initi[ales] F. K. S.	La clé 47 donne XET, BURAU et MAD LAIN. Donner K au j confirme les initiales, avec la même valeur dans JACK et KISSES le 10 août 1879. Le bureau de la Madeleine est attesté en 1881.
 18791015	confirme	[E]spère t’embras[ser] samedi troi[s] heur[es]. Cares[ses] et bais[ers]. S. A.	La table 47 donne gsper en tête, avec G pour le premier signe. Le reste se lit sans modifier la table.
 18860408-U	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18840312-N	partiel		Abréviations, caractères ou segmentation encore ouverts.
@@ -235,7 +235,7 @@ image	niveau	lecture_editee	note
 18820309-7	confirme	Yes. Alw[ays] with you, my dear loved wife. Miss you so much. My flowers not faded. Kissed mor[n] and night.	Le groupe 89 apparaît deux fois, devant DEAR LOVED WIFE et FLOWERS. Donner Y à 9 explique le même possessif MY. Donner E à b explique à la fois YES et FLOWERS dans cet encart.
 18820430-PAUL	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18820608-PAUL	confirme	I do think of our little girl. Tell her how much I love you. No news yet of M. M. Hardly seen her.	L’encart alterne des mots anglais imprimés en clair et les groupes 42bis. 88 donne M. M. et les initiales restent telles quelles.
-18820407-2	partiel		Abréviations, caractères ou segmentation encore ouverts.
+18820407-2	partiel	À petite fem[me]. T’ad[ore] et couvre ta … aimée d’ard[ents] bais[ers].	Attribuer R au o donne COUVRE et D’ARD avec la même clé. La forme PIN dans le passage « couvre ta … aimée » reste ouverte.
 18790606-NDJ	confirme	Rien. B[ien] fou [de] v[ous] aimer ainsi q[uand vous] m’oub[l]iez.	Le dernier groupe donne « moubtiez ». Le chiffre final i donne z selon la table DJA. Le développement de q reste éditorial et « q[ue vous] » convient aussi.
 18790603-NDJ	partiel	… Triste. Écris à Cambra[i], rue [Saint-]Jean, mardi e[t] v[end]r[e]di. … L’adore.	La table DJA donne le lieu sous la graphie CAMBRAX. La rue Saint-Jean est attestée par le fonds Leblon. Le groupe d’ouverture « darte b », la fonction du J en clair et le groupe final « o.e » restent ouverts.
 18960715	partiel		Abréviations, caractères ou segmentation encore ouverts.
@@ -275,7 +275,7 @@ image	niveau	lecture_editee	note
 18801003-LC15	confirme	Merc[i] let[tre], ami ador[é]. Rentr[e] lund[i] Par[is]. M B M B.	MB répété reste une formule abrégée. Paris est une expansion plausible de Par.
 18801010-LC15	hypothese		Quelques groupes sont plausibles. La lecture suivie et le rattachement restent à contrôler.
 18801019-LC15	hypothese		Quelques groupes sont plausibles. La lecture suivie et le rattachement restent à contrôler.
-18801026-LC15	partiel	… ador[ée], t’att[ends] impat[iemment]. Qu[elle] joi[e], reç[u] let[tre]. M. B. M. B.	Le corps est imprimé sans espaces. La segmentation de « amadortattimpatqujoirecletmbmb » repose sur les formules récurrentes de L. C. 15. L’adresse initiale « am » reste ouverte.
+18801026-LC15	confirme	À m[on] ador[é]. T’att[ends] impat[iemment]. Qu[elle] joi[e], reç[u] let[tre]. M. B. M. B.	La segmentation A M ADOR garde chaque lettre du début et développe M en « mon ». Les formules TATT et RECLET, ainsi que MBMB, reviennent dans les encarts de L. C. 15.
 18810424-LC15	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18940911-25	confirme	Tous bien. Voud[rais] donnes bais[e]rs que j’en[v]oi[e].	Le fac-similé donne voud donnes baisrs. Le complément éventuel de voud reste abrégé. Le dernier groupe donne enuoi.
 18940916-25	confirme	Es-tu v[r]aim[e]n[t] sag[e] ? Tous bien, enfants su[p]erbes, je t’aime et t’envoie baisers.	La règle alternée donne vsaimcnu sagc et suberbes, conservés dans le clair littéral. La fin se lit sans changement.
@@ -340,7 +340,7 @@ image	niveau	lecture_editee	note
 18921025-AVRIL	partiel	Je cr[ois / ains] que tu ne m’aimes plus.	Les deux expansions de JC sont possibles. « que » est en clair et la suite T N M A P correspond aux initiales.
 18930101-AVRIL	partiel	Mon cœur est tout à toi.	Expansion de M C E T A T. L’avant-dernière lettre est imprimée en clair.
 18880812-97	partiel	Reg[ret] […] ai[e] confi[ance] […] T’emb[rasse] par[tout ?].	La table AL révèle des abréviations. Plusieurs groupes restent obscurs.
-18950810-FL	partiel	Bon / Ron / F.	L’encart explique le remplacement de R par B dans le premier groupe. F désigne un lieu.
+18950810-FL	confirme	Bon / Ron / F.	« Changer le 4 par 23 » imprime la substitution R–B. Les trois groupes de l’encart rendent BON, RON et F. Le nom Boncy apparaît en clair le 14 août. Le lieu F. reste donné par une initiale.
 18950814-FL	confirme	Moi / P. / B. / R. / F. / Paris.	Les lieux et personnes de plusieurs passages sont désignés par des initiales.
 18950816-FL	confirme	Boulet. Saint-Germain.	Les trois groupes se lisent BOULET, SAINT et GERMAIN. Le G initial de Germain est imprimé en clair. Le texte continue en clair par « Nº 46 ».
 18950825-FL	confirme	Elle / B. / père / ici.	Les quatre groupes décodés s’insèrent dans le texte imprimé.
@@ -352,7 +352,7 @@ image	niveau	lecture_editee	note
 18950913b-FL	confirme	Reçu / lettre / fixer / ta / retard / tout / man[q]ué.	Le texte imprime « Si 3.11. l. avait … ». TA précède donc l. pour « lettre ». Le dernier groupe donne MANIUE, avec I au lieu de Q.
 18950917-FL	confirme	Mardi / papier / porte / Boncy / la / rue.	Le y de Boncy est imprimé en clair.
 18960824-FL	confirme	Rentré / crainte / lundis / facile / jour / ton / Charles / t’adore / adieux.	L’encart concatène les signes. Le tableau conserve les découpages, qui reproduisent chaque groupe imprimé.
-18960829-FL	partiel	Voudrais / encore / être / au / L. / ai / elies / folles / de / toi / P. / pense / rentrer / le / M. / Charles.	La séquence L. ai elies reste incertaine.
+18960829-FL	confirme	Voudrais / encore / être / au / L. / ai / en[v]ies / folles / de / toi / P. / pense / rentrer / le / M. / Charles.	Le groupe 5189510 peut se lire E L I E S ou E N U I E S. « Ai envies folles de toi » étaye le second découpage, avec V pour U dans la lecture éditée. L. et M. sont conservés.
 18960902-FL	confirme	Irai / à / l’hôtel / P. / la / chercher / gorge / est / guérie.	Les groupes se lisent directement avec les mêmes correspondances.
 18960909-FL	confirme	Pas / d’ici / ton / retour / reviens / le / plus / tôt / czar.	Czar transcrit les lettres obtenues.
 18960916-FL	confirme	3 cas de croup.	Le 3 initial est un nombre en clair. Le reste du groupe imprimé se décompose en 13 11 10, soit CAS. Le vérificateur reconstitue 3.131110.
@@ -412,7 +412,7 @@ image	niveau	lecture_editee	note
 18961003-V	hypothese	Vendredi, …	Le premier groupe donne vendredi. L’encart paraît samedi. Les groupes syllabiques du corps restent ouverts.
 18961004-V	hypothese	Samedi, …	Le premier groupe donne samedi. L’encart paraît dimanche. Les groupes syllabiques du corps restent ouverts.
 18891019-CHERY	confirme	Suis [à] Rome. Désire nouvelles. Écris, amie. Pensée à toi seule, femme adorée.	Le décalage des 25 lettres sans W rend chaque groupe. Dans Rome et femme, certains caractères sont imprimés en clair. Les virgules au milieu d’écris et de pensée figurent sur l’encart.
-18891108-CHERY	partiel	T[a] lettre. J’[m’]affole, mais je ne peux t’aimer davantage. Me retro[u]veras t’idolâtra[nt] … Ne doute pas de moi. T’adore.	La clé du 19 octobre donne exactement LETTRE, J AFFOLE, T AIME RDAVANTAGE, NE DOUTE PAS DE MOI et T ADORE. Les groupes 123 et 258 résistent. Les restitutions entre crochets sont proposées d’après le contexte.
+18891108-CHERY	partiel	Ta … lettre. J’[m’]affole, mais je ne peux t’aimer davantage. Me retro[u]veras t’idolâtran[t]. Ne doute pas de moi. T’adore.	Dans 258, 25 puis 8 donne NV après IDOLATRA. La restitution NT demande 6 au lieu de 8 pour la finale du participe. Dans 123, 12 puis 3 donne AQ. Le Q après TA reste à interpréter.
 18800229	partiel	Cher ange, tout mon bonheur, ma vie, à b[i]entôt. [K]iss.	Z livre B dans « bonheur ». Le groupe de « bientôt » donne bhentot et le premier caractère du dernier mot reste ouvert.
 18940903-GO	partiel	Reçu 2 let[tres] envoy[é] 3 pros vais résumer dans n’écris souvent […] je […] aime voudrais et […].	La clé miroir du 2 août donne « je », « aime » et « voudrais ». Le dernier groupe devient « vrendhe ».
 18820405	confirme	Tu es touj[ours], Madja. Te l’ai-je pas bien prouvé jeudi ?	La table DJA couvre toutes les lettres. La ponctuation et la séparation de mots sont éditoriales.
@@ -439,7 +439,7 @@ image	niveau	lecture_editee	note
 18781214	confirme	All my heart, all my love. — I. A. S. M.	L’alphabet numérique commence à 7 et omet W. 141172426 se découpe en 14 11 7 24 26, HEART. La signature relève de la table 47.
 18781227	confirme	Gand vendr[edi]. Mil ba[isers] ard[ents]. A. S. M. I.	La clé numérique donne chaque lettre du corps. VENDR, BA et ARD sont abrégés. GAND et MIL BA reviennent le 15 janvier. La signature relève de la table 47.
 18790115	confirme	Gand. Jeudi probabl[e]. Mil ba[isers]. S. M. I. A.	La clé numérique donne PROBABLC. Le dernier 9 de ce mot se lit C selon la clé. Le rapprochement avec « Gand vendr[edi] » le 27 décembre confirme le contexte de voyage.
-18781226-Valentin	partiel	Deep in snow. Thanks for letter. Will write …	La clé V. T. A. donne THANKS avec u → K et LETTER avec v8217l, déjà vu en 1877. La finale donne toi m. La signature Prof. Valentin est en clair.
+18781226-Valentin	confirme	Deep in snow. Thanks for letter. Will write to [h]im.	Le corps donne TOI M dans la finale. Le 3 octobre 1877, la même correspondance imprime 2x st+ pour TO HIM. Le s attendu pour H manque le 26 décembre.
 18841214	confirme	M’enn[uie] de toi, mon trésor. Ta pens[ée] me suit part[out].	La clé donne littéralement MENN DE TOI MON TRESOR TA PENS ME SUIT PART. Le T initial de l’encart est l’en-tête.
 18810607-8	partiel	Dentist Friday ten. L[o]ve y[o]u dearly, l[i]ttle wife. Samedi …	La formule LOVE YOU DEARLY est déjà attestée avec la table 42 les 1er décembre 1881 et 4 février 1882. Le premier de ces témoins donne BOU pour YOU. La finale SB FAR du 7 juin reste ouverte.
 18811206-42	partiel	… do wr[ite] daily, say what do every minut[e]. Day interests so much. Lov[e], lov[e] you.	La table 42 mêle ses groupes chiffrés à des lignes en clair. Le premier mot, LIE, et la syntaxe autour de « purpose not b oth wom » restent à établir.

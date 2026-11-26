@@ -83,7 +83,7 @@ image	niveau	lecture_editee	note
 18840308-L	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18840311-A	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18840313-D	confirme	Th[anks for] lett[er]. Pars, cœ[ur] pl[ein] de toi, ton mari aimant. T’ador[e].	La table 42bis donne th lett et coe pl. La formule anglaise et les finales sont développées entre crochets.
-18840314-E	partiel	Glad you have hel[p]. Heur[eux d’]être pl[us] près [de] toi, mon amou[r].	Deux groupes successifs donnent HEL et HEUR. L’anglais « help » convient au premier, sans autre témoin du groupe.
+18840314-E	partiel	Glad you have hel[p / ped]. Heur[eux d’]être pl[us] près [de] toi, mon amou[r].	HEL est littéral. Le corpus de romans ELTeC-eng atteste « you have helped » sept fois et « you have held » une fois. Le contexte permet HELP ou HELPED.
 18840315-H	confirme	Te souh[aite] fête, cœur. Ach[ète]-toi gros bouq[uet] ma part. T’ad[ore].	La table 42bis reproduit toutes les lettres, y compris les finales abrégées.
 18840318-O	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18840319-T	partiel		Abréviations, caractères ou segmentation encore ouverts.
@@ -260,7 +260,7 @@ image	niveau	lecture_editee	note
 18961219-Pierre	confirme	Indispensable te voir en personne, mais non pour d’Antin. Te supplie pour la troisième fois fixer rendez-vous.	Les consonnes sont inchangées. Le remplacement des cinq voyelles a, e, i, o, u par b, f, k, p, x reproduit les 89 lettres imprimées. Les espaces et la ponctuation sont éditoriaux.
 18810517	partiel	Louis. Pe[n]sai te haïr en rêve. T’ai-je encor[e] …	Dans cette annonce, le b de b6et75 donne P et le e donne R. Le groupe PERSAI vient avant « te haïr en rêve ». La finale znoxu reste sans lecture établie.
 18820203-42	confirme	Comme je paie [le] bonh[eur] pass[é]. Comme je suis seul, et quelle nuit ! Je t’ado[r]e, ma petite femme ché[r]ie.	Dans cet encart, b minuscule donne E et B majuscule donne P. Q donne S dans suis. Le clair littéral conserve tadone et chenie.
-18760902-Jean	partiel	Vous ai écrit …	Premiers mots chiffrés confirmés par la table DIX. Suite incomplète.
+18760902-Jean	partiel	Vous ai écrit. […] si sol[d]at. A-t-il écri[t] ? Soignez-v[ous].	Dans la finale contiguë 46qvaqscm5z, v ouvre SOIGNEZ V avec s→G et 5→Z. SOLSAT traverse une coupure de groupe et correspond au SOLDAT encodé vafu7n dans le message du 7 septembre. ERCRE reste à déterminer.
 18790809-LC15	partiel	Triste sans … Mil[le] bais[ers].	Le groupe initial donne « triste sans ». Plusieurs lettres du passage suivant restent obscures. La lecture continue reste partielle.
 18790917-LC15	confirme	Lu lettre, merci. Mais très bien. T’adore.	Le signe o donne S dans très et permet la lecture continue. Ce signe donne S dans lettres le 7 octobre.
 18790924-LC15	confirme	Bénis lett[r]es [qui] consolent. Mais bien. T’adore.	Le signe o donne S dans lettes et consolent. Le R manquant de lettres est indiqué entre crochets.
@@ -419,8 +419,8 @@ image	niveau	lecture_editee	note
 18820211	confirme	M[e]rci de ta let[tre]. Moi aussi, j’ad[ore] et je baise Madja.	Les formes 2; et 8; jouent le même rôle que 2, et 8, dans la table DJA. Les deux substitutions produisent LET et J’AD.
 18780628-SALAM	partiel	Fat[…] … croire ! C’est u[ne] dette ! D’étoile.	Les retournements par mot rejoignent la méthode publiée. Les abréviations et le sens de la fin restent ouverts.
 18780611-SALAM	hypothese	Yeux …	Seul le premier mot se reconstitue sans ambiguïté. Les groupes voisins ne se lisent pas avec une règle unique.
-18791125-4747	partiel	Écris. Je suis fou de désespoir [?].	Le premier mot était publié. Les neuf signes du dernier mot suivent le motif DESESPOIR, mais 7 et 11 auraient alors deux valeurs.
-18791210-4747	partiel	Où es-tu [?] […] Écris.	Le dernier groupe reproduit le premier mot publié pour le 25 novembre. 17 23 se lit OU si l’on reprend l’hypothèse FOU. Le 7 des groupes mixtes suggère E et la suite médiane reste ouverte.
+18791125-4747	confirme	Viens. Je suis fou de désespoir.	A=3 dans l’alphabet sans W donne VIENS, FOU et DESESPOIR sans changement de valeur. Le premier groupe est aussi présent le 3 et le 10 décembre.
+18791210-4747	confirme	Où es-tu, et 4747 ? Pitié. Viens.	La même table donne OU, ESTU, ET, PITIE et VIENS. Le texte imprime st, t et i en clair dans les groupes mixtes.
 18930918-Mm	hypothese	[…] t’adore. Jam[ais] vu [?] […]	En lisant les rangs impairs à l’endroit et les pairs à rebours, le premier brin se termine par TADORE. Le reste ne donne pas de lecture suivie.
 18930908-Mm	hypothese		Annonce témoin de la même série. L’alternance appliquée au 18 septembre ne fournit ici aucun segment que l’on puisse valider.
 18820120-AIM	partiel	Gelée, pas [chasse]. Probable[ment] serai vendredi d[e] neuf [heures et] demi[e] et quatre [heures et] demi[e]. Faites votre possible.	437.6 donne « probable » dans le fac-similé Landais, et 437.7 « probablement ». 102.2 désigne « châsse », voisin de « chasse » en 102.1. Les lettres isolées x, d, r et m gardent une fonction incertaine.
@@ -442,7 +442,7 @@ image	niveau	lecture_editee	note
 18781226-Valentin	confirme	Deep in snow. Thanks for letter. Will write to [h]im.	Le corps donne TOI M dans la finale. Le 3 octobre 1877, la même correspondance imprime 2x st+ pour TO HIM. Le s attendu pour H manque le 26 décembre.
 18841214	confirme	M’enn[uie] de toi, mon trésor. Ta pens[ée] me suit part[out].	La clé donne littéralement MENN DE TOI MON TRESOR TA PENS ME SUIT PART. Le T initial de l’encart est l’en-tête.
 18810607-8	partiel	Dentist Friday ten. L[o]ve y[o]u dearly, l[i]ttle wife. Samedi …	La formule LOVE YOU DEARLY est déjà attestée avec la table 42 les 1er décembre 1881 et 4 février 1882. Le premier de ces témoins donne BOU pour YOU. La finale SB FAR du 7 juin reste ouverte.
-18811206-42	partiel	… do wr[ite] daily, say what do every minut[e]. Day interests so much. Lov[e], lov[e] you.	La table 42 mêle ses groupes chiffrés à des lignes en clair. Le premier mot, LIE, et la syntaxe autour de « purpose not b oth wom » restent à établir.
+18811206-42	partiel	[…] both wom[en ?]. Do wr[ite] daily, say what do every minut[e]. Day interests so much. Lov[e], lov[e] you.	Les groupes successifs B OTH WOM correspondent à BOTH WOM[EN], formule attestée dans ELTeC-eng. LIE et PURPOSE NOT restent ouverts.
 18811208-42	partiel	Merci … joli. Slept avec fleur. Back sat[urday] chale[t]. Écrirai vendr[edi]. Fig[aro]. So happy lett[er]. I adore you. Wr[ite].	Le x de xt5 reste indéterminé. Le signe a donne G dans FIG. L’encart imprime CHALEC.
 18811210-42	partiel	Ten min[u]t[e]s to on[e]. … Sor[t]irai pas. Rev[i]endrai dîn[e]r dimanch[e] soir. J[e] t’ador[e], ma femme.	Le q rend S dans PAS et à l’initiale de SORQIRAI. Dans l’encart du 1er décembre, 3mbe56 rend CHPRIE au lieu de CHERIE, ce qui corrobore plusieurs E pour b le 10 décembre. Le groupe MAIGOE reste ouvert.
 18900126-Lili2	partiel	Erreur Fig[aro]. Ai … Serai [au] rend[e]z-v[ous] lundi. Voud[rais] … Mon Lili chéri, sup[plie] v[ous] …	Le signe rond transcrit 0 rend N dans REND, LUNDI et MON. La source avait déjà reconnu le rendez-vous. Le vérificateur rejoue les lettres, y compris les groupes « er⟨j⟩r » et « exac » qui restent à interpréter.
@@ -474,3 +474,5 @@ image	niveau	lecture_editee	note
 18981022-2	partiel	Écoute. […] Prière, écri[s].	SUPR est la lecture littérale du deuxième groupe. La segmentation et le développement restent ouverts.
 18980917	confirme	T[on] oub[li] me tue. Imp[ossible] v[ivre] [a]insi.	La signature 5 fixe A=5. Tous les groupes se lisent T OUB ME TUE IMP V INSI. Le A de « ainsi » est absent du dernier groupe imprimé.
 18990223	partiel	Pleure av[ec] t[oi]. Ta chéri[e] t[…] sou[…].	La signature 3 fixe A=3. PLEURE AV T TA CHERIT SOU se rechiffre groupe par groupe. Le dernier T de CHERIT et le développement de SOU restent ouverts.
+18791219-4747	confirme	Venez et écris chez Casalta.	Le découpage reproduit chacun des cinq groupes accolés. Le 27 final de VENEZ et CHEZ correspond à Z dans l’alphabet décalé sans W.
+18750923-5	partiel	[S]erai [à] Pari[s] vendredi. Écri[s]. Oui. Inquiet d’une […]. T’aime.	Le 8 donne T à la fois dans INQUIET et TAIME. OUI explique les trois nombres 5 3 7 sans caractères ajoutés. 57 et 28 restent ouverts.

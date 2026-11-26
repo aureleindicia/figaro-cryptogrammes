@@ -44,9 +44,13 @@ def mapping(cle):
         return table | {"2;": table["2,"], "8;": table["8,"]}
     if cle == "DJA-o":
         return mapping("DJA") | {"o": "r"}
+    if cle == "DIX-soignez":
+        return mapping("DIX") | {"s": "g", "5": "z"}
+    if cle == "5-1875":
+        signes = "0 1 2 3 4 5 7 8 9 11 13 17 20 24".split()
+        return dict(zip(signes, "remuaoitnpvqcd", strict=True)) | {"28": "⟨28⟩", "57": "⟨57⟩"}
     if cle == "4747":
-        signes = "24 11 7 16 21 8 17 23 6 18 20"
-        return dict(zip(signes.split(), "ecrisfoudpr", strict=True))
+        return {str(i): lettre for i, lettre in enumerate(ALPHABET_SANS_W, 3)}
     if cle == "CHERY-1889":
         return {str(n): ALPHABET_SANS_W[(n - 12) % len(ALPHABET_SANS_W)]
                 for n in range(1, len(ALPHABET_SANS_W) + 1)}
@@ -152,14 +156,15 @@ def decode(cle, chiffre):
         return decode_louis_paris(chiffre)
     if cle == "abrégé":
         return chiffre
-    if cle in ("2-1898", "alphabet-decale"):
+    if cle in ("2-1898", "alphabet-decale", "4747", "5-1875"):
         rang = 2
         if cle == "alphabet-decale":
             signature = re.match(r"⟦([1-9][0-9]*)\.⟧ ", chiffre)
             if signature is None:
                 raise ValueError("Signature numérique absente de la transcription.")
             rang = int(signature[1])
-        table = {str(i): lettre for i, lettre in enumerate("abcdefghijklmnopqrstuvwxyz", rang)}
+        table = (mapping(cle) if cle in ("4747", "5-1875") else
+                 {str(i): lettre for i, lettre in enumerate("abcdefghijklmnopqrstuvwxyz", rang)})
 
         def lire_groupe(match):
             groupe = match[0]
@@ -167,7 +172,8 @@ def decode(cle, chiffre):
                 return groupe[1:-1]
             return "".join(table[nombre] for nombre in groupe.split())
 
-        return re.sub(r"⟦[^⟧]*⟧|[0-9]+(?: [0-9]+)*", lire_groupe, chiffre)
+        clair = re.sub(r"⟦[^⟧]*⟧|[0-9]+(?: [0-9]+)*", lire_groupe, chiffre)
+        return clair.replace(" / ", " ") if cle == "4747" else clair
     if cle in ("47-signature", "47-numerique"):
         fin = re.search(r"\b(?:1847|8471|4718|7184)\.$", chiffre)
         if not fin:

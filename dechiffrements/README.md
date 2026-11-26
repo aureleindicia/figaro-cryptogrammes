@@ -1,6 +1,6 @@
 # Déchiffrements des annonces du Figaro, 1875–1900
 
-La campagne documente **473 annonces** que Müller classe comme non décryptées. Huit avaient déjà un clair partiel dans son recensement. Le catalogue donne **286 lectures confirmées**, **151 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
+La campagne documente **475 annonces** que Müller classe comme non décryptées. Huit avaient déjà un clair partiel dans son recensement. Le catalogue donne **287 lectures confirmées**, **152 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
 
 | Fichier | Contenu |
 |---|---|
@@ -74,7 +74,7 @@ python dechiffrements/preparer_r.py |
   "$TMPDIR/figaro-substitution" "$TMPDIR/figaro-quad.bin" 70 9000
 ```
 
-Sur les 1 253 annonces non décryptées du recensement Müller, **967** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 780 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et sept à groupes de quatre chiffres disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
+Sur les 1 253 annonces non décryptées du recensement Müller, **966** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 778 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et sept à groupes de quatre chiffres disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
 
 ## Correspondance V. T. A. de 1877
 
@@ -229,13 +229,15 @@ Le message entier se rechiffre avec les cinq remplacements a → b, e → f, i �
 
 Treize encarts emploient la même table de chiffres. Chacun des chiffres peut représenter plusieurs lettres. Le déchiffrement lit les chiffres de chaque groupe de droite à gauche, puis choisit les lettres selon le contexte. 68201 se lit T’AIME et 2702 61 3262 se lit SANS TE VOIR. Le groupe 62761 se lit TONIO en fin de quatre encarts et au début d’un cinquième. MIMILLE apparaît dans ce dernier et dans une annonce de 1887. Dix lectures sont confirmées et trois restent partielles. [21 août 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870821.jpg) · [14 septembre 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880914.jpg) · [Clé et vérification](preuves/numeriques-1887-1888.md)
 
-## Annonces signées 2 en 1898
+## Alphabet décalé par le numéro de signature en 1898–1899
 
-Les trois encarts utilisent le rang alphabétique augmenté de un, avec A=2, E=6 et U=22. Par exemple, 6 4 16 22 21 6 se lit ÉCOUTE et 17 19 10 6 19 6 se lit PRIÈRE. La règle rend tous les groupes du 16 octobre et permet de lire « Dis-moi ce que tu as pour me faire tant souffrir ». Le 2 juillet conserve un signe incertain après FOL. Le 22 octobre laisse ouvert le développement de SUPR. [2 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980702-2.jpg) · [16 octobre](https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18981016-2.jpg) · [22 octobre](https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18981022-2.jpg)
+Les cinq encarts numérotent les lettres dans l’ordre alphabétique en commençant par le chiffre placé en tête. Les trois encarts signés 2 ont A=2, E=6 et U=22. Le 16 octobre 1898 donne « Dis-moi ce que tu as pour me faire tant souffrir ». Le 2 juillet conserve un signe incertain après FOL et le 22 octobre laisse ouvert le développement de SUPR. [2 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980702-2.jpg) · [16 octobre](https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18981016-2.jpg) · [22 octobre](https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18981022-2.jpg)
+
+Le 17 septembre 1898, la signature 5 donne A=5. Les groupes rendent T OUB ME TUE IMP V INSI, édités « Ton oubli me tue. Impossible vivre ainsi. » Le A d’AINSI est absent du groupe imprimé. Le 23 février 1899, la signature 3 donne A=3. Le premier mot se rechiffre exactement en 18 14 7 23 20 7 pour PLEURE. La fin CHERIT SOU reste à développer. [17 septembre 1898](https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980917.jpg) · [23 février 1899](https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18990223.jpg)
 
 ## Annonces à groupes de quatre chiffres de 1888–1893
 
-Sept encarts partagent des groupes entre 1888 et 1893. 2126 ouvre les annonces de décembre 1888 et d’octobre 1889. La suite 7924 7796 revient les 12 et 13 mai 1893. Les 14 et 15 mai, des lettres ou des terminaisons en clair se rattachent à certains groupes. La clé reste ouverte. [Transcriptions, empreintes et comparaisons](preuves/groupes-quatre-chiffres.md)
+Sept encarts partagent des groupes entre 1888 et 1893. 2126 ouvre les annonces de décembre 1888 et d’octobre 1889. La suite 7924 7796 revient les 12 et 13 mai 1893. Les 14 et 15 mai, des lettres ou des terminaisons en clair se rattachent à certains groupes. Les fac-similés Sittler de 1879 et 1889 sont disponibles dans les deux copies locales, avec un index OCR des cases. La clé reste ouverte. [Transcriptions, empreintes et comparaisons](preuves/groupes-quatre-chiffres.md)
 
 
 ## Annonces signées M. 1.

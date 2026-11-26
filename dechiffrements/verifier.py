@@ -152,8 +152,14 @@ def decode(cle, chiffre):
         return decode_louis_paris(chiffre)
     if cle == "abrégé":
         return chiffre
-    if cle == "2-1898":
-        table = {str(i): lettre for i, lettre in enumerate("abcdefghijklmnopqrstuvwxyz", 2)}
+    if cle in ("2-1898", "alphabet-decale"):
+        rang = 2
+        if cle == "alphabet-decale":
+            signature = re.match(r"⟦([1-9][0-9]*)\.⟧ ", chiffre)
+            if signature is None:
+                raise ValueError("Signature numérique absente de la transcription.")
+            rang = int(signature[1])
+        table = {str(i): lettre for i, lettre in enumerate("abcdefghijklmnopqrstuvwxyz", rang)}
 
         def lire_groupe(match):
             groupe = match[0]

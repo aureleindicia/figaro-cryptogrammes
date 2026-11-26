@@ -70,7 +70,11 @@ Les trois premières occurrences BMA donnent un 9 isolé, après « et même »,
 
 ## La formule « for ever »
 
-Les quatorze occurrences repérées par OCR ont été contrôlées sur les images, dont un « for ev. » abrégé. Dans dix encarts, le dernier chiffre immédiatement avant la formule est 1. Dans deux, c’est 5, et dans un, c’est 9. Dans le dernier encart, les mots « à toi » précèdent directement « for ev. ». La formule peut donc venir après des groupes différents. L’encart BMA du 2 janvier offre le cas le plus court, où un 1 isolé précède ces deux mots. Cette proximité suggère une formule affective à cet endroit. Le sens du 1 reste ouvert. [Occurrences et empreintes](mig-bma-for-ever.tsv) · [28 février 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890228-MIG.jpg) · [7 juillet 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880707-MIG.jpg) · [2 janvier 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900102-BMA.jpg)
+La recherche dans les 147 transcriptions donne seize occurrences de « for ever », dont une abrégée. Les encarts du 13 juillet 1887 et du 27 juin 1889 s’ajoutent aux quatorze repérés par OCR. Les quinze groupes numériques immédiatement avant la formule se terminent douze fois sur 1, deux fois sur 5 et une fois sur 9. La seizième occurrence suit « à toi ». [Occurrences et empreintes](mig-bma-for-ever.tsv) · [13 juillet 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870713-MIG.jpg) · [27 juin 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890627-MIG.jpg) · [28 février 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890228-MIG.jpg)
+
+Dans un modèle de comparaison qui choisit uniformément un groupe dans chacun des quinze encarts concernés, douze fins en 1 ou davantage apparaissent avec une probabilité de 49 %. Le modèle compte III comme une variante de 111 et conserve les espaces et séparateurs de la transcription pour le découpage en groupes. Cette répétition s’explique donc aussi par la fréquence des groupes finissant sur 1 dans ces encarts. Le voisinage de « for ever » fournit un contexte de lecture pour certains 1, avec un poids statistique faible.
+
+Deux témoins fournissent une hypothèse de sens plus précise. BMA imprime « 1 for ever » le 2 janvier, tandis que MIG imprime « à toi for ev. » le 28 février 1889. Le 6 novembre 1888, MIG écrit « Tout moi dit 1 ». Un encart JLX du 20 octobre 1889, déjà déchiffré par Müller, donne « Tout moi à toi. À toi seulement ». C’est le seul texte clair publié du recensement où la recherche trouve « tout moi ». La comparaison appuie « à toi » comme lecture possible du 1 isolé dans une formule affective. L’usage dans les suites longues et le lien entre les signatures restent à établir. [2 janvier 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900102-BMA.jpg) · [6 novembre 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18881106-MIG.jpg) · [20 octobre 1889, JLX](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18891020-JLX.jpg) · [Table publiée](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php)
 
 Un autre contexte aide à distinguer les chiffres employés comme nombres. Le 1er février 1889, l’un des correspondants propose « 1 fois par semaine, 1 ligne ». La réponse du lendemain commence par « Très bien. 1. 1. Nombre lignes indifférent. » Cela soutient une reprise du rythme demandé dans les deux 1 isolés. Le second encart se termine séparément par `111`. [1er février](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890201-MIG.jpg) · [2 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890202-MIG.jpg)
 
@@ -210,17 +214,50 @@ for serie, total, base, etendue in (("MIG", 104, 43, 10), ("BMA", 23, 11, 5)):
     assert (sans_repetitions["151"], sans_repetitions["15951"]) == (base, etendue)
 
 import hashlib
+import json
+from fractions import Fraction
 
 chemin = path.with_name("mig-bma-for-ever.tsv")
 with chemin.open(encoding="utf8") as source:
     formules = list(csv.DictReader(source, delimiter="\t"))
-assert len(formules) == len({row["image"] for row in formules}) == 14
+transcriptions = mig_1887 + mig_1888 + mig_1889 + bma_transcrites
+releves = []
+groupes_par_encart = {}
+for row in transcriptions:
+    texte = row["transcription"]
+    formule = re.search(r"\bfor ev(?:er)?\b\.?", texte, re.I)
+    if not formule:
+        continue
+    avant = re.search(r"(\d+|à toi)[.\s]*$", texte[:formule.start()])[1]
+    apres = re.match(r"\s*(\d+|III)\b", texte[formule.end():])
+    releves.append({
+        "image": row["image"], "precede": avant, "formule": formule[0],
+        "suit": apres[1] if apres else "", "source": row["source"], "sha256": row["sha256"],
+    })
+    if avant.isdigit():
+        groupes_par_encart[row["image"]] = re.findall(r"\d+|\bIII\b", texte)
+assert len(formules) == len({row["image"] for row in formules}) == 16
+assert releves == formules
 assert Counter(row["precede"][-1] if row["precede"].isdigit() else "texte"
-               for row in formules) == {"1": 10, "5": 2, "9": 1, "texte": 1}
+               for row in formules) == {"1": 12, "5": 2, "9": 1, "texte": 1}
 for row in formules:
     ident = row["image"]
     image = Path("images") / ident[:4] / (ident + ".jpg")
     assert hashlib.sha256(image.read_bytes()).hexdigest() == row["sha256"]
+
+masses = [Fraction(1)]
+for numeraux in groupes_par_encart.values():
+    retour_1 = sum(n.endswith("1") or n == "III" for n in numeraux)
+    p = Fraction(retour_1, len(numeraux))
+    masses = [a * (1-p) + b * p for a, b in zip(masses + [0], [0] + masses, strict=True)]
+assert round(float(sum(masses[12:])), 4) == 0.4863
+
+with Path("audit/donnees/annonces.jsonl").open(encoding="utf8") as source:
+    annonces_tout_moi = [
+        annonce["image"] for annonce in map(json.loads, source)
+        if re.search(r"\btout\s+moi\b", annonce.get("texte_clair") or "", re.I)
+    ]
+assert annonces_tout_moi == ["1889/18891020-JLX.jpg"]
 
 carre = dict(zip("11 12 13 14 15 21 22 24 31 33 34 35 41 43 45 51 53 54".split(),
                  "CIEALPFDSRNUVMGTHO", strict=True))

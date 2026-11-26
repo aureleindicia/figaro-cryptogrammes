@@ -131,7 +131,25 @@ V_CESAR = frozenset("yhliony muay zuvly zyl zlcmyol wbuox xicanm hycay pcyh vihb
 P_CESAR = frozenset(("sdagotk", "oazctqdu", "ymdcquemf"))
 
 
+def decode_louis_paris(chiffre):
+    cases = {
+        (int(ligne["page"]), int(ligne["ligne"]), int(ligne["colonne"])): ligne["entree"]
+        for ligne in read_tsv(HERE / "preuves/louis-paris-cases.tsv")
+    }
+
+    def lire(match):
+        groupe = match[0]
+        if len(groupe) != 5:
+            return f"⟨{groupe}⟩"
+        position = (int(groupe[:2]) - 1, int(groupe[2:4]), (int(groupe[4]) + 4) % 10)
+        return cases[position]
+
+    return re.sub(r"\d+", lire, chiffre)
+
+
 def decode(cle, chiffre):
+    if cle == "Louis-PARIS":
+        return decode_louis_paris(chiffre)
     if cle == "abrégé":
         return chiffre
     if cle in ("47-signature", "47-numerique"):

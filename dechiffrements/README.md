@@ -1,6 +1,6 @@
 # Déchiffrements des annonces du Figaro, 1875–1900
 
-La campagne documente **456 annonces** que Müller classe comme non décryptées. Huit avaient déjà un clair partiel dans son recensement. Le catalogue donne **268 lectures confirmées**, **152 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
+La campagne documente **457 annonces** que Müller classe comme non décryptées. Huit avaient déjà un clair partiel dans son recensement. Le catalogue donne **268 lectures confirmées**, **153 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
 
 | Fichier | Contenu |
 |---|---|
@@ -70,7 +70,7 @@ python dechiffrements/preparer_r.py |
   "$TMPDIR/figaro-substitution" "$TMPDIR/figaro-quad.bin" 70 9000
 ```
 
-Sur les 1 253 annonces non décryptées du recensement Müller, **985** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 797 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et 13 encarts numériques de 1887–1888 disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
+Sur les 1 253 annonces non décryptées du recensement Müller, **985** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 796 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et 13 encarts numériques de 1887–1888 disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
 
 ## Correspondance V. T. A. de 1877
 
@@ -232,7 +232,7 @@ Le relevé « for ever » montre que la formule suit directement un groupe finis
 
 ## Dictionnaire de Louis et annonce PARIS de 1879
 
-L’archive des fac-similés de l’édition Jouaust de 1871 permet de contrôler les coordonnées de L. S. et de tester le même format sur PARIS. Les 35 groupes distincts de cinq chiffres de PARIS passent le contrôle de disposition pour deux réglages proches. Les deux essais sur les pages numérisées produisent des mots disjoints. [Archive locale et test](preuves/louis-1871.md) · [Annonce PARIS](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790408-PARIS.jpg)
+Le dictionnaire de Louis donne les 45 groupes longs de l’annonce PARIS du 8 avril 1879. La clé retranche un à la page et ajoute quatre à la colonne modulo dix. On lit « J’ai besoin de silence et d’oubli. N’écrivons plus. Adieu, Louis. » Les huit groupes courts restent ouverts. [Clé et preuves](preuves/louis-1871.md) · [Annonce PARIS](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790408-PARIS.jpg)
 
 ## Abréviations des séries 90 et 13
 

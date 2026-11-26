@@ -30,9 +30,15 @@ Le 29 janvier 1889, une annonce demande une réponse par voie de presse sur le �
 
 Le 25 décembre 1887, « Tu comprendras musicien » apparaît entre les groupes 3.111 et 55.111. La musique constitue une piste supplémentaire. Le passage ne permet pas d’attribuer une note à chaque chiffre. La valeur littérale de 1, 5 et des répétitions reste ouverte. Les interprétations de 2, 3 et 9 restent hors du décompte des lectures confirmées. [25 décembre 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18871225-MIG.jpg)
 
+## Transcription intégrale de MIG en 1887
+
+Les [32 transcriptions de 1887](mig-1887-transcriptions.tsv) conservent le texte et le chiffre dans la même ligne, avec l’en-tête et la signature NO. Dans les 19 premiers encarts, jusqu’au 16 juillet, le chiffre 3 est absent et 18 accusent réception en clair. Ce nombre inclut « Nouveau merci pour lettre » le 29 mai et « Lu après avis » le 2 juillet. À partir du 20 juillet, 12 des 13 encarts contiennent 3. Dix commencent par ce chiffre, et les 26 et 28 juillet l’impriment dans 113 et 131. Le 10 octobre, seul encart tardif sans 3, débute par « Rec. let. ». Cette alternance soutient la fonction d’accusé de réception proposée pour 3. La formulation exacte reste ouverte. [29 mai](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870529-MIG.jpg) · [2 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870702-MIG.jpg) · [16 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870716-MIG.jpg) · [20 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870720-MIG.jpg) · [26 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870726-MIG.jpg) · [10 octobre](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18871010-MIG.jpg)
+
+Le 5 juillet, au début du message, les trois 1 ont un empattement supérieur en biais. Les trois signes de fin, après « for ever », ont la barre supérieure symétrique du I majuscule. Le 8 juillet présente le même écart entre les 1 de 1155511 et le groupe III après « Gaie ». Le relevé numérique ramène ces deux groupes de fin à 111. La transcription intégrale conserve III afin de permettre des essais où ces formes auraient des valeurs distinctes. [5 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870705-MIG.jpg) · [8 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870708-MIG.jpg)
+
 ## Longueur des répétitions et place du 5
 
-Deux encarts ouvrent sur un accusé de réception, puis `111`, puis « Bientôt ». Celui du 12 juin 1887 imprime ensuite `5`. Celui du 5 juillet imprime `555`, suivi de « for ever » et de `111`. Le 5 février 1890, sous BMA, on lit « oui 5 beaucoup 5 et beaucoup 111 ». Ces trois constructions permettent de comparer `5` et `555` dans le même cadre syntaxique. La répétition pourrait modifier l’intensité ou la durée d’une formule. La valeur du 5 reste ouverte. L’encart du 28 mars 1889 mêle dans la même ligne « le 5 », qui indique un jour, et « mais 5 11 ». Les occurrences ont donc besoin de leur contexte imprimé. [12 juin 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870612-MIG.jpg) · [5 juillet 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870705-MIG.jpg) · [5 février 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900205-BMA.jpg) · [28 mars 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890328-MIG.jpg)
+Deux encarts ouvrent sur un accusé de réception, puis `111`, puis une forme de « Bientôt ». Celui du 12 juin 1887 imprime ensuite `5`. Celui du 5 juillet imprime `555`, suivi de « for ever » et de `III`. Le 5 février 1890, sous BMA, on lit « oui 5 beaucoup 5 et beaucoup 111 ». Ces trois constructions permettent de comparer `5` et `555` dans le même cadre syntaxique. La répétition pourrait modifier l’intensité ou la durée d’une formule. La valeur du 5 reste ouverte. L’encart du 28 mars 1889 mêle dans la même ligne « le 5 », qui indique un jour, et « mais 5 11 ». Les occurrences ont donc besoin de leur contexte imprimé. [12 juin 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870612-MIG.jpg) · [5 juillet 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870705-MIG.jpg) · [5 février 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900205-BMA.jpg) · [28 mars 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890328-MIG.jpg)
 
 Le 20 février 1890, « et même » se place entre `555` et `9`. Le 2 avril, « oui » s’intercale entre `9` et `99`. Ces deux encarts permettent d’isoler les chiffres par la syntaxe, sans décider si chaque longueur a son propre sens. La ligne du 23 janvier 1889 contient « mais 5 égar. ou faus. dest. 5 11111 », qui rend aussi plausible un emploi lié à un envoi. [20 février 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900220-BMA.jpg) · [2 avril 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900402-BMA.jpg) · [23 janvier 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890123-MIG.jpg)
 
@@ -85,6 +91,30 @@ assert repetitions_9 == [()] * 14 + [
     (1,), (1,), (1,), (3,), (5,), (5,), (1, 2, 2), (3,), (2,), (5, 4),
 ]
 assert sum("5" in row["groupes"] and "9" in row["groupes"] for row in bma) == 7
+with path.with_name("mig-1887-transcriptions.tsv").open(encoding="utf8") as source:
+    mig_1887 = list(csv.DictReader(source, delimiter="\t"))
+groupes_1887 = [row for row in rows if row["image"].startswith("1887")
+                and row["image"].endswith("-MIG")]
+assert len(mig_1887) == len(groupes_1887) == 32
+accuses = []
+numeros_1887 = []
+for texte, releve in zip(mig_1887, groupes_1887, strict=True):
+    for champ in ("image", "source", "sha256"):
+        assert texte[champ] == releve[champ]
+    transcrit = texte["transcription"]
+    nombres = re.findall(r"\d+", re.sub(r"\bIII\b", "111", transcrit))
+    assert nombres == re.findall(r"\d+", releve["groupes"])
+    numeros_1887.append("".join(nombres))
+    if re.search(r"\b(?:reçu|reç\.|rec\.|lu après avis|merci pour lettre)", transcrit, re.I):
+        accuses.append(texte["image"])
+assert [row["image"] for row in mig_1887 if "III" in row["transcription"]] == [
+    "18870705-MIG", "18870708-MIG",
+]
+assert mig_1887[19]["image"] == "18870720-MIG"
+assert sum("3" in suite for suite in numeros_1887[:19]) == 0
+assert sum("3" in suite for suite in numeros_1887[19:]) == 12
+assert sum(suite.startswith("3") for suite in numeros_1887[19:]) == 10
+assert len(accuses) == 19 and accuses[-2:] == ["18870716-MIG", "18871010-MIG"]
 with path.with_name("bma-transcriptions.tsv").open(encoding="utf8") as source:
     bma_transcrites = list(csv.DictReader(source, delimiter="\t"))
 sans_mots = []

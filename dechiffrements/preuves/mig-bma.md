@@ -36,6 +36,12 @@ Les [32 transcriptions de 1887](mig-1887-transcriptions.tsv) conservent le texte
 
 Le 5 juillet, au début du message, les trois 1 ont un empattement supérieur en biais. Les trois signes de fin, après « for ever », ont la barre supérieure symétrique du I majuscule. Le 8 juillet présente le même écart entre les 1 de 1155511 et le groupe III après « Gaie ». Le relevé numérique ramène ces deux groupes de fin à 111. La transcription intégrale conserve III afin de permettre des essais où ces formes auraient des valeurs distinctes. [5 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870705-MIG.jpg) · [8 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870708-MIG.jpg)
 
+## Transcription intégrale de MIG en 1888
+
+Les [37 transcriptions de 1888](mig-1888-transcriptions.tsv) permettent de suivre le retour du 9 dans le contexte d’un rapprochement attendu. Le chiffre est absent des cinq encarts recensés en juin. Le dernier, le 30 juin, contient « Revoir approche ». Les trois encarts suivants, datés des 7, 13 et 21 juillet, contiennent respectivement 9999, 999 et deux groupes séparés par « Souris », 999 et 99. Le 13 juillet ajoute « compte jours ». Ces rapprochements renforcent l’hypothèse d’une rencontre ou de retrouvailles, avec une valeur exacte toujours ouverte. Dans les quatre encarts de septembre le 9 est également présent. Il est absent des quinze encarts de novembre et décembre. [30 juin](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880630-MIG.jpg) · [7 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880707-MIG.jpg) · [13 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880713-MIG.jpg) · [21 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880721-MIG.jpg)
+
+Le 2 février, « Espacerai lettr. p. prudence » associe explicitement le verbe espacer aux lettres. Le 2 décembre, un autre encart imprime « Espace 2. 6. », puis celui du 6 décembre parle de « dates fixes » et de « difficultés ». La comparaison renforce la piste du courrier pour 2. La lecture « tous les deux jours » ou une autre indication d’intervalle demeure possible dans cet encart. [2 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880202-MIG.jpg) · [2 décembre](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18881202-MIG.jpg) · [6 décembre](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18881206-MIG.jpg)
+
 ## Longueur des répétitions et place du 5
 
 Deux encarts ouvrent sur un accusé de réception, puis `111`, puis une forme de « Bientôt ». Celui du 12 juin 1887 imprime ensuite `5`. Celui du 5 juillet imprime `555`, suivi de « for ever » et de `III`. Le 5 février 1890, sous BMA, on lit « oui 5 beaucoup 5 et beaucoup 111 ». Ces trois constructions permettent de comparer `5` et `555` dans le même cadre syntaxique. La répétition pourrait modifier l’intensité ou la durée d’une formule. La valeur du 5 reste ouverte. L’encart du 28 mars 1889 mêle dans la même ligne « le 5 », qui indique un jour, et « mais 5 11 ». Les occurrences ont donc besoin de leur contexte imprimé. [12 juin 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870612-MIG.jpg) · [5 juillet 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870705-MIG.jpg) · [5 février 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900205-BMA.jpg) · [28 mars 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890328-MIG.jpg)
@@ -115,6 +121,27 @@ assert sum("3" in suite for suite in numeros_1887[:19]) == 0
 assert sum("3" in suite for suite in numeros_1887[19:]) == 12
 assert sum(suite.startswith("3") for suite in numeros_1887[19:]) == 10
 assert len(accuses) == 19 and accuses[-2:] == ["18870716-MIG", "18871010-MIG"]
+with path.with_name("mig-1888-transcriptions.tsv").open(encoding="utf8") as source:
+    mig_1888 = list(csv.DictReader(source, delimiter="\t"))
+groupes_1888 = [row for row in rows if row["image"].startswith("1888")
+                and row["image"].endswith("-MIG")]
+assert len(mig_1888) == len(groupes_1888) == 37
+for transcrite, releve in zip(mig_1888, groupes_1888, strict=True):
+    for champ in ("image", "source", "sha256"):
+        assert transcrite[champ] == releve[champ]
+    assert re.findall(r"\d+", transcrite["transcription"]) == re.findall(r"\d+", releve["groupes"])
+presences_9 = Counter((r["image"][4:6], "9" in r["transcription"]) for r in mig_1888)
+for mois, presence, total in (
+    ("06", False, 5), ("07", True, 3), ("09", True, 4), ("11", False, 9), ("12", False, 6),
+):
+    assert presences_9[mois, presence] == total and presences_9[mois, not presence] == 0
+revoir = next(i for i, r in enumerate(mig_1888) if "Revoir approche" in r["transcription"])
+juillet = mig_1888[revoir+1:revoir+4]
+assert [r["image"] for r in juillet] == ["18880707-MIG", "18880713-MIG", "18880721-MIG"]
+assert [re.findall(r"9+", r["transcription"]) for r in juillet] == [
+    ["9999"], ["999"], ["999", "99"],
+]
+assert "compte jours" in juillet[1]["transcription"]
 with path.with_name("bma-transcriptions.tsv").open(encoding="utf8") as source:
     bma_transcrites = list(csv.DictReader(source, delimiter="\t"))
 sans_mots = []

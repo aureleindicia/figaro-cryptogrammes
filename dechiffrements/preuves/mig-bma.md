@@ -42,6 +42,14 @@ Les [37 transcriptions de 1888](mig-1888-transcriptions.tsv) permettent de suivr
 
 Le 2 février, « Espacerai lettr. p. prudence » associe explicitement le verbe espacer aux lettres. Le 2 décembre, un autre encart imprime « Espace 2. 6. », puis celui du 6 décembre parle de « dates fixes » et de « difficultés ». La comparaison renforce la piste du courrier pour 2. La lecture « tous les deux jours » ou une autre indication d’intervalle demeure possible dans cet encart. [2 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880202-MIG.jpg) · [2 décembre](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18881202-MIG.jpg) · [6 décembre](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18881206-MIG.jpg)
 
+## Transcription intégrale de MIG en 1889
+
+Les [54 transcriptions de 1889](mig-1889-transcriptions.tsv) complètent le texte des 147 encarts MIG et BMA recensés par Müller. Le 7 juillet, l’annonce imprime « se méfier de » suivi d’une croix pattée. Le 18 juillet, une croix du même type apparaît dans « éviter ✠ pour toi », suivi de « Direct si néces. ». La transcription représente le signe par ✠. Les deux emplois suggèrent une même personne, un intermédiaire ou un autre élément à éviter. Son identité reste ouverte. [7 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890707-MIG.jpg) · [18 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890718-MIG.jpg) · [Périmètre du recensement](https://www.bibmath.net/forums/d/15108-les-petites-annonces-chiffrees-du-figaro)
+
+Le 27 janvier imprime « cette envois ». Le 29 janvier demande « Lis CESSE et pas CETTE » et le 1er février répond « Compris cesse ». Ces trois témoins permettent de conserver la graphie du premier encart et d’établir la correction à partir des annonces elles-mêmes. Trois avis de paiement paraissent sous l’en-tête MIG sans la signature NO. Les deux premiers disent « Provision épuisée », et le dernier indique que la nouvelle provision donne droit à dix lignes. L’absence de signature et le contenu comptable sont compatibles avec des avis du journal. L’encart non signé du 23 juin et un encart chiffré signé NO paraissent le même jour. [27 janvier](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890127-MIG.jpg) · [29 janvier](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890129-MIG.jpg) · [1er février](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890201-MIG.jpg) · [23 juin, avis](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890623a-MIG.jpg) · [23 juin, encart signé](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890623b-MIG.jpg) · [25 juin](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890625-MIG.jpg)
+
+Le fichier 18890210-MIG.jpg est daté du 20 février dans le catalogue Müller. La transcription conserve son identifiant et signale l’écart. La date de parution reste à contrôler sur le numéro original. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Fac-similé indexé](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890210-MIG.jpg)
+
 ## Longueur des répétitions et place du 5
 
 Deux encarts ouvrent sur un accusé de réception, puis `111`, puis une forme de « Bientôt ». Celui du 12 juin 1887 imprime ensuite `5`. Celui du 5 juillet imprime `555`, suivi de « for ever » et de `III`. Le 5 février 1890, sous BMA, on lit « oui 5 beaucoup 5 et beaucoup 111 ». Ces trois constructions permettent de comparer `5` et `555` dans le même cadre syntaxique. La répétition pourrait modifier l’intensité ou la durée d’une formule. La valeur du 5 reste ouverte. L’encart du 28 mars 1889 mêle dans la même ligne « le 5 », qui indique un jour, et « mais 5 11 ». Les occurrences ont donc besoin de leur contexte imprimé. [12 juin 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870612-MIG.jpg) · [5 juillet 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870705-MIG.jpg) · [5 février 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900205-BMA.jpg) · [28 mars 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890328-MIG.jpg)
@@ -142,8 +150,28 @@ assert [re.findall(r"9+", r["transcription"]) for r in juillet] == [
     ["9999"], ["999"], ["999", "99"],
 ]
 assert "compte jours" in juillet[1]["transcription"]
+with path.with_name("mig-1889-transcriptions.tsv").open(encoding="utf8") as source:
+    mig_1889 = list(csv.DictReader(source, delimiter="\t"))
+groupes_1889 = [row for row in rows if row["image"].startswith("1889")
+                and row["image"].endswith("-MIG")]
+assert len(mig_1889) == len(groupes_1889) == 54
+for transcrite, releve in zip(mig_1889, groupes_1889, strict=True):
+    for champ in ("image", "source", "sha256"):
+        assert transcrite[champ] == releve[champ]
+    texte = transcrite["transcription"].replace("1ᵉʳᵉ", "")
+    assert re.findall(r"\d+", texte) == re.findall(r"\d+", releve["groupes"])
+assert [row["image"] for row in mig_1889 if "✠" in row["transcription"]] == [
+    "18890707-MIG", "18890718-MIG",
+]
+assert [row["image"] for row in mig_1889
+        if not re.search(r"\bNO\.?$", row["transcription"], re.I)] == [
+    "18890428-MIG", "18890623a-MIG", "18890625-MIG",
+]
 with path.with_name("bma-transcriptions.tsv").open(encoding="utf8") as source:
     bma_transcrites = list(csv.DictReader(source, delimiter="\t"))
+assert {r["image"] for r in mig_1887 + mig_1888 + mig_1889 + bma_transcrites} == {
+    r["image"] for r in rows
+}
 sans_mots = []
 for transcrite, numerique in zip(bma_transcrites, bma, strict=True):
     for champ in ("image", "source", "sha256"):

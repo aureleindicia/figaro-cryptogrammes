@@ -40,6 +40,16 @@ On peut mesurer la persistance de ces cadres en filtrant les annonces qui utilis
 
 Le rapport de 1867 sur la langue musicale de Sudre décrit un système à sept notes. Leur numérotation directe de 1 à 7 ne permet pas de lire les occurrences de 9 attestées ici, dont celles du 20 février et du 2 avril. Une adaptation musicale à symboles réattribués reste possible. [Rapport de 1867](https://education.persee.fr/doc/baip_1254-0714_1867_num_7_137_24423) · [Édition de Sudre de 1866](https://ccfr.bnf.fr/portailccfr/ark%3A/16871/0014490813)
 
+## La formule « for ever »
+
+Les quatorze occurrences repérées par OCR ont été contrôlées sur les images, dont un « for ev. » abrégé. Dans dix encarts, le dernier chiffre immédiatement avant la formule est 1. Dans deux, c’est 5, et dans un, c’est 9. Dans le dernier encart, les mots « à toi » précèdent directement « for ev. ». La formule peut donc venir après des groupes différents. L’encart BMA du 2 janvier offre le cas le plus court, où un 1 isolé précède ces deux mots. Cette proximité suggère une formule affective à cet endroit. Le sens du 1 reste ouvert. [Occurrences et empreintes](mig-bma-for-ever.tsv) · [28 février 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890228-MIG.jpg) · [7 juillet 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880707-MIG.jpg) · [2 janvier 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900102-BMA.jpg)
+
+Un autre contexte aide à distinguer les chiffres employés comme nombres. Le 1er février 1889, l’un des correspondants propose « 1 fois par semaine, 1 ligne ». La réponse du lendemain commence par « Très bien. 1. 1. Nombre lignes indifférent. » Cela soutient une reprise du rythme demandé dans les deux 1 isolés. Le second encart se termine séparément par `111`. [1er février](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890201-MIG.jpg) · [2 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890202-MIG.jpg)
+
+## Essai avec le carré de Polybe de L. S.
+
+Le carré publié pour L. S. lit des paires de chiffres de 1 à 5 en partant de la droite de chaque groupe. Appliqué au relevé MIG/BMA, il couvre 101 des 453 groupes et tous les groupes de 11 des 144 encarts qui comportent des chiffres. Parmi les sorties d’au moins trois lettres, les plus fréquentes sont CCC et TLC, du fait de la fréquence de 11. Le chiffre 9, hors du carré, apparaît dans 58 encarts. Aucune lecture suivie n’est apparue avec cette clé et ce découpage. [Table L. S. publiée](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Méthode de N.-C. Louis, p. 6](https://books.google.fr/books?id=sdKXD3rwCTUC&pg=PA6)
+
 ## Reproduction des mesures
 
 ```python
@@ -81,4 +91,35 @@ for serie, total, base, etendue in (("MIG", 104, 43, 10), ("BMA", 23, 11, 5)):
                                for s in retenues)
     assert len(retenues) == total
     assert (sans_repetitions["151"], sans_repetitions["15951"]) == (base, etendue)
+
+import hashlib
+
+chemin = path.with_name("mig-bma-for-ever.tsv")
+with chemin.open(encoding="utf8") as source:
+    formules = list(csv.DictReader(source, delimiter="\t"))
+assert len(formules) == len({row["image"] for row in formules}) == 14
+assert Counter(row["precede"][-1] if row["precede"].isdigit() else "texte"
+               for row in formules) == {"1": 10, "5": 2, "9": 1, "texte": 1}
+for row in formules:
+    ident = row["image"]
+    image = Path("images") / ident[:4] / (ident + ".jpg")
+    assert hashlib.sha256(image.read_bytes()).hexdigest() == row["sha256"]
+
+carre = dict(zip("11 12 13 14 15 21 22 24 31 33 34 35 41 43 45 51 53 54".split(),
+                 "CIEALPFDSRNUVMGTHO", strict=True))
+groupes = [re.findall(r"\d+", row["groupes"]) for row in rows]
+groupes = [groupes_annonce for groupes_annonce in groupes if groupes_annonce]
+
+def lire_polybe(groupe):
+    if len(groupe) % 2:
+        return None
+    paires = [groupe[i:i+2] for i in range(0, len(groupe), 2)]
+    if all(paire in carre for paire in paires):
+        return "".join(carre[paire] for paire in reversed(paires))
+    return None
+
+assert sum(any("9" in g for g in gs) for gs in groupes) == 58
+assert sum(all(lire_polybe(g) is not None for g in gs) for gs in groupes) == 11
+assert sum(map(len, groupes)) == 453
+assert sum(lire_polybe(g) is not None for gs in groupes for g in gs) == 101
 ```

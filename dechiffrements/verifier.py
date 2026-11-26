@@ -210,6 +210,10 @@ def decode(cle, chiffre):
             return f"⟨{mot}⟩"
 
         return re.sub(r"⟦[^⟧]*⟧|[^\W\d_]+", lire_mot, chiffre)
+    if cle == "25-alterne-reprise":
+        premier, nom, suite = chiffre.split(maxsplit=2)
+        debut = decode("25-alterne-2", f"{premier} {nom}")
+        return f"{debut} {decode('25-alterne-2', suite)}"
     if cle in ("25-alterne-2", "25-alterne-3"):
         alphabet = ALPHABET_SANS_W
         shift = int(cle[-1])

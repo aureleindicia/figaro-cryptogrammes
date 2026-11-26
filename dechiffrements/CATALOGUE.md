@@ -1,6 +1,6 @@
 # Déchiffrements des petites annonces du Figaro
 
-## Lectures confirmées (274)
+## Lectures confirmées (275)
 
 | Annonce | Clé | Lecture | Réserve ou précision |
 |---|---|---|---|
@@ -239,6 +239,7 @@
 | [18920804](https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18920804.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18920804) | 9A | So[u]f[f]re. Rentre samedi troi[s] heure[s]. T’ai[m]e [à la] foli[e]. | La clé 9A rend littéralement « sotfre rentre samedi troi heure taile foli ». Le t de sotfre et le l de taile sont imprimés sous leur forme chiffrée. Les corrections et expansions sont indiquées dans la lecture. |
 | [18930317-EG](https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930317-EG.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18930317) | E-G-1893 | Merci de votre précieuse lettre. C’est entendu. Un ami vient vous voir. Demain. Adresser lettres à M. Gaston Calmette, au Figaro. | Les deux derniers groupes partagent 29.19 et donnent VOUS VOIR. Le 29 et le 14 du premier groupe donnent VI, puis la table complète donne VIENT. Les 13 nombres sont couverts. |
 | [18940802-GO](https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940802-GO.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k282986p) | miroirGO | aime moi je souffre mais a toi pour jamais. | Corps lu dans son ensemble. Les abréviations imprimées sont conservées. |
+| [18940909-25](https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940909-25.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283024b) | 25-alterne-reprise | Af[faire] Flachat [b]ien finie. T’aime. Mi[l]le baisers. | Les deux premiers groupes donnent AF FLACHAT avec −2 puis −3. L’alternance reprend à −2 après FLACHAT, au bout de neuf lettres. Les formes CIEN et MIKLE restent dans le clair littéral. Le développement d’AF est proposé. L’identité de Flachat reste ouverte. |
 | [18940911-25](https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940911-25.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2830263) | 25-alterne-2 | Tous bien. Voud[rais] donnes bais[e]rs que j’en[v]oi[e]. | Le fac-similé donne voud donnes baisrs. Le complément éventuel de voud reste abrégé. Le dernier groupe donne enuoi. |
 | [18940916-25](https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940916-25.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283031j) | 25-alterne-2 | Es-tu v[r]aim[e]n[t] sag[e] ? Tous bien, enfants su[p]erbes, je t’aime et t’envoie baisers. | La règle alternée donne vsaimcnu sagc et suberbes, conservés dans le clair littéral. La fin se lit sans changement. |
 | [18940920-25](https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940920-25.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2830352) | 25-alterne-2 | Esp[è]re dîner avec toi, ou serai très peinée. | Les décalages alternés de −2 et −3 donnent espcre. Le groupe Gvrfth donne espcre. Un h à la place du f en quatrième position donnerait espere. |
@@ -279,7 +280,7 @@
 | [19000829-FL](https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000829-FL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k285247b) | FL-1895 | Pa… / part / cinq / pour / Paris / partir / ai / avec / elle / te / d[i]r / ai / par / jour[n][a]l. | L’ellipse après PA est imprimée. Les groupes de la fin donnent « te dr ai par jouranl où m’écrire ». La lecture rétablit I et l’ordre de N et A. |
 | [19000905-FL](https://www.apprendre-en-ligne.net/crypto/Figaro/1900/19000905-FL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k285254j) | FL-1895 | Pars / mercredi / avec / elle / la / faire / partir / vendredi / matin. | Les deux phrases donnent le jour du départ et celui où le correspondant espère faire partir « elle ». |
 
-## Lectures partielles (147)
+## Lectures partielles (146)
 
 | Annonce | Clé | Lecture | Réserve ou précision |
 |---|---|---|---|
@@ -385,7 +386,6 @@
 | [18921025-AVRIL](https://www.apprendre-en-ligne.net/crypto/Figaro/1892/18921025-AVRIL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2823316) | AVRIL-initiales | Je cr[ois / ains] que tu ne m’aimes plus. | Les deux expansions de JC sont possibles. « que » est en clair et la suite T N M A P correspond aux initiales. |
 | [18930101-AVRIL](https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930101-AVRIL.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18930101) | AVRIL-initiales | Mon cœur est tout à toi. | Expansion de M C E T A T. L’avant-dernière lettre est imprimée en clair. |
 | [18940903-GO](https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940903-GO.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283018h) | miroirGO | Reçu 2 let[tres] envoy[é] 3 pros vais résumer dans n’écris souvent […] je […] aime voudrais et […]. | La clé miroir du 2 août donne « je », « aime » et « voudrais ». Le dernier groupe devient « vrendhe ». |
-| [18940909-25](https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940909-25.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283024b) | 25-alterne-3 | zg emzdgbs cien finie t’aime mikle baisers. | Abréviations, caractères ou segmentation encore ouverts. |
 | [18960624-P](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960624-P.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283687d) | P-1896-YMS | … obtenu renseign[ement] Grouchy … | La table YMS donne exactement GROUCHY à la suite de « obtenu renseign. ». Le groupe sdagotk revient le 9 juillet. Le rôle de Grouchy reste inconnu. |
 | [18960709-P](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960709-P.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k2837022) | P-1896-YMS | … Renseign[ement] Grouchy … | Même groupe sdagotk que le 24 juin et même voisinage avec le mot renseign. La table donne GROUCHY sans correction. |
 | [18960805-V](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960805-V.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/bpt6k283729d) | V-1896 | … mercredi … | ACO figure au deuxième rang du texte, le mercredi 5 août. |

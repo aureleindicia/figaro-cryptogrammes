@@ -40,6 +40,12 @@ On peut mesurer la persistance de ces cadres en filtrant les annonces qui utilis
 
 Le rapport de 1867 sur la langue musicale de Sudre décrit un système à sept notes. Leur numérotation directe de 1 à 7 ne permet pas de lire les occurrences de 9 attestées ici, dont celles du 20 février et du 2 avril. Une adaptation musicale à symboles réattribués reste possible. [Rapport de 1867](https://education.persee.fr/doc/baip_1254-0714_1867_num_7_137_24423) · [Édition de Sudre de 1866](https://ccfr.bnf.fr/portailccfr/ark%3A/16871/0014490813)
 
+## Apparition du 9 dans la correspondance BMA
+
+Les 24 fac-similés BMA ont été relus dans l’ordre et leurs fichiers comparés à ceux du recensement Müller. Le **9 est absent des 14 premiers encarts**, du 13 novembre 1889 au 5 février 1890. Il apparaît ensuite dans **chacun des 10 derniers**, du 20 février au 7 mai 1890. Tous ces encarts continuent de finir sur 1, et sept des dix contiennent à la fois 5 et 9. Sous MIG, le 9 était déjà employé dès le 15 juin 1887. [Première apparition sous MIG](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870615-MIG.jpg) · [5 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900205-BMA.jpg) · [20 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900220-BMA.jpg) · [7 mai](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900507-BMA.jpg)
+
+Les trois premières occurrences BMA donnent un 9 isolé, après « et même », « oui », puis « Vraiment ». Les trois encarts suivants le répètent trois, cinq, puis cinq fois. À partir du 2 avril, plusieurs suites de 9 peuvent coexister dans le même encart, avec des retours à des suites plus courtes. La continuité du 9 à partir de février et sa place variable appuient l’idée d’un même sujet repris au fil de l’échange. Le rendez-vous reste une interprétation possible. La lecture exacte et le rôle du nombre de répétitions restent ouverts. [26 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900226-BMA.jpg) · [5 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900305-BMA.jpg) · [12 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900312-BMA.jpg) · [19 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900319-BMA.jpg) · [26 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900326-BMA.jpg) · [2 avril](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900402-BMA.jpg)
+
 ## La formule « for ever »
 
 Les quatorze occurrences repérées par OCR ont été contrôlées sur les images, dont un « for ev. » abrégé. Dans dix encarts, le dernier chiffre immédiatement avant la formule est 1. Dans deux, c’est 5, et dans un, c’est 9. Dans le dernier encart, les mots « à toi » précèdent directement « for ev. ». La formule peut donc venir après des groupes différents. L’encart BMA du 2 janvier offre le cas le plus court, où un 1 isolé précède ces deux mots. Cette proximité suggère une formule affective à cet endroit. Le sens du 1 reste ouvert. [Occurrences et empreintes](mig-bma-for-ever.tsv) · [28 février 1889](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890228-MIG.jpg) · [7 juillet 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880707-MIG.jpg) · [2 janvier 1890](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900102-BMA.jpg)
@@ -69,6 +75,14 @@ assert (len(rows), len(suites), freq.total(), sum(freq[c] for c in "1359")) == (
 assert sum(s.endswith("1") for s in suites) == 135
 assert sum(s.startswith("3") for s in suites) == 66
 assert (motifs["3151"], motifs["151"]) == (30, 25)
+bma = sorted((row for row in rows if row["image"].endswith("-BMA")),
+             key=lambda row: row["image"])
+repetitions_9 = [tuple(map(len, re.findall(r"9+", row["groupes"]))) for row in bma]
+assert [row["image"] for row in bma[13:15]] == ["18900205-BMA", "18900220-BMA"]
+assert repetitions_9 == [()] * 14 + [
+    (1,), (1,), (1,), (3,), (5,), (5,), (1, 2, 2), (3,), (2,), (5, 4),
+]
+assert sum("5" in row["groupes"] and "9" in row["groupes"] for row in bma) == 7
 par_serie = {
     serie: [re.sub(r"\D", "", row["groupes"]) for row in rows
             if row["image"].endswith("-" + serie)]

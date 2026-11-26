@@ -22,6 +22,8 @@ Le premier essai géométrique avançait la page d’un cran modulo dix. Le crib
 
 Les huit groupes courts forment deux segments. Dans le second, `13 15 31 33 22 13 23 24` présente le même motif de répétition qu’**OUBLIONS**, qui convient avant « le passé ». La clé hypothétique déduite de ce mot donne le motif `?O?L?N?` pour le premier segment, en lisant les paires de gauche à droite. Les deux passages restent ouverts. La table alphabétique de L. S. utilise un autre agencement. [Encart PARIS](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790408-PARIS.jpg) · [Fascicule du 8 avril 1879](https://gallica.bnf.fr/ark:/12148/bpt6k2770594) · [Table L. S.](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php)
 
+La lecture conjointe « parlons … oublions » a été testée sous une bijection entre les paires et les lettres. Les 24 ordres des chiffres dans chaque groupe de quatre ont été combinés avec des inversions d’ordre et deux façons de former les paires, contiguës ou entre les deux moitiés du segment. Aucun de ces réglages communs ne permet ces deux restitutions. Quatre autres associations contextuelles de même longueur restent aussi sans réglage compatible. [Encart PARIS](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790408-PARIS.jpg)
+
 ## Reproduction
 
 ```python

@@ -51,7 +51,7 @@ def mapping(cle):
         return {str(n): ALPHABET_SANS_W[(n - 12) % len(ALPHABET_SANS_W)]
                 for n in range(1, len(ALPHABET_SANS_W) + 1)}
     if cle == "18800803-plus":
-        return mapping("18800803") | {"z": "b"}
+        return mapping("18800803") | {"z": "b", "t": "k"}
     if cle == "J-E-1880":
         return dict(zip("bdfgjklnopqtvwxz", "cfhimnorstuaevjp", strict=True))
     if cle == "E-G-1893":

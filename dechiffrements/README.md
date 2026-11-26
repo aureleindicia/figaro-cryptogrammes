@@ -1,6 +1,6 @@
 # Déchiffrements des annonces du Figaro, 1875–1900
 
-La campagne documente **477 annonces** que Müller classe comme non décryptées. Neuf avaient déjà un clair partiel dans son recensement. Le catalogue donne **294 lectures confirmées**, **147 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
+La campagne documente **477 annonces** que Müller classe comme non décryptées. Neuf avaient déjà un clair partiel dans son recensement. Le catalogue donne **295 lectures confirmées**, **146 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
 
 | Fichier | Contenu |
 |---|---|
@@ -74,7 +74,7 @@ python dechiffrements/preparer_r.py |
   "$TMPDIR/figaro-substitution" "$TMPDIR/figaro-quad.bin" 70 9000
 ```
 
-Sur les 1 253 annonces non décryptées du recensement Müller, **959** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 776 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et sept à groupes de quatre chiffres disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
+Sur les 1 253 annonces non décryptées du recensement Müller, **958** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 776 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et sept à groupes de quatre chiffres disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
 
 ## Correspondance V. T. A. de 1877
 
@@ -287,3 +287,7 @@ Le 23 mai 1900, une annonce 13 propose d’écrire dans le journal. Le 9 juin, u
 ## Index Gallian et annonces Nᴱ
 
 L’index du dictionnaire Gallian associe 13 448 groupes de trois lettres à leur folio et à une définition OCR. Les essais de permutations et de décalages avec une clé commune aux deux annonces Nᴱ donnent des suites de mots disjoints. Deux groupes de l’encart de 1894 apparaissent dans les cases réservées aux correspondants. [Index et reproduction de l’essai](preuves/gallian-ne.md) · [Dictionnaire Gallian](https://books.google.fr/books?id=d0kIDWY86PEC)
+
+## Annonces du réveillon
+
+Le 27 décembre 1884, le passage REFUSEC EVEILL se lit « refuse [r]éveill[on] ». L’encart du 26 décembre 1883 donne la même suite à un signe près et précise « pour rester avec ta pensée ». La lecture intégrale de 1884 repose sur la même table 42bis. [Comparaison des deux encarts](preuves/42bis-reveillon.md)

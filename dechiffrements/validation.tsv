@@ -80,7 +80,7 @@ image	niveau	lecture_editee	note
 18840303-E	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18840306-O	confirme	Hier été [à la] campag[ne], mère. Pensé [à] toi. Partie déj[à] ? T’ado[re].	La table 42bis couvre le corps entier. Les mots de liaison et la ponctuation sont restitués.
 18840307-L	partiel		Abréviations, caractères ou segmentation encore ouverts.
-18840308-L	partiel		Abréviations, caractères ou segmentation encore ouverts.
+18840308-L	partiel	Perh[aps] only Paris Wedn[esday] morn[ing]. Mo. pl. tr. T’ad[ore], f[emme] bien aim[ée].	TAD F BIEN AIM reprend la formule TAD MA FEMM BIEN AIMEE du 4 mars 1884. MO PL TR reste ambigu.
 18840311-A	partiel		Abréviations, caractères ou segmentation encore ouverts.
 18840313-D	confirme	Th[anks for] lett[er]. Pars, cœ[ur] pl[ein] de toi, ton mari aimant. T’ador[e].	La table 42bis donne th lett et coe pl. La formule anglaise et les finales sont développées entre crochets.
 18840314-E	partiel	Glad you have hel[p / ped]. Heur[eux d’]être pl[us] près [de] toi, mon amou[r].	HEL est littéral. Le corpus de romans ELTeC-eng atteste « you have helped » sept fois et « you have held » une fois. Le contexte permet HELP ou HELPED.
@@ -107,7 +107,7 @@ image	niveau	lecture_editee	note
 18841221-S	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18841224-A	confirme	Mon cœur te cit[e] à ch[aque] ins[tant]. Que je t’aime, ma fem[me].	Les groupes 35f 7 3m 5ct donnent CIT A CH INS.
 18841225-D	confirme	Gent[il] av[ec] pens[ée] fête. Soigne œil. Tendrement.	Le fac-similé a r6500, donnant oeill avec deux L.
-18841227-O	partiel		Abréviations, caractères ou segmentation encore ouverts.
+18841227-O	confirme	Non, ma chérie, refuse [r]éveill[on]. Rev[iendrai] dem[ain] soir, chal[et] ou lund[i] minuit. Pass[e] lund[i] [au] cerc[le]. Si pas, viens mard[i] [au] rideau. Oui, tu es ma femm[e] ado[rée], ma vie.	La table donne REFUSEC EVEILL. Le 26 décembre 1883, la même table donne REFUSE REVEILL dans un passage qui explique le réveillon. La restitution suppose e à la place du 3 imprimé au début de REVEILL dans l’encart de 1884. Le clair littéral conserve C et le découpage imprimé.
 18841228-R	confirme	Pars ce mat[in] sam[edi] av[ec] Cass. À Boul[ogne] lund[i] soir. Aim[e].	Le groupe 37tt donne exactement CASS. Le nom ou l’abréviation est conservé sous cette forme.
 18850207	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18850209-E	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
@@ -131,7 +131,7 @@ image	niveau	lecture_editee	note
 18850606-L	confirme	Eug[ène] aur[a] écr[it] daily. Baise ma cher[e] fem[me] au cou.	Eug est abrégé dans l’encart. Le passage alterne français et anglais.
 18850607-H	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18850609-O	partiel		Abréviations, caractères ou segmentation encore ouverts.
-18850610-L	partiel		Abréviations, caractères ou segmentation encore ouverts.
+18850610-L	partiel	Au rev[oir], ma chèr[e]. Ser[ai] dim[anche] [ou] lund[i] [à] Par[is ?]. T’emp[orte ?] avec moi.	SER PAR SAM se lit le 4 mars 1884 sous la même table. TEMP peut se segmenter T’EMP, mais aucun encart voisin ne confirme cette lecture.
 18850618-A	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18850619-N	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18850620-D	confirme	Com[me] tu me manq[ues], ma chérie ad[orée]. Better com[e] morn[ing].	Les deux groupes « com » sont identiques dans l’encart et s’expansent selon la langue de la phrase.
@@ -163,7 +163,7 @@ image	niveau	lecture_editee	note
 18860529-P	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18860531-E	confirme	Env[oyé] plum[e] hi[er]. Aur[ais] voul[u] êtr[e] av[ec] N. L. T’ad[ore], ma fem[me] ché[rie].	La table donne exactement NL après AV. Les initiales sont conservées telles quelles. Cet encart fournit le E de la suite des en-têtes PETITMOT.
 18860602-T	partiel		Abréviations, caractères ou segmentation encore ouverts.
-18860604-I	partiel		La majeure partie du corps se lit, avec des groupes obscurs ou des caractères inattendus.
+18860604-I	partiel	Oui, m. te dis d’ici, m. pet. Til[ly], ma chér[ie], m[a] fem[me] ador[ée].	Le 30 décembre 1886 imprime MA TIL avec le même groupe f50. Le 9 juin 1883 imprime TILLY en entier avec la même table. L’expansion des deux premiers M reste ouverte.
 18860605-T	confirme		Corps lu dans son ensemble. Les abréviations imprimées sont conservées.
 18860608-M	partiel	M[other ?] go Bret[…]. Moi, cr[ois] pas. Rain. No bet[ter]. Lov[e] you dea[r].	Le 10 juin, l’encart suivant donne MO GONE. BRET revient après DEM le 9 juin 1885. La forme DEAL est littérale. Le développement de BRET reste ouvert.
 18861126-E	confirme	A. T. saw me go. Is it prud[ent] ? Wr[ite]. I lov[e] you dearly.	Le premier groupe donne AT. La ponctuation d’initiales est proposée d’après la phrase « saw me go ». Les lettres AT sont certaines.

@@ -1,6 +1,6 @@
 # Déchiffrements des annonces du Figaro, 1875–1900
 
-La campagne documente **457 annonces** que Müller classe comme non décryptées. Huit avaient déjà un clair partiel dans son recensement. Le catalogue donne **275 lectures confirmées**, **146 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
+La campagne documente **470 annonces** que Müller classe comme non décryptées. Huit avaient déjà un clair partiel dans son recensement. Le catalogue donne **280 lectures confirmées**, **154 lectures partielles** et **36 hypothèses**. Dans les lectures confirmées, la clé explique le corps du message, y compris lorsque le texte imprimé est abrégé. Dans les lectures partielles, des groupes, des lettres ou une segmentation restent à déterminer. Les trente-six hypothèses ont des indices insuffisants pour être comptées comme des déchiffrements. La disponibilité du clair est vérifiable dans chaque fiche grâce au classement Müller conservé. L’antériorité en dehors des sources examinées reste ouverte. [Recensement Müller](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Tables publiées](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Dunin, Müller et Schmeh, HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)
 
 | Fichier | Contenu |
 |---|---|
@@ -74,7 +74,7 @@ python dechiffrements/preparer_r.py |
   "$TMPDIR/figaro-substitution" "$TMPDIR/figaro-quad.bin" 70 9000
 ```
 
-Sur les 1 253 annonces non décryptées du recensement Müller, **978** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 796 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA, 49 de la série nº 1 de 1892–1893 et 13 encarts numériques de 1887–1888 disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
+Sur les 1 253 annonces non décryptées du recensement Müller, **973** restent sans lecture intégrale confirmée dans ce dossier, y compris celles dont le recensement donnait déjà une lecture partielle. Les 783 annonces sans fiche de lecture figurent chacune dans le relevé OCR. Parmi elles, 143 de la correspondance MIG/BMA et 49 de la série nº 1 de 1892–1893 disposent aussi d’un relevé chiffré établi sur les images. La présence d’un relevé indique un niveau d’examen, indépendamment de la difficulté du chiffre.
 
 ## Correspondance V. T. A. de 1877
 
@@ -227,7 +227,7 @@ Le message entier se rechiffre avec les cinq remplacements a → b, e → f, i �
 
 ## Annonces numériques sans signature de 1887–1888
 
-Treize encarts partagent les groupes 68201, 62761 et plusieurs autres. La suite 2702 61 3262 revient le 7 et le 21 septembre 1888. Le test d’un découpage fixe de gauche à droite en signes d’un ou deux chiffres ne trouve aucun choix de préfixes non vide compatible avec les douze annonces entièrement lisibles. De droite à gauche, onze ensembles de préfixes passent le contrôle de structure et aucun n’a donné de lecture suivie. [Fac-similé du 7 septembre](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880907.jpg) · [Fac-similé du 21 septembre](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880921.jpg) · [Transcriptions et empreintes](preuves/numeriques-1887-1888.tsv) · [Reproduction de l’essai](preuves/numeriques-1887-1888.md)
+Treize encarts emploient la même table de chiffres. Chacun des chiffres peut représenter plusieurs lettres. Le déchiffrement lit les chiffres de chaque groupe de droite à gauche, puis choisit les lettres selon le contexte. 68201 se lit T’AIME et 2702 61 3262 se lit SANS TE VOIR. Le 12 septembre 1887 donne « Quand rentres-tu, ma reine ? Je meurs de t’étreindre. » Cinq lectures sont confirmées et huit restent partielles. Le groupe 62761, commun à cinq encarts, reste ouvert. [12 septembre 1887](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870912.jpg) · [7 septembre 1888](https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880907.jpg) · [Clé et vérification](preuves/numeriques-1887-1888.md)
 
 
 ## Annonces signées M. 1.

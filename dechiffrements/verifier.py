@@ -284,6 +284,27 @@ def lettres_ascii(text):
     return "".join(re.findall("[a-z]", unicodedata.normalize("NFD", text.lower())))
 
 
+NUMERIQUE_MIROIR = ("a", "jtu", "isv", "hrx", "gq", "fp", "eo", "dn", "cm", "bl")
+
+
+def decode_numerique_miroir(chiffre, lecture, niveau):
+    groupes = chiffre.split()
+    mots = lecture.split()
+    if len(groupes) != len(mots) or (niveau == "confirme" and "?" in mots):
+        raise ValueError(f"Lecture numérique incomplète ou mal alignée ({chiffre}).")
+    table = {lettre: str(i) for i, classe in enumerate(NUMERIQUE_MIROIR) for lettre in classe}
+    resultat = []
+    for groupe, mot in zip(groupes, mots, strict=True):
+        if mot == "?":
+            resultat.append(f"⟨{groupe}⟩")
+            continue
+        rechiffre = "".join(table[lettre] for lettre in reversed(mot))
+        if rechiffre != groupe.replace("g", "9"):
+            raise ValueError(f"Le groupe {groupe} ne se rechiffre pas depuis {mot}.")
+        resultat.append(mot)
+    return " ".join(resultat)
+
+
 def generate():
     transcriptions = read_tsv(HERE / "transcriptions.tsv")
     validation = read_tsv(HERE / "validation.tsv")
@@ -295,6 +316,12 @@ def generate():
     fl_segments = {}
     for group in read_tsv(HERE / "preuves/fl-segmentation.tsv"):
         fl_segments.setdefault(group["image"], []).append(group)
+    temoins_numeriques = {
+        row["image"]: row for row in read_tsv(HERE / "preuves/numeriques-1887-1888.tsv")
+    }
+    lectures_numeriques = {
+        row["image"]: row["lecture"] for row in read_tsv(HERE / "preuves/numeriques-1887-1888-lectures.tsv")
+    }
     result = []
     for item in transcriptions:
         identifiant = item["image"]
@@ -307,14 +334,23 @@ def generate():
         if cle == "Pierre" and controle["niveau"] == "confirme":
             if rechiffrer_pierre(controle["lecture_editee"]) != lettres_ascii(item["chiffre"]):
                 raise ValueError(f"Rechiffrement de Pierre divergent pour {identifiant}")
-        clair = (decode_fl(identifiant, item["chiffre"], fl_segments)
-                 if cle == "FL-1895" else decode(cle, item["chiffre"]))
+        facsimile_hash = hashlib.sha256((IMAGES / image).read_bytes()).hexdigest()
+        if cle == "numerique-miroir":
+            temoin = temoins_numeriques[identifiant]
+            if item["chiffre"] != temoin["chiffre"] or facsimile_hash != temoin["sha256"]:
+                raise ValueError(f"Témoin numérique divergent pour {identifiant}.")
+            clair = decode_numerique_miroir(item["chiffre"], lectures_numeriques[identifiant],
+                                           controle["niveau"])
+        elif cle == "FL-1895":
+            clair = decode_fl(identifiant, item["chiffre"], fl_segments)
+        else:
+            clair = decode(cle, item["chiffre"])
         result.append({
             "image": image,
             "date_muller": annonce["date"],
             "source": annonce["url_image"],
             "gallica": archives.get(image) or annonce["gallica_date"],
-            "sha256": hashlib.sha256((IMAGES / image).read_bytes()).hexdigest(),
+            "sha256": facsimile_hash,
             "classement_muller": annonce["classement"],
             "niveau": controle["niveau"],
             "cle": item["cle"],

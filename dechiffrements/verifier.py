@@ -131,7 +131,7 @@ V_JOURS = {
     "ajo": "dimanche",
 }
 
-V_CESAR = frozenset("yhliony muay zuvly zyl zlcmyol wbuox xicanm hycay pcyh vihbyom lyjim".split())
+V_CESAR = frozenset("yhliony muay mudy utay zuvly zyl zlcmyol wbuox xicanm hycay pcyh vihbyom lyjim".split())
 P_CESAR = frozenset(("sdagotk", "oazctqdu", "ymdcquemf"))
 
 

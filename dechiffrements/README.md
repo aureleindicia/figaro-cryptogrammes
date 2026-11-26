@@ -114,11 +114,15 @@ Les groupes qui commencent par ba, be, bi et bo progressent dans le temps. Avec 
 
 La transcription intégrale des 54 encarts permet de distinguer les jours, les groupes ordonnés en B et des mots chiffrés par substitution alphabétique. Un décalage de +6 donne FER, FRISEUR, CHAUD et DOIGTS le 20 août. Le même décalage donne ENROUTE le 6 août, NEIGE le 28 août et REPOS le 1er octobre. Les groupes syllabiques qui entourent ces mots restent à lire. [Relevé des encarts](preuves/v-corps.tsv) · [Reproduction du décalage](preuves/v-corps.md) · [20 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960820-V.jpg)
 
+Le 26 août, le décalage donne SAJE après DRISO DRILO. Le 11 août, les deux mêmes groupes précèdent SAGE. Le 22 août donne AZGE après DRILO, tandis que le 9 août imprime ANODRILO ANGE. Ces reprises étayent « sage » et « ange » dans les deux lectures partielles. L’essai par suppression des voyelles et lecture dans le dictionnaire Gallian donne « clandestin, clapet » pour DRIVO DRIXO et laisse la clé ouverte. [Comparaison des témoins](preuves/v-corps.md)
+
 Du 18 août au 11 septembre, 18 des 20 encarts comportant un groupe B donnent au moins un rang égal au nombre de jours écoulés depuis le 5 août. L’écart se creuse à la fin de septembre. Une recherche dans l’OCR a en outre permis de rattacher à la série l’encart A. du 15 octobre, qui reprend six groupes syllabiques attestés sous V. [Mesures et fac-similés](preuves/v-corps.md) · [Encart A.](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18961015-A.jpg)
 
 ## Correspondance P.–C. de 1896
 
 Le relevé de 21 encarts sur 20 images identifie deux occurrences de `sdagotk` près de « renseign. ». La table YMS donne GROUCHY à chaque fois. Les groupes BAJO, BALO, BAMO et BARO apparaissent aussi dans la série V. Les deux textes de l’image nommée Jean le 7 juillet portent P. en tête et C. en finale. Les passages incertains sont signalés dans le catalogue. [Transcriptions et preuves](preuves/p-c-1896.md) · [24 juin](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960624-P.jpg) · [9 juillet](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960709-P.jpg)
+
+Avec le 27 juin 1896 pour origine, BAJO et BALO donnent exactement les dates de parution des 2 et 4 juillet. La même règle donnerait des dates ultérieures pour d’autres groupes du corps. L’interprétation calendaire des groupes reste une hypothèse. [Repères et calcul](preuves/p-c-1896.md#repères-calendaires-à-contrôler)
 
 Un autre encart possible apparaît dans l’OCR du 20 juin, quatre jours plus tôt. Sept groupes caractéristiques concordent avec les fac-similés de P.–C. La page originale reste à contrôler visuellement. [Relevé de la piste](preuves/p-c-1896.md) · [Fascicule du 20 juin, p. 5](https://gallica.bnf.fr/ark:/12148/bpt6k283683w/f5.item)
 

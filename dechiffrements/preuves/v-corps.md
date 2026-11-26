@@ -4,7 +4,7 @@ Le [relevé intégral](v-corps.tsv) couvre 54 encarts V. du 4 août au 14 octobr
 
 ## Décalage de six lettres
 
-Les groupes atypiques ont été isolés par leur graphie, puis passés dans les substitutions du corpus et dans les 26 décalages de l’alphabet complet. Le décalage de +6 en direction du clair explique les mots suivants dans sept encarts distincts. Les quatre mots du 20 août se répartissent dans une même phrase. [20 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960820-V.jpg)
+Les groupes atypiques ont été isolés par leur graphie, puis passés dans les substitutions du corpus et dans les 26 décalages de l’alphabet complet. Le décalage de +6 en direction du clair produit les formes suivantes dans neuf encarts distincts. Les quatre mots du 20 août se répartissent dans une même phrase. [20 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960820-V.jpg)
 
 | Encart | Groupes imprimés | Lecture littérale |
 |---|---|---|
@@ -12,11 +12,15 @@ Les groupes atypiques ont été isolés par leur graphie, puis passés dans les 
 | [11 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960811-V.jpg) | muay | sage |
 | [18 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960818-V.jpg) | zuvly | fabre |
 | [20 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960820-V.jpg) | zyl, zlcmyol, wbuox, xicanm | fer, friseur, chaud, doigts |
+| [22 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960822-V.jpg) | utay | azge |
+| [26 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960826-V.jpg) | mudy | saje |
 | [28 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960828-V.jpg) | hycay | neige |
 | [30 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960830-V.jpg) | pcyh | vien |
 | [1er octobre](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18961001-V.jpg) | vihbyom, lyjim | bonheus, repos |
 
 Le décalage reproduit littéralement BONHEUS avec un S final. « Bonheur » est une restitution contextuelle. `licm joc` donnerait ROIS PUI, et `lhoay` donnerait RNUGE. Ces passages restent à établir. [21 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960821-V.jpg) · [15 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960815-V.jpg)
+
+Le 11 août, DRISO DRILO précède MUAY, qui donne SAGE. Le 26 août, DRISO DRILO précède MUDY, qui donne SAJE. Le même contexte et une différence d’une seule lettre étayent la restitution « sage ». Le 22 août, DRILO UTAY donne DRILO AZGE sous décalage du seul UTAY. Le 9 août imprime ANODRILO ANGE. ANO et DRILO sont des groupes autonomes ailleurs dans la série, ce qui permet de proposer ANO DRILO ANGE et étaye « ange » le 22 août. La segmentation et les restitutions restent indiquées dans les fiches. [9 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960809-V.jpg) · [11 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960811-V.jpg) · [22 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960822-V.jpg) · [26 août](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960826-V.jpg)
 
 ## Calendrier et répétitions
 
@@ -37,6 +41,16 @@ Du 12 au 27 septembre, les premiers rangs sont égaux au nombre de jours écoul�
 ## Encart apparenté du 15 octobre
 
 Une recherche dans l’OCR du Figaro a retrouvé un encart sous A. Le fac-similé donne six groupes déjà présents dans les encarts V. **LARDO, GALKO, AMO, ERBO, FRAPA et FRAJA**. Ces groupes apparaissent ensemble sous A dès le lendemain du dernier encart indexé sous V. Le rapprochement élargit le corpus utilisable pour chercher la clé du corps syllabique. Le groupe nouveau NLOYF donne TRUEL avec le décalage de +6. La restitution « cruel » demanderait une correction et reste hypothétique. [Dernier encart V., 14 octobre](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18961014-V.jpg) · [Encart A., 15 octobre](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18961015-A.jpg) · [Fascicule du 15 octobre, p. 6](https://gallica.bnf.fr/ark:/12148/bpt6k283800m/f6.item)
+
+## Comparaison avec les groupes de Gallian
+
+L’édition de 1874 est disponible dans les deux copies sous `Gallian-1874-facsimiles.zip`. La correspondance directe testée consiste à conserver les trois consonnes du groupe imprimé, dans l’ordre, puis à les lire dans le répertoire. Les entrées ci-dessous ont été contrôlées sur les folios. La suite fréquente DRIVO DRIXO devient « clandestin, clapet » et ne donne aucune lecture suivie. Les variantes qui conservent des voyelles ou modifient la clé restent ouvertes.
+
+| Groupes V. | Entrées Gallian | Folio |
+|---|---|---|
+| DRIVO, DRIXO, DRIZO | DRV = clandestin, DRX = clapet, DRZ = clarifier | [32](https://books.google.fr/books?id=d0kIDWY86PEC&pg=PA32) |
+| FLERO | FLR = se déplacer | [45](https://books.google.fr/books?id=d0kIDWY86PEC&pg=PA45) |
+| GALBO, GALDA | GLB = écolière, GLD = économat | [52](https://books.google.fr/books?id=d0kIDWY86PEC&pg=PA52) |
 
 ## Reproduction
 
@@ -69,10 +83,16 @@ assert sum(bool(row["rangs_b"]) for row in rows) == 37
 temoins = {
     "yhliony": "enroute", "muay": "sage", "zlcmyol": "friseur",
     "wbuox": "chaud", "xicanm": "doigts", "hycay": "neige",
-    "lyjim": "repos",
+    "lyjim": "repos", "mudy": "saje", "utay": "azge",
 }
 corps = " ".join(row["chiffre"].lower() for row in rows)
 assert all(re.search(rf"\b{m}\b", corps) for m in temoins)
+contexte = {row["image"]: row["chiffre"].lower() for row in rows}
+assert "driso drilo muay" in contexte["18960811-V"]
+assert "driso drilo mudy" in contexte["18960826-V"]
+assert "drilo utay" in contexte["18960822-V"]
+assert "anodrilo ange" in contexte["18960809-V"]
+assert {"ano", "drilo"} <= set(re.findall(r"[a-z]+", corps))
 alphabet = string.ascii_lowercase
 assert [
     d for d in range(26)

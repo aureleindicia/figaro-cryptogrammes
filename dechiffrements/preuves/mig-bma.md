@@ -42,6 +42,8 @@ Le rapport de 1867 sur la langue musicale de Sudre décrit un système à sept n
 
 ## Apparition du 9 dans la correspondance BMA
 
+La [transcription des 24 encarts BMA](bma-transcriptions.tsv) conserve l’en-tête, les lettres, les chiffres, la ponctuation et la signature G. Le relevé des groupes numériques peut être vérifié à partir de cette transcription. Le 2 avril, le premier « oui » est imprimé sans espace entre 9 et 99. Le 26 mars, le signe isolé « S. » est conservé comme lettre. Après retrait de l’en-tête et de la signature, trois annonces sont entièrement numériques et une quatrième contient seulement des chiffres et ce « S. ». Ces quatre annonces suivent l’apparition du 9. [12 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900312-BMA.jpg) · [19 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900319-BMA.jpg) · [26 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900326-BMA.jpg) · [2 avril](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900402-BMA.jpg) · [7 mai](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900507-BMA.jpg)
+
 Les 24 fac-similés BMA ont été relus dans l’ordre et leurs fichiers comparés à ceux du recensement Müller. Le **9 est absent des 14 premiers encarts**, du 13 novembre 1889 au 5 février 1890. Il apparaît ensuite dans **chacun des 10 derniers**, du 20 février au 7 mai 1890. Tous ces encarts continuent de finir sur 1, et sept des dix contiennent à la fois 5 et 9. Sous MIG, le 9 était déjà employé dès le 15 juin 1887. [Première apparition sous MIG](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870615-MIG.jpg) · [5 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900205-BMA.jpg) · [20 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900220-BMA.jpg) · [7 mai](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900507-BMA.jpg)
 
 Les trois premières occurrences BMA donnent un 9 isolé, après « et même », « oui », puis « Vraiment ». Les trois encarts suivants le répètent trois, cinq, puis cinq fois. À partir du 2 avril, plusieurs suites de 9 peuvent coexister dans le même encart, avec des retours à des suites plus courtes. La continuité du 9 à partir de février et sa place variable appuient l’idée d’un même sujet repris au fil de l’échange. Le rendez-vous reste une interprétation possible. La lecture exacte et le rôle du nombre de répétitions restent ouverts. [26 février](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900226-BMA.jpg) · [5 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900305-BMA.jpg) · [12 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900312-BMA.jpg) · [19 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900319-BMA.jpg) · [26 mars](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900326-BMA.jpg) · [2 avril](https://www.apprendre-en-ligne.net/crypto/Figaro/1890/18900402-BMA.jpg)
@@ -83,6 +85,22 @@ assert repetitions_9 == [()] * 14 + [
     (1,), (1,), (1,), (3,), (5,), (5,), (1, 2, 2), (3,), (2,), (5, 4),
 ]
 assert sum("5" in row["groupes"] and "9" in row["groupes"] for row in bma) == 7
+with path.with_name("bma-transcriptions.tsv").open(encoding="utf8") as source:
+    bma_transcrites = list(csv.DictReader(source, delimiter="\t"))
+sans_mots = []
+for transcrite, numerique in zip(bma_transcrites, bma, strict=True):
+    for champ in ("image", "source", "sha256"):
+        assert transcrite[champ] == numerique[champ]
+    texte = transcrite["transcription"]
+    assert re.findall(r"\d+", texte) == re.findall(r"\d+", numerique["groupes"])
+    corps = re.sub(r"^B\.?\s*M\.?\s*A\.\s*|\s*G\.$", "", texte)
+    lettres = "".join(c for c in corps if c.isalpha())
+    if lettres in ("", "S"):
+        sans_mots.append((transcrite["image"], lettres))
+assert sans_mots == [
+    ("18900312-BMA", ""), ("18900319-BMA", ""),
+    ("18900326-BMA", "S"), ("18900507-BMA", ""),
+]
 par_serie = {
     serie: [re.sub(r"\D", "", row["groupes"]) for row in rows
             if row["image"].endswith("-" + serie)]

@@ -152,6 +152,16 @@ def decode(cle, chiffre):
         return decode_louis_paris(chiffre)
     if cle == "abrégé":
         return chiffre
+    if cle == "2-1898":
+        table = {str(i): lettre for i, lettre in enumerate("abcdefghijklmnopqrstuvwxyz", 2)}
+
+        def lire_groupe(match):
+            groupe = match[0]
+            if groupe.startswith("⟦"):
+                return groupe[1:-1]
+            return "".join(table[nombre] for nombre in groupe.split())
+
+        return re.sub(r"⟦[^⟧]*⟧|[0-9]+(?: [0-9]+)*", lire_groupe, chiffre)
     if cle in ("47-signature", "47-numerique"):
         fin = re.search(r"\b(?:1847|8471|4718|7184)\.$", chiffre)
         if not fin:

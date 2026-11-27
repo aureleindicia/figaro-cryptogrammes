@@ -1,0 +1,6739 @@
+{
+  "columns": 70,
+  "coordinates": 1345,
+  "conflicts": {},
+  "source_sha256": {
+    "chatgpt_landais14_messages.json": "f07117113a4fb652c4631e5ca23dee367656249aec9ab79671e96c346fb13226",
+    "landais14_intercalaires.json": "d4421d1cc8852c7797672570438f55479b294850065d39fdaab5002fba95b96f",
+    "chatgpt_key15_landais.json": "36d6c48e150ec41051fd6631ef5619134836a93928341419ca85b630eb3ff872",
+    "chatgpt_landais14_messages_extended.py": "8548c4ec5601e2af3b7135f4ac57ae3b3a061451f8c368f3b8b7f7ff82466c12"
+  },
+  "entries": {
+    "61.1": {
+      "Bibliomancie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.2": {
+      "Bibliomane": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.3": {
+      "Bibliomanie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.4": {
+      "Bibliophile": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.5": {
+      "Bibliothécaire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.6": {
+      "Bibliothèque": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.7": {
+      "Biblique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.8": {
+      "Bibracté": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.9": {
+      "Bibus": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.10": {
+      "Bicéphale": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.11": {
+      "Biceps": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.12": {
+      "Biche": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.13": {
+      "Bicheries": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.14": {
+      "Bichet": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.15": {
+      "Bichette": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.16": {
+      "Bichon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.17": {
+      "Bichonner": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.18": {
+      "Bicoque": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.19": {
+      "Bicornu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.20": {
+      "Bicuspidé": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.21": {
+      "Bidet": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.22": {
+      "Bidon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.23": {
+      "Bief": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.24": {
+      "Bien": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.25": {
+      "Bien-aimé": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.26": {
+      "Bien-dire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.27": {
+      "Bien-disant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.28": {
+      "Bien-être": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.29": {
+      "Bienfaisance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.30": {
+      "Bienfaisant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.31": {
+      "Bienfait": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61.32": {
+      "Bienfaiteur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a1": {
+      "Taupe-grillon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a2": {
+      "Taupier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a3": {
+      "Taupière": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a4": {
+      "Taupin": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a5": {
+      "Taupinée ou Taupinière": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a6": {
+      "Taure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a7": {
+      "Taureador": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a8": {
+      "Taureau": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a9": {
+      "Taurobole": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a10": {
+      "Tauromachie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a11": {
+      "Tautochrone": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a12": {
+      "Tautochronisme": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a13": {
+      "Tautogramme": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a14": {
+      "Tautologie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a15": {
+      "Tautologique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a16": {
+      "Taux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a17": {
+      "Tavaïolle": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a18": {
+      "Taveler": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a19": {
+      "Tavelure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a20": {
+      "Taverne": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a21": {
+      "Tavernier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a22": {
+      "Taxateur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a23": {
+      "Taxation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a24": {
+      "Taxe": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a25": {
+      "Taxer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a26": {
+      "Taxidermie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a27": {
+      "Taxis": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a28": {
+      "Te": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a29": {
+      "Té": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a30": {
+      "Technique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a31": {
+      "Technologie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "532a32": {
+      "Technologique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a1": {
+      "Répercuter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a2": {
+      "Reperdre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a3": {
+      "Repère": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a4": {
+      "Répertoire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a5": {
+      "Repeser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a6": {
+      "Répétailler": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a7": {
+      "Répéter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a8": {
+      "Répétiteur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a9": {
+      "Répétition": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a10": {
+      "Repêtrer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a11": {
+      "Repeuplement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a12": {
+      "Repeupler": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a13": {
+      "Repic": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a14": {
+      "Repiquage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a15": {
+      "Repiquer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a16": {
+      "Répit": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a17": {
+      "Replacer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a18": {
+      "Replanter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a19": {
+      "Replâtrage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a20": {
+      "Replâtrer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a21": {
+      "Replet": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a22": {
+      "Réplétion": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a23": {
+      "Repli": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a24": {
+      "Replier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a25": {
+      "Réplique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a26": {
+      "Répliquer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a27": {
+      "Replonger": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a28": {
+      "Repolir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a29": {
+      "Repolon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a30": {
+      "Répondant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a31": {
+      "Répondre (vn.)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "471a32": {
+      "Répondre (va. n.)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "46.1": {
+      "Avarice": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "46.2": {
+      "Avaricieux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "46.3": {
+      "Avarie (dommage)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "46.4": {
+      "Avarie (dommage par avarie)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "46.5": {
+      "A-vau-l'eau": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "46.6": {
+      "Ave ou Ave Maria": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "46.7": {
+      "Avec": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "46.8": {
+      "Aveindre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.1": {
+      "Particulièrement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.2": {
+      "Partie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.3": {
+      "Partiel": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.4": {
+      "Partiellement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.5": {
+      "Partir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.6": {
+      "Partisan": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.7": {
+      "Partitif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.8": {
+      "Partition": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.9": {
+      "Partiner": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.10": {
+      "Partout": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.11": {
+      "Parturition": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.12": {
+      "Parulie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.13": {
+      "Parure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.14": {
+      "Parvenir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.15": {
+      "Parvenu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.16": {
+      "Parvis": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.17": {
+      "Pas (nom)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "400.18": {
+      "Pas (adv.)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.1": {
+      "Jasminé": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.2": {
+      "Jaspe": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.3": {
+      "Jasper": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.4": {
+      "Jaspure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.5": {
+      "Jatte": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.6": {
+      "Jattée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.7": {
+      "Jauge": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.8": {
+      "Jaugeage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.9": {
+      "Jauger": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.10": {
+      "Jaugeur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.11": {
+      "Jaunâtre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.12": {
+      "Jaune": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.13": {
+      "Jaunir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.14": {
+      "Jaunissant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.15": {
+      "Jaunisse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.16": {
+      "Javart": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.17": {
+      "Javeau": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.18": {
+      "Javeler": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.19": {
+      "Javeleur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.20": {
+      "Javeline": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.21": {
+      "Javelle": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.22": {
+      "Javelot": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.23": {
+      "Je": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.24": {
+      "Jeannette": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.25": {
+      "Jécoraire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.26": {
+      "Jectigation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.27": {
+      "Jectisses": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.28": {
+      "Jéhovah": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.29": {
+      "Jéjunum": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.30": {
+      "Jérémiade": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.31": {
+      "Jésuite": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.32": {
+      "Jésuitique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.33": {
+      "Jésuitisme": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.34": {
+      "Jésus": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.35": {
+      "Jet": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317.36": {
+      "Jeté": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a1": {
+      "Jetée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a2": {
+      "Jeter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a3": {
+      "Jeton": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a4": {
+      "Jeu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a5": {
+      "Jeudi": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a6": {
+      "Jeun": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a7": {
+      "Jeune": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a8": {
+      "Jeûne": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a9": {
+      "Jeunement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a10": {
+      "Jeûner": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a11": {
+      "Jeunesse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a12": {
+      "Jeunet": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a13": {
+      "Jeûneur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a14": {
+      "Joaillerie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a15": {
+      "Joaillier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a16": {
+      "Jobard": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a17": {
+      "Jockey": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a18": {
+      "Jocko": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a19": {
+      "Jocrisse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a20": {
+      "Joie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a21": {
+      "Joignant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a22": {
+      "Joindre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "317a23": {
+      "Joint": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.1": {
+      "Embrancher": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.2": {
+      "Embraquer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.3": {
+      "Embrasement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.4": {
+      "Embraser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.5": {
+      "Embrasse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.6": {
+      "Embrassade": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.7": {
+      "Embrassement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.8": {
+      "Embrasser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.9": {
+      "Embrasseur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.10": {
+      "Embrassure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.11": {
+      "Embrasure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.12": {
+      "Embrenner": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.13": {
+      "Embrèvement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.14": {
+      "Embrever": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.15": {
+      "Embrigader": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.16": {
+      "Embrocation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.17": {
+      "Embrocher": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.18": {
+      "Embrouillement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.19": {
+      "Embrouiller": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.20": {
+      "Embruiné": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.21": {
+      "Embrumé": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.22": {
+      "Embruncher": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.23": {
+      "Embrunir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.24": {
+      "Embryon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.25": {
+      "Embûche": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.26": {
+      "Embu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.27": {
+      "Embuscade": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.28": {
+      "Embusquer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.29": {
+      "Émender": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.30": {
+      "Émeraude": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.31": {
+      "Émergent": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.32": {
+      "Émeri": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "199.33": {
+      "Émérillon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a1": {
+      "Lesquelles": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a2": {
+      "Lérot": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a3": {
+      "Les": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a4": {
+      "Lèse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a5": {
+      "Léser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a6": {
+      "Lésine": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a7": {
+      "Lésiner": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a8": {
+      "Lésinerie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a9": {
+      "Lésineur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a10": {
+      "Lésion": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a11": {
+      "Lessivage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a12": {
+      "Lessive": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a13": {
+      "Lessiver": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a14": {
+      "Lest": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a15": {
+      "Lestage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a16": {
+      "Leste": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a17": {
+      "Lestement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a18": {
+      "Lester": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a19": {
+      "Lesteur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a20": {
+      "Léthargie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a21": {
+      "Léthargique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a22": {
+      "Léthifère": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a23": {
+      "Lettre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a24": {
+      "Lettré": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a25": {
+      "Lettrine": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a26": {
+      "Leucée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a27": {
+      "Leucome": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a28": {
+      "Leucorrhée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "328a29": {
+      "Leude": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.1": {
+      "Départir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.2": {
+      "Dépasser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.3": {
+      "Dépavage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.4": {
+      "Dépaver": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.5": {
+      "Dépayser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.6": {
+      "Dépècement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.7": {
+      "Dépecer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.8": {
+      "Dépeceur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.9": {
+      "Dépêche": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.10": {
+      "Dépêcher": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.11": {
+      "Dépeçoir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.12": {
+      "Dépeindre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.13": {
+      "Dépenaillé": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.14": {
+      "Dépenaillement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.15": {
+      "Dépendamment": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.16": {
+      "Dépendance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.17": {
+      "Dépendant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.18": {
+      "Dépendre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.19": {
+      "Dépens": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.20": {
+      "Dépense": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.21": {
+      "Dépenser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.22": {
+      "Dépensier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.23": {
+      "Déperdition": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.24": {
+      "Dépérir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.25": {
+      "Dépérissement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.26": {
+      "Dépêtrer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.27": {
+      "Dépeuplement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.28": {
+      "Dépeupler": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.29": {
+      "Dépiécer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.30": {
+      "Dépilatif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.31": {
+      "Dépilation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.32": {
+      "Dépilatoire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.33": {
+      "Dépiler": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.34": {
+      "Dépiquage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "166.35": {
+      "Dépiquer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.1": {
+      "Admonition": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.2": {
+      "Adné": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.3": {
+      "Adolescence": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.4": {
+      "Adolescent": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.5": {
+      "Adonien": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.6": {
+      "Adonis": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.7": {
+      "Adoniser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.8": {
+      "Adonner": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.9": {
+      "Adoptable": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.10": {
+      "Adoptant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.11": {
+      "Adopter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.12": {
+      "Adoptif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.13": {
+      "Adoption": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.14": {
+      "Adorable": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.15": {
+      "Adorateur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.16": {
+      "Adoratif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.17": {
+      "Adoration": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.18": {
+      "Adorer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.19": {
+      "Ados": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.20": {
+      "Adosser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.21": {
+      "Adouber": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.22": {
+      "Adouci": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.23": {
+      "Adoucir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.24": {
+      "Adoucissage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.25": {
+      "Adoucissant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.26": {
+      "Adoucissement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.27": {
+      "Adoucisseur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.28": {
+      "Adoué": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.29": {
+      "Ad patres": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.30": {
+      "Adragant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.31": {
+      "Ad rem": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.32": {
+      "Adresse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.33": {
+      "Adresser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.34": {
+      "Adroit": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.35": {
+      "Adroitement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.36": {
+      "Adulaire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.37": {
+      "Adulateur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10.38": {
+      "Adulation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.1": {
+      "Supposer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.2": {
+      "Supposition": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.3": {
+      "Suppositoire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.4": {
+      "Suppôt": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.5": {
+      "Suppression": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.6": {
+      "Supprimer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.7": {
+      "Suppuratif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.8": {
+      "Suppuration": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.9": {
+      "Suppurer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.10": {
+      "Supputation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.11": {
+      "Supputer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.12": {
+      "Suprématie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.13": {
+      "Suprême": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.14": {
+      "Sur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.15": {
+      "Sur (adj)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.16": {
+      "Sûr": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.17": {
+      "Surabondamment": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.18": {
+      "Surabondance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.19": {
+      "Surabondant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.20": {
+      "Surabonder": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.21": {
+      "Suracheter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.22": {
+      "Suraigu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.23": {
+      "Surajouter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.24": {
+      "Sural": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.25": {
+      "Suraller": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.26": {
+      "Surandouiller": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.27": {
+      "Surannation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.28": {
+      "Suranné": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.29": {
+      "Suranner": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "523.30": {
+      "Sur-arbitre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a1": {
+      "Diligent": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a2": {
+      "Diligenter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a3": {
+      "Diluvien": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a4": {
+      "Dimanche": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a5": {
+      "Dîme": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a6": {
+      "Dimension": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a7": {
+      "Dîmer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a8": {
+      "Dimètre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a9": {
+      "Dîmeur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a10": {
+      "Diminuer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a11": {
+      "Diminutif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a12": {
+      "Diminution": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a13": {
+      "Dimissoire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a14": {
+      "Dimissorial": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a15": {
+      "Dinanderie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a16": {
+      "Dinandier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a17": {
+      "Dinatoire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a18": {
+      "Dinde": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a19": {
+      "Dindon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a20": {
+      "Dindonneau": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a21": {
+      "Dindonnier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a22": {
+      "Dinée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a23": {
+      "Dîner ou Dîné": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a24": {
+      "Dîner (v)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a25": {
+      "Dînette": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a26": {
+      "Dîneur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a27": {
+      "Diocésain": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a28": {
+      "Diocèse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "177a29": {
+      "Dioecie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a1": {
+      "Doucin": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a2": {
+      "Doucine": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a3": {
+      "Doucir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a4": {
+      "Doué": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a5": {
+      "Douelle": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a6": {
+      "Douer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a7": {
+      "Douille": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a8": {
+      "Douillet": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a9": {
+      "Douillette": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a10": {
+      "Douillettement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a11": {
+      "Douillon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a12": {
+      "Douleur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a13": {
+      "Douloir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a14": {
+      "Douloureusement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a15": {
+      "Douloureux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a16": {
+      "Doute": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a17": {
+      "Douter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a18": {
+      "Douteusement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a19": {
+      "Douteux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a20": {
+      "Douvain": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a21": {
+      "Douve": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a22": {
+      "Douvée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a23": {
+      "Douvelle": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a24": {
+      "Doux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a25": {
+      "Doux (adv)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a26": {
+      "Douzain": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a27": {
+      "Douzaine": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a28": {
+      "Douze": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a29": {
+      "Douzième": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a30": {
+      "Douzièmement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a31": {
+      "Doxologie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a32": {
+      "Doyen": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "184a33": {
+      "Doyenne": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a1": {
+      "Hétérophylle": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a2": {
+      "Hétéroptère": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a3": {
+      "Hétéroscien": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a4": {
+      "Hetman": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a5": {
+      "Hêtre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a6": {
+      "Heu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a7": {
+      "Heur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a8": {
+      "Heure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a9": {
+      "Heureusement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a10": {
+      "Heureux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a11": {
+      "Heurt": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a12": {
+      "Heurtement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a13": {
+      "Heurtequin": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a14": {
+      "Heurter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a15": {
+      "Heurtoir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a16": {
+      "Heuse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a17": {
+      "Hexaèdre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a18": {
+      "Hexagone": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a19": {
+      "Hexagynie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a20": {
+      "Hexagynique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a21": {
+      "Hexaméron": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a22": {
+      "Hexamètre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a23": {
+      "Hexandrie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a24": {
+      "Hexandrique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a25": {
+      "Hexapétale": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "282a26": {
+      "Hexaphylle": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a1": {
+      "Vouge": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a2": {
+      "Vouloir (v)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a3": {
+      "Vouloir (n)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a4": {
+      "Vous": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a5": {
+      "Voussoir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a6": {
+      "Voussure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a7": {
+      "Voûte": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a8": {
+      "Voûté": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a9": {
+      "Voûter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a10": {
+      "Voûture": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "575a11": {
+      "Voyage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a1": {
+      "Bien-fonds": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a2": {
+      "Bienheureux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a3": {
+      "Biennal": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a4": {
+      "Bienséamment": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a5": {
+      "Bienséance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a6": {
+      "Bienséant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a7": {
+      "Bien-tenu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a8": {
+      "Bientôt": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a9": {
+      "Bienveillance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a10": {
+      "Bienveillant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a11": {
+      "Bienvenu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a12": {
+      "Bienvenue": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a13": {
+      "Bigal": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a14": {
+      "Bière (cercueil)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a15": {
+      "Bière (boisson)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a16": {
+      "Biez": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a17": {
+      "Biffer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a18": {
+      "Biffure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a19": {
+      "Bifide": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a20": {
+      "Bifolié": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a21": {
+      "Biforme": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a22": {
+      "Bifteck": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a23": {
+      "Bifurcation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a24": {
+      "Bifurqué": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "61a25": {
+      "Bifurquer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a1": {
+      "Aduler": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a2": {
+      "Adulte": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a3": {
+      "Adultération": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a4": {
+      "Adultère": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a5": {
+      "Adultérer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a6": {
+      "Adultérin": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a7": {
+      "Aduste": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a8": {
+      "Adustion": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a9": {
+      "Advenir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a10": {
+      "Adventice": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a11": {
+      "Adventif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a12": {
+      "Adverbe": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a13": {
+      "Adverbial": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a14": {
+      "Adverbialement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a15": {
+      "Adverbialité": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a16": {
+      "Adversaire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a17": {
+      "Adversatif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "10a18": {
+      "Adverse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.1": {
+      "Maternel": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.2": {
+      "Maternellement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.3": {
+      "Maternité": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.4": {
+      "Mathématicien": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.5": {
+      "Mathématique (n)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.6": {
+      "Mathématique (adj)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.7": {
+      "Mathématiquement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.8": {
+      "Matière": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.9": {
+      "Matin (chien)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349.10": {
+      "Matin (jour)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a1": {
+      "Maturation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a2": {
+      "Mature": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a3": {
+      "Maturité": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a4": {
+      "Matutinal": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a5": {
+      "Maudire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a6": {
+      "Maudisson": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a7": {
+      "Maudit": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a8": {
+      "Maugréer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a9": {
+      "Maupiteux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "349a10": {
+      "Maure": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.1": {
+      "Boiteux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.2": {
+      "Boîtier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.3": {
+      "Bol ou Bolus": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.4": {
+      "Bolaire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.5": {
+      "Bolero": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.6": {
+      "Bolet": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.7": {
+      "Bolide": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.8": {
+      "Bollandiste": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.9": {
+      "Bombardon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.10": {
+      "Bombance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.11": {
+      "Bombarde": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.12": {
+      "Bombardement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.13": {
+      "Bombarder": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.14": {
+      "Bombardier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.15": {
+      "Bombasin": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.16": {
+      "Bombe": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.17": {
+      "Bombé": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.18": {
+      "Bomber": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.19": {
+      "Bon (adj)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "66.20": {
+      "Bon (interj)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a1": {
+      "Compagnie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a2": {
+      "Compagnon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a3": {
+      "Compagnonnage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a4": {
+      "Comparable": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a5": {
+      "Comparaison": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a6": {
+      "Comparaître": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a7": {
+      "Comparant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a8": {
+      "Comparatif": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a9": {
+      "Comparativement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a10": {
+      "Comparer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a11": {
+      "Comparoir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a12": {
+      "Comparse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a13": {
+      "Compartiment": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a14": {
+      "Compartiteur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a15": {
+      "Comparution": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a16": {
+      "Compas": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a17": {
+      "Compassé": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a18": {
+      "Compassement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a19": {
+      "Compasser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a20": {
+      "Compassion": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a21": {
+      "Compatibilité": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a22": {
+      "Compatible": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "119a23": {
+      "Compatir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.1": {
+      "Chabraque": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.2": {
+      "Chacal": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.3": {
+      "Chacart": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.4": {
+      "Chachacha": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.5": {
+      "Chaconne": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.6": {
+      "Chacun": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.7": {
+      "Chaféronnée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.8": {
+      "Chafouin": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.9": {
+      "Chagrin (affliction)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.10": {
+      "Chagrin (cuir)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98.11": {
+      "Chagrin (adj)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a1": {
+      "Châle": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a2": {
+      "Chalet (Alpes)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a3": {
+      "Chalet (maison)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a4": {
+      "Chaleur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a5": {
+      "Chaleureusement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a6": {
+      "Chaleureux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a7": {
+      "Chalier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a8": {
+      "Chalit": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a9": {
+      "Chalon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a10": {
+      "Chaloupe": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "98a11": {
+      "Chalumeau": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "450a1": {
+      "Quittance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "450a2": {
+      "Quittancer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "450a3": {
+      "Quitte": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "450a4": {
+      "Quittement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "450a5": {
+      "Quitter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a1": {
+      "Endosseur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a2": {
+      "Endroit": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a3": {
+      "Enduire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a4": {
+      "Enduit": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a5": {
+      "Endurant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a6": {
+      "Endurcir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a7": {
+      "Endurcissement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a8": {
+      "Endurer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a9": {
+      "Énergie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a10": {
+      "Énergique": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a11": {
+      "Énergiquement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a12": {
+      "Énergumène": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a13": {
+      "Énervation": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a14": {
+      "Énerver": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a15": {
+      "Enfaîteau": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a16": {
+      "Enfaîtement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a17": {
+      "Enfaîter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a18": {
+      "Enfance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "204a19": {
+      "Enfant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462.1": {
+      "Rectum": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462.2": {
+      "Reçu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "173.1": {
+      "Détumescence": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "173.2": {
+      "Deuil": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "173.3": {
+      "Deutéronome": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "173.4": {
+      "Deutéropathie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "173.5": {
+      "Deuve": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "173.6": {
+      "Deux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a1": {
+      "Parasitisme": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a2": {
+      "Parasol": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a3": {
+      "Parasitaire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a4": {
+      "Paratitles": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a5": {
+      "Paratonnerre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a6": {
+      "Paravent": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a7": {
+      "Parbleu": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a8": {
+      "Parc": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a9": {
+      "Parcage": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a10": {
+      "Parcellaire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a11": {
+      "Parcelle": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a12": {
+      "Parceller": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a13": {
+      "Parce que": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a14": {
+      "Parchemin": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a15": {
+      "Parcheminerie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a16": {
+      "Parcheminier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a17": {
+      "Parcimonie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a18": {
+      "Parcimonieux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a19": {
+      "Parcourir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a20": {
+      "Parcours": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a21": {
+      "Pardessus": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "397a22": {
+      "Pardon": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a1": {
+      "Redescendre": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a2": {
+      "Redevable": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a3": {
+      "Redevance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a4": {
+      "Redevancier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a5": {
+      "Redevenir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a6": {
+      "Redevoir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a7": {
+      "Rédhibition": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a8": {
+      "Rédhibitoire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a9": {
+      "Rédiger": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a10": {
+      "Rédimer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a11": {
+      "Redingote": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a12": {
+      "Redire": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a13": {
+      "Rediseur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a14": {
+      "Redite": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a15": {
+      "Redondance": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a16": {
+      "Redondant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a17": {
+      "Redonder": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a18": {
+      "Redonner": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a19": {
+      "Redorer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a20": {
+      "Redormir": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a21": {
+      "Redoublement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a22": {
+      "Redoubler": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a23": {
+      "Redoutable": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a24": {
+      "Redoute": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "462a25": {
+      "Redouter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "302a1": {
+      "Indiscernable": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "302a2": {
+      "Indisciplinable": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "302a3": {
+      "Indiscipline": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "302a4": {
+      "Indiscipliné": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "302a5": {
+      "Indiscret": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "302a6": {
+      "Indiscrètement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "302a7": {
+      "Indiscrétion": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "50a1": {
+      "Bajoque": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "50a2": {
+      "Bairam": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "50a3": {
+      "Baisemain": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "50a4": {
+      "Baisement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "50a5": {
+      "Baiser (nom)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "50a6": {
+      "Baiser (verbe)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.1": {
+      "Chasse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.2": {
+      "Châsse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.3": {
+      "Chassé": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.4": {
+      "Chasse-avant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.5": {
+      "Chasse-cousins": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.6": {
+      "Chasselas": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.7": {
+      "Chasse-marée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.8": {
+      "Chasse-mouches": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.9": {
+      "Chasse-mulet": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.10": {
+      "Chasse-pointes": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.11": {
+      "Chasser": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.12": {
+      "Chasseresse": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.13": {
+      "Chasseur": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.14": {
+      "Chassie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.15": {
+      "Chassieux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.16": {
+      "Châssis": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.17": {
+      "Chaste": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.18": {
+      "Chastement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.19": {
+      "Chasteté": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.20": {
+      "Chasuble": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.21": {
+      "Chasublier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102.22": {
+      "Chat": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a1": {
+      "Châtellenie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a2": {
+      "Chat-huant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a3": {
+      "Chatiable": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a4": {
+      "Châtier": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a5": {
+      "Chatière": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a6": {
+      "Châtiment": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a7": {
+      "Chatoiement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a8": {
+      "Chaton (chat)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a9": {
+      "Chaton (bague)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a10": {
+      "Chatouillement": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a11": {
+      "Chatouiller": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a12": {
+      "Chatouilleux": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a13": {
+      "Chatoyant": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a14": {
+      "Chatoyer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a15": {
+      "Châtrer": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a16": {
+      "Chatte": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a17": {
+      "Chattée": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a18": {
+      "Chattemite": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a19": {
+      "Chatter": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a20": {
+      "Chatterie": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a21": {
+      "Chaud (adj)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "102a22": {
+      "Chaud (adv)": [
+        "chatgpt_landais14_messages.json"
+      ]
+    },
+    "42.1": {
+      "Attacher": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.2": {
+      "Attaquable": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.3": {
+      "Attaquant": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.4": {
+      "Attaque": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.5": {
+      "Attaquer": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.6": {
+      "Attarder": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.7": {
+      "Atteindre": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.8": {
+      "Atteinte": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.9": {
+      "Attelage": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.10": {
+      "Atteler": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.11": {
+      "Attelle": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.12": {
+      "Attenant (adj.)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.13": {
+      "Attenant (adv.)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.14": {
+      "Attendre": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.15": {
+      "Attendrir": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.16": {
+      "Attendrissant": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.17": {
+      "Attendrissement": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.18": {
+      "Attendu": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.19": {
+      "Attentat": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.20": {
+      "Attentatoire": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.21": {
+      "Attente": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.22": {
+      "Attenter": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.23": {
+      "Attentif": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.24": {
+      "Attention": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.25": {
+      "Attentionné": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.26": {
+      "Attentivement": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.27": {
+      "Atténuant": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.28": {
+      "Atténuation": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.29": {
+      "Atténuer": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.30": {
+      "Atterrage": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.31": {
+      "Atterrer": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.32": {
+      "Atterrir": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.33": {
+      "Atterrissage": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.34": {
+      "Atterrissement": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.35": {
+      "Attestation": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "42.36": {
+      "Attester": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a1": {
+      "Audition": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a2": {
+      "Auditoire": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a3": {
+      "Auffe": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a4": {
+      "Auge": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a5": {
+      "Augée": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a6": {
+      "Auger": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a7": {
+      "Auget": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a8": {
+      "Augment": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a9": {
+      "Augmentatif": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a10": {
+      "Augmentation": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a11": {
+      "Augmenter": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a12": {
+      "Augural": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a13": {
+      "Augure": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a14": {
+      "Augurer": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a15": {
+      "Auguste": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a16": {
+      "Augustin": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a17": {
+      "Augustin (Saint-)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a18": {
+      "Aujourd’hui": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a19": {
+      "Aulique": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a20": {
+      "Aumailles": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a21": {
+      "Aumée": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a22": {
+      "Aumône": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a23": {
+      "Aumôner": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a24": {
+      "Aumônerie": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a25": {
+      "Aumônier": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a26": {
+      "Aumônière": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a27": {
+      "Aumusse ou Aumuce": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a28": {
+      "Aunage": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a29": {
+      "Aunaie": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a30": {
+      "Aune (arbre)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a31": {
+      "Aune (mesure)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a32": {
+      "Aunée (plante)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a33": {
+      "Aunée (mesurage)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a34": {
+      "Auner": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a35": {
+      "Aunette": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "43a36": {
+      "Auneur": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a1": {
+      "Jureur": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a2": {
+      "Juridiction": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a3": {
+      "Juridictionnel": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a4": {
+      "Juridique": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a5": {
+      "Juridiquement": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a6": {
+      "Jurisconsulte": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a7": {
+      "Jurisprudence": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a8": {
+      "Juriste": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a9": {
+      "Juron": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a10": {
+      "Jury": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a11": {
+      "Jus": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a12": {
+      "Jusant": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a13": {
+      "Jusée": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a14": {
+      "Jusque ou Jusques": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a15": {
+      "Jusquiame": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a16": {
+      "Jussion": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a17": {
+      "Justaucorps": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a18": {
+      "Juste": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a19": {
+      "Justement": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a20": {
+      "Justesse": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a21": {
+      "Justice": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a22": {
+      "Justiciable": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a23": {
+      "Justicier (nom)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a24": {
+      "Justicier (verbe)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a25": {
+      "Justifiable": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a26": {
+      "Justifiant": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a27": {
+      "Justificatif": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a28": {
+      "Justification": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a29": {
+      "Justifier": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a30": {
+      "Juteux": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a31": {
+      "Juvénil": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a32": {
+      "Juxtaposer (se)": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "319a33": {
+      "Juxtaposition": [
+        "landais14_intercalaires.json"
+      ]
+    },
+    "15a1": {
+      "Aîné": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a2": {
+      "Aînesse": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a3": {
+      "Ains": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a4": {
+      "Ainsi": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a5": {
+      "Air": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a6": {
+      "Airain": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a7": {
+      "Aire": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a8": {
+      "Airée": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a9": {
+      "Airelle": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a10": {
+      "Airer": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a11": {
+      "Airure": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a12": {
+      "Ais": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a13": {
+      "Aisance": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a14": {
+      "Aise (nom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a15": {
+      "Aise (adj.)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a16": {
+      "Aisé": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a17": {
+      "Aisément": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a18": {
+      "Aisselle": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a19": {
+      "Aisson": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a20": {
+      "Ajonc": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a21": {
+      "Ajournement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a22": {
+      "Ajourner": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a23": {
+      "Ajouté": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a24": {
+      "Ajoutée": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a25": {
+      "Ajouter": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a26": {
+      "Ajoutoir": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a27": {
+      "Ajustage": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "15a28": {
+      "Ajustement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a1": {
+      "Déménagement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a2": {
+      "Déménager": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a3": {
+      "Démence": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a4": {
+      "Démener": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a5": {
+      "Démenti": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a6": {
+      "Démentir": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a7": {
+      "Démérite": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a8": {
+      "Démériter": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a9": {
+      "Démesuré": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a10": {
+      "Démesurément": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a11": {
+      "Démettre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a12": {
+      "Démeublement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a13": {
+      "Démeubler": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a14": {
+      "Demeurant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a15": {
+      "Demeure": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a16": {
+      "Demeurer": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a17": {
+      "Demi (adj.)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "163a18": {
+      "Demi (adv.)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a1": {
+      "Gazonnant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a2": {
+      "Gazonnement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a3": {
+      "Gazonner": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a4": {
+      "Gazonneux": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a5": {
+      "Gazouillement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a6": {
+      "Gazouiller": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a7": {
+      "Gazouillis": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a8": {
+      "Geai": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a9": {
+      "Géant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a10": {
+      "Gecko": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a11": {
+      "Géhenne": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a12": {
+      "Geindre (verbe)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a13": {
+      "Geindre (nom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a14": {
+      "Gélasin": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a15": {
+      "Gélatine": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a16": {
+      "Gélatineux": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "258a17": {
+      "Gelée": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.1": {
+      "Leur (nom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.2": {
+      "Leur (pronom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.3": {
+      "Leurre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.4": {
+      "Leurrer": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.5": {
+      "Levain": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.6": {
+      "Levant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.7": {
+      "Levanti": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.8": {
+      "Levantin": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.9": {
+      "Levantine": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.10": {
+      "Lève": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.11": {
+      "Levée": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.12": {
+      "Lever (nom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.13": {
+      "Lever (verbe)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.14": {
+      "Lever-Dieu": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.15": {
+      "Leveur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.16": {
+      "Léviathan": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.17": {
+      "Levier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.18": {
+      "Lévière": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.19": {
+      "Lévigation": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.20": {
+      "Léviger": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.21": {
+      "Lévite": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.22": {
+      "Lévitique": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.23": {
+      "Levrauder": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.24": {
+      "Levraut": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329.25": {
+      "Lèvre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a1": {
+      "Levron": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a2": {
+      "Levûre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a3": {
+      "Lexicographe": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a4": {
+      "Lexicographie": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a5": {
+      "Lexicographique": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a6": {
+      "Lexicologie": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a7": {
+      "Lexique": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a8": {
+      "Lez": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a9": {
+      "Lézard": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a10": {
+      "Lézarde": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a11": {
+      "Lézardé": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a12": {
+      "Liais": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a13": {
+      "Liaison": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a14": {
+      "Liaisonner": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a15": {
+      "Liane": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a16": {
+      "Liant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a17": {
+      "Liard": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a18": {
+      "Liarder": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a19": {
+      "Liardeur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a20": {
+      "Liasse": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a21": {
+      "Libage": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a22": {
+      "Liban": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a23": {
+      "Libation": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a24": {
+      "Libelle": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "329a25": {
+      "Libeller": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.1": {
+      "Méprisable": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.2": {
+      "Méprisablement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.3": {
+      "Méprisant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.4": {
+      "Méprise": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.5": {
+      "Mépriser": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.6": {
+      "Mer": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.7": {
+      "Mercantile": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.8": {
+      "Mercantilement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.9": {
+      "Mercenaire": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.10": {
+      "Mercenairement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.11": {
+      "Mercerie": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "353.12": {
+      "Merci": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "373.1": {
+      "Nettoiement ou Nettoyage": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "373.2": {
+      "Nettoyer": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "373.3": {
+      "Neuf (numéral)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "380.1": {
+      "Obusier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "380.2": {
+      "Obvier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "380.3": {
+      "Obvoluté": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "380.4": {
+      "Occase": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "380.5": {
+      "Occasion": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a1": {
+      "Pastiche": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a2": {
+      "Pastillage": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a3": {
+      "Pastille": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a4": {
+      "Pastoral": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a5": {
+      "Pastorale": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a6": {
+      "Pastoralement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a7": {
+      "Pastoreau": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a8": {
+      "Pat": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a9": {
+      "Pât": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a10": {
+      "Patache": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a11": {
+      "Patagon": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a12": {
+      "Pataraffe": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a13": {
+      "Patard": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a14": {
+      "Patate": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a15": {
+      "Patatras": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a16": {
+      "Pataud": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a17": {
+      "Patauger": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a18": {
+      "Pâte": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "401a19": {
+      "Pâté": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a1": {
+      "Pennatifide": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a2": {
+      "Penne": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a3": {
+      "Penné": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a4": {
+      "Pennon": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a5": {
+      "Pénombre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a6": {
+      "Pensant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a7": {
+      "Pensée": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a8": {
+      "Penser (nom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "406a9": {
+      "Penser (verbe)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "411a1": {
+      "Pétillement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "411a2": {
+      "Pétiller": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "411a3": {
+      "Pétiolaire": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "411a4": {
+      "Pétiole": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "411a5": {
+      "Pétiolé": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "411a6": {
+      "Petit": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a1": {
+      "Principalité": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a2": {
+      "Principauté": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a3": {
+      "Principe": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a4": {
+      "Principicule ou Principion": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a5": {
+      "Printanier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a6": {
+      "Printanière": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a7": {
+      "Printemps": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a8": {
+      "Priori (à)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a9": {
+      "Priorité": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a10": {
+      "Prise": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a11": {
+      "Prisée": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a12": {
+      "Priser": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a13": {
+      "Priseur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a14": {
+      "Prismatique": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a15": {
+      "Prisme": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a16": {
+      "Prison": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a17": {
+      "Prisonnier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a18": {
+      "Privatif": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a19": {
+      "Privation": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a20": {
+      "Privativement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a21": {
+      "Privauté": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a22": {
+      "Privé (nom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a23": {
+      "Privé (adj.)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a24": {
+      "Privément": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a25": {
+      "Priver": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "436a26": {
+      "Privilège": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "437.1": {
+      "Privilégié": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "437.2": {
+      "Prix": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "437.3": {
+      "Probabilisme": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "437.4": {
+      "Probabiliste": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "437.5": {
+      "Probabilité": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "437.6": {
+      "Probable": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "437.7": {
+      "Probablement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.1": {
+      "Provisionnel": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.2": {
+      "Provisionnellement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.3": {
+      "Provisoire": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.4": {
+      "Provisoirement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.5": {
+      "Provisorat": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.6": {
+      "Provocateur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.7": {
+      "Provocation": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.8": {
+      "Provoquer": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.9": {
+      "Proximité": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.10": {
+      "Prude": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.11": {
+      "Prudemment": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "442.12": {
+      "Prudence": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.1": {
+      "Quartinier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.2": {
+      "Quartz": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.3": {
+      "Quartzeux": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.4": {
+      "Quasi": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.5": {
+      "Quasi-contrat": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.6": {
+      "Quasi-délit": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.7": {
+      "Quasimodo": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.8": {
+      "Quaternaire": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.9": {
+      "Quaterne": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.10": {
+      "Quatorze": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.11": {
+      "Quatorzième": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.12": {
+      "Quatorzièmement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.13": {
+      "Quatrain": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448.14": {
+      "Quatre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a1": {
+      "Quémander": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a2": {
+      "Quémandeur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a3": {
+      "Qu'en-dira-t-on": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a4": {
+      "Quenotte": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a5": {
+      "Quenouille": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a6": {
+      "Quenouillée": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a7": {
+      "Quenouillette": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a8": {
+      "Quérable": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a9": {
+      "Quercitron": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a10": {
+      "Querelle": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a11": {
+      "Quereller": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a12": {
+      "Querelleur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a13": {
+      "Quérir": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "448a14": {
+      "Questeur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.1": {
+      "Tenable": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.2": {
+      "Tenace": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.3": {
+      "Tenacement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.4": {
+      "Ténacité": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.5": {
+      "Tenaille": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.6": {
+      "Tenailler": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.7": {
+      "Tenaillon": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.8": {
+      "Tenancier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.9": {
+      "Tenant (adj.)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.10": {
+      "Tenant (nom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.11": {
+      "Ténare": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.12": {
+      "Tendance": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.13": {
+      "Tendant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.14": {
+      "Tendelet": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.15": {
+      "Tendelin": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.16": {
+      "Tender": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.17": {
+      "Tenderie": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.18": {
+      "Tendeur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.19": {
+      "Tendineux": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.20": {
+      "Tendon": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.21": {
+      "Tendre (adj.)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.22": {
+      "Tendre (verbe)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "534.23": {
+      "Tendrement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a1": {
+      "Terrasse": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a2": {
+      "Terrassement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a3": {
+      "Terrasser": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a4": {
+      "Terrasseux": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a5": {
+      "Terrassier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a6": {
+      "Terre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a7": {
+      "Terre-à-terre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a8": {
+      "Terreau": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a9": {
+      "Terreauter": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a10": {
+      "Terrein": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a11": {
+      "Terre-neuvier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a12": {
+      "Terre-plein": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a13": {
+      "Terrer": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a14": {
+      "Terrestre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a15": {
+      "Terrestréité": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a16": {
+      "Terreur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a17": {
+      "Terreux": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a18": {
+      "Terrible": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a19": {
+      "Terriblement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a20": {
+      "Terrien": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a21": {
+      "Terrier (adj.)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a22": {
+      "Terrier (nom)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a23": {
+      "Terrifier": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "535a24": {
+      "Terrine": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.1": {
+      "Velu": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.2": {
+      "Venaison": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.3": {
+      "Vénal": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.4": {
+      "Vénalement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.5": {
+      "Vénalité": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.6": {
+      "Venant": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.7": {
+      "Vendable": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.8": {
+      "Vendange": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.9": {
+      "Vendangeoir": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.10": {
+      "Vendangeoire": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.11": {
+      "Vendanger": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.12": {
+      "Vendangeur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.13": {
+      "Vendémiaire": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.14": {
+      "Vendetta": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.15": {
+      "Vendeur (vendresse)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.16": {
+      "Vendeur (euse)": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.17": {
+      "Vendication": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.18": {
+      "Vendiquer": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.19": {
+      "Vendition": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.20": {
+      "Vendre": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565.21": {
+      "Vendredi": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a1": {
+      "Vénerie": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a2": {
+      "Vénérien": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a3": {
+      "Venette": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a4": {
+      "Veneur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a5": {
+      "Venez-y-voir": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a6": {
+      "Vengeance": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a7": {
+      "Venger": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a8": {
+      "Vengeur": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a9": {
+      "Veniat": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a10": {
+      "Véniel": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a11": {
+      "Véniellement": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a12": {
+      "Veni-mecum": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a13": {
+      "Venimeux": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a14": {
+      "Venin": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "565a15": {
+      "Venir": [
+        "chatgpt_key15_landais.json"
+      ]
+    },
+    "428a1": {
+      "Possesseur": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a2": {
+      "Possessif": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a3": {
+      "Possession": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a4": {
+      "Possessoire": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a5": {
+      "Possibilité": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a6": {
+      "Possible": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a7": {
+      "Postal": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a8": {
+      "Postcommunion": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a9": {
+      "Postdate": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a10": {
+      "Postdater": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a11": {
+      "Postdiluvien": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "428a12": {
+      "Poste": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "37a1": {
+      "Arrivage": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "37a2": {
+      "Arrivée": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "156a1": {
+      "Décheveler": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "156a2": {
+      "Déchevêtrer": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "156a3": {
+      "Déchiffrable": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "156a4": {
+      "Déchiffrement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "156a5": {
+      "Déchiffrer": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.1": {
+      "Fâcher": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.2": {
+      "Fâcherie": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.3": {
+      "Fâcheusement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.4": {
+      "Fâcheux": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.5": {
+      "Facial": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.6": {
+      "Facies": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.7": {
+      "Facile": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.8": {
+      "Facilement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.9": {
+      "Facilité": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.10": {
+      "Faciliter": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.11": {
+      "Façon": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.12": {
+      "Faconde": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.13": {
+      "Façonné": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.14": {
+      "Façonner": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.15": {
+      "Façonnier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.16": {
+      "Fac-simile": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.17": {
+      "Factage": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.18": {
+      "Facteur": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.19": {
+      "Factice": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.20": {
+      "Factieux": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.21": {
+      "Faction": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.22": {
+      "Factionnaire": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.23": {
+      "Factorage": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.24": {
+      "Factorerie": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.25": {
+      "Factotum": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.26": {
+      "Factum": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "230.27": {
+      "Facture": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.1": {
+      "Coudre": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.2": {
+      "Coudrer": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.3": {
+      "Coudrette": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.4": {
+      "Coudrier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.5": {
+      "Couenne": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.6": {
+      "Couenneux": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.7": {
+      "Couet": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.8": {
+      "Couette": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.9": {
+      "Couguar": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.10": {
+      "Coulage": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.11": {
+      "Coulammment": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.12": {
+      "Coulant (n)": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.13": {
+      "Coulant (adj)": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.14": {
+      "Coulé": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.15": {
+      "Coulée": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.16": {
+      "Couler": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.17": {
+      "Coulette": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "138.18": {
+      "Couleur": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a1": {
+      "Titubation": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a2": {
+      "Tituber": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a3": {
+      "Titulaire": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a4": {
+      "Tmèse": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a5": {
+      "Toast": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a6": {
+      "Toaster": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a7": {
+      "Toc": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a8": {
+      "Tocan": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a9": {
+      "Tocane": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a10": {
+      "Tocsin": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a11": {
+      "Toddi": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a12": {
+      "Toge": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a13": {
+      "Tohu-bohu": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "540a14": {
+      "Toi": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a1": {
+      "Sanglier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a2": {
+      "Sanglon": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a3": {
+      "Sanglot": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a4": {
+      "Sangloter": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a5": {
+      "Sangsue": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a6": {
+      "Sanguification": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a7": {
+      "Sanguifier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a8": {
+      "Sanguin": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a9": {
+      "Sanguinaire": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a10": {
+      "Sanguine": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a11": {
+      "Sanguinolent": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a12": {
+      "Sanguisorbe": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a13": {
+      "Sanhédrin": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a14": {
+      "Sanicle": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a15": {
+      "Sanie": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a16": {
+      "Sanieux": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a17": {
+      "Sanitaire": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a18": {
+      "Sans": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a19": {
+      "Sans-cœur": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a20": {
+      "Sans-culotte": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a21": {
+      "Sanscrit": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a22": {
+      "Sansonnet": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a23": {
+      "Sans-peau": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "491a24": {
+      "Sans-souci": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a1": {
+      "Modérateur": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a2": {
+      "Modération": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a3": {
+      "Modéré": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a4": {
+      "Modérément": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a5": {
+      "Modérer": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a6": {
+      "Moderne": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a7": {
+      "Moderner": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a8": {
+      "Modeste": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a9": {
+      "Modestement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a10": {
+      "Modestie": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a11": {
+      "Modicité": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a12": {
+      "Modificatif": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a13": {
+      "Modification": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a14": {
+      "Modifier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a15": {
+      "Modillon": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a16": {
+      "Modique": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a17": {
+      "Modiquement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a18": {
+      "Modiste": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a19": {
+      "Modulation": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a20": {
+      "Module": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a21": {
+      "Moduler": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a22": {
+      "Moelle": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a23": {
+      "Moelleusement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a24": {
+      "Moelleux": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a25": {
+      "Moellon": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a26": {
+      "Moellonnier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a27": {
+      "Mœurs": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a28": {
+      "Mofette": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a29": {
+      "Mogilalisme": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "359a30": {
+      "Moi": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.1": {
+      "Écoutillon": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.2": {
+      "Écouvillon": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.3": {
+      "Écouvillonner": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.4": {
+      "Ecphractique": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.5": {
+      "Ecpiésme": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.6": {
+      "Écraigne": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.7": {
+      "Écran": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.8": {
+      "Écrancher": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.9": {
+      "Écrasant": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.10": {
+      "Écraser": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.11": {
+      "Écrémage": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.12": {
+      "Écrémer": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.13": {
+      "Écrémoire": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.14": {
+      "Écrénage": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.15": {
+      "Écréner": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.16": {
+      "Écrénoir": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.17": {
+      "Écrêter": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.18": {
+      "Écrevisse": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.19": {
+      "Écrier (s')": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.20": {
+      "Écrier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.21": {
+      "Écrieur": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.22": {
+      "Écrille": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.23": {
+      "Écrin": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193.24": {
+      "Écrire": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a1": {
+      "Écrouir": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a2": {
+      "Écrouissement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a3": {
+      "Écroulement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a4": {
+      "Écrouler": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a5": {
+      "Écroûter": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a6": {
+      "Écru": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a7": {
+      "Écrues": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a8": {
+      "Ecsarcome": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a9": {
+      "Ecthymose": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a10": {
+      "Ectopocyste": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a11": {
+      "Ectropion": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a12": {
+      "Ectylotique": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a13": {
+      "Ectype": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a14": {
+      "Écu": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a15": {
+      "Écubier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a16": {
+      "Écueil": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a17": {
+      "Écuelle": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a18": {
+      "Écuellée": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a19": {
+      "Écuisser": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a20": {
+      "Éculer": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a21": {
+      "Éculan": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a22": {
+      "Écumant": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a23": {
+      "Écume": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "193a24": {
+      "Écumer": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "356a1": {
+      "Mignon": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "356a2": {
+      "Mignonne": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.1": {
+      "Chêneau": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.2": {
+      "Chènevière": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.3": {
+      "Chènevis": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.4": {
+      "Chènevotte": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.5": {
+      "Chènevotter": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.6": {
+      "Chenil": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.7": {
+      "Chenille": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.8": {
+      "Chenillette": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.9": {
+      "Chénopodée": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.10": {
+      "Chenu": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.11": {
+      "Cheptel": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.12": {
+      "Cheptelier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104.13": {
+      "Cher": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a1": {
+      "Chevaler": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a2": {
+      "Chevaleresque": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a3": {
+      "Chevalerie": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a4": {
+      "Chevalet": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a5": {
+      "Chevalier": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a6": {
+      "Chevalière": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a7": {
+      "Chevaline": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a8": {
+      "Chevance": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a9": {
+      "Chevauchée": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a10": {
+      "Chevauchement": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a11": {
+      "Chevaucher": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a12": {
+      "Chevau-légers": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    },
+    "104a13": {
+      "Chevêche": [
+        "chatgpt_landais14_messages_extended.py"
+      ]
+    }
+  },
+  "limits": "Transcribed prefixes only, not a complete dictionary or independently validated new plaintext. All source alternatives retained."
+}

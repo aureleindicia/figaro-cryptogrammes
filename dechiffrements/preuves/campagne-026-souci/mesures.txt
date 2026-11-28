@@ -1,0 +1,8 @@
+wamerican	2020.12.07-4build1
+wfrench	1.2.9-1build1
+wogerman	1:2-40
+	User time (seconds): 29.18
+	System time (seconds): 0.13
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.38
+	Maximum resident set size (kbytes): 174984
+	Exit status: 0

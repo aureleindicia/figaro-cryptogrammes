@@ -1,0 +1,291 @@
+"""MIX25l: finite signed two-coefficient physical-index search.
+Independent offsets per message; optional one omitted distinct code.
+A result excludes only the declared finite coefficient box and index.
+"""
+from pathlib import Path
+from math import gcd
+from copy import deepcopy
+from chatgpt_mix25k_numeric import candidate_scales
+from chatgpt_mix25h_radix import checked_codes
+from chatgpt_mix25d_store import seal, unseal, digest, encode
+
+class ResumableUV:
+    def __init__(self,scope,rows,coordinates,*,bound,miss=0,pair_limit=1000000,guard=lambda:None):
+        if type(bound) is not int or not 2<=bound<=10000:raise ValueError("coefficient bound")
+        if type(pair_limit) is not int or pair_limit<1:raise ValueError("pair budget")
+        ids,_=checked_codes(scope,rows,guard)
+        for row in rows:
+            if "".join(c for c in row["cipher"] if "0"<=c<="9")!="".join(row["tokens"]):
+                raise ValueError("numeric payload mismatch")
+        self.groups=[sorted(set(map(int,row["tokens"]))) for row in rows]
+        self.scale=candidate_scales(self.groups,miss,guard)
+        if self.scale["status"]!="compatible_congruence":raise ValueError("unsupported code counts")
+        if not isinstance(coordinates,(list,tuple)) or not coordinates or len(coordinates)>10000 or any(not isinstance(p,(list,tuple)) or len(p)!=2 or any(type(x) is not int or abs(x)>10**6 for x in p) for p in coordinates):
+            raise ValueError("invalid index")
+        self.rows=sorted(set(map(tuple,coordinates)))
+        self.axis=tuple(range(-bound,-1))+tuple(range(2,bound+1))
+        self.total=len(self.axis)**2;self.limit=pair_limit;self.miss=miss
+        self.scales=set(self.scale["scales"])
+        q,r=zip(*self.rows);self.P=max(q)-min(q);self.R=max(r)-min(r)
+        self.minspan=max(min(s[-1]-s[0] for s in (g[:i]+g[i+1:] for i in range(len(g)))) if miss else g[-1]-g[0] for g in self.groups)
+        here=Path(__file__).resolve().parent
+        files=("chatgpt_mix25l_uv.py","chatgpt_mix25k_numeric.py","chatgpt_mix25h_radix.py","chatgpt_mix25d_store.py","chatgpt_mix25b_engine.py","chatgpt_mix25_scope.py","chatgpt_mix24_scope.py","chatgpt_mix25j_physical.py")
+        self.identity=digest(encode(dict(codec=1,rows=rows,index=self.rows,bound=bound,miss=miss,budget=pair_limit,scope=[sorted(getattr(scope,k)) for k in ("ids","stems","aliases","ciphers","texts")],sources={f:digest((here/f).read_bytes()) for f in files})))
+    def initial(self):
+        return seal(dict(codec=1,identity=self.identity,cursor=0,divisibility=0,span=0,geometry=0,checked=0,status="running",witness=None))
+    def validate(self,cp,guard=lambda:None):
+        s=unseal(cp)
+        if s.get("codec")!=1 or s.get("identity")!=self.identity:raise ValueError("foreign checkpoint")
+        fields=("cursor","divisibility","span","geometry","checked")
+        if any(type(s.get(k)) is not int or s[k]<0 for k in fields):raise ValueError("invalid counters")
+        n=s["cursor"]
+        if n>min(self.total,self.limit) or n!=sum(s[k] for k in fields[1:]):raise ValueError("cursor mismatch")
+        status=s["status"]
+        if status=="running" and (n>=min(self.total,self.limit) or s["witness"] is not None):raise ValueError("running state")
+        if status=="truncated" and (n!=self.limit or n>=self.total or s["witness"] is not None):raise ValueError("budget state")
+        if status=="impossible_in_box" and (n!=self.total or s["witness"] is not None):raise ValueError("exhaustion state")
+        if status=="compatible":
+            w=s["witness"]
+            if not isinstance(w,dict) or not n or s["checked"]!=1:raise ValueError("witness state")
+            u,v=self.pair(n-1)
+            if (w["U"],w["V"])!=(u,v) or len(w["messages"])!=len(self.groups):raise ValueError("witness mismatch")
+            for g,m in zip(self.groups,w["messages"]):
+                if sorted([x for x,q,r in m["coordinates"]]+m["omitted"])!=g or len(m["omitted"])>self.miss or any((q,r) not in self.rows or x!=m["C"]+u*q+v*r for x,q,r in m["coordinates"]):raise ValueError("bad witness")
+        elif status not in ("running","truncated","impossible_in_box"):raise ValueError("unknown state")
+        if status!="compatible" and s["checked"]!=0:raise ValueError("unexpected accepted count")
+        return s
+    def pair(self,n):
+        i,j=divmod(n,len(self.axis));return self.axis[i],self.axis[j]
+    def physical_alternatives(self,u,v,guard):
+        """Exact factorization for independent occurrences and distinct-code
+        mismatch budget. Empty fibers are mandatory mismatches; optional
+        omissions of matching codes are allowed up to the remaining budget.
+        No cross-message equality of physical locations is assumed.
+        """
+        index={}
+        for q,r in self.rows:
+            guard();index.setdefault(u*q+v*r,[]).append([q,r])
+        messages=[]
+        for g in self.groups:
+            seen=set();alternatives=[]
+            for i in range(0,2*self.miss+1,2):
+                d=g[i+1]-g[i]
+                for a in index:
+                    guard()
+                    if a+d not in index:continue
+                    c=g[i]-a
+                    if c in seen:continue
+                    seen.add(c)
+                    fibers=[];missing=0
+                    for x in g:
+                        guard();coords=index.get(x-c,[])
+                        fibers.append([x,coords])
+                        missing+=not coords
+                        if missing>self.miss:break
+                    else:
+                        alternatives.append(dict(C=c,fibers=fibers,
+                                                 optional_omissions=self.miss-missing))
+            if not alternatives:return None
+            messages.append(sorted(alternatives,key=lambda a:a["C"]))
+        return dict(U=u,V=v,messages=messages)
+
+    def fit(self,u,v,guard):
+        index={}
+        for q,r in self.rows:
+            guard();index.setdefault(u*q+v*r,(q,r))
+        result=[]
+        for g in self.groups:
+            found=None;seen=set()
+            # At least one of these disjoint pairs survives one omission.
+            for i in range(0,2*self.miss+1,2):
+                d=g[i+1]-g[i]
+                for a in index:
+                    guard()
+                    if a+d not in index:continue
+                    c=g[i]-a
+                    if c in seen:continue
+                    seen.add(c);fit=[];omitted=[]
+                    for x in g:
+                        guard()
+                        if x-c in index:fit.append([x,*index[x-c]])
+                        else:
+                            omitted.append(x)
+                            if len(omitted)>self.miss:break
+                    else:
+                        found=dict(C=c,coordinates=fit,omitted=omitted);break
+                if found is not None:break
+            if found is None:return None
+            result.append(found)
+        return dict(U=u,V=v,messages=result)
+    def batch(self,cp,guard,units=1):
+        if type(units) is not int or units<1:raise ValueError("units")
+        guard();s=deepcopy(self.validate(cp))
+        if s["status"]!="running":return cp,True
+        for _ in range(units):
+            guard();u,v=self.pair(s["cursor"])
+            if gcd(abs(u),abs(v)) not in self.scales:k="divisibility"
+            elif abs(u)*self.P+abs(v)*self.R<self.minspan:k="span"
+            else:
+                w=self.fit(u,v,guard)
+                if w is None:k="geometry"
+                else:k="checked";s.update(status="compatible",witness=w)
+            s[k]+=1;s["cursor"]+=1
+            if s["status"]=="compatible":break
+            if s["cursor"]==self.total:s["status"]="impossible_in_box";break
+            if s["cursor"]==self.limit:s["status"]="truncated";break
+        guard();return seal(s),s["status"]!="running"
+    def result(self,cp):return deepcopy(self.validate(cp))
+    def scheduled_batch(self,scheduler,job,units=1):
+        return scheduler.run_one(job,self.identity,self.initial(),lambda cp,g:self.batch(cp,g,units),validate_checkpoint=lambda cp,g:self.validate(cp,g)["status"]!="running")
+
+class EnumeratedUV(ResumableUV):
+    """All compatible coefficient pairs, one witness per pair, not all keys.
+    Separate identity/codec; first-witness legacy checkpoints stay untouched.
+    """
+    def __init__(self,*args,physical=False,shared=False,**kwargs):
+        super().__init__(*args,**kwargs)
+        if type(physical) is not bool:raise ValueError("physical mode")
+        if type(shared) is not bool or shared and not physical:raise ValueError("shared mode")
+        self.physical=physical
+        self.shared=shared
+        self.identity=digest(encode([self.identity,"all_pairs_v4",physical,shared]))
+    def physical_alternatives(self,u,v,guard):
+        w=super().physical_alternatives(u,v,guard)
+        if w is None or not self.shared:return w
+        # A retained code denotes the same physical coordinate everywhere.
+        # Keep the local factors and an explicit equality join, not a product.
+        w["association"]="shared_retained_code"
+        # A compatibility query must establish that the join is nonempty.
+        if next(self.shared_branches(w,guard),None) is None:return None
+        return w
+    def shared_branches(self,w,guard):
+        """Compatibility iterator backed by the same serializable page cursor."""
+        cp=None
+        while True:
+            cp,branches,done=self.shared_page(w,cp,guard,units=64)
+            yield from branches
+            if done:return
+
+    def shared_page(self,w,cp,guard,units=1):
+        """Enumerate bounded pages of translation/omission combinations.
+
+        A mixed-radix cursor indexes choices, not coordinate products.
+        Returned factors represent every point in each intersected fiber.
+        The seal detects corruption, not malicious re-sealing of a cursor.
+        """
+        if type(units) is not int or units<1:raise ValueError("units")
+        identity=digest(encode([self.identity,"shared_page_v1",w]))
+        choices=[]
+        for ms in w["messages"]:
+            local=[]
+            for m in ms:
+                guard()
+                missing=[x for x,p in m["fibers"] if not p]
+                optional=[None]+([x for x,p in m["fibers"] if p] if m["optional_omissions"] else [])
+                for extra in optional:
+                    guard()
+                    local.append((m,sorted(missing+([] if extra is None else [extra]))))
+            choices.append(local)
+        total=1
+        for local in choices:total*=len(local)
+        s=dict(identity=identity,cursor=0,total=total) if cp is None else unseal(cp)
+        if s.get("identity")!=identity or s.get("total")!=total or type(s.get("cursor")) is not int or not 0<=s["cursor"]<=total:
+            raise ValueError("foreign or invalid association cursor")
+        out=[]
+        for ordinal in range(s["cursor"],min(total,s["cursor"]+units)):
+            guard();n=ordinal;indices=[]
+            for local in reversed(choices):
+                n,j=divmod(n,len(local));indices.append(j)
+            domains={};translations=[];omissions=[];ok=True
+            for local,j in zip(choices,reversed(indices)):
+                guard();m,omit=local[j]
+                translations.append(m["C"]);omissions.append(omit)
+                for x,p in m["fibers"]:
+                    guard()
+                    if x in omit:continue
+                    pts=set(map(tuple,p))
+                    if x in domains:pts &= domains[x]
+                    if not pts:ok=False;break
+                    domains[x]=pts
+                if not ok:break
+            if ok:out.append(dict(C=translations,omitted=omissions,
+                                  fibers=[[x,sorted(p)] for x,p in sorted(domains.items())]))
+        s=dict(s,cursor=min(total,s["cursor"]+units))
+        guard();return seal(s),out,s["cursor"]==total
+    def initial(self):
+        return seal(dict(codec=3,identity=self.identity,cursor=0,divisibility=0,
+                         span=0,geometry=0,accepted=[],pending=None,status="running"))
+    def validate(self,cp,guard=lambda:None):
+        s=unseal(cp)
+        if s.get("codec")!=3 or s.get("identity")!=self.identity:
+            raise ValueError("foreign enumeration checkpoint")
+        n=s["cursor"];a=s["accepted"]
+        if type(n) is not int or not 0<=n<=min(self.total,self.limit):
+            raise ValueError("cursor")
+        if any(type(s[k]) is not int or s[k]<0 for k in ("divisibility","span","geometry")):
+            raise ValueError("counters")
+        if not isinstance(a,list) or n!=len(a)+sum(s[k] for k in ("divisibility","span","geometry")):
+            raise ValueError("coverage mismatch")
+        last=-1
+        for item in a:
+            guard()
+            i,w=item
+            if type(i) is not int or not last<i<n:raise ValueError("candidate order")
+            last=i
+            u,v=self.pair(i)
+            if (w["U"],w["V"])!=(u,v) or len(w["messages"])!=len(self.groups):
+                raise ValueError("witness shape")
+            if self.physical:
+                if w!=self.physical_alternatives(u,v,guard):
+                    raise ValueError("physical alternatives mismatch")
+                continue
+            for g,m in zip(self.groups,w["messages"]):
+                if sorted([x for x,q,r in m["coordinates"]]+m["omitted"])!=g or len(m["omitted"])>self.miss or any((q,r) not in self.rows or x!=m["C"]+u*q+v*r for x,q,r in m["coordinates"]):
+                    raise ValueError("invalid witness")
+        expected=("exhaustive_in_box" if a else "impossible_in_box") if n==self.total else "truncated" if n==self.limit else "running"
+        if s["status"]!=expected:raise ValueError("status mismatch")
+        pending=s["pending"]
+        if pending is not None:
+            if not self.shared or expected!="running":raise ValueError("unexpected pending association")
+            u,v=self.pair(n)
+            w=ResumableUV.physical_alternatives(self,u,v,guard)
+            if w is None:raise ValueError("pending impossible local factors")
+            w["association"]="shared_retained_code"
+            if pending["factors"]!=w:raise ValueError("pending factors mismatch")
+            self.shared_page(w,pending["page"],guard,units=1)
+        return s
+    def batch(self,cp,guard,units=1):
+        if type(units) is not int or units<1:raise ValueError("units")
+        guard();s=deepcopy(self.validate(cp,guard))
+        if s["status"]!="running":return cp,True
+        for _ in range(units):
+            if s["cursor"]>=min(self.total,self.limit):break
+            guard();i=s["cursor"];u,v=self.pair(i)
+            if gcd(abs(u),abs(v)) not in self.scales:s["divisibility"]+=1
+            elif abs(u)*self.P+abs(v)*self.R<self.minspan:s["span"]+=1
+            else:
+                if self.shared:
+                    p=s["pending"]
+                    if p is None:
+                        w=ResumableUV.physical_alternatives(self,u,v,guard)
+                        if w is not None:
+                            w["association"]="shared_retained_code"
+                            s["pending"]=dict(factors=w,page=None)
+                            continue
+                    else:
+                        w=p["factors"]
+                        page,branches,done=self.shared_page(w,p["page"],guard,units=1)
+                        if not branches and not done:
+                            p["page"]=page
+                            continue
+                        s["pending"]=None
+                        if not branches:w=None
+                else:
+                    w=self.physical_alternatives(u,v,guard) if self.physical else self.fit(u,v,guard)
+                if w is None:s["geometry"]+=1
+                else:s["accepted"].append([i,w])
+            s["cursor"]+=1
+        n=s["cursor"]
+        if n==self.total:s["status"]="exhaustive_in_box" if s["accepted"] else "impossible_in_box"
+        elif n==self.limit:s["status"]="truncated"
+        guard();return seal(s),s["status"]!="running"

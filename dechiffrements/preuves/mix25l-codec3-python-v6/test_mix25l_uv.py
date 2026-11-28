@@ -49,7 +49,9 @@ def main():
                     try:solver.batch(cp,interrupt,16)
                     except RuntimeError:pass
                     assert cp==original
-                    whole,_=solver.batch(cp,guard,100)
+                    whole,whole_done=solver.batch(cp,guard,100)
+                    while not whole_done:
+                        whole,whole_done=solver.batch(whole,guard,100)
                     while True:
                         cp,done=solver.batch(cp,guard,1)
                         if done:break

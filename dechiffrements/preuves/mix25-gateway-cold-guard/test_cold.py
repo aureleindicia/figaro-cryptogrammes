@@ -22,7 +22,7 @@ noop=lambda:None
 def solver(lm):
     return ResumableExact(language_factors([[0,1,0,2]],[[0],[1,2],[1,2]],"ABC",lm.step,mode="substitution",order=3,injective=True),top=2,table_limit=100,node_limit=100)
 def run(root,job,make,call):
-    clock=[100.]
+    clock=[max(100.,read_json(root/'scheduler-state.json',{}).get('last_end') or 0.)]
     def sensor():
         clock[0]+=.000001
         return dict(temperature=33.,percentage=80,monotonic=clock[0])

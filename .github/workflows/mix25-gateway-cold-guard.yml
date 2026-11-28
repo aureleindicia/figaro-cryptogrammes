@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/mix25-gateway-cold-guard.yml'
+      - 'dechiffrements/preuves/mix25-gateway-cold-guard/**'
 jobs:
   compare:
     runs-on: ubuntu-latest

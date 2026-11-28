@@ -5,7 +5,7 @@ A result excludes only the declared finite coefficient box and index.
 from pathlib import Path
 from math import gcd
 from copy import deepcopy
-from bisect import bisect_right
+from bisect import bisect_left, bisect_right
 from heapq import merge
 from chatgpt_mix25k_numeric import candidate_scales
 from chatgpt_mix25h_radix import checked_codes
@@ -264,6 +264,8 @@ class EnumeratedUV(ResumableUV):
         self.factor_store=factor_store
         self._terminal_verifying=set()
         self._verified_factor_prefix=None
+        self._verified_factor_index=None
+        self._verified_projection_pages={}
         self._verified_shared_radix=None
         self._verified_shared_history=None
         self.factor_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//96))
@@ -349,6 +351,10 @@ class EnumeratedUV(ResumableUV):
         desc=p["index_pages"][i]
         guard();rows=self.factor_store.get(desc[2])
         if (not isinstance(rows,list) or len(rows)!=desc[3] or not rows or
+                any(not isinstance(r,list) or len(r)!=3 or
+                    not isinstance(r[0],str) or not r[0].lstrip("-").isdigit() or
+                    str(int(r[0]))!=r[0] or not isinstance(r[1],str) or
+                    len(r[1])!=64 or type(r[2]) is not int or r[2]<1 for r in rows) or
                 rows[0][0]!=desc[0] or rows[-1][0]!=desc[1] or
                 any(int(a[0])>=int(b[0]) for a,b in zip(rows,rows[1:])) or
                 sum(r[2] for r in rows)!=desc[4]):
@@ -456,6 +462,20 @@ class EnumeratedUV(ResumableUV):
         index=p.get("index");index_pages=p.get("index_pages");index_count=p.get("index_count")
         seen=p.get("seen");current=p.get("current")
         if type(row) is not int or not 0<=row<=len(self.rows):raise ValueError("factor row cursor")
+        factor_identity=self._factor_identity(u,v)
+        start_hash=digest(encode([factor_identity,"factor_index_start"]))
+        index_hash=p.get("index_hash")
+        if not isinstance(index_hash,str) or len(index_hash)!=64:
+            raise ValueError("factor index prefix proof shape")
+        cached_index=self._verified_factor_index
+        if cached_index is not None and cached_index[0]==factor_identity and row>=cached_index[1]:
+            verified_index=cached_index[2];start=cached_index[1]
+        else:verified_index=start_hash;start=0
+        for ordinal in range(start,row):
+            guard();q,r=self.rows[ordinal]
+            verified_index=digest(encode([verified_index,ordinal,q,r,u*q+v*r]))
+        if verified_index!=index_hash:raise ValueError("factor index prefix proof mismatch")
+        self._verified_factor_index=(factor_identity,row,verified_index)
         if type(group) is not int or not 0<=group<len(self.groups):raise ValueError("factor group cursor")
         if type(anchor) is not int or anchor<0:raise ValueError("factor anchor cursor")
         if not isinstance(seen,list):raise ValueError("factor index state")
@@ -479,18 +499,51 @@ class EnumeratedUV(ResumableUV):
             if key_count!=index_count or point_count!=row:raise ValueError("projection page prefix cardinality")
         if anchor>key_count*(self.miss+1) or len(seen)>anchor:
             raise ValueError("factor anchor coverage")
+        if row<len(self.rows) and (group!=0 or anchor!=0 or current is not None):
+            raise ValueError("factor translation before complete projection")
+        # A digest of the expected coordinate stream is not a proof of the
+        # actual buckets. Each stored point must be in the exact prefix,
+        # project to its bucket, and occur once. Given disjoint canonical keys
+        # and the independently checked cardinality, this proves full coverage.
+        def check_bucket(key,points,count):
+            if (not isinstance(key,str) or not key.lstrip("-").isdigit() or
+                    str(int(key))!=key or not isinstance(points,list) or
+                    not points or len(points)!=count):
+                raise ValueError("factor projection bucket")
+            last=-1
+            for point in points:
+                guard()
+                if not isinstance(point,list) or len(point)!=2 or any(type(x) is not int for x in point):
+                    raise ValueError("factor coordinate")
+                t=tuple(point);ordinal=bisect_left(self.rows,t)
+                if ordinal>=row or self.rows[ordinal]!=t or ordinal<=last:
+                    raise ValueError("factor coordinate prefix/order")
+                if str(u*point[0]+v*point[1])!=key:raise ValueError("factor projection mismatch")
+                last=ordinal
+            return last
         if self.factor_store is None:
-            coords=[]
+            count=0
             for key,points in index.items():
                 guard()
-                if not isinstance(key,str) or not key.lstrip("-").isdigit() or not isinstance(points,list):
-                    raise ValueError("factor projection bucket")
-                for point in points:
-                    if not isinstance(point,list) or len(point)!=2 or tuple(point) not in self.rows:
-                        raise ValueError("factor coordinate")
-                    if str(u*point[0]+v*point[1])!=key:raise ValueError("factor projection mismatch")
-                    coords.append(tuple(point))
-            if len(coords)!=row or len(set(coords))!=row:raise ValueError("factor prefix cardinality")
+                if not isinstance(points,list):raise ValueError("factor projection bucket")
+                check_bucket(key,points,len(points));count+=len(points)
+            if count!=row:raise ValueError("factor prefix cardinality")
+        else:
+            # Memoize only mathematically verified immutable page descriptors
+            # belonging to the current index. Changed pages are independently
+            # read and checked; every actual block access still verifies SHA-256.
+            verified={}
+            for i,desc in enumerate(index_pages):
+                guard();page_key=(factor_identity,tuple(desc))
+                maximum=self._verified_projection_pages.get(page_key)
+                if maximum is None:
+                    maximum=-1
+                    for key,h,count in self._projection_rows(p,i,guard):
+                        guard();points=self.factor_store.get(h)
+                        maximum=max(maximum,check_bucket(key,points,count))
+                if maximum>=row:raise ValueError("factor page outside coordinate prefix")
+                verified[page_key]=maximum
+            self._verified_projection_pages=verified
         if any(type(c) is not int for c in seen) or len(set(seen))!=len(seen):
             raise ValueError("factor anchor set")
         prefix_identity=digest(encode([self._factor_identity(u,v),row,group,
@@ -753,16 +806,19 @@ class EnumeratedUV(ResumableUV):
         identity=self._factor_identity(u,v)
         if p.get("identity") not in (None,identity):raise ValueError("foreign factor cursor")
         p["identity"]=identity
+        if state is None:p["index_hash"]=digest(encode([identity,"factor_index_start"]))
+        elif not isinstance(p.get("index_hash"),str):raise ValueError("missing factor index prefix proof")
         if state is not None:self._validate_factor_state(u,v,p,guard)
         for _ in range(units):
             guard()
             if p["row"]<len(self.rows):
-                q,r=self.rows[p["row"]];p["row"]+=1
-                projection=str(u*q+v*r)
+                ordinal=p["row"];q,r=self.rows[ordinal];projection=u*q+v*r
                 if self.factor_store is None:
-                    p["index"].setdefault(projection,[]).append([q,r])
+                    p["index"].setdefault(str(projection),[]).append([q,r])
                 else:
-                    self._projection_put(p,projection,[q,r],guard)
+                    self._projection_put(p,str(projection),[q,r],guard)
+                p["index_hash"]=digest(encode([p["index_hash"],ordinal,q,r,projection]))
+                p["row"]=ordinal+1
                 continue
             if p["group"]==len(self.groups):break
             g=self.groups[p["group"]];key_count=self._factor_index_keys(p)

@@ -1,0 +1,15 @@
+name: Figaro V primary B header and secondary references
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-v-primary-b.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/v_primary_b_headers.py'
+jobs:
+  headers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/v_primary_b_headers.py

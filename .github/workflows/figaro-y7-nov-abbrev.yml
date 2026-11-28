@@ -1,0 +1,18 @@
+name: Y7 November abbreviation transfer
+on:
+  push:
+    branches: [figaro-y7-nov-20261128]
+    paths:
+      - '.github/workflows/figaro-y7-nov-abbrev.yml'
+      - 'dechiffrements/preuves/campagne-031-y7-nov/abbrev.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-031-y7-nov/abbrev.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: y7-nov-abbreviations
+          path: dechiffrements/preuves/campagne-031-y7-nov/abbrev-results.json

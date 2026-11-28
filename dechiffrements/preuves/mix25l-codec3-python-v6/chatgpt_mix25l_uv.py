@@ -538,12 +538,13 @@ class EnumeratedUV(ResumableUV):
             if (w["U"],w["V"])!=(u,v) or len(w["messages"])!=len(self.groups):
                 raise ValueError("witness shape")
             if self.physical:
-                expected_w=self.oracle_physical(u,v,guard)
-                if self.shared:
-                    if expected_w is None or not self.oracle_shared_exists(expected_w,guard):
-                        raise ValueError("accepted candidate has no global physical join")
-                    expected_w["association"]="shared_retained_code"
-                if w!=expected_w:raise ValueError("physical alternatives mismatch")
+                # Running checkpoints receive a bounded structural check.
+                # The independent anchor-free oracle is reserved for the
+                # terminal certificate below; replaying it for every already
+                # accepted pair on every batch made validation cumulative.
+                self._validate_physical_factors(u,v,w,guard)
+                if self.shared and w.get("association")!="shared_retained_code":
+                    raise ValueError("accepted candidate association mode")
                 continue
             for g,m in zip(self.groups,w["messages"]):
                 if sorted([x for x,q,r in m["coordinates"]]+m["omitted"])!=g or len(m["omitted"])>self.miss or any((q,r) not in self.rows or x!=m["C"]+u*q+v*r for x,q,r in m["coordinates"]):

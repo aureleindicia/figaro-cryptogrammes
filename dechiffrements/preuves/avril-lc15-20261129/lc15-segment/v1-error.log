@@ -1,0 +1,27 @@
+[{"stream_name":"stderr","time":29.084494553,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":29.08597071,"data":"  File \"/kaggle/src/script.py\", line 136, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":29.085998666,"data":"    if __name__=='__main__':main()\n"}
+,{"stream_name":"stderr","time":29.086004203,"data":"                            ~~~~^^\n"}
+,{"stream_name":"stderr","time":29.086008478,"data":"  File \"/kaggle/src/script.py\", line 127, in main\n"}
+,{"stream_name":"stderr","time":29.086013782,"data":"    t=time.monotonic();one,two,three,q,books,sha=train();exact,idx=build(one);rows=[json.loads(x) for x in Path(__file__).with_name('known.jsonl').read_text().splitlines() if '\"cle\": \"LC15\"' in x];out=dict(books=books,source_sha256=sha,tokens=sum(one.values()),rows=[])\n"}
+,{"stream_name":"stderr","time":29.086023829,"data":"                                                 ~~~~~^^\n"}
+,{"stream_name":"stderr","time":29.086028287,"data":"  File \"/kaggle/src/script.py\", line 40, in train\n"}
+,{"stream_name":"stderr","time":29.086032863,"data":"    p=Path(__file__).with_name('confirmed.jsonl');rows=[json.loads(l) for l in p.read_text().splitlines()]\n"}
+,{"stream_name":"stderr","time":29.086037736,"data":"                                                                               ~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":29.086042073,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 546, in read_text\n"}
+,{"stream_name":"stderr","time":29.086046686,"data":"    return PathBase.read_text(self, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":29.086051122,"data":"           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":29.086055772,"data":"  File \"/usr/lib/python3.13/pathlib/_abc.py\", line 632, in read_text\n"}
+,{"stream_name":"stderr","time":29.086060364,"data":"    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n"}
+,{"stream_name":"stderr","time":29.086065039,"data":"         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":29.086069678,"data":"  File \"/usr/lib/python3.13/pathlib/_local.py\", line 537, in open\n"}
+,{"stream_name":"stderr","time":29.086176596,"data":"    return io.open(self, mode, buffering, encoding, errors, newline)\n"}
+,{"stream_name":"stderr","time":29.086205529,"data":"           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":29.086211153,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/src/confirmed.jsonl'\n"}
+,{"stream_name":"stderr","time":33.063714689,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":33.063751532,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":33.428567453,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":33.428662361,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":35.412600486,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":36.874073686,"data":"[NbConvertApp] Writing 339838 bytes to __results__.html\n"}
+]

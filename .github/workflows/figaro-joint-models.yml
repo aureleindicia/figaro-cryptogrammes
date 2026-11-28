@@ -1,0 +1,11 @@
+name: Numeric joint predictive models
+on:
+  push:
+    branches: [figaro-joint-fingerprint-20261128]
+    paths: ['dechiffrements/preuves/campagne-028-joint-fingerprint/joint.py','.github/workflows/figaro-joint-models.yml']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/joint.py

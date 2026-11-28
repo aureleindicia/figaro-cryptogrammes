@@ -1,0 +1,43 @@
+{
+  "final_printed_number": 51851,
+  "folio300_image_bytes": 46780,
+  "folio300_image_sha256": "5dd4bb4de4e11c778aca8f0451fb05cd25cb97f847e34c161527dc5e57cf73c2",
+  "folio301_image_bytes": 24972,
+  "folio301_image_sha256": "048fea81689121795f662ffc8eb37f7670fb8b20cb6a8b658bb434ed322f8bf7",
+  "folio301_text": "ZOO (51836) ZZ (51851) FIN",
+  "limitations": "Strict exclusion of unmodified original Brachet 1851 numbered labels with one additive offset COMMON to both dates of a pair and no zero glyph in source labels. Renumbered derivative, other edition/book, different offsets by date or word, truncation or reblocking not excluded. Both original-image checks were human visual inspections; stored SHAs are physical provenance and images remain in authorized Android source folder. No literary decipherment.",
+  "original_folio_final": 301,
+  "protocol": "brute-force 100000 offsets for each historical pair, against exact final printed code bound",
+  "rss_kib": 17192,
+  "source_edition": "Brachet, Dictionnaire chiffré, Garnier 1851, Google Books b6NAAAAAcAAJ",
+  "tests": [
+    {
+      "all_100000_offsets_tested": true,
+      "closest_gap_above_last": 20598,
+      "compatible_numeric_offsets_without_edition_bound": 36,
+      "compatible_with_original_Brachet_1851": false,
+      "dates": [
+        "18790703-5225",
+        "18790724-5225"
+      ],
+      "last_source_label_printed_in_exact_Brachet_1851": 51851,
+      "maximum_source_number": 93499,
+      "minimum_source_number": 72449,
+      "unique_codes": 22
+    },
+    {
+      "all_100000_offsets_tested": true,
+      "closest_gap_above_last": 17095,
+      "compatible_numeric_offsets_without_edition_bound": 160,
+      "compatible_with_original_Brachet_1851": false,
+      "dates": [
+        "18860721-90",
+        "18860731-90"
+      ],
+      "last_source_label_printed_in_exact_Brachet_1851": 51851,
+      "maximum_source_number": 99193,
+      "minimum_source_number": 68946,
+      "unique_codes": 20
+    }
+  ]
+}

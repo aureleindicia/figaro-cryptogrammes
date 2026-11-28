@@ -1,0 +1,476 @@
+{
+  "ako_case": {
+    "hypothetical_issue_day": "1896-08-10",
+    "image": "18960811b-V",
+    "minimum_nonnegative_lag_days": 1,
+    "printed_prefix": "AKO",
+    "publication_day": "1896-08-11",
+    "weekday_implied": 0,
+    "weekday_publication": 1
+  },
+  "covered": 44,
+  "limits": "The computed previous weekday is a model-derived date, not an observed dispatch date; the lag model was suggested retrospectively by the published corpus. 44/44 lags <=3 is not blinded validation. The first-token-only rule excludes AGO inside V/A16; no plaintext is certified.",
+  "max_minimum_lag": 3,
+  "minimum_lag_distribution": {
+    "0": 39,
+    "1": 4,
+    "3": 1
+  },
+  "nonzero_lag_cases": [
+    {
+      "hypothetical_issue_day": "1896-08-10",
+      "image": "18960811b-V",
+      "minimum_nonnegative_lag_days": 1,
+      "printed_prefix": "AKO",
+      "publication_day": "1896-08-11",
+      "weekday_implied": 0,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-09-12",
+      "image": "18960915-V",
+      "minimum_nonnegative_lag_days": 3,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-09-15",
+      "weekday_implied": 5,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-09-29",
+      "image": "18960930-V",
+      "minimum_nonnegative_lag_days": 1,
+      "printed_prefix": "ABO",
+      "publication_day": "1896-09-30",
+      "weekday_implied": 1,
+      "weekday_publication": 2
+    },
+    {
+      "hypothetical_issue_day": "1896-10-02",
+      "image": "18961003-V",
+      "minimum_nonnegative_lag_days": 1,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-10-03",
+      "weekday_implied": 4,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-10-03",
+      "image": "18961004-V",
+      "minimum_nonnegative_lag_days": 1,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-10-04",
+      "weekday_implied": 5,
+      "weekday_publication": 6
+    }
+  ],
+  "observations": [
+    {
+      "hypothetical_issue_day": "1896-08-06",
+      "image": "18960806-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ADO",
+      "publication_day": "1896-08-06",
+      "weekday_implied": 3,
+      "weekday_publication": 3
+    },
+    {
+      "hypothetical_issue_day": "1896-08-07",
+      "image": "18960807-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-08-07",
+      "weekday_implied": 4,
+      "weekday_publication": 4
+    },
+    {
+      "hypothetical_issue_day": "1896-08-08",
+      "image": "18960808-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-08-08",
+      "weekday_implied": 5,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-08-08",
+      "image": "18960808b-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-08-08",
+      "weekday_implied": 5,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-08-09",
+      "image": "18960809-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AJO",
+      "publication_day": "1896-08-09",
+      "weekday_implied": 6,
+      "weekday_publication": 6
+    },
+    {
+      "hypothetical_issue_day": "1896-08-11",
+      "image": "18960811-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ABO",
+      "publication_day": "1896-08-11",
+      "weekday_implied": 1,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-08-10",
+      "image": "18960811b-V",
+      "minimum_nonnegative_lag_days": 1,
+      "printed_prefix": "AKO",
+      "publication_day": "1896-08-11",
+      "weekday_implied": 0,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-08-12",
+      "image": "18960812-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ACO",
+      "publication_day": "1896-08-12",
+      "weekday_implied": 2,
+      "weekday_publication": 2
+    },
+    {
+      "hypothetical_issue_day": "1896-08-13",
+      "image": "18960813-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ADO",
+      "publication_day": "1896-08-13",
+      "weekday_implied": 3,
+      "weekday_publication": 3
+    },
+    {
+      "hypothetical_issue_day": "1896-08-14",
+      "image": "18960814-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-08-14",
+      "weekday_implied": 4,
+      "weekday_publication": 4
+    },
+    {
+      "hypothetical_issue_day": "1896-08-15",
+      "image": "18960815-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-08-15",
+      "weekday_implied": 5,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-08-16",
+      "image": "18960816-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AJO",
+      "publication_day": "1896-08-16",
+      "weekday_implied": 6,
+      "weekday_publication": 6
+    },
+    {
+      "hypothetical_issue_day": "1896-08-18",
+      "image": "18960818-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ABO",
+      "publication_day": "1896-08-18",
+      "weekday_implied": 1,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-08-19",
+      "image": "18960819-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ACO",
+      "publication_day": "1896-08-19",
+      "weekday_implied": 2,
+      "weekday_publication": 2
+    },
+    {
+      "hypothetical_issue_day": "1896-08-20",
+      "image": "18960820-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ADO",
+      "publication_day": "1896-08-20",
+      "weekday_implied": 3,
+      "weekday_publication": 3
+    },
+    {
+      "hypothetical_issue_day": "1896-08-21",
+      "image": "18960821-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-08-21",
+      "weekday_implied": 4,
+      "weekday_publication": 4
+    },
+    {
+      "hypothetical_issue_day": "1896-08-22",
+      "image": "18960822-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-08-22",
+      "weekday_implied": 5,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-08-23",
+      "image": "18960823-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AJO",
+      "publication_day": "1896-08-23",
+      "weekday_implied": 6,
+      "weekday_publication": 6
+    },
+    {
+      "hypothetical_issue_day": "1896-08-25",
+      "image": "18960825-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ABO",
+      "publication_day": "1896-08-25",
+      "weekday_implied": 1,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-08-26",
+      "image": "18960826-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ACO",
+      "publication_day": "1896-08-26",
+      "weekday_implied": 2,
+      "weekday_publication": 2
+    },
+    {
+      "hypothetical_issue_day": "1896-08-27",
+      "image": "18960827-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ADO",
+      "publication_day": "1896-08-27",
+      "weekday_implied": 3,
+      "weekday_publication": 3
+    },
+    {
+      "hypothetical_issue_day": "1896-08-28",
+      "image": "18960828-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-08-28",
+      "weekday_implied": 4,
+      "weekday_publication": 4
+    },
+    {
+      "hypothetical_issue_day": "1896-08-29",
+      "image": "18960829-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-08-29",
+      "weekday_implied": 5,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-08-30",
+      "image": "18960830-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AJO",
+      "publication_day": "1896-08-30",
+      "weekday_implied": 6,
+      "weekday_publication": 6
+    },
+    {
+      "hypothetical_issue_day": "1896-09-01",
+      "image": "18960901-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ABO",
+      "publication_day": "1896-09-01",
+      "weekday_implied": 1,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-09-02",
+      "image": "18960902-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ACO",
+      "publication_day": "1896-09-02",
+      "weekday_implied": 2,
+      "weekday_publication": 2
+    },
+    {
+      "hypothetical_issue_day": "1896-09-03",
+      "image": "18960903-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ADO",
+      "publication_day": "1896-09-03",
+      "weekday_implied": 3,
+      "weekday_publication": 3
+    },
+    {
+      "hypothetical_issue_day": "1896-09-04",
+      "image": "18960904-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-09-04",
+      "weekday_implied": 4,
+      "weekday_publication": 4
+    },
+    {
+      "hypothetical_issue_day": "1896-09-05",
+      "image": "18960905-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-09-05",
+      "weekday_implied": 5,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-09-06",
+      "image": "18960906-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AJO",
+      "publication_day": "1896-09-06",
+      "weekday_implied": 6,
+      "weekday_publication": 6
+    },
+    {
+      "hypothetical_issue_day": "1896-09-08",
+      "image": "18960908-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ABO",
+      "publication_day": "1896-09-08",
+      "weekday_implied": 1,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-09-09",
+      "image": "18960909-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ACO",
+      "publication_day": "1896-09-09",
+      "weekday_implied": 2,
+      "weekday_publication": 2
+    },
+    {
+      "hypothetical_issue_day": "1896-09-10",
+      "image": "18960910-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ADO",
+      "publication_day": "1896-09-10",
+      "weekday_implied": 3,
+      "weekday_publication": 3
+    },
+    {
+      "hypothetical_issue_day": "1896-09-11",
+      "image": "18960911-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-09-11",
+      "weekday_implied": 4,
+      "weekday_publication": 4
+    },
+    {
+      "hypothetical_issue_day": "1896-09-12",
+      "image": "18960912-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-09-12",
+      "weekday_implied": 5,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-09-13",
+      "image": "18960913-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AJO",
+      "publication_day": "1896-09-13",
+      "weekday_implied": 6,
+      "weekday_publication": 6
+    },
+    {
+      "hypothetical_issue_day": "1896-09-12",
+      "image": "18960915-V",
+      "minimum_nonnegative_lag_days": 3,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-09-15",
+      "weekday_implied": 5,
+      "weekday_publication": 1
+    },
+    {
+      "hypothetical_issue_day": "1896-09-16",
+      "image": "18960916-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ACO",
+      "publication_day": "1896-09-16",
+      "weekday_implied": 2,
+      "weekday_publication": 2
+    },
+    {
+      "hypothetical_issue_day": "1896-09-17",
+      "image": "18960917-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ADO",
+      "publication_day": "1896-09-17",
+      "weekday_implied": 3,
+      "weekday_publication": 3
+    },
+    {
+      "hypothetical_issue_day": "1896-09-18",
+      "image": "18960918-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-09-18",
+      "weekday_implied": 4,
+      "weekday_publication": 4
+    },
+    {
+      "hypothetical_issue_day": "1896-09-29",
+      "image": "18960930-V",
+      "minimum_nonnegative_lag_days": 1,
+      "printed_prefix": "ABO",
+      "publication_day": "1896-09-30",
+      "weekday_implied": 1,
+      "weekday_publication": 2
+    },
+    {
+      "hypothetical_issue_day": "1896-10-01",
+      "image": "18961001-V",
+      "minimum_nonnegative_lag_days": 0,
+      "printed_prefix": "ADO",
+      "publication_day": "1896-10-01",
+      "weekday_implied": 3,
+      "weekday_publication": 3
+    },
+    {
+      "hypothetical_issue_day": "1896-10-02",
+      "image": "18961003-V",
+      "minimum_nonnegative_lag_days": 1,
+      "printed_prefix": "AFO",
+      "publication_day": "1896-10-03",
+      "weekday_implied": 4,
+      "weekday_publication": 5
+    },
+    {
+      "hypothetical_issue_day": "1896-10-03",
+      "image": "18961004-V",
+      "minimum_nonnegative_lag_days": 1,
+      "printed_prefix": "AGO",
+      "publication_day": "1896-10-04",
+      "weekday_implied": 5,
+      "weekday_publication": 6
+    }
+  ],
+  "rss_kib": 17992,
+  "sha256": "3466f9ad3e50ccf51780aee34e8e576bd776e72cb0e384be519b7c14e64d83b8",
+  "source": "v-corps-source-20261128.tsv",
+  "weekday_map": {
+    "abo": 1,
+    "aco": 2,
+    "ado": 3,
+    "afo": 4,
+    "ago": 5,
+    "ajo": 6,
+    "ako": 0
+  }
+}

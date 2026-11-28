@@ -331,7 +331,7 @@ def anchor_guard_main():
                                  factor_store=long_store)
         state,long_w,done=long_solver.factor_page(7,11,None,guard,units=48)
         assert not done and long_w is None and state["row"]==48 and len(state["index_pages"])>1
-        long_cold=EnumeratedUV(scope,long_rows,points,bound=11,miss=0,physical=True,
+        long_cold=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
                                factor_store=Blocks(long_directory,max_bytes=1024))
         long_witness,long_w,done=long_cold.factor_page(7,11,state,guard,units=10000)
         assert done and long_w is not None

@@ -161,3 +161,18 @@ SHA-256 du moteur : `6d5ac69529408b0b0c3c99f6006986c8191e0573e5f4e2bdae04d4ef11f
 
 ---
 
+
+## Rejet des témoins non entiers après re-scellement — validation distante
+
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46120002975
+- Run : `46120002975`
+- Job : `140902215311`
+- Commit exact testé : `63d3f8c69e8ef3adb647a9746d5b94aa6d114c7c`
+- Conclusion : `success`
+
+Les tests re-scellent des témoins numériques contenant une coordonnée flottante égale à un entier, ainsi que des témoins physiques contenant un coefficient ou une coordonnée flottante. Les deux familles sont rejetées par les contrôles de schéma stricts et le certificat terminal indépendant.
+
+SHA-256 du moteur : `6d5ac69529408b0b0c3c99f6006986c8191e0573e5f4e2bdae04d4ef11f31f21` (60 593 octets). SHA-256 des tests : `fc3aa2e9d8cc069cf18abfc7b9ae8528df3d0fb7687383a2fa1a5e9cbdc26833` (28 527 octets).
+
+---
+

@@ -1,0 +1,102 @@
+{
+  "certificates": [
+    {
+      "cnaoit_candidate": "GRANCS",
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "leave_conflict_unlabelled",
+      "nbsoe_candidate": "LIGNE",
+      "witness_classes": null
+    },
+    {
+      "cnaoit_candidate": "DRANCS",
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "leave_conflict_unlabelled",
+      "nbsoe_candidate": "LBGNE",
+      "witness_classes": null
+    },
+    {
+      "cnaoit_candidate": "GRANCS",
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "leave_conflict_unlabelled",
+      "nbsoe_candidate": "LBGNE",
+      "witness_classes": null
+    },
+    {
+      "cnaoit_candidate": "DRANCS",
+      "exact_joint_class_completions": 16588,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "nbsoe_candidate": "LIGNE",
+      "witness_classes": {
+        "A": "A",
+        "B": "HI",
+        "C": "BD",
+        "E": "EF",
+        "G": "P",
+        "I": "CJT",
+        "L": "KU",
+        "M": "M",
+        "N": "LOR",
+        "O": "NY",
+        "S": "G",
+        "T": "QS",
+        "V": "V"
+      }
+    },
+    {
+      "cnaoit_candidate": "GRANCS",
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "single_N_alias",
+      "nbsoe_candidate": "LIGNE",
+      "witness_classes": null
+    },
+    {
+      "cnaoit_candidate": "DRANCS",
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "single_N_alias",
+      "nbsoe_candidate": "LBGNE",
+      "witness_classes": null
+    },
+    {
+      "cnaoit_candidate": "GRANCS",
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "single_N_alias",
+      "nbsoe_candidate": "LBGNE",
+      "witness_classes": null
+    },
+    {
+      "cnaoit_candidate": "DRANCS",
+      "exact_joint_class_completions": 61516,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "nbsoe_candidate": "LIGNE",
+      "witness_classes": {
+        "A": "A",
+        "B": "HI",
+        "C": "BD",
+        "E": "EF",
+        "G": "P",
+        "I": "CJT",
+        "L": "KU",
+        "M": "M",
+        "N": "LOR",
+        "O": "NY",
+        "S": "G",
+        "T": "QS",
+        "V": "N"
+      }
+    }
+  ],
+  "limitations": "Exact only for four predeclared candidate pairs and the two surviving conditional class models. The plaintext pairs were not observed independently; a full class witness is not historical validation. No new clear.",
+  "output_source_sha256": "4dcf86157197e9d69ecb231bd43d0e255c30b40781a14b426f4efb0d9270f90c",
+  "rss_max_kib": 20656,
+  "seconds": 0.152,
+  "source_run": 46150425709,
+  "source_sha256": "46baf0fb4930648e53970ad6a9cd427cd1a5da1fdb34a75b5f261066c40b139e"
+}

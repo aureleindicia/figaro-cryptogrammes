@@ -1,0 +1,20 @@
+name: Historical Y7 transfer and Anbie marked witness
+on:
+  push:
+    branches: [figaro-historical-affine-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-026-y7-anbie/verify.py'
+      - 'dechiffrements/preuves/campagne-026-y7-anbie/source-y7.json'
+      - '.github/workflows/figaro-y7-anbie.yml'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Frozen historical key transfer and new marked witness
+        working-directory: dechiffrements/preuves/campagne-026-y7-anbie
+        run: /usr/bin/time -v python -B verify.py

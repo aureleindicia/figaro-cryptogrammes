@@ -1,0 +1,15 @@
+name: Figaro numeric 69536 material Brachet source domains
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-69536-source-domains.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/digit_69536_source_domains.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/digit_69536_source_domains.py

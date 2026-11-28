@@ -622,14 +622,14 @@ class EnumeratedUV(ResumableUV):
             yield from branches
             if done:return
 
-    def shared_page(self,w,cp,guard,units=1):
+    def shared_page(self,w,cp,guard,units=1,*,_validate_only=False):
         """Enumerate bounded pages of translation/omission combinations.
 
         A mixed-radix cursor indexes local translation/omission choices, not
         coordinate products. Prefix radices are committed once in the cursor;
         resumption loads only the selected translation blocks and fibers.
         """
-        if type(units) is not int or units<1:raise ValueError("units")
+        if type(units) is not int or units<1 or type(_validate_only) is not bool:raise ValueError("units")
         identity=digest(encode([self.identity,"shared_page_v1",w]))
         if "messages_refs" in w:
             if self.factor_store is None or w.get("store_identity")!=self.identity:
@@ -665,7 +665,10 @@ class EnumeratedUV(ResumableUV):
         prefixes=self._verified_shared_radix[1]
         total=1
         for prefix in prefixes:total*=prefix[-1]
-        if cp is None:s=dict(identity=identity,cursor=0,total=total,prefixes=prefixes)
+        start_hash=digest(encode([identity,"shared_page_start"]))
+        if cp is None:
+            if _validate_only:raise ValueError("absent association cursor")
+            s=dict(identity=identity,cursor=0,total=total,prefixes=prefixes,history_hash=start_hash)
         else:s=unseal(cp)
         if (s.get("identity")!=identity or s.get("total")!=total or s.get("prefixes")!=prefixes or
                 type(s.get("cursor")) is not int or not 0<=s["cursor"]<=total):
@@ -687,8 +690,7 @@ class EnumeratedUV(ResumableUV):
             points=self.factor_store.get(desc[0])
             if not isinstance(points,list) or len(points)!=desc[1]:raise ValueError("fiber page block count")
             return points
-        out=[]
-        for ordinal in range(s["cursor"],min(total,s["cursor"]+units)):
+        def one(ordinal):
             guard();n=ordinal;indices=[]
             for prefix in reversed(prefixes):
                 n,j=divmod(n,prefix[-1]);indices.append(j)
@@ -704,9 +706,25 @@ class EnumeratedUV(ResumableUV):
                     if not pts:ok=False;break
                     domains[x]=pts
                 if not ok:break
-            if ok:out.append(dict(C=translations,omitted=omissions,
-                                  fibers=[[x,sorted(p)] for x,p in sorted(domains.items())]))
-        s=dict(s,cursor=min(total,s["cursor"]+units))
+            return (dict(C=translations,omitted=omissions,
+                         fibers=[[x,sorted(p)] for x,p in sorted(domains.items())]) if ok else None)
+        history_hash=s.get("history_hash")
+        if not isinstance(history_hash,str) or len(history_hash)!=64:
+            raise ValueError("association cursor proof shape")
+        cache_key=(identity,s["cursor"],history_hash)
+        if self._verified_shared_history!=cache_key:
+            verified=start_hash
+            for ordinal in range(s["cursor"]):
+                verified=digest(encode([verified,ordinal,one(ordinal)]))
+            if verified!=history_hash:raise ValueError("association cursor proof mismatch")
+            self._verified_shared_history=cache_key
+        if _validate_only:return cp,[],s["cursor"]==total
+        end=min(total,s["cursor"]+units);out=[];verified=history_hash
+        for ordinal in range(s["cursor"],end):
+            branch=one(ordinal);verified=digest(encode([verified,ordinal,branch]))
+            if branch is not None:out.append(branch)
+        s=dict(s,cursor=end,history_hash=verified)
+        self._verified_shared_history=(identity,end,verified)
         guard();return seal(s),out,s["cursor"]==total
     def initial(self):
         return seal(dict(codec=3,identity=self.identity,cursor=0,divisibility=0,
@@ -983,6 +1001,7 @@ class EnumeratedUV(ResumableUV):
                 expected=digest(encode([self.identity,"shared_page_v1",w]))
                 if page.get("identity")!=expected or type(page.get("cursor")) is not int or type(page.get("total")) is not int or not 0<=page["cursor"]<=page["total"]:
                     raise ValueError("pending association cursor mismatch")
+                self.shared_page(w,pending["page"],guard,units=1,_validate_only=True)
         return s
     def batch(self,cp,guard,units=1):
         if type(units) is not int or units<1:raise ValueError("units")

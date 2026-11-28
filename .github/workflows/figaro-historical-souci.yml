@@ -1,0 +1,23 @@
+name: Historical Souci shared text and homophone discriminants
+on:
+  push:
+    branches: [figaro-historical-affine-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-026-souci/transfer.py'
+      - '.github/workflows/figaro-historical-souci.yml'
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends wfrench wogerman wamerican
+          dpkg-query -W wfrench wogerman wamerican
+      - name: Evaluate transferred shared fragments
+        working-directory: dechiffrements/preuves/campagne-026-souci
+        run: /usr/bin/time -v python -B transfer.py

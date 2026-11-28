@@ -9,3 +9,5 @@ Run: `python -B run_tests.py`.
 **Not yet established:** persistent external certification across cold processes; paged persistence of projection indexes, fibers, translations and global association products; full gateway c/d/e/f/i validation; Android shared-storage or battery-sensor guarantees; historical-key claims. Tests use synthetic toy fixtures and a test-only `StrictScope` shim. No catalogue or confirmed-decryption count is changed.
 
 Validation workflow is defined in `.github/workflows/mix25l-codec3-python-v6.yml`.
+
+The first remote attempt (`46115393329`) failed before MIX25k began because the v6 candidate omitted two identity-bound scope shim files. Those dependencies are now included; the failed run is retained unchanged.

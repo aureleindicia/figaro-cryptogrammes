@@ -1,0 +1,529 @@
+{
+  "numeric": [
+    {
+      "source": "Brachet 1851",
+      "physical": true,
+      "features": [
+        "alphabetic order",
+        "numbered incomplete stems",
+        "separate masculine/feminine forms",
+        "two columns",
+        "no zero digit"
+      ],
+      "source_url": "https://books.google.fr/books?id=b6NAAAAAcAAJ",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "excluded",
+          "invalid_distinct": 168,
+          "first_counterexamples": [
+            [
+              10,
+              23
+            ],
+            [
+              10,
+              25
+            ],
+            [
+              10,
+              26
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              12,
+              24
+            ],
+            [
+              12,
+              33
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        "direct_page_row": {
+          "status": "excluded",
+          "beyond_pages": 124,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "capacity_only",
+          "minimum_required": 4218,
+          "source_capacity": 26119
+        },
+        "latent_reblock": {
+          "status": "conditional_feasible_not_identified",
+          "orientations": [
+            {
+              "orientation": 1,
+              "max_anchors": 11,
+              "survivors": 36
+            },
+            {
+              "orientation": -1,
+              "max_anchors": 11,
+              "survivors": 36
+            }
+          ]
+        }
+      },
+      "inspection_queue_if_accessible": [],
+      "rank_61_required": false
+    },
+    {
+      "source": "Brunswik",
+      "physical": true,
+      "features": [
+        "syllabic table 0000-0099",
+        "conjugation 0100-0179",
+        "gender 0180-0182",
+        "punctuation 0183-0188",
+        "reference 0189-0199 to page 109"
+      ],
+      "source_url": "https://books.google.fr/books?id=TzpWAAAAcAAJ",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "excluded",
+          "invalid_distinct": 193,
+          "first_counterexamples": [
+            [
+              102,
+              31
+            ],
+            [
+              107,
+              7
+            ],
+            [
+              115,
+              1
+            ],
+            [
+              116,
+              14
+            ],
+            [
+              121,
+              28
+            ],
+            [
+              122,
+              10
+            ],
+            [
+              123,
+              18
+            ],
+            [
+              124,
+              13
+            ]
+          ]
+        },
+        "direct_page_row": {
+          "status": "not_established",
+          "beyond_pages": 0,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "capacity_only",
+          "minimum_required": 4218,
+          "source_capacity": 10000
+        }
+      },
+      "inspection_queue_if_accessible": [],
+      "rank_61_required": false
+    },
+    {
+      "source": "Landais 1860",
+      "physical": true,
+      "features": [
+        "two columns",
+        "bold headwords",
+        "same headword can occur as distinct entries",
+        "AIM page/rank/column convention established locally; no transfer assumed",
+        "575a4 vous"
+      ],
+      "source_url": "https://archive.org/details/bub_gb_nST0CrtfIkEC",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "not_applicable_or_unknown"
+        },
+        "direct_page_row": {
+          "status": "not_established",
+          "beyond_pages": 0,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "unknown",
+          "minimum_required": 4218,
+          "source_capacity": null
+        }
+      },
+      "inspection_queue_if_accessible": [],
+      "rank_61_required": false
+    },
+    {
+      "source": "Beaujean 1875",
+      "physical": false,
+      "features": [
+        "exact bibliographic notice",
+        "no physical entry evidence for this edition"
+      ],
+      "source_url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/0016659527",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "not_applicable_or_unknown"
+        },
+        "direct_page_row": {
+          "status": "not_established",
+          "beyond_pages": 0,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "unknown",
+          "minimum_required": 4218,
+          "source_capacity": null
+        }
+      },
+      "inspection_queue_if_accessible": [
+        [
+          357,
+          42
+        ],
+        [
+          571,
+          42
+        ],
+        [
+          265,
+          38
+        ],
+        [
+          180,
+          37
+        ],
+        [
+          266,
+          36
+        ]
+      ],
+      "rank_61_required": false
+    },
+    {
+      "source": "Hocquart 1824",
+      "physical": false,
+      "features": [
+        "exact bibliographic notice",
+        "physical-only notice; no digital access verified"
+      ],
+      "source_url": "https://catalogue.bnf.fr/ark:/12148/cb306087995",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "not_applicable_or_unknown"
+        },
+        "direct_page_row": {
+          "status": "excluded",
+          "beyond_pages": 99,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "unknown",
+          "minimum_required": 4218,
+          "source_capacity": null
+        }
+      },
+      "inspection_queue_if_accessible": [],
+      "rank_61_required": false
+    }
+  ],
+  "no1": [
+    {
+      "source": "Brachet 1851",
+      "physical": true,
+      "features": [
+        "alphabetic order",
+        "numbered incomplete stems",
+        "separate masculine/feminine forms",
+        "two columns",
+        "no zero digit"
+      ],
+      "source_url": "https://books.google.fr/books?id=b6NAAAAAcAAJ",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "excluded",
+          "invalid_distinct": 280,
+          "first_counterexamples": [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              22
+            ],
+            [
+              2,
+              23
+            ],
+            [
+              2,
+              28
+            ],
+            [
+              3,
+              22
+            ],
+            [
+              3,
+              27
+            ],
+            [
+              3,
+              28
+            ],
+            [
+              3,
+              30
+            ]
+          ]
+        },
+        "direct_page_row": {
+          "status": "excluded",
+          "beyond_pages": 90,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "capacity_only",
+          "minimum_required": 6819,
+          "source_capacity": 26119
+        },
+        "latent_reblock": {
+          "status": "conditional_feasible_not_identified",
+          "orientations": [
+            {
+              "orientation": 1,
+              "max_anchors": 6,
+              "survivors": 6
+            },
+            {
+              "orientation": -1,
+              "max_anchors": 6,
+              "survivors": 6
+            }
+          ]
+        }
+      },
+      "inspection_queue_if_accessible": [],
+      "rank_61_required": true
+    },
+    {
+      "source": "Brunswik",
+      "physical": true,
+      "features": [
+        "syllabic table 0000-0099",
+        "conjugation 0100-0179",
+        "gender 0180-0182",
+        "punctuation 0183-0188",
+        "reference 0189-0199 to page 109"
+      ],
+      "source_url": "https://books.google.fr/books?id=TzpWAAAAcAAJ",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "excluded",
+          "invalid_distinct": 310,
+          "first_counterexamples": [
+            [
+              100,
+              18
+            ],
+            [
+              101,
+              14
+            ],
+            [
+              101,
+              16
+            ],
+            [
+              101,
+              18
+            ],
+            [
+              102,
+              18
+            ],
+            [
+              103,
+              15
+            ],
+            [
+              104,
+              34
+            ],
+            [
+              105,
+              16
+            ]
+          ]
+        },
+        "direct_page_row": {
+          "status": "not_established",
+          "beyond_pages": 0,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "capacity_only",
+          "minimum_required": 6819,
+          "source_capacity": 10000
+        }
+      },
+      "inspection_queue_if_accessible": [],
+      "rank_61_required": true
+    },
+    {
+      "source": "Landais 1860",
+      "physical": true,
+      "features": [
+        "two columns",
+        "bold headwords",
+        "same headword can occur as distinct entries",
+        "AIM page/rank/column convention established locally; no transfer assumed",
+        "575a4 vous"
+      ],
+      "source_url": "https://archive.org/details/bub_gb_nST0CrtfIkEC",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "not_applicable_or_unknown"
+        },
+        "direct_page_row": {
+          "status": "not_established",
+          "beyond_pages": 0,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "unknown",
+          "minimum_required": 6819,
+          "source_capacity": null
+        }
+      },
+      "inspection_queue_if_accessible": [],
+      "rank_61_required": true
+    },
+    {
+      "source": "Beaujean 1875",
+      "physical": false,
+      "features": [
+        "exact bibliographic notice",
+        "no physical entry evidence for this edition"
+      ],
+      "source_url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/0016659527",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "not_applicable_or_unknown"
+        },
+        "direct_page_row": {
+          "status": "not_established",
+          "beyond_pages": 0,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "unknown",
+          "minimum_required": 6819,
+          "source_capacity": null
+        }
+      },
+      "inspection_queue_if_accessible": [
+        [
+          144,
+          61
+        ],
+        [
+          186,
+          56
+        ],
+        [
+          187,
+          56
+        ],
+        [
+          335,
+          56
+        ],
+        [
+          374,
+          54
+        ]
+      ],
+      "rank_61_required": true
+    },
+    {
+      "source": "Hocquart 1824",
+      "physical": false,
+      "features": [
+        "exact bibliographic notice",
+        "physical-only notice; no digital access verified"
+      ],
+      "source_url": "https://catalogue.bnf.fr/ark:/12148/cb306087995",
+      "tests": {
+        "printed_identity_after_concatenation": {
+          "status": "not_applicable_or_unknown"
+        },
+        "direct_page_row": {
+          "status": "not_established",
+          "beyond_pages": 0,
+          "sample_row_failures": [],
+          "sample_column_failures": []
+        },
+        "reblock_capacity": {
+          "status": "unknown",
+          "minimum_required": 6819,
+          "source_capacity": null
+        }
+      },
+      "inspection_queue_if_accessible": [
+        [
+          144,
+          61
+        ],
+        [
+          186,
+          56
+        ],
+        [
+          187,
+          56
+        ],
+        [
+          335,
+          56
+        ],
+        [
+          374,
+          54
+        ]
+      ],
+      "rank_61_required": true
+    }
+  ],
+  "source_profiles_sha256": "911315252d273f7150353a336e9d43f5fd3d60a1031c2da44ef60fdee86dd6c0",
+  "limits": "Unobserved page capacities unknown. No positive source attribution based on range or page count. Metadata-only sources remain unassessed. The inspection queue is a capacity filter, not a lexical score."
+}

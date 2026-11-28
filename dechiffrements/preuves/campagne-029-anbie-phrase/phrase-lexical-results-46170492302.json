@@ -1,0 +1,144 @@
+{
+  "entry_count": 78599,
+  "lexicon_sha256": "15a0ab63de23743e3071a25428b9dd715bcfbde9778f8bbeed9eb9417a314aa4",
+  "lexicon_url": "https://github.com/myersm0/deep-littre/releases/download/v0.3.0/littre.tei.xml.gz",
+  "limits": "Headword intersections only; not exhaustive for inflections, names, initials or abbreviations. No independent newspaper witness; no new confirmed key.",
+  "new_chou_tail": {
+    "missing_material": {
+      "B": 1,
+      "V": 1
+    },
+    "tail": "CHOU",
+    "unmarked_projections": {
+      "ANBIE": "A[LOR]I[CJT][EFKQ]",
+      "CNAOIT": "[DV][LOR]A[NY][CJT][HS]",
+      "IC": "[CJT][DV]",
+      "LNACI": "[BU][LOR]A[DV][CJT]",
+      "MNOEV": "M[LOR][NY][EFKQ]?",
+      "NBSOE": "[LOR]IG[NY][EFKQ]",
+      "TEONB": "[HS][EFKQ][NY][LOR]I"
+    }
+  },
+  "normalized_headword_count": 59223,
+  "results": [
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "conditional_tail_lexicon": {
+        "headwords": [],
+        "regular_s_plural_candidates": []
+      },
+      "conditional_word_lexicon": {
+        "CNAOIT": {
+          "headwords": [],
+          "regular_s_plural_candidates": []
+        },
+        "IC": {
+          "headwords": [],
+          "regular_s_plural_candidates": []
+        },
+        "LNACI": {
+          "headwords": [],
+          "regular_s_plural_candidates": []
+        },
+        "MNOEV": {
+          "headwords": [],
+          "regular_s_plural_candidates": []
+        },
+        "NBSOE": {
+          "headwords": [
+            "LIGNE",
+            "VIGNE"
+          ],
+          "regular_s_plural_candidates": []
+        }
+      },
+      "material_tail_lexicon": {
+        "headwords": [],
+        "regular_s_plural_candidates": []
+      },
+      "single_change_prefix_ascending_survivors": [
+        {
+          "changed_plain_letter": "G",
+          "examples": [
+            "ACSOV",
+            "ACVOS",
+            "ASCOV",
+            "ASVOC",
+            "AVCOS",
+            "AVSOC",
+            "BCSOV",
+            "BCVOS"
+          ],
+          "headword_tails": {
+            "headwords": [],
+            "regular_s_plural_candidates": [
+              "VICOS"
+            ]
+          },
+          "new_cipher": "B",
+          "old_cipher": "S",
+          "prefix": "ALICEEBTBIENMONGENTIL",
+          "tail_count": 570
+        }
+      ]
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "conditional_tail_lexicon": {
+        "headwords": [],
+        "regular_s_plural_candidates": []
+      },
+      "conditional_word_lexicon": {
+        "CNAOIT": {
+          "headwords": [],
+          "regular_s_plural_candidates": []
+        },
+        "IC": {
+          "headwords": [],
+          "regular_s_plural_candidates": []
+        },
+        "LNACI": {
+          "headwords": [],
+          "regular_s_plural_candidates": []
+        },
+        "MNOEV": {
+          "headwords": [],
+          "regular_s_plural_candidates": []
+        },
+        "NBSOE": {
+          "headwords": [
+            "LIGNE"
+          ],
+          "regular_s_plural_candidates": []
+        }
+      },
+      "material_tail_lexicon": {
+        "headwords": [],
+        "regular_s_plural_candidates": []
+      },
+      "single_change_prefix_ascending_survivors": [
+        {
+          "changed_plain_letter": "G",
+          "examples": [
+            "CSOV",
+            "CVOS",
+            "SCOV",
+            "SVOC",
+            "VCOS",
+            "VSOC"
+          ],
+          "headword_tails": {
+            "headwords": [],
+            "regular_s_plural_candidates": []
+          },
+          "new_cipher": "B",
+          "old_cipher": "S",
+          "prefix": "ALICEEBTBIENMONGENTIL",
+          "tail_count": 6
+        }
+      ]
+    }
+  ],
+  "retained_variants": 61730,
+  "rss_kib": 63648
+}

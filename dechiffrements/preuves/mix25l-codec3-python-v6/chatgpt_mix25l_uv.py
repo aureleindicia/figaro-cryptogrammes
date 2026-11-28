@@ -804,10 +804,17 @@ class EnumeratedUV(ResumableUV):
         s=self.validate(cp,guard)
         return s["status"] in ("exhaustive_in_box","impossible_in_box","truncated")
 
+    def scheduler_checkpoint(self,cp,guard=lambda:None):
+        """Scheduler contract: validate any checkpoint, then report terminality.
+        The public terminal certificate remains strict for terminal claims.
+        """
+        state=self.validate(cp,guard)
+        return state["status"] in ("exhaustive_in_box","impossible_in_box","truncated")
+
     def scheduled_batch(self,scheduler,job,units=1):
         return scheduler.run_one(job,self.identity,self.initial(),
             lambda cp,g:self.batch(cp,g,units),
-            validate_checkpoint=self.terminal_certificate)
+            validate_checkpoint=self.scheduler_checkpoint)
     def shared_branches(self,w,guard):
         """Compatibility iterator backed by the same serializable page cursor."""
         cp=None

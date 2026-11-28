@@ -214,79 +214,94 @@ def paging_main():
     archive={"image_ids":[f"SYNTHETIC-MIX25L-{i:04d}.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive)
     guard=lambda:None
-    cases=solutions=intermediate=0
-    for points in ([(0,0),(1,0),(0,1),(3,-2),(2,1)],[(0,0),(0,2),(0,4),(0,6)]):
-        for u,v in ((2,3),(-3,2)):
-            a=sorted(set(70+u*q+v*r for q,r in points))[:4]
-            for b in (a,[x+1 for x in a],a[:-1]+[a[-1]+7],a[:-1],a+[a[-1]],a[::-1]):
-                first_group=a[:len(set(b))]+[a[0]]
-                groups=[first_group,b]
-                rows=[{"image":f"page-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))} for i,g in enumerate(groups)]
-                solver=EnumeratedUV(scope,rows,points,bound=3,miss=1,physical=True,shared=True)
-                expected=global_oracle(groups,points,3,1)
-                whole=solver.initial()
-                while True:
-                    whole,done=solver.batch(whole,guard,100000)
-                    if done:break
-                cp=solver.initial()
-                for step in range(100000):
-                    cp,done=solver.batch(cp,guard,1)
-                    cp=json.loads(json.dumps(cp))
-                    intermediate+=solver.validate(cp)["pending"] is not None
-                    if done:break
-                assert done and cp==whole
-                forged=deepcopy(unseal(cp))
-                first=forged["cert_pages"][0][0]
-                first[1]="span" if first[1]!="span" else "geometry"
-                try:solver.validate(seal(forged),guard)
-                except ValueError:pass
-                else:raise AssertionError("re-sealed false incremental certificate accepted")
-                actual={}
-                for i,w in solver.result(cp)["accepted"]:
-                    page=None;found=set()
-                    while True:
-                        page,branches,finished=solver.shared_page(w,page,guard,units=1)
-                        page=json.loads(json.dumps(page))
-                        for branch in branches:
-                            xs=[x for x,p in branch["fibers"]]
-                            for coords in product(*(p for x,p in branch["fibers"])):
-                                value=(tuple(branch["C"]),tuple(map(tuple,branch["omitted"])),tuple(zip(xs,map(tuple,coords))))
-                                assert value not in found
-                                found.add(value)
-                        if finished:break
-                    actual[w["U"],w["V"]]=found
-                assert actual==expected
-                cases+=1;solutions+=sum(map(len,expected.values()))
-    # Incorrect segmentation and cross-message reassociation: split one
-    # four-code message into two shorter messages and retain a translated
-    # third message. The independent assignment oracle remains coordinate-first.
-    points=[(0,0),(1,0),(0,1),(2,1)]
-    for u,v in ((2,3),(-2,3)):
-        a=sorted(set(70+u*q+v*r for q,r in points))
-        groups=[a[:2],a[2:],[x+11 for x in a]]
-        rows=[{"image":f"seg-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))} for i,g in enumerate(groups)]
-        solver=EnumeratedUV(scope,rows,points,bound=3,miss=1,physical=True,shared=True)
+    cases=solutions=intermediate=cold_restarts=0
+    def rows_for(groups):
+        return [{"image":f"page-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))} for i,g in enumerate(groups)]
+    def check(points,groups,known=None):
+        nonlocal cases,solutions,intermediate,cold_restarts
+        # The congruence preflight explicitly requires 3+miss distinct codes.
+        # This is checked separately from a mathematical negative inside the box.
+        assert all(len(set(g))>=4 for g in groups)
+        rows=rows_for(groups)
+        def new():
+            return EnumeratedUV(scope,rows,points,bound=3,miss=1,physical=True,shared=True)
         expected=global_oracle(groups,points,3,1)
-        cp=solver.initial()
+        if known is not None:assert known in expected
+        solver=new();whole=solver.initial()
         while True:
-            cp,done=solver.batch(cp,guard,1)
+            whole,done=solver.batch(whole,guard,100000)
             if done:break
-        actual={}
+        cp=solver.initial();resumed=False
+        for step in range(100000):
+            cp,done=solver.batch(cp,guard,1)
+            cp=json.loads(json.dumps(cp))
+            pending=solver.validate(cp)["pending"] is not None
+            intermediate+=pending
+            if pending and not resumed:
+                frozen=deepcopy(cp)
+                def interrupted():
+                    raise RuntimeError("intentional paging interruption")
+                try:solver.batch(cp,interrupted,1)
+                except RuntimeError:pass
+                else:raise AssertionError("guard ignored during paging")
+                assert cp==frozen
+                solver=new();solver.validate(cp,guard)
+                resumed=True;cold_restarts+=1
+            if done:break
+        assert done and cp==whole
+        forged=deepcopy(unseal(cp))
+        first=forged["cert_pages"][0][0]
+        first[1]="span" if first[1]!="span" else "geometry"
+        try:new().validate(seal(forged),guard)
+        except ValueError:pass
+        else:raise AssertionError("re-sealed false incremental certificate accepted")
+        def collect(branches,found):
+            for branch in branches:
+                xs=[x for x,p in branch["fibers"]]
+                for coords in product(*(p for x,p in branch["fibers"])):
+                    value=(tuple(branch["C"]),tuple(map(tuple,branch["omitted"])),tuple(zip(xs,map(tuple,coords))))
+                    assert value not in found
+                    found.add(value)
+        actual={};continuous={}
+        for i,w in new().result(whole)["accepted"]:
+            found=set();collect(solver.shared_branches(w,guard),found)
+            continuous[w["U"],w["V"]]=found
         for i,w in solver.result(cp)["accepted"]:
-            page=None;found=set()
+            page=None;found=set();pager=new();restarted=False
             while True:
-                page,branches,finished=solver.shared_page(w,page,guard,units=1)
-                for branch in branches:
-                    xs=[x for x,p in branch["fibers"]]
-                    for coords in product(*(p for x,p in branch["fibers"])):
-                        found.add((tuple(branch["C"]),tuple(map(tuple,branch["omitted"])),
-                                   tuple(zip(xs,map(tuple,coords)))))
+                page,branches,finished=pager.shared_page(w,page,guard,units=1)
+                page=json.loads(json.dumps(page));collect(branches,found)
+                if not finished and not restarted:
+                    pager=new();restarted=True
                 if finished:break
             actual[w["U"],w["V"]]=found
-        assert actual==expected,(groups,actual.keys(),expected.keys())
+        assert actual==continuous==expected,(groups,actual.keys(),expected.keys())
         cases+=1;solutions+=sum(map(len,expected.values()))
-    assert intermediate>0
-    print("MIX25l codec3 JSON paging:",cases,"cases;",solutions,"solutions;",intermediate,"pending checkpoints")
+    for points in ([(0,0),(1,0),(0,1),(3,-2),(2,1),(4,1)],[(0,0),(0,2),(0,4),(0,6),(0,8)]):
+        for u,v in ((2,3),(-3,2)):
+            long=sorted(set(70+u*q+v*r for q,r in points))[:5]
+            assert len(long)==5
+            a=long[:4]
+            for b in (a,[x+1 for x in a],a[:-1]+[a[-1]+7],a+[a[-1]],a[::-1]):
+                check(points,[a+[a[0]],b],(u,v) if b==a or set(b)==set(a) else None)
+            # A deletion must begin with five distinct codes, not four.
+            check(points,[a+[a[0]],long],(u,v))
+            check(points,[a+[a[0]],long[1:]],(u,v))
+    # Split the same eight-code stream at a boundary, and then reassociate
+    # codes across two groups. Each group remains in the supported domain.
+    points=[(0,0),(1,0),(0,1),(2,1)]
+    for u,v in ((2,3),(-2,3)):
+        a=sorted(set(70+u*q+v*r for q,r in points));b=[x+11 for x in a]
+        assert len(a)==4 and len(set(a+b))==8
+        check(points,[a,b,a],(u,v))
+        check(points,[a[:2]+b[2:],b[:2]+a[2:],a])
+        check(points,[a[::2]+b[::2],a[1::2]+b[1::2],a])
+        for bad in ([a[:3],b],[a[:2],a[2:],b]):
+            try:EnumeratedUV(scope,rows_for(bad),points,bound=3,miss=1,physical=True,shared=True)
+            except ValueError as exc:assert str(exc)=="unsupported code counts"
+            else:raise AssertionError("unsupported segmentation treated as finite negative")
+    assert intermediate>0 and cold_restarts>0
+    print("MIX25l codec3 JSON paging:",cases,"cases;",solutions,"solutions;",intermediate,"pending checkpoints;",cold_restarts,"cold restarts")
 
 def anchor_guard_main():
     """Miss+1 theorem, repeated occurrences and global association negatives."""
@@ -473,6 +488,29 @@ def anchor_guard_main():
             long_witness,long_w,done=long_cold.factor_page(long_u,long_v,mid,guard,units=10000)
             assert done and long_w is not None
             assert long_cold._materialize_factor_witness(long_w,guard)==long_cold.oracle_physical(long_u,long_v,guard)
+    # Re-sealed same-cardinality projection substitution: the expected
+    # prefix digest alone cannot detect a substituted physical coordinate.
+    for use_store in (False,True):
+        with TemporaryDirectory() as directory:
+            store=Blocks(Path(directory),max_bytes=1024) if use_store else None
+            def new_prefix():
+                return EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
+                                    factor_store=Blocks(Path(directory),max_bytes=1024) if use_store else None)
+            prefix=new_prefix()
+            state,_,done=prefix.factor_page(2,3,None,guard,units=1)
+            assert not done and state["row"]==1
+            forged=deepcopy(state)
+            q,r=prefix.rows[1];key=str(2*q+3*r)
+            if use_store:
+                h=store.put([[q,r]])
+                page=store.put([[key,h,1]])
+                forged["index_pages"]=[[key,key,page,1,1]]
+            else:forged["index"]={key:[[q,r]]}
+            # Digest, row count and descriptor counts are all unchanged/valid.
+            assert forged["index_hash"]==state["index_hash"]
+            try:new_prefix().factor_page(2,3,forged,guard,units=1)
+            except ValueError:pass
+            else:raise AssertionError("re-sealed foreign coordinate prefix accepted")
     # Directly enumerate every valid offset and verify one of the first
     # miss+1 distinct codes must be retained.
     for miss in (0,1):

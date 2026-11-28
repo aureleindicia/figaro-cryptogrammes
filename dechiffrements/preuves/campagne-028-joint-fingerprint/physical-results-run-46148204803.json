@@ -1,0 +1,1051 @@
+{
+  "source_hashes": {
+    "brachet-diplomatic-windows.tsv": "bbb04860109e755b1422d32d45aab97b525075083957611fc814bed4c914d159",
+    "5225-444-transcriptions.tsv": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a",
+    "77-90-transcriptions.tsv": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68",
+    "livre-1892-1893.tsv": "5e07850636468da26379bc3e56e657846e724f27bd3ac100bfe1e0ae77541cbd"
+  },
+  "footprints": {
+    "numeric": {
+      "ads": 32,
+      "occurrences": 316,
+      "distinct": 228,
+      "max_page": 708,
+      "max_rank": 42,
+      "min_slots": 3701
+    },
+    "no1": {
+      "ads": 49,
+      "occurrences": 574,
+      "distinct": 431,
+      "max_page": 391,
+      "max_rank": 61,
+      "min_slots": 6675
+    }
+  },
+  "conditional_source_predictions": [
+    {
+      "coord": [
+        648,
+        21
+      ],
+      "source_code": 47977,
+      "entry": "Supposer",
+      "rechiffrement": [
+        648,
+        21
+      ],
+      "family": "numeric",
+      "anchor": [
+        648,
+        14
+      ],
+      "mode": "all_numbered",
+      "source_anchor": 47969,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18860721-90",
+          "text": "90. J. reç. 2 let. le 19. 28211 dit ri. 64835 av. 2. 43802 ; 47108 20 23 24 28 30 ? 35742. 57908 64821 surt. 59019. j 69536 qu. 3019. v 9129 1023 d m. 70119."
+        }
+      ],
+      "train": []
+    },
+    {
+      "coord": [
+        648,
+        35
+      ],
+      "source_code": 47993,
+      "entry": "Surannée",
+      "rechiffrement": [
+        648,
+        35
+      ],
+      "family": "numeric",
+      "anchor": [
+        648,
+        14
+      ],
+      "mode": "all_numbered",
+      "source_anchor": 47969,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18860717-90",
+          "text": "90. Si 15704 néc. pr. 53121 46307 mais 36116 ; cela 62425 64835 ; ap. pl. 43802 on 26924 15105 et 6703 23215 ; en att. pr 5515 tr. 12210 puis de 62528, de 50622 av. 44514 et 62722 sur 37204 d. 18130 ; d. 9532 tr. 50831 ; 3 p. 38206 et 36526 p. 2 40020 ; 18704 51809 ; 14923, 26722."
+        },
+        {
+          "id": "18860721-90",
+          "text": "90. J. reç. 2 let. le 19. 28211 dit ri. 64835 av. 2. 43802 ; 47108 20 23 24 28 30 ? 35742. 57908 64821 surt. 59019. j 69536 qu. 3019. v 9129 1023 d m. 70119."
+        },
+        {
+          "id": "18860808-90",
+          "text": "90. Av. v. 45804 27404 ? env. m. 21608 par occ. 27525 64835 ; cr. v. 45736 fer. 65026 16525 ? nouv. 24224 pl 24209 sem. pr. ; j trav 17730 2201 pén, t us 2518 m 1224 j 68936 40025 50506 d 5522, 23029 45931 77."
+        }
+      ],
+      "train": []
+    },
+    {
+      "coord": [
+        648,
+        21
+      ],
+      "source_code": 47978,
+      "entry": "Supposition",
+      "rechiffrement": [
+        648,
+        21
+      ],
+      "family": "numeric",
+      "anchor": [
+        648,
+        14
+      ],
+      "mode": "omit_prefix",
+      "source_anchor": 47969,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18860721-90",
+          "text": "90. J. reç. 2 let. le 19. 28211 dit ri. 64835 av. 2. 43802 ; 47108 20 23 24 28 30 ? 35742. 57908 64821 surt. 59019. j 69536 qu. 3019. v 9129 1023 d m. 70119."
+        }
+      ],
+      "train": []
+    },
+    {
+      "coord": [
+        648,
+        35
+      ],
+      "source_code": 47996,
+      "entry": "Surcharger",
+      "rechiffrement": [
+        648,
+        35
+      ],
+      "family": "numeric",
+      "anchor": [
+        648,
+        14
+      ],
+      "mode": "omit_prefix",
+      "source_anchor": 47969,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18860717-90",
+          "text": "90. Si 15704 néc. pr. 53121 46307 mais 36116 ; cela 62425 64835 ; ap. pl. 43802 on 26924 15105 et 6703 23215 ; en att. pr 5515 tr. 12210 puis de 62528, de 50622 av. 44514 et 62722 sur 37204 d. 18130 ; d. 9532 tr. 50831 ; 3 p. 38206 et 36526 p. 2 40020 ; 18704 51809 ; 14923, 26722."
+        },
+        {
+          "id": "18860721-90",
+          "text": "90. J. reç. 2 let. le 19. 28211 dit ri. 64835 av. 2. 43802 ; 47108 20 23 24 28 30 ? 35742. 57908 64821 surt. 59019. j 69536 qu. 3019. v 9129 1023 d m. 70119."
+        },
+        {
+          "id": "18860808-90",
+          "text": "90. Av. v. 45804 27404 ? env. m. 21608 par occ. 27525 64835 ; cr. v. 45736 fer. 65026 16525 ? nouv. 24224 pl 24209 sem. pr. ; j trav 17730 2201 pén, t us 2518 m 1224 j 68936 40025 50506 d 5522, 23029 45931 77."
+        }
+      ],
+      "train": []
+    },
+    {
+      "coord": [
+        624,
+        25
+      ],
+      "source_code": 47275,
+      "entry": "Seule",
+      "rechiffrement": [
+        624,
+        25
+      ],
+      "family": "numeric",
+      "anchor": [
+        624,
+        24
+      ],
+      "mode": "all_numbered",
+      "source_anchor": 47274,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18860717-90",
+          "text": "90. Si 15704 néc. pr. 53121 46307 mais 36116 ; cela 62425 64835 ; ap. pl. 43802 on 26924 15105 et 6703 23215 ; en att. pr 5515 tr. 12210 puis de 62528, de 50622 av. 44514 et 62722 sur 37204 d. 18130 ; d. 9532 tr. 50831 ; 3 p. 38206 et 36526 p. 2 40020 ; 18704 51809 ; 14923, 26722."
+        }
+      ],
+      "train": []
+    },
+    {
+      "coord": [
+        624,
+        26
+      ],
+      "source_code": 47276,
+      "entry": "Seulement",
+      "rechiffrement": [
+        624,
+        26
+      ],
+      "family": "numeric",
+      "anchor": [
+        624,
+        24
+      ],
+      "mode": "all_numbered",
+      "source_anchor": 47274,
+      "anchor_seen_in_train": true,
+      "held": [],
+      "train": []
+    },
+    {
+      "coord": [
+        624,
+        25
+      ],
+      "source_code": 47275,
+      "entry": "Seule",
+      "rechiffrement": [
+        624,
+        25
+      ],
+      "family": "numeric",
+      "anchor": [
+        624,
+        24
+      ],
+      "mode": "omit_prefix",
+      "source_anchor": 47274,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18860717-90",
+          "text": "90. Si 15704 néc. pr. 53121 46307 mais 36116 ; cela 62425 64835 ; ap. pl. 43802 on 26924 15105 et 6703 23215 ; en att. pr 5515 tr. 12210 puis de 62528, de 50622 av. 44514 et 62722 sur 37204 d. 18130 ; d. 9532 tr. 50831 ; 3 p. 38206 et 36526 p. 2 40020 ; 18704 51809 ; 14923, 26722."
+        }
+      ],
+      "train": []
+    },
+    {
+      "coord": [
+        624,
+        26
+      ],
+      "source_code": 47276,
+      "entry": "Seulement",
+      "rechiffrement": [
+        624,
+        26
+      ],
+      "family": "numeric",
+      "anchor": [
+        624,
+        24
+      ],
+      "mode": "omit_prefix",
+      "source_anchor": 47274,
+      "anchor_seen_in_train": true,
+      "held": [],
+      "train": []
+    },
+    {
+      "coord": [
+        388,
+        8
+      ],
+      "source_code": 51518,
+      "entry": "Voisin",
+      "rechiffrement": [
+        388,
+        8
+      ],
+      "family": "no1",
+      "anchor": [
+        388,
+        4
+      ],
+      "mode": "all_numbered",
+      "source_anchor": 51514,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18930706",
+          "text": "391,25 v. q. j. v. 28,11 en 388,8 291,17 21 131,53 ? 288,1."
+        },
+        {
+          "id": "18930709",
+          "text": "J. v. 28,11 228,5 en 388,8 117,22 le 14. 296,40. 148,24."
+        }
+      ],
+      "train": [
+        "18930320"
+      ]
+    },
+    {
+      "coord": [
+        388,
+        8
+      ],
+      "source_code": 51521,
+      "entry": "Voisine",
+      "rechiffrement": [
+        388,
+        8
+      ],
+      "family": "no1",
+      "anchor": [
+        388,
+        4
+      ],
+      "mode": "omit_prefix",
+      "source_anchor": 51514,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18930706",
+          "text": "391,25 v. q. j. v. 28,11 en 388,8 291,17 21 131,53 ? 288,1."
+        },
+        {
+          "id": "18930709",
+          "text": "J. v. 28,11 228,5 en 388,8 117,22 le 14. 296,40. 148,24."
+        }
+      ],
+      "train": [
+        "18930320"
+      ]
+    },
+    {
+      "coord": [
+        391,
+        25
+      ],
+      "source_code": 51594,
+      "entry": "Voué",
+      "rechiffrement": [
+        391,
+        25
+      ],
+      "family": "no1",
+      "anchor": [
+        391,
+        23
+      ],
+      "mode": "all_numbered",
+      "source_anchor": 51592,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18930706",
+          "text": "391,25 v. q. j. v. 28,11 en 388,8 291,17 21 131,53 ? 288,1."
+        },
+        {
+          "id": "18930725",
+          "text": "324,30 serai 68,50 238,8 211,36 186,56 q. v. 391,25. Géo."
+        }
+      ],
+      "train": [
+        "18930217"
+      ]
+    },
+    {
+      "coord": [
+        391,
+        25
+      ],
+      "source_code": 51595,
+      "entry": "Vouée",
+      "rechiffrement": [
+        391,
+        25
+      ],
+      "family": "no1",
+      "anchor": [
+        391,
+        23
+      ],
+      "mode": "omit_prefix",
+      "source_anchor": 51592,
+      "anchor_seen_in_train": true,
+      "held": [
+        {
+          "id": "18930706",
+          "text": "391,25 v. q. j. v. 28,11 en 388,8 291,17 21 131,53 ? 288,1."
+        },
+        {
+          "id": "18930725",
+          "text": "324,30 serai 68,50 238,8 211,36 186,56 q. v. 391,25. Géo."
+        }
+      ],
+      "train": [
+        "18930217"
+      ]
+    }
+  ],
+  "adjacency": {
+    "numeric": {
+      "adjacent": {
+        "predictions": 3,
+        "hits": 1,
+        "null_mean": 0.0155,
+        "null_max": 1,
+        "p": 0.015992003998001,
+        "rows": [
+          {
+            "id": "18860727-90",
+            "previous": [
+              [
+                491,
+                26
+              ],
+              ""
+            ],
+            "actual": [
+              539,
+              26
+            ],
+            "predicted": [
+              701,
+              30
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18860828-77",
+            "previous": [
+              [
+                491,
+                26
+              ],
+              ""
+            ],
+            "actual": [
+              432,
+              16
+            ],
+            "predicted": [
+              701,
+              30
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18860907-77",
+            "previous": [
+              [
+                410,
+                5
+              ],
+              ""
+            ],
+            "actual": [
+              228,
+              5
+            ],
+            "predicted": [
+              228,
+              5
+            ],
+            "gap": " ",
+            "match": true
+          }
+        ]
+      },
+      "typed": {
+        "predictions": 12,
+        "hits": 1,
+        "null_mean": 0.126,
+        "null_max": 2,
+        "p": 0.12393803098450774,
+        "rows": [
+          {
+            "id": "18860717-90",
+            "previous": [
+              [
+                382,
+                6
+              ],
+              "text"
+            ],
+            "actual": [
+              365,
+              26
+            ],
+            "predicted": [
+              609,
+              11
+            ],
+            "gap": " et ",
+            "match": false
+          },
+          {
+            "id": "18860719-90",
+            "previous": [
+              [
+                382,
+                6
+              ],
+              "text"
+            ],
+            "actual": [
+              290,
+              13
+            ],
+            "predicted": [
+              609,
+              11
+            ],
+            "gap": " ; p. v. ",
+            "match": false
+          },
+          {
+            "id": "18860719-90",
+            "previous": [
+              [
+                137,
+                20
+              ],
+              "text"
+            ],
+            "actual": [
+              672,
+              29
+            ],
+            "predicted": [
+              115,
+              1
+            ],
+            "gap": " ; à ",
+            "match": false
+          },
+          {
+            "id": "18860727-90",
+            "previous": [
+              [
+                491,
+                26
+              ],
+              "space"
+            ],
+            "actual": [
+              539,
+              26
+            ],
+            "predicted": [
+              701,
+              30
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18860727-90",
+            "previous": [
+              [
+                137,
+                20
+              ],
+              "text"
+            ],
+            "actual": [
+              427,
+              31
+            ],
+            "predicted": [
+              115,
+              1
+            ],
+            "gap": " ; éc. p. res. à la ",
+            "match": false
+          },
+          {
+            "id": "18860815-77",
+            "previous": [
+              [
+                137,
+                20
+              ],
+              "text"
+            ],
+            "actual": [
+              556,
+              13
+            ],
+            "predicted": [
+              115,
+              1
+            ],
+            "gap": " v ",
+            "match": false
+          },
+          {
+            "id": "18860815-77",
+            "previous": [
+              [
+                21,
+                33
+              ],
+              "text"
+            ],
+            "actual": [
+              488,
+              6
+            ],
+            "predicted": [
+              705,
+              24
+            ],
+            "gap": " ne ",
+            "match": false
+          },
+          {
+            "id": "18860828-77",
+            "previous": [
+              [
+                491,
+                26
+              ],
+              "space"
+            ],
+            "actual": [
+              432,
+              16
+            ],
+            "predicted": [
+              701,
+              30
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18860828-77",
+            "previous": [
+              [
+                634,
+                21
+              ],
+              "text"
+            ],
+            "actual": [
+              571,
+              42
+            ],
+            "predicted": [
+              67,
+              11
+            ],
+            "gap": " ; j. v. ",
+            "match": false
+          },
+          {
+            "id": "18860828-77",
+            "previous": [
+              [
+                137,
+                20
+              ],
+              "text"
+            ],
+            "actual": [
+              701,
+              19
+            ],
+            "predicted": [
+              115,
+              1
+            ],
+            "gap": " m. ",
+            "match": false
+          },
+          {
+            "id": "18860907-77",
+            "previous": [
+              [
+                410,
+                5
+              ],
+              "space"
+            ],
+            "actual": [
+              228,
+              5
+            ],
+            "predicted": [
+              228,
+              5
+            ],
+            "gap": " ",
+            "match": true
+          },
+          {
+            "id": "18860907-77",
+            "previous": [
+              [
+                228,
+                5
+              ],
+              "text"
+            ],
+            "actual": [
+              51,
+              17
+            ],
+            "predicted": [
+              648,
+              14
+            ],
+            "gap": " m. ",
+            "match": false
+          }
+        ]
+      }
+    },
+    "no1": {
+      "adjacent": {
+        "predictions": 4,
+        "hits": 0,
+        "null_mean": 0,
+        "null_max": 0,
+        "p": 1,
+        "rows": [
+          {
+            "id": "18930604",
+            "previous": [
+              [
+                10,
+                51
+              ],
+              ""
+            ],
+            "actual": [
+              30,
+              7
+            ],
+            "predicted": [
+              360,
+              16
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18930611",
+            "previous": [
+              [
+                2,
+                28
+              ],
+              ""
+            ],
+            "actual": [
+              247,
+              33
+            ],
+            "predicted": [
+              12,
+              26
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18930622",
+            "previous": [
+              [
+                222,
+                1
+              ],
+              ""
+            ],
+            "actual": [
+              208,
+              44
+            ],
+            "predicted": [
+              10,
+              50
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18930622",
+            "previous": [
+              [
+                219,
+                11
+              ],
+              ""
+            ],
+            "actual": [
+              23,
+              11
+            ],
+            "predicted": [
+              228,
+              5
+            ],
+            "gap": " ",
+            "match": false
+          }
+        ]
+      },
+      "typed": {
+        "predictions": 12,
+        "hits": 0,
+        "null_mean": 0,
+        "null_max": 0,
+        "p": 1,
+        "rows": [
+          {
+            "id": "18930604",
+            "previous": [
+              [
+                10,
+                51
+              ],
+              "space"
+            ],
+            "actual": [
+              30,
+              7
+            ],
+            "predicted": [
+              360,
+              16
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18930611",
+            "previous": [
+              [
+                2,
+                28
+              ],
+              "space"
+            ],
+            "actual": [
+              247,
+              33
+            ],
+            "predicted": [
+              12,
+              26
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18930616",
+            "previous": [
+              [
+                28,
+                11
+              ],
+              "text"
+            ],
+            "actual": [
+              238,
+              16
+            ],
+            "predicted": [
+              202,
+              50
+            ],
+            "gap": " 4 ",
+            "match": false
+          },
+          {
+            "id": "18930616",
+            "previous": [
+              [
+                33,
+                2
+              ],
+              "text"
+            ],
+            "actual": [
+              111,
+              6
+            ],
+            "predicted": [
+              12,
+              26
+            ],
+            "gap": " v ",
+            "match": false
+          },
+          {
+            "id": "18930622",
+            "previous": [
+              [
+                222,
+                1
+              ],
+              "space"
+            ],
+            "actual": [
+              208,
+              44
+            ],
+            "predicted": [
+              10,
+              50
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18930622",
+            "previous": [
+              [
+                208,
+                44
+              ],
+              "punctuation"
+            ],
+            "actual": [
+              307,
+              28
+            ],
+            "predicted": [
+              174,
+              12
+            ],
+            "gap": ". ",
+            "match": false
+          },
+          {
+            "id": "18930622",
+            "previous": [
+              [
+                219,
+                11
+              ],
+              "space"
+            ],
+            "actual": [
+              23,
+              11
+            ],
+            "predicted": [
+              228,
+              5
+            ],
+            "gap": " ",
+            "match": false
+          },
+          {
+            "id": "18930706",
+            "previous": [
+              [
+                391,
+                25
+              ],
+              "text"
+            ],
+            "actual": [
+              28,
+              11
+            ],
+            "predicted": [
+              74,
+              21
+            ],
+            "gap": " v. q. j. v. ",
+            "match": false
+          },
+          {
+            "id": "18930706",
+            "previous": [
+              [
+                28,
+                11
+              ],
+              "text"
+            ],
+            "actual": [
+              388,
+              8
+            ],
+            "predicted": [
+              202,
+              50
+            ],
+            "gap": " en ",
+            "match": false
+          },
+          {
+            "id": "18930706",
+            "previous": [
+              [
+                291,
+                17
+              ],
+              "text"
+            ],
+            "actual": [
+              131,
+              53
+            ],
+            "predicted": [
+              391,
+              23
+            ],
+            "gap": " 21 ",
+            "match": false
+          },
+          {
+            "id": "18930716",
+            "previous": [
+              [
+                194,
+                3
+              ],
+              "punctuation"
+            ],
+            "actual": [
+              227,
+              1
+            ],
+            "predicted": [
+              141,
+              33
+            ],
+            "gap": ". ",
+            "match": false
+          },
+          {
+            "id": "18931228",
+            "previous": [
+              [
+                74,
+                21
+              ],
+              "text"
+            ],
+            "actual": [
+              271,
+              12
+            ],
+            "predicted": [
+              291,
+              17
+            ],
+            "gap": " et de ",
+            "match": false
+          }
+        ]
+      }
+    }
+  },
+  "calendar": {
+    "28": "Wednesday",
+    "29": "Thursday",
+    "30": "Friday",
+    "31": "Saturday"
+  },
+  "limits": "Retrospective source anchor hypotheses. Held ciphertext contexts are not held plaintext labels. No claim of a key or decryption."
+}

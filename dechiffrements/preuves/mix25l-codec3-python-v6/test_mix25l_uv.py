@@ -354,9 +354,23 @@ def anchor_guard_main():
                                      factor_store=long_store)
             state,long_w,done=long_solver.factor_page(long_u,long_v,None,guard,units=48)
             assert not done and long_w is None and state["row"]==48 and len(state["index_pages"])>1
+            mid,_,mid_done=long_solver.factor_page(long_u,long_v,state,guard,units=96)
+            assert not mid_done and mid["row"]==96 and mid["anchor"]>0 and mid["seen"]
+            cold_mid=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
+                                  factor_store=Blocks(long_directory,max_bytes=1024))
+            cold_mid._validate_factor_state(long_u,long_v,mid,guard)
+            forged=deepcopy(mid);forged["seen"][0]+=1234567
+            try:cold_mid._validate_factor_state(long_u,long_v,forged,guard)
+            except ValueError:pass
+            else:raise AssertionError("re-sealed factor anchor prefix accepted")
+            cold_forged=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
+                                     factor_store=Blocks(long_directory,max_bytes=1024))
+            try:cold_forged.factor_page(long_u,long_v,forged,guard,units=1)
+            except ValueError:pass
+            else:raise AssertionError("factor_page resumed a forged anchor prefix")
             long_cold=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
                                    factor_store=Blocks(long_directory,max_bytes=1024))
-            long_witness,long_w,done=long_cold.factor_page(long_u,long_v,state,guard,units=10000)
+            long_witness,long_w,done=long_cold.factor_page(long_u,long_v,mid,guard,units=10000)
             assert done and long_w is not None
             assert long_cold._materialize_factor_witness(long_w,guard)==long_cold.oracle_physical(long_u,long_v,guard)
     # Directly enumerate every valid offset and verify one of the first

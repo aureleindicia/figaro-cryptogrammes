@@ -1,0 +1,11 @@
+{
+  "eligible": {
+    "unlabelled": 753
+  },
+  "excluded_ocr": 22,
+  "unmatched_metadata": 0,
+  "excluded_027": 53,
+  "hits": [],
+  "source_sha256": "56dc390c820feebdeb0aab3d65d1d15ba0647a6777de6efc34f39152d1c58ebf",
+  "limits": "Predeclared short patterns; OCR only a locator. No score or confirmation. No conversion of standalone 3 or calendar numbers."
+}

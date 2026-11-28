@@ -1,9 +1,11 @@
 """Independent finite-box oracle: no historical readings or live sensor."""
 from itertools import product
 from copy import deepcopy
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from chatgpt_mix25b_engine import StrictScope
 from chatgpt_mix25l_uv import EnumeratedUV,ResumableUV
-from chatgpt_mix25d_store import seal,unseal
+from chatgpt_mix25d_store import Blocks,seal,unseal
 
 def oracle(groups,points,bound,miss):
     result={}
@@ -270,6 +272,28 @@ def anchor_guard_main():
     running.update(cursor=ordinal+1,geometry=ordinal,accepted=[[ordinal,accepted]])
     accepted_solver.oracle_physical=lambda *args:(_ for _ in ()).throw(AssertionError("accepted prefix replayed"))
     accepted_solver.validate(seal(running),guard)
+    # Projection buckets can be committed as immutable content-addressed
+    # blocks and resumed by a fresh solver/store object, rather than copying
+    # every coordinate into the checkpoint body.
+    with TemporaryDirectory() as directory:
+        store=Blocks(Path(directory),max_bytes=1024)
+        persistent=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,factor_store=store)
+        cp=persistent.initial();found_pending=False
+        for _ in range(1000):
+            cp,done=persistent.batch(cp,guard,1)
+            body=unseal(cp)
+            if body["pending"] and body["pending"].get("phase")=="factors":
+                factor=body["pending"]["state"]
+                assert factor["index"] is None and factor["index_refs"]
+                cold=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
+                                  factor_store=Blocks(Path(directory),max_bytes=1024))
+                cold.validate(cp,guard)
+                found_pending=True
+                while not done:
+                    cp,done=cold.batch(cp,guard,1)
+                break
+            if done:break
+        assert found_pending
     # Directly enumerate every valid offset and verify one of the first
     # miss+1 distinct codes must be retained.
     for miss in (0,1):

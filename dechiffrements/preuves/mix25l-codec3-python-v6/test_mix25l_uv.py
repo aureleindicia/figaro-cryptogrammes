@@ -318,6 +318,18 @@ def anchor_guard_main():
         try:shared_store.result(shared_cp)
         except ValueError:pass
         else:raise AssertionError("certified factor cache hid translation block corruption")
+        # A longer basis and coprime non-unit coefficients exercise the
+        # content-addressed translation/fiber representation beyond toy 5-point bases.
+        long_points=[(q,(q*q+3*q)%53) for q in range(32)]
+        projections=sorted({7*q-11*r for q,r in long_points})
+        long_codes=[500+x for x in projections[:8]]
+        long_rows=[row(long_codes,0),row(long_codes,1)]
+        long_directory=Path(directory)/"long";long_directory.mkdir()
+        long_solver=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
+                                 factor_store=Blocks(long_directory,max_bytes=1024))
+        state,long_w,done=long_solver.factor_page(7,-11,None,guard,units=10000)
+        assert done and long_w is not None
+        assert long_solver._materialize_factor_witness(long_w,guard)==long_solver.oracle_physical(7,-11,guard)
     # Directly enumerate every valid offset and verify one of the first
     # miss+1 distinct codes must be retained.
     for miss in (0,1):

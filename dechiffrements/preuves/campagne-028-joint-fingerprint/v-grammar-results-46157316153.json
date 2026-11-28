@@ -1,0 +1,86 @@
+{
+  "b_shaped_tokens": 50,
+  "grammar_exceptions": [
+    {
+      "image": "18960912-V",
+      "one_letter_neighbors": [
+        {
+          "predicted": "BIGU",
+          "rank": 38
+        }
+      ],
+      "rank": null,
+      "token": "BIGN",
+      "valid": false
+    },
+    {
+      "image": "18960912-V",
+      "one_letter_neighbors": [
+        {
+          "predicted": "BAJO",
+          "rank": 5
+        },
+        {
+          "predicted": "BIJU",
+          "rank": 39
+        }
+      ],
+      "rank": null,
+      "token": "BIJO",
+      "valid": false
+    }
+  ],
+  "grammar_valid_tokens": 48,
+  "hypotheses": [
+    {
+      "contradictions": [
+        "BIGN",
+        "BIJO"
+      ],
+      "name": "strict_B17_all_B_shaped_tokens",
+      "status": "falsified"
+    },
+    {
+      "domain": "strict final vowel O/A/U/I by palier",
+      "name": "B17_valid_subset_only",
+      "status": "consistent_with_48_annotations"
+    },
+    {
+      "name": "two_typographic_errors_BIGN_BIGU_BIJO_BIJU",
+      "rank_predictions": [
+        38,
+        39
+      ],
+      "status": "unverified retrospective candidate"
+    },
+    {
+      "name": "variant_cipher_final_letters",
+      "needed": "independent key rule predicting printed N and O rather than U",
+      "status": "unverified"
+    }
+  ],
+  "image_18960912_V": {
+    "bytes": 54332,
+    "inspection": "visually confirmed 2026-11-28; neither spelling silently corrected",
+    "material_reading": "V Ago bign bijo larpo nula ...",
+    "sha256": "9a70034f31a19b3f405811bd16f57248a2c51f27441344ffc094163ff437b6c5"
+  },
+  "limitations": "The material witness was inspected before this program; proposals BIGU and BIJU are not blinded. Rank annotation is derived from the same words, not external semantics. OCR only a locator, not evidence. No confirmed plaintext or BODI verification.",
+  "nearby_observed": {
+    "after": {
+      "code": "BILU",
+      "image": "18960915-V",
+      "rank": 41
+    },
+    "before": {
+      "code": "BIFU",
+      "image": "18960911-V",
+      "rank": 37
+    }
+  },
+  "rss_kib": 17692,
+  "source": "v-corps-source-20261128.tsv",
+  "source_bytes": 12965,
+  "source_sha256": "3466f9ad3e50ccf51780aee34e8e576bd776e72cb0e384be519b7c14e64d83b8",
+  "v_ads": 54
+}

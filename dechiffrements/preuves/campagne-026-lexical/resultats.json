@@ -1,0 +1,3931 @@
+{
+  "aim": {
+    "calibration_left": 13,
+    "counts": {
+      ".": 13,
+      "a": 1
+    },
+    "distinct": 10,
+    "october": [
+      {
+        "coord": "102?22",
+        "date": "18821004",
+        "matching": [
+          "a"
+        ],
+        "reading": {
+          ".": "Chat",
+          "a": "Chaud (adv)"
+        },
+        "reference": "chaud"
+      }
+    ],
+    "records": [
+      {
+        "coord": "317?23",
+        "date": "18820627",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Je",
+          "a": "Joint"
+        },
+        "reference": "je"
+      },
+      {
+        "coord": "61?15",
+        "date": "18820705",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Bichette",
+          "a": "Bière (boisson)"
+        },
+        "reference": "bichette"
+      },
+      {
+        "coord": "61?25",
+        "date": "18820705",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Bien-aimé",
+          "a": "Bifurquer"
+        },
+        "reference": "bien-aimé"
+      },
+      {
+        "coord": "317?23",
+        "date": "18820705",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Je",
+          "a": "Joint"
+        },
+        "reference": "je"
+      },
+      {
+        "coord": "10?18",
+        "date": "18820705",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Adorer",
+          "a": "Adverse"
+        },
+        "reference": "adorer"
+      },
+      {
+        "coord": "349?10",
+        "date": "18820705",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Matin (jour)",
+          "a": "Maure"
+        },
+        "reference": "matin"
+      },
+      {
+        "coord": "61?25",
+        "date": "18820707",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Bien-aimé",
+          "a": "Bifurquer"
+        },
+        "reference": "bien-aimé"
+      },
+      {
+        "coord": "98?11",
+        "date": "18820707",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Chagrin (adj)",
+          "a": "Chalumeau"
+        },
+        "reference": "chagrin"
+      },
+      {
+        "coord": "462?2",
+        "date": "18820809",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Reçu",
+          "a": "Redevable"
+        },
+        "reference": "reçu"
+      },
+      {
+        "coord": "193?24",
+        "date": "18820809",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Écrire",
+          "a": "Écumer"
+        },
+        "reference": "écrire"
+      },
+      {
+        "coord": "104?13",
+        "date": "18820809",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Cher",
+          "a": "Chevêche"
+        },
+        "reference": "cher"
+      },
+      {
+        "coord": "317?23",
+        "date": "18820809",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Je",
+          "a": "Joint"
+        },
+        "reference": "je"
+      },
+      {
+        "coord": "10?18",
+        "date": "18820809",
+        "matching": [
+          "."
+        ],
+        "reading": {
+          ".": "Adorer",
+          "a": "Adverse"
+        },
+        "reference": "adorer"
+      },
+      {
+        "coord": "102?22",
+        "date": "18821004",
+        "matching": [
+          "a"
+        ],
+        "reading": {
+          ".": "Chat",
+          "a": "Chaud (adv)"
+        },
+        "reference": "chaud"
+      }
+    ]
+  },
+  "lexicons": [
+    {
+      "bytes": 4006945,
+      "path": "/usr/share/dict/french",
+      "sha256": "76a83fb00e3257e3e5e2cd3643f43fa6cd79b94c9b334af495ca726088d66be9",
+      "words": 325215
+    },
+    {
+      "bytes": 3785596,
+      "path": "/usr/share/dict/ogerman",
+      "sha256": "fa271baa06e2fc89eb0e37bb574ebaf9b4b1719cd9e6e30d7243e7d2bcc3a212",
+      "words": 279250
+    },
+    {
+      "bytes": 4725886,
+      "path": "/usr/share/dict/ngerman",
+      "sha256": "80efb29f8985ccf5ed2c2cf460e94e5f3cdbb643d3342cc262a09f59ae08f655",
+      "words": 347196
+    },
+    {
+      "bytes": 985084,
+      "path": "/usr/share/dict/american-english",
+      "sha256": "9e66281f7e51445eab6857488ff6e3d768afffadb7fb1adbef5e4617bee4a53b",
+      "words": 73599
+    }
+  ],
+  "m1": {
+    "counts": {
+      "ADNCB": 10,
+      "NCB": 3
+    },
+    "early": [
+      {
+        "compact": false,
+        "context": "t. av. t., m7, b7, c8, c9, c9, touj. seul. av. t. dans n. c. b., [0/O]3 la rev., m2, lux, M 1.",
+        "date": "18880606-B4",
+        "form": "n. c. b",
+        "kind": "NCB",
+        "sha256": "54c84eb119b2d5d9108ed5031e895269523d689e8a93af6986941382d18810ce"
+      },
+      {
+        "compact": false,
+        "context": "ch. j., att. impat. le moy. pr l’env., es-tu b. port., a. de n. c. b., M4, n8, Lux, Ami, M1",
+        "date": "18881026-B4",
+        "form": "a. de n. c. b",
+        "kind": "ADNCB",
+        "sha256": "ce8c692e4e1b31e860f2783cc30c6fe81cdb6a4cf3310f03149279384fed580a"
+      },
+      {
+        "compact": false,
+        "context": "s conf. jusqu’au bout, m 9, m 3 cour av. toi et D dans N C B. n 6 n 8 Lux M 1,",
+        "date": "18890517-M9",
+        "form": "N C B",
+        "kind": "NCB",
+        "sha256": "f446950b5a8d638d6565bd4c43de4124a0fbd6dfd572abac0b949f96f229f52a"
+      },
+      {
+        "compact": false,
+        "context": "6, dis g2, g7 av. ma vie, te fixer par J sur son ret., a. de n. c. B. que D. me g. mon g2, cour. bient. paraît, d9, b3, n6,",
+        "date": "18890607-M9",
+        "form": "a. de n. c. B",
+        "kind": "ADNCB",
+        "sha256": "77b6e571a44b6982c54f6799474ff01541cde6029c139ddc2b1507c4d09c45bf"
+      },
+      {
+        "compact": false,
+        "context": "out, c6 a3 o2, enf. d9 paraît déjà m2 et te voir heur. a. d. n. c. b. n6 bient. av. toi et merci à D. Meudon, n8. M1.",
+        "date": "18890713-M9",
+        "form": "a. d. n. c. b",
+        "kind": "ADNCB",
+        "sha256": "33eae7a434d372be81d3dcd0e2096d796e8f20d9d121f4ed4426b204dcb2bdba"
+      }
+    ],
+    "late": [
+      {
+        "compact": true,
+        "context": "Mq, adncb, pense et vis av. toi Lux, n6, n8. M1.",
+        "date": "18890907-M9",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "fe347c584d15a4ac7f0aa264363fc33605d7032159073690347a8142aaff5727"
+      },
+      {
+        "compact": true,
+        "context": "M9 4e mess. vis trist. seul. att. G2 av. impa. aaa. adncb. garde nous, ta pens. me sout. Lux. n8, M1.",
+        "date": "18890913-M9",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "1f4acdf720263d2318beac3231f97cb964b9964abeb98984cacc4982687b36a7"
+      },
+      {
+        "compact": true,
+        "context": "M. 9 pens. av. G 2 pend. voy., bient. réu. en ncb, n8 M1.",
+        "date": "18890916-M9",
+        "form": "ncb",
+        "kind": "NCB",
+        "sha256": "3f7512fad41ea74ae558d47e4f22ecb30d538424bec62555cb71c627a40d841c"
+      },
+      {
+        "compact": true,
+        "context": "B4, g2, aaa, adncb, ame, [mar/man], var, var, att. ta dép. av. imp., pl. ",
+        "date": "18891003-B4",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "fd35a6efd6af346af4d1fe91f98e24f5b153624d9eaebda895ede99063c6027b"
+      },
+      {
+        "compact": true,
+        "context": "M9 adncb o4, g5 à l’idée que gar, que de nouv. m8, déjà m2, êtr",
+        "date": "18891108-M9",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "baf8fe163c67263d87a8397f197b54a70f0e2c976d2ee51405b47ce6e11f9fd4"
+      },
+      {
+        "compact": true,
+        "context": "g2, tris. av. r. let. sans auc. s. att. dem. imp. aaa. adncb. garde nous deux, mar, lor, sim, mil, Lux M1",
+        "date": "18901006-B4",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "5e0dd9ae6223740e9298c6d5514d52c1a5e5a97fa356c6d8250a861af0e88247"
+      },
+      {
+        "compact": true,
+        "context": "B4 g4 [l/1] et Mq, g5 ret. adncb. n2. c6 suc lor n6 M1.",
+        "date": "18901008-B4",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "90339d296ba954b1a39a2ae9d17ec677f6bcc1fc595371ad55f3473b443c454b"
+      },
+      {
+        "compact": true,
+        "context": "B 4. Prof. tri. inq. adncb. qDng. mer Lux M 1.",
+        "date": "18920609-B4",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "7d0eeaf36509f4b8f277dd530a43ff02cdef6bed936308f1b2a6c36a072699e3"
+      }
+    ],
+    "records": [
+      {
+        "compact": false,
+        "context": "t. av. t., m7, b7, c8, c9, c9, touj. seul. av. t. dans n. c. b., [0/O]3 la rev., m2, lux, M 1.",
+        "date": "18880606-B4",
+        "form": "n. c. b",
+        "kind": "NCB",
+        "sha256": "54c84eb119b2d5d9108ed5031e895269523d689e8a93af6986941382d18810ce"
+      },
+      {
+        "compact": false,
+        "context": "ch. j., att. impat. le moy. pr l’env., es-tu b. port., a. de n. c. b., M4, n8, Lux, Ami, M1",
+        "date": "18881026-B4",
+        "form": "a. de n. c. b",
+        "kind": "ADNCB",
+        "sha256": "ce8c692e4e1b31e860f2783cc30c6fe81cdb6a4cf3310f03149279384fed580a"
+      },
+      {
+        "compact": false,
+        "context": "s conf. jusqu’au bout, m 9, m 3 cour av. toi et D dans N C B. n 6 n 8 Lux M 1,",
+        "date": "18890517-M9",
+        "form": "N C B",
+        "kind": "NCB",
+        "sha256": "f446950b5a8d638d6565bd4c43de4124a0fbd6dfd572abac0b949f96f229f52a"
+      },
+      {
+        "compact": false,
+        "context": "6, dis g2, g7 av. ma vie, te fixer par J sur son ret., a. de n. c. B. que D. me g. mon g2, cour. bient. paraît, d9, b3, n6,",
+        "date": "18890607-M9",
+        "form": "a. de n. c. B",
+        "kind": "ADNCB",
+        "sha256": "77b6e571a44b6982c54f6799474ff01541cde6029c139ddc2b1507c4d09c45bf"
+      },
+      {
+        "compact": false,
+        "context": "out, c6 a3 o2, enf. d9 paraît déjà m2 et te voir heur. a. d. n. c. b. n6 bient. av. toi et merci à D. Meudon, n8. M1.",
+        "date": "18890713-M9",
+        "form": "a. d. n. c. b",
+        "kind": "ADNCB",
+        "sha256": "33eae7a434d372be81d3dcd0e2096d796e8f20d9d121f4ed4426b204dcb2bdba"
+      },
+      {
+        "compact": true,
+        "context": "Mq, adncb, pense et vis av. toi Lux, n6, n8. M1.",
+        "date": "18890907-M9",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "fe347c584d15a4ac7f0aa264363fc33605d7032159073690347a8142aaff5727"
+      },
+      {
+        "compact": true,
+        "context": "M9 4e mess. vis trist. seul. att. G2 av. impa. aaa. adncb. garde nous, ta pens. me sout. Lux. n8, M1.",
+        "date": "18890913-M9",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "1f4acdf720263d2318beac3231f97cb964b9964abeb98984cacc4982687b36a7"
+      },
+      {
+        "compact": true,
+        "context": "M. 9 pens. av. G 2 pend. voy., bient. réu. en ncb, n8 M1.",
+        "date": "18890916-M9",
+        "form": "ncb",
+        "kind": "NCB",
+        "sha256": "3f7512fad41ea74ae558d47e4f22ecb30d538424bec62555cb71c627a40d841c"
+      },
+      {
+        "compact": true,
+        "context": "B4, g2, aaa, adncb, ame, [mar/man], var, var, att. ta dép. av. imp., pl. ",
+        "date": "18891003-B4",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "fd35a6efd6af346af4d1fe91f98e24f5b153624d9eaebda895ede99063c6027b"
+      },
+      {
+        "compact": true,
+        "context": "M9 adncb o4, g5 à l’idée que gar, que de nouv. m8, déjà m2, êtr",
+        "date": "18891108-M9",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "baf8fe163c67263d87a8397f197b54a70f0e2c976d2ee51405b47ce6e11f9fd4"
+      },
+      {
+        "compact": true,
+        "context": "g2, tris. av. r. let. sans auc. s. att. dem. imp. aaa. adncb. garde nous deux, mar, lor, sim, mil, Lux M1",
+        "date": "18901006-B4",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "5e0dd9ae6223740e9298c6d5514d52c1a5e5a97fa356c6d8250a861af0e88247"
+      },
+      {
+        "compact": true,
+        "context": "B4 g4 [l/1] et Mq, g5 ret. adncb. n2. c6 suc lor n6 M1.",
+        "date": "18901008-B4",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "90339d296ba954b1a39a2ae9d17ec677f6bcc1fc595371ad55f3473b443c454b"
+      },
+      {
+        "compact": true,
+        "context": "B 4. Prof. tri. inq. adncb. qDng. mer Lux M 1.",
+        "date": "18920609-B4",
+        "form": "adncb",
+        "kind": "ADNCB",
+        "sha256": "7d0eeaf36509f4b8f277dd530a43ff02cdef6bed936308f1b2a6c36a072699e3"
+      }
+    ]
+  },
+  "mig": {
+    "cross": [
+      {
+        "bma": [
+          {
+            "groups": [
+              "311115",
+              "5551111"
+            ],
+            "image": "18900129-BMA",
+            "sha256": "06febc982ac993b50f795b0557d23e29e12a906682398d0ba1c94f4277155455",
+            "text": "B M A. — 311115 même soif 5551111. G."
+          }
+        ],
+        "body": "3111155551111",
+        "mig": [
+          {
+            "groups": [
+              "3",
+              "111155",
+              "551111"
+            ],
+            "image": "18880604-MIG",
+            "sha256": "7dd7fa5fa046233689f680acea718bed0944444a6a146401ff8193e6e79dfea8",
+            "text": "MIG. — 3.111155. Souvenirs, espoirs. 551111. NO."
+          },
+          {
+            "groups": [
+              "3",
+              "1111",
+              "5555",
+              "1111"
+            ],
+            "image": "18880609-MIG",
+            "sha256": "1b43dc31cbcf428ab16a4a4621a680b572be199992b2038e6a506211aa937a23",
+            "text": "MIG. — 3.1111.5555. Devise, promesses. 1111. NO."
+          }
+        ],
+        "same_groups": false
+      }
+    ],
+    "transfer": {
+      "BMA": {
+        "occurrences": 102,
+        "seen_in_other": 94,
+        "unseen": [
+          "1111111111",
+          "11199111",
+          "311115",
+          "3111155",
+          "55111111",
+          "711551111555111",
+          "955"
+        ]
+      },
+      "MIG": {
+        "occurrences": 350,
+        "seen_in_other": 246,
+        "unseen": [
+          "10",
+          "11111111",
+          "11111111111",
+          "1111115551111",
+          "111111555511111111",
+          "11111551",
+          "1111155111",
+          "11111555",
+          "111151111",
+          "11115511",
+          "111155599111",
+          "111191",
+          "11119911111",
+          "11145111",
+          "11151",
+          "111511",
+          "1115111",
+          "111555",
+          "11155599911111",
+          "111559",
+          "111991",
+          "113",
+          "113499",
+          "114511",
+          "115",
+          "1151",
+          "11511",
+          "115191",
+          "1151911",
+          "1155",
+          "115511",
+          "1155111",
+          "11555",
+          "1155511",
+          "1155991",
+          "1155999",
+          "1159",
+          "11591",
+          "11599111",
+          "11911",
+          "1191511",
+          "11951",
+          "1199",
+          "11991",
+          "131",
+          "15",
+          "151",
+          "15111",
+          "155999991111",
+          "15911",
+          "16",
+          "1751",
+          "2",
+          "31111",
+          "311111555111",
+          "3111555",
+          "32",
+          "4",
+          "51",
+          "511",
+          "5111",
+          "551",
+          "5511",
+          "55111",
+          "551111",
+          "551111991111",
+          "5591",
+          "59955",
+          "6",
+          "911",
+          "9111",
+          "911111",
+          "951111",
+          "991111",
+          "99555",
+          "995555",
+          "999999"
+        ]
+      }
+    }
+  },
+  "opq": {
+    "de-new": {
+      "joint_pair": {
+        "candidate_counts": [
+          251,
+          2696
+        ],
+        "examples": [
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "ON??B?",
+              "?B???N?B?",
+              "ONH",
+              "?NH?",
+              "N?",
+              "ON?B",
+              "??N?BN?",
+              "???B",
+              "??N???",
+              "???H"
+            ],
+            "key": {
+              "2": "B",
+              "7": "N",
+              "14": "H",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ABHOB",
+              "ANHOB"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "UB??N?",
+              "?N???B?N?",
+              "UBT",
+              "?BT?",
+              "B?",
+              "UB?N",
+              "??B?NB?",
+              "???N",
+              "??B???",
+              "???T"
+            ],
+            "key": {
+              "2": "N",
+              "7": "B",
+              "14": "T",
+              "15": "A",
+              "20": "U"
+            },
+            "train": [
+              "ANTUN",
+              "ABTUN"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EB??S?",
+              "?S???B?S?",
+              "EBT",
+              "?BT?",
+              "B?",
+              "EB?S",
+              "??B?SB?",
+              "???S",
+              "??B???",
+              "???T"
+            ],
+            "key": {
+              "2": "S",
+              "7": "B",
+              "14": "T",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ASTES",
+              "ABTES"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EK??S?",
+              "?S???K?S?",
+              "EKT",
+              "?KT?",
+              "K?",
+              "EK?S",
+              "??K?SK?",
+              "???S",
+              "??K???",
+              "???T"
+            ],
+            "key": {
+              "2": "S",
+              "7": "K",
+              "14": "T",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ASTES",
+              "AKTES"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EL??S?",
+              "?S???L?S?",
+              "ELT",
+              "?LT?",
+              "L?",
+              "EL?S",
+              "??L?SL?",
+              "???S",
+              "??L???",
+              "???T"
+            ],
+            "key": {
+              "2": "S",
+              "7": "L",
+              "14": "T",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ASTES",
+              "ALTES"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EM??S?",
+              "?S???M?S?",
+              "EMT",
+              "?MT?",
+              "M?",
+              "EM?S",
+              "??M?SM?",
+              "???S",
+              "??M???",
+              "???T"
+            ],
+            "key": {
+              "2": "S",
+              "7": "M",
+              "14": "T",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ASTES",
+              "AMTES"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "TR??E?",
+              "?E???R?E?",
+              "TRA",
+              "?RA?",
+              "R?",
+              "TR?E",
+              "??R?ER?",
+              "???E",
+              "??R???",
+              "???A"
+            ],
+            "key": {
+              "2": "E",
+              "7": "R",
+              "14": "A",
+              "15": "B",
+              "20": "T"
+            },
+            "train": [
+              "BEATE",
+              "BRATE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "GO??E?",
+              "?E???O?E?",
+              "GOI",
+              "?OI?",
+              "O?",
+              "GO?E",
+              "??O?EO?",
+              "???E",
+              "??O???",
+              "???I"
+            ],
+            "key": {
+              "2": "E",
+              "7": "O",
+              "14": "I",
+              "15": "B",
+              "20": "G"
+            },
+            "train": [
+              "BEIGE",
+              "BOIGE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "GO??E?",
+              "?E???O?E?",
+              "GOR",
+              "?OR?",
+              "O?",
+              "GO?E",
+              "??O?EO?",
+              "???E",
+              "??O???",
+              "???R"
+            ],
+            "key": {
+              "2": "E",
+              "7": "O",
+              "14": "R",
+              "15": "B",
+              "20": "G"
+            },
+            "train": [
+              "BERGE",
+              "BORGE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "GU??E?",
+              "?E???U?E?",
+              "GUR",
+              "?UR?",
+              "U?",
+              "GU?E",
+              "??U?EU?",
+              "???E",
+              "??U???",
+              "???R"
+            ],
+            "key": {
+              "2": "E",
+              "7": "U",
+              "14": "R",
+              "15": "B",
+              "20": "G"
+            },
+            "train": [
+              "BERGE",
+              "BURGE"
+            ]
+          }
+        ],
+        "holdout_compatible": 0,
+        "nodes": 389,
+        "solutions": 137,
+        "truncated": false
+      },
+      "pair_count": 137,
+      "pairs": [
+        [
+          "ABHOB",
+          "ANHOB"
+        ],
+        [
+          "ANTUN",
+          "ABTUN"
+        ],
+        [
+          "ASTES",
+          "ABTES"
+        ],
+        [
+          "ASTES",
+          "AKTES"
+        ],
+        [
+          "ASTES",
+          "ALTES"
+        ],
+        [
+          "ASTES",
+          "AMTES"
+        ],
+        [
+          "BEATE",
+          "BRATE"
+        ],
+        [
+          "BEIGE",
+          "BOIGE"
+        ],
+        [
+          "BERGE",
+          "BORGE"
+        ],
+        [
+          "BERGE",
+          "BURGE"
+        ],
+        [
+          "BESTE",
+          "BUSTE"
+        ],
+        [
+          "BEUTE",
+          "BAUTE"
+        ],
+        [
+          "BEUTE",
+          "BLUTE"
+        ],
+        [
+          "BEUTE",
+          "BRUTE"
+        ],
+        [
+          "DEALE",
+          "DUALE"
+        ],
+        [
+          "DECKE",
+          "DICKE"
+        ],
+        [
+          "DECKE",
+          "DUCKE"
+        ],
+        [
+          "DENKE",
+          "DANKE"
+        ],
+        [
+          "DERBE",
+          "DARBE"
+        ],
+        [
+          "FEGTE",
+          "FUGTE"
+        ],
+        [
+          "FEHLE",
+          "FAHLE"
+        ],
+        [
+          "FEHLE",
+          "FUHLE"
+        ],
+        [
+          "FEIRE",
+          "FAIRE"
+        ],
+        [
+          "FELGE",
+          "FOLGE"
+        ],
+        [
+          "FERNE",
+          "FARNE"
+        ],
+        [
+          "FESTE",
+          "FASTE"
+        ],
+        [
+          "FEURE",
+          "FLURE"
+        ],
+        [
+          "GAUDA",
+          "GOUDA"
+        ],
+        [
+          "GELDE",
+          "GILDE"
+        ],
+        [
+          "GELTE",
+          "GALTE"
+        ],
+        [
+          "GERBE",
+          "GARBE"
+        ],
+        [
+          "GERNE",
+          "GARNE"
+        ],
+        [
+          "GERTE",
+          "GARTE"
+        ],
+        [
+          "GERTE",
+          "GURTE"
+        ],
+        [
+          "GESTE",
+          "GASTE"
+        ],
+        [
+          "HEBLE",
+          "HOBLE"
+        ],
+        [
+          "HECKE",
+          "HACKE"
+        ],
+        [
+          "HECKE",
+          "HOCKE"
+        ],
+        [
+          "HEFTE",
+          "HAFTE"
+        ],
+        [
+          "HEFTE",
+          "HUFTE"
+        ],
+        [
+          "HEINE",
+          "HAINE"
+        ],
+        [
+          "HELFE",
+          "HILFE"
+        ],
+        [
+          "HELME",
+          "HALME"
+        ],
+        [
+          "HELME",
+          "HOLME"
+        ],
+        [
+          "HERDE",
+          "HORDE"
+        ],
+        [
+          "HERDE",
+          "HURDE"
+        ],
+        [
+          "HETZE",
+          "HITZE"
+        ],
+        [
+          "HEUTE",
+          "HAUTE"
+        ],
+        [
+          "KEGLE",
+          "KUGLE"
+        ],
+        [
+          "KEHLE",
+          "KAHLE"
+        ],
+        [
+          "KEHLE",
+          "KOHLE"
+        ],
+        [
+          "KEHLE",
+          "KUHLE"
+        ],
+        [
+          "KERBE",
+          "KORBE"
+        ],
+        [
+          "KERZE",
+          "KURZE"
+        ],
+        [
+          "LEBTE",
+          "LABTE"
+        ],
+        [
+          "LEBTE",
+          "LOBTE"
+        ],
+        [
+          "LECKE",
+          "LACKE"
+        ],
+        [
+          "LECKE",
+          "LOCKE"
+        ],
+        [
+          "LECKE",
+          "LUCKE"
+        ],
+        [
+          "LEGTE",
+          "LUGTE"
+        ],
+        [
+          "LEHNE",
+          "LOHNE"
+        ],
+        [
+          "LEIBE",
+          "LAIBE"
+        ],
+        [
+          "LENDE",
+          "LANDE"
+        ],
+        [
+          "LENDE",
+          "LINDE"
+        ],
+        [
+          "LENKE",
+          "LINKE"
+        ],
+        [
+          "LENZE",
+          "LANZE"
+        ],
+        [
+          "LEUTE",
+          "LAUTE"
+        ],
+        [
+          "MEHLE",
+          "MAHLE"
+        ],
+        [
+          "MEHLE",
+          "MUHLE"
+        ],
+        [
+          "MEHRE",
+          "MOHRE"
+        ],
+        [
+          "MELDE",
+          "MILDE"
+        ],
+        [
+          "MELDE",
+          "MULDE"
+        ],
+        [
+          "MERKE",
+          "MARKE"
+        ],
+        [
+          "NECKE",
+          "NICKE"
+        ],
+        [
+          "NEHME",
+          "NAHME"
+        ],
+        [
+          "NETZE",
+          "NUTZE"
+        ],
+        [
+          "PELZE",
+          "PILZE"
+        ],
+        [
+          "PETZE",
+          "PATZE"
+        ],
+        [
+          "PETZE",
+          "PUTZE"
+        ],
+        [
+          "RECHE",
+          "RACHE"
+        ],
+        [
+          "RECHE",
+          "ROCHE"
+        ],
+        [
+          "RECKE",
+          "RICKE"
+        ],
+        [
+          "RECKE",
+          "ROCKE"
+        ],
+        [
+          "RECKE",
+          "RUCKE"
+        ],
+        [
+          "REGTE",
+          "RAGTE"
+        ],
+        [
+          "REGTE",
+          "RUGTE"
+        ],
+        [
+          "REINE",
+          "RAINE"
+        ],
+        [
+          "REINE",
+          "RUINE"
+        ],
+        [
+          "RESTE",
+          "RASTE"
+        ],
+        [
+          "RESTE",
+          "ROSTE"
+        ],
+        [
+          "RESTE",
+          "RUSTE"
+        ],
+        [
+          "SEHNE",
+          "SAHNE"
+        ],
+        [
+          "SEHNE",
+          "SOHNE"
+        ],
+        [
+          "SEHNE",
+          "SUHNE"
+        ],
+        [
+          "SEILE",
+          "STILE"
+        ],
+        [
+          "SEITE",
+          "SAITE"
+        ],
+        [
+          "SEITE",
+          "SUITE"
+        ],
+        [
+          "SELBE",
+          "SALBE"
+        ],
+        [
+          "SELBE",
+          "SILBE"
+        ],
+        [
+          "SENDE",
+          "SANDE"
+        ]
+      ],
+      "strict": {
+        "candidate_counts": [
+          3956,
+          251,
+          32,
+          506,
+          1348,
+          108,
+          1348,
+          387,
+          1348,
+          230
+        ],
+        "examples": [],
+        "holdout_compatible": 0,
+        "nodes": 33,
+        "solutions": 0,
+        "truncated": false
+      }
+    },
+    "de-old": {
+      "joint_pair": {
+        "candidate_counts": [
+          226,
+          2153
+        ],
+        "examples": [
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "ON??B?",
+              "?B???N?B?",
+              "ONH",
+              "?NH?",
+              "N?",
+              "ON?B",
+              "??N?BN?",
+              "???B",
+              "??N???",
+              "???H"
+            ],
+            "key": {
+              "2": "B",
+              "7": "N",
+              "14": "H",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ABHOB",
+              "ANHOB"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "UB??N?",
+              "?N???B?N?",
+              "UBT",
+              "?BT?",
+              "B?",
+              "UB?N",
+              "??B?NB?",
+              "???N",
+              "??B???",
+              "???T"
+            ],
+            "key": {
+              "2": "N",
+              "7": "B",
+              "14": "T",
+              "15": "A",
+              "20": "U"
+            },
+            "train": [
+              "ANTUN",
+              "ABTUN"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EB??S?",
+              "?S???B?S?",
+              "EBT",
+              "?BT?",
+              "B?",
+              "EB?S",
+              "??B?SB?",
+              "???S",
+              "??B???",
+              "???T"
+            ],
+            "key": {
+              "2": "S",
+              "7": "B",
+              "14": "T",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ASTES",
+              "ABTES"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EL??S?",
+              "?S???L?S?",
+              "ELT",
+              "?LT?",
+              "L?",
+              "EL?S",
+              "??L?SL?",
+              "???S",
+              "??L???",
+              "???T"
+            ],
+            "key": {
+              "2": "S",
+              "7": "L",
+              "14": "T",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ASTES",
+              "ALTES"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EM??S?",
+              "?S???M?S?",
+              "EMT",
+              "?MT?",
+              "M?",
+              "EM?S",
+              "??M?SM?",
+              "???S",
+              "??M???",
+              "???T"
+            ],
+            "key": {
+              "2": "S",
+              "7": "M",
+              "14": "T",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ASTES",
+              "AMTES"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "TR??E?",
+              "?E???R?E?",
+              "TRA",
+              "?RA?",
+              "R?",
+              "TR?E",
+              "??R?ER?",
+              "???E",
+              "??R???",
+              "???A"
+            ],
+            "key": {
+              "2": "E",
+              "7": "R",
+              "14": "A",
+              "15": "B",
+              "20": "T"
+            },
+            "train": [
+              "BEATE",
+              "BRATE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "GO??E?",
+              "?E???O?E?",
+              "GOI",
+              "?OI?",
+              "O?",
+              "GO?E",
+              "??O?EO?",
+              "???E",
+              "??O???",
+              "???I"
+            ],
+            "key": {
+              "2": "E",
+              "7": "O",
+              "14": "I",
+              "15": "B",
+              "20": "G"
+            },
+            "train": [
+              "BEIGE",
+              "BOIGE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "GO??E?",
+              "?E???O?E?",
+              "GOR",
+              "?OR?",
+              "O?",
+              "GO?E",
+              "??O?EO?",
+              "???E",
+              "??O???",
+              "???R"
+            ],
+            "key": {
+              "2": "E",
+              "7": "O",
+              "14": "R",
+              "15": "B",
+              "20": "G"
+            },
+            "train": [
+              "BERGE",
+              "BORGE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "GU??E?",
+              "?E???U?E?",
+              "GUR",
+              "?UR?",
+              "U?",
+              "GU?E",
+              "??U?EU?",
+              "???E",
+              "??U???",
+              "???R"
+            ],
+            "key": {
+              "2": "E",
+              "7": "U",
+              "14": "R",
+              "15": "B",
+              "20": "G"
+            },
+            "train": [
+              "BERGE",
+              "BURGE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "TU??E?",
+              "?E???U?E?",
+              "TUS",
+              "?US?",
+              "U?",
+              "TU?E",
+              "??U?EU?",
+              "???E",
+              "??U???",
+              "???S"
+            ],
+            "key": {
+              "2": "E",
+              "7": "U",
+              "14": "S",
+              "15": "B",
+              "20": "T"
+            },
+            "train": [
+              "BESTE",
+              "BUSTE"
+            ]
+          }
+        ],
+        "holdout_compatible": 0,
+        "nodes": 341,
+        "solutions": 114,
+        "truncated": false
+      },
+      "pair_count": 114,
+      "pairs": [
+        [
+          "ABHOB",
+          "ANHOB"
+        ],
+        [
+          "ANTUN",
+          "ABTUN"
+        ],
+        [
+          "ASTES",
+          "ABTES"
+        ],
+        [
+          "ASTES",
+          "ALTES"
+        ],
+        [
+          "ASTES",
+          "AMTES"
+        ],
+        [
+          "BEATE",
+          "BRATE"
+        ],
+        [
+          "BEIGE",
+          "BOIGE"
+        ],
+        [
+          "BERGE",
+          "BORGE"
+        ],
+        [
+          "BERGE",
+          "BURGE"
+        ],
+        [
+          "BESTE",
+          "BUSTE"
+        ],
+        [
+          "BEUTE",
+          "BAUTE"
+        ],
+        [
+          "BEUTE",
+          "BLUTE"
+        ],
+        [
+          "BEUTE",
+          "BRUTE"
+        ],
+        [
+          "DEALE",
+          "DUALE"
+        ],
+        [
+          "DECKE",
+          "DICKE"
+        ],
+        [
+          "DECKE",
+          "DUCKE"
+        ],
+        [
+          "DENKE",
+          "DANKE"
+        ],
+        [
+          "FEGTE",
+          "FUGTE"
+        ],
+        [
+          "FEHLE",
+          "FAHLE"
+        ],
+        [
+          "FEHLE",
+          "FUHLE"
+        ],
+        [
+          "FEIRE",
+          "FAIRE"
+        ],
+        [
+          "FELGE",
+          "FOLGE"
+        ],
+        [
+          "FERNE",
+          "FARNE"
+        ],
+        [
+          "FESTE",
+          "FASTE"
+        ],
+        [
+          "GAUDA",
+          "GOUDA"
+        ],
+        [
+          "GELDE",
+          "GILDE"
+        ],
+        [
+          "GERBE",
+          "GARBE"
+        ],
+        [
+          "GERNE",
+          "GARNE"
+        ],
+        [
+          "GERTE",
+          "GARTE"
+        ],
+        [
+          "GESTE",
+          "GASTE"
+        ],
+        [
+          "HEBLE",
+          "HOBLE"
+        ],
+        [
+          "HECKE",
+          "HACKE"
+        ],
+        [
+          "HECKE",
+          "HOCKE"
+        ],
+        [
+          "HEFTE",
+          "HAFTE"
+        ],
+        [
+          "HEFTE",
+          "HUFTE"
+        ],
+        [
+          "HELFE",
+          "HILFE"
+        ],
+        [
+          "HELME",
+          "HALME"
+        ],
+        [
+          "HELME",
+          "HOLME"
+        ],
+        [
+          "HERDE",
+          "HORDE"
+        ],
+        [
+          "HERDE",
+          "HURDE"
+        ],
+        [
+          "HETZE",
+          "HITZE"
+        ],
+        [
+          "HEUTE",
+          "HAUTE"
+        ],
+        [
+          "KEGLE",
+          "KUGLE"
+        ],
+        [
+          "KEHLE",
+          "KAHLE"
+        ],
+        [
+          "KEHLE",
+          "KOHLE"
+        ],
+        [
+          "KEHLE",
+          "KUHLE"
+        ],
+        [
+          "KERZE",
+          "KURZE"
+        ],
+        [
+          "LEBTE",
+          "LABTE"
+        ],
+        [
+          "LEBTE",
+          "LOBTE"
+        ],
+        [
+          "LECKE",
+          "LACKE"
+        ],
+        [
+          "LECKE",
+          "LOCKE"
+        ],
+        [
+          "LECKE",
+          "LUCKE"
+        ],
+        [
+          "LEHNE",
+          "LOHNE"
+        ],
+        [
+          "LENDE",
+          "LANDE"
+        ],
+        [
+          "LENDE",
+          "LINDE"
+        ],
+        [
+          "LENKE",
+          "LINKE"
+        ],
+        [
+          "LENZE",
+          "LANZE"
+        ],
+        [
+          "LEUTE",
+          "LAUTE"
+        ],
+        [
+          "MELDE",
+          "MILDE"
+        ],
+        [
+          "MELDE",
+          "MULDE"
+        ],
+        [
+          "MERKE",
+          "MARKE"
+        ],
+        [
+          "NECKE",
+          "NICKE"
+        ],
+        [
+          "NEHME",
+          "NAHME"
+        ],
+        [
+          "NETZE",
+          "NUTZE"
+        ],
+        [
+          "PELZE",
+          "PILZE"
+        ],
+        [
+          "PETZE",
+          "PATZE"
+        ],
+        [
+          "PETZE",
+          "PUTZE"
+        ],
+        [
+          "RECKE",
+          "RICKE"
+        ],
+        [
+          "RECKE",
+          "ROCKE"
+        ],
+        [
+          "RECKE",
+          "RUCKE"
+        ],
+        [
+          "REGTE",
+          "RAGTE"
+        ],
+        [
+          "REGTE",
+          "RUGTE"
+        ],
+        [
+          "REINE",
+          "RAINE"
+        ],
+        [
+          "REINE",
+          "RUINE"
+        ],
+        [
+          "RESTE",
+          "RASTE"
+        ],
+        [
+          "RESTE",
+          "ROSTE"
+        ],
+        [
+          "RESTE",
+          "RUSTE"
+        ],
+        [
+          "SEHNE",
+          "SOHNE"
+        ],
+        [
+          "SEHNE",
+          "SUHNE"
+        ],
+        [
+          "SEILE",
+          "STILE"
+        ],
+        [
+          "SEITE",
+          "SAITE"
+        ],
+        [
+          "SEITE",
+          "SUITE"
+        ],
+        [
+          "SELBE",
+          "SALBE"
+        ],
+        [
+          "SELBE",
+          "SILBE"
+        ],
+        [
+          "SENDE",
+          "SANDE"
+        ],
+        [
+          "SENDE",
+          "SONDE"
+        ],
+        [
+          "SENDE",
+          "SUNDE"
+        ],
+        [
+          "SENGE",
+          "SINGE"
+        ],
+        [
+          "SENKE",
+          "SINKE"
+        ],
+        [
+          "SETZE",
+          "SATZE"
+        ],
+        [
+          "SETZE",
+          "SITZE"
+        ],
+        [
+          "START",
+          "SMART"
+        ],
+        [
+          "START",
+          "SPART"
+        ],
+        [
+          "STEHT",
+          "SIEHT"
+        ],
+        [
+          "STIFT",
+          "SEIFT"
+        ],
+        [
+          "STORT",
+          "SPORT"
+        ],
+        [
+          "TERME",
+          "TURME"
+        ],
+        [
+          "UNKEN",
+          "ULKEN"
+        ],
+        [
+          "UNTEN",
+          "UBTEN"
+        ],
+        [
+          "WECKE",
+          "WICKE"
+        ]
+      ],
+      "strict": {
+        "candidate_counts": [
+          3093,
+          226,
+          28,
+          312,
+          1024,
+          69,
+          1024,
+          301,
+          1024,
+          182
+        ],
+        "examples": [],
+        "holdout_compatible": 0,
+        "nodes": 29,
+        "solutions": 0,
+        "truncated": false
+      }
+    },
+    "en": {
+      "joint_pair": {
+        "candidate_counts": [
+          185,
+          3945
+        ],
+        "examples": [
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NC??G?",
+              "?G???C?G?",
+              "NCI",
+              "?CI?",
+              "C?",
+              "NC?G",
+              "??C?GC?",
+              "???G",
+              "??C???",
+              "???I"
+            ],
+            "key": {
+              "2": "G",
+              "7": "C",
+              "14": "I",
+              "15": "A",
+              "20": "N"
+            },
+            "train": [
+              "AGING",
+              "ACING"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NP??G?",
+              "?G???P?G?",
+              "NPI",
+              "?PI?",
+              "P?",
+              "NP?G",
+              "??P?GP?",
+              "???G",
+              "??P???",
+              "???I"
+            ],
+            "key": {
+              "2": "G",
+              "7": "P",
+              "14": "I",
+              "15": "A",
+              "20": "N"
+            },
+            "train": [
+              "AGING",
+              "APING"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NW??G?",
+              "?G???W?G?",
+              "NWI",
+              "?WI?",
+              "W?",
+              "NW?G",
+              "??W?GW?",
+              "???G",
+              "??W???",
+              "???I"
+            ],
+            "key": {
+              "2": "G",
+              "7": "W",
+              "14": "I",
+              "15": "A",
+              "20": "N"
+            },
+            "train": [
+              "AGING",
+              "AWING"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NX??G?",
+              "?G???X?G?",
+              "NXI",
+              "?XI?",
+              "X?",
+              "NX?G",
+              "??X?GX?",
+              "???G",
+              "??X???",
+              "???I"
+            ],
+            "key": {
+              "2": "G",
+              "7": "X",
+              "14": "I",
+              "15": "A",
+              "20": "N"
+            },
+            "train": [
+              "AGING",
+              "AXING"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "OC??N?",
+              "?N???C?N?",
+              "OCT",
+              "?CT?",
+              "C?",
+              "OC?N",
+              "??C?NC?",
+              "???N",
+              "??C???",
+              "???T"
+            ],
+            "key": {
+              "2": "N",
+              "7": "C",
+              "14": "T",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ANTON",
+              "ACTON"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "OL??N?",
+              "?N???L?N?",
+              "OLT",
+              "?LT?",
+              "L?",
+              "OL?N",
+              "??L?NL?",
+              "???N",
+              "??L???",
+              "???T"
+            ],
+            "key": {
+              "2": "N",
+              "7": "L",
+              "14": "T",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ANTON",
+              "ALTON"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "OS??N?",
+              "?N???S?N?",
+              "OST",
+              "?ST?",
+              "S?",
+              "OS?N",
+              "??S?NS?",
+              "???N",
+              "??S???",
+              "???T"
+            ],
+            "key": {
+              "2": "N",
+              "7": "S",
+              "14": "T",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ANTON",
+              "ASTON"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EC??S?",
+              "?S???C?S?",
+              "ECH",
+              "?CH?",
+              "C?",
+              "EC?S",
+              "??C?SC?",
+              "???S",
+              "??C???",
+              "???H"
+            ],
+            "key": {
+              "2": "S",
+              "7": "C",
+              "14": "H",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ASHES",
+              "ACHES"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NO??E?",
+              "?E???O?E?",
+              "NOR",
+              "?OR?",
+              "O?",
+              "NO?E",
+              "??O?EO?",
+              "???E",
+              "??O???",
+              "???R"
+            ],
+            "key": {
+              "2": "E",
+              "7": "O",
+              "14": "R",
+              "15": "B",
+              "20": "N"
+            },
+            "train": [
+              "BERNE",
+              "BORNE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "HA??E?",
+              "?E???A?E?",
+              "HAT",
+              "?AT?",
+              "A?",
+              "HA?E",
+              "??A?EA?",
+              "???E",
+              "??A???",
+              "???T"
+            ],
+            "key": {
+              "2": "E",
+              "7": "A",
+              "14": "T",
+              "15": "B",
+              "20": "H"
+            },
+            "train": [
+              "BETHE",
+              "BATHE"
+            ]
+          }
+        ],
+        "holdout_compatible": 0,
+        "nodes": 241,
+        "solutions": 55,
+        "truncated": false
+      },
+      "pair_count": 55,
+      "pairs": [
+        [
+          "AGING",
+          "ACING"
+        ],
+        [
+          "AGING",
+          "APING"
+        ],
+        [
+          "AGING",
+          "AWING"
+        ],
+        [
+          "AGING",
+          "AXING"
+        ],
+        [
+          "ANTON",
+          "ACTON"
+        ],
+        [
+          "ANTON",
+          "ALTON"
+        ],
+        [
+          "ANTON",
+          "ASTON"
+        ],
+        [
+          "ASHES",
+          "ACHES"
+        ],
+        [
+          "BERNE",
+          "BORNE"
+        ],
+        [
+          "BETHE",
+          "BATHE"
+        ],
+        [
+          "BONGO",
+          "BINGO"
+        ],
+        [
+          "CAPRA",
+          "COPRA"
+        ],
+        [
+          "CEASE",
+          "CHASE"
+        ],
+        [
+          "FLAIL",
+          "FRAIL"
+        ],
+        [
+          "FORGO",
+          "FARGO"
+        ],
+        [
+          "FRIER",
+          "FLIER"
+        ],
+        [
+          "FRYER",
+          "FLYER"
+        ],
+        [
+          "FRYER",
+          "FOYER"
+        ],
+        [
+          "GYPSY",
+          "GIPSY"
+        ],
+        [
+          "HEDGE",
+          "HODGE"
+        ],
+        [
+          "ISLES",
+          "IDLES"
+        ],
+        [
+          "LEDGE",
+          "LODGE"
+        ],
+        [
+          "LETHE",
+          "LATHE"
+        ],
+        [
+          "LETHE",
+          "LITHE"
+        ],
+        [
+          "MERGE",
+          "MARGE"
+        ],
+        [
+          "MEUSE",
+          "MOUSE"
+        ],
+        [
+          "ORDER",
+          "OLDER"
+        ],
+        [
+          "PEACE",
+          "PLACE"
+        ],
+        [
+          "PEASE",
+          "PHASE"
+        ],
+        [
+          "PENCE",
+          "PONCE"
+        ],
+        [
+          "PYGMY",
+          "PIGMY"
+        ],
+        [
+          "REUSE",
+          "ROUSE"
+        ],
+        [
+          "SEINE",
+          "SHINE"
+        ],
+        [
+          "SEINE",
+          "SPINE"
+        ],
+        [
+          "SEINE",
+          "STINE"
+        ],
+        [
+          "SEINE",
+          "SWINE"
+        ],
+        [
+          "SERGE",
+          "SURGE"
+        ],
+        [
+          "SKUNK",
+          "SLUNK"
+        ],
+        [
+          "SKUNK",
+          "SPUNK"
+        ],
+        [
+          "SKUNK",
+          "STUNK"
+        ],
+        [
+          "START",
+          "SMART"
+        ],
+        [
+          "STENT",
+          "SCENT"
+        ],
+        [
+          "STENT",
+          "SPENT"
+        ],
+        [
+          "STILT",
+          "SPILT"
+        ],
+        [
+          "STINT",
+          "SAINT"
+        ],
+        [
+          "STOUT",
+          "SCOUT"
+        ],
+        [
+          "STOUT",
+          "SHOUT"
+        ],
+        [
+          "STOUT",
+          "SNOUT"
+        ],
+        [
+          "STOUT",
+          "SPOUT"
+        ],
+        [
+          "STUNT",
+          "SHUNT"
+        ],
+        [
+          "TANIA",
+          "TONIA"
+        ],
+        [
+          "TANYA",
+          "TONYA"
+        ],
+        [
+          "TASHA",
+          "TISHA"
+        ],
+        [
+          "TSARS",
+          "TEARS"
+        ],
+        [
+          "TSARS",
+          "TZARS"
+        ]
+      ],
+      "strict": {
+        "candidate_counts": [
+          4379,
+          185,
+          10,
+          918,
+          2527,
+          276,
+          2527,
+          327,
+          2527,
+          240
+        ],
+        "examples": [],
+        "holdout_compatible": 0,
+        "nodes": 11,
+        "solutions": 0,
+        "truncated": false
+      }
+    },
+    "fr": {
+      "joint_pair": {
+        "candidate_counts": [
+          398,
+          3704
+        ],
+        "examples": [
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "LB??I?",
+              "?I???B?I?",
+              "LBO",
+              "?BO?",
+              "B?",
+              "LB?I",
+              "??B?IB?",
+              "???I",
+              "??B???",
+              "???O"
+            ],
+            "key": {
+              "2": "I",
+              "7": "B",
+              "14": "O",
+              "15": "A",
+              "20": "L"
+            },
+            "train": [
+              "AIOLI",
+              "ABOLI"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "IL??N?",
+              "?N???L?N?",
+              "ILD",
+              "?LD?",
+              "L?",
+              "IL?N",
+              "??L?NL?",
+              "???N",
+              "??L???",
+              "???D"
+            ],
+            "key": {
+              "2": "N",
+              "7": "L",
+              "14": "D",
+              "15": "A",
+              "20": "I"
+            },
+            "train": [
+              "ANDIN",
+              "ALDIN"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "OR??N?",
+              "?N???R?N?",
+              "ORG",
+              "?RG?",
+              "R?",
+              "OR?N",
+              "??R?NR?",
+              "???N",
+              "??R???",
+              "???G"
+            ],
+            "key": {
+              "2": "N",
+              "7": "R",
+              "14": "G",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ANGON",
+              "ARGON"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "OP??N?",
+              "?N???P?N?",
+              "OPI",
+              "?PI?",
+              "P?",
+              "OP?N",
+              "??P?NP?",
+              "???N",
+              "??P???",
+              "???I"
+            ],
+            "key": {
+              "2": "N",
+              "7": "P",
+              "14": "I",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ANION",
+              "APION"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "OV??N?",
+              "?N???V?N?",
+              "OVI",
+              "?VI?",
+              "V?",
+              "OV?N",
+              "??V?NV?",
+              "???N",
+              "??V???",
+              "???I"
+            ],
+            "key": {
+              "2": "N",
+              "7": "V",
+              "14": "I",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ANION",
+              "AVION"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EI??R?",
+              "?R???I?R?",
+              "EIM",
+              "?IM?",
+              "I?",
+              "EI?R",
+              "??I?RI?",
+              "???R",
+              "??I???",
+              "???M"
+            ],
+            "key": {
+              "2": "R",
+              "7": "I",
+              "14": "M",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ARMER",
+              "AIMER"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "UB??T?",
+              "?T???B?T?",
+              "UBO",
+              "?BO?",
+              "B?",
+              "UB?T",
+              "??B?TB?",
+              "???T",
+              "??B???",
+              "???O"
+            ],
+            "key": {
+              "2": "T",
+              "7": "B",
+              "14": "O",
+              "15": "A",
+              "20": "U"
+            },
+            "train": [
+              "ATOUT",
+              "ABOUT"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "UJ??T?",
+              "?T???J?T?",
+              "UJO",
+              "?JO?",
+              "J?",
+              "UJ?T",
+              "??J?TJ?",
+              "???T",
+              "??J???",
+              "???O"
+            ],
+            "key": {
+              "2": "T",
+              "7": "J",
+              "14": "O",
+              "15": "A",
+              "20": "U"
+            },
+            "train": [
+              "ATOUT",
+              "AJOUT"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "HE??A?",
+              "?A???E?A?",
+              "HEC",
+              "?EC?",
+              "E?",
+              "HE?A",
+              "??E?AE?",
+              "???A",
+              "??E???",
+              "???C"
+            ],
+            "key": {
+              "2": "A",
+              "7": "E",
+              "14": "C",
+              "15": "B",
+              "20": "H"
+            },
+            "train": [
+              "BACHA",
+              "BECHA"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "HI??A?",
+              "?A???I?A?",
+              "HIC",
+              "?IC?",
+              "I?",
+              "HI?A",
+              "??I?AI?",
+              "???A",
+              "??I???",
+              "???C"
+            ],
+            "key": {
+              "2": "A",
+              "7": "I",
+              "14": "C",
+              "15": "B",
+              "20": "H"
+            },
+            "train": [
+              "BACHA",
+              "BICHA"
+            ]
+          }
+        ],
+        "holdout_compatible": 0,
+        "nodes": 594,
+        "solutions": 195,
+        "truncated": false
+      },
+      "pair_count": 195,
+      "pairs": [
+        [
+          "AIOLI",
+          "ABOLI"
+        ],
+        [
+          "ANDIN",
+          "ALDIN"
+        ],
+        [
+          "ANGON",
+          "ARGON"
+        ],
+        [
+          "ANION",
+          "APION"
+        ],
+        [
+          "ANION",
+          "AVION"
+        ],
+        [
+          "ARMER",
+          "AIMER"
+        ],
+        [
+          "ATOUT",
+          "ABOUT"
+        ],
+        [
+          "ATOUT",
+          "AJOUT"
+        ],
+        [
+          "BACHA",
+          "BECHA"
+        ],
+        [
+          "BACHA",
+          "BICHA"
+        ],
+        [
+          "BACHA",
+          "BUCHA"
+        ],
+        [
+          "BAISA",
+          "BOISA"
+        ],
+        [
+          "BAISA",
+          "BRISA"
+        ],
+        [
+          "BANDA",
+          "BONDA"
+        ],
+        [
+          "BARDA",
+          "BORDA"
+        ],
+        [
+          "BECHE",
+          "BACHE"
+        ],
+        [
+          "BECHE",
+          "BICHE"
+        ],
+        [
+          "BECHE",
+          "BOCHE"
+        ],
+        [
+          "BECHE",
+          "BUCHE"
+        ],
+        [
+          "BEGUE",
+          "BAGUE"
+        ],
+        [
+          "BEGUE",
+          "BIGUE"
+        ],
+        [
+          "BEGUE",
+          "BOGUE"
+        ],
+        [
+          "BERGE",
+          "BARGE"
+        ],
+        [
+          "BERNE",
+          "BORNE"
+        ],
+        [
+          "BILAI",
+          "BELAI"
+        ],
+        [
+          "BISAI",
+          "BUSAI"
+        ],
+        [
+          "BITAI",
+          "BUTAI"
+        ],
+        [
+          "BONGO",
+          "BINGO"
+        ],
+        [
+          "CABLA",
+          "CIBLA"
+        ],
+        [
+          "CABRA",
+          "COBRA"
+        ],
+        [
+          "CAGNA",
+          "COGNA"
+        ],
+        [
+          "CAOUA",
+          "CLOUA"
+        ],
+        [
+          "CAQUA",
+          "COQUA"
+        ],
+        [
+          "CARDA",
+          "CORDA"
+        ],
+        [
+          "CEDRE",
+          "CADRE"
+        ],
+        [
+          "CEDRE",
+          "CIDRE"
+        ],
+        [
+          "CELTE",
+          "CALTE"
+        ],
+        [
+          "CELTE",
+          "CULTE"
+        ],
+        [
+          "CERNE",
+          "CARNE"
+        ],
+        [
+          "CERNE",
+          "CORNE"
+        ],
+        [
+          "CESTE",
+          "CASTE"
+        ],
+        [
+          "CESTE",
+          "CISTE"
+        ],
+        [
+          "CIRAI",
+          "CURAI"
+        ],
+        [
+          "CITAI",
+          "COTAI"
+        ],
+        [
+          "CRIER",
+          "CHIER"
+        ],
+        [
+          "DECHE",
+          "DUCHE"
+        ],
+        [
+          "DEITE",
+          "DUITE"
+        ],
+        [
+          "DELIE",
+          "DULIE"
+        ],
+        [
+          "DENSE",
+          "DANSE"
+        ],
+        [
+          "DERME",
+          "DORME"
+        ],
+        [
+          "DIRAI",
+          "DORAI"
+        ],
+        [
+          "DIRAI",
+          "DURAI"
+        ],
+        [
+          "FACHA",
+          "FICHA"
+        ],
+        [
+          "FAUTA",
+          "FLUTA"
+        ],
+        [
+          "FENDE",
+          "FONDE"
+        ],
+        [
+          "FENTE",
+          "FONTE"
+        ],
+        [
+          "FERIE",
+          "FURIE"
+        ],
+        [
+          "FERME",
+          "FIRME"
+        ],
+        [
+          "FERME",
+          "FORME"
+        ],
+        [
+          "FEULE",
+          "FOULE"
+        ],
+        [
+          "FILAI",
+          "FELAI"
+        ],
+        [
+          "GEOLE",
+          "GNOLE"
+        ],
+        [
+          "GEOLE",
+          "GROLE"
+        ],
+        [
+          "GERCE",
+          "GARCE"
+        ],
+        [
+          "HERPE",
+          "HARPE"
+        ],
+        [
+          "ILEAL",
+          "IDEAL"
+        ],
+        [
+          "JEUNE",
+          "JAUNE"
+        ],
+        [
+          "KONDO",
+          "KENDO"
+        ],
+        [
+          "LACHA",
+          "LECHA"
+        ],
+        [
+          "LACHA",
+          "LICHA"
+        ],
+        [
+          "LACHA",
+          "LOCHA"
+        ],
+        [
+          "LAQUA",
+          "LOQUA"
+        ],
+        [
+          "LAURA",
+          "LOURA"
+        ],
+        [
+          "LAVRA",
+          "LIVRA"
+        ],
+        [
+          "LECHE",
+          "LACHE"
+        ],
+        [
+          "LECHE",
+          "LICHE"
+        ],
+        [
+          "LECHE",
+          "LOCHE"
+        ],
+        [
+          "LEGUE",
+          "LIGUE"
+        ],
+        [
+          "LESTE",
+          "LISTE"
+        ],
+        [
+          "LEVRE",
+          "LIVRE"
+        ],
+        [
+          "LITAI",
+          "LUTAI"
+        ],
+        [
+          "MACHA",
+          "MECHA"
+        ],
+        [
+          "MACHA",
+          "MUCHA"
+        ],
+        [
+          "MAFIA",
+          "MEFIA"
+        ],
+        [
+          "MANDA",
+          "MONDA"
+        ],
+        [
+          "MAQUA",
+          "MOQUA"
+        ],
+        [
+          "MECHE",
+          "MACHE"
+        ],
+        [
+          "MECHE",
+          "MICHE"
+        ],
+        [
+          "MECHE",
+          "MOCHE"
+        ],
+        [
+          "MECHE",
+          "MUCHE"
+        ],
+        [
+          "MEGIE",
+          "MAGIE"
+        ],
+        [
+          "MEGIE",
+          "MUGIE"
+        ],
+        [
+          "MENSE",
+          "MANSE"
+        ],
+        [
+          "MENTE",
+          "MANTE"
+        ],
+        [
+          "MENTE",
+          "MONTE"
+        ],
+        [
+          "MERDE",
+          "MORDE"
+        ],
+        [
+          "METRE",
+          "MITRE"
+        ],
+        [
+          "MEULE",
+          "MOULE"
+        ],
+        [
+          "MEURE",
+          "MAURE"
+        ],
+        [
+          "MEUVE",
+          "MAUVE"
+        ]
+      ],
+      "strict": {
+        "candidate_counts": [
+          6119,
+          398,
+          104,
+          457,
+          1533,
+          102,
+          1533,
+          733,
+          1533,
+          440
+        ],
+        "examples": [],
+        "holdout_compatible": 0,
+        "nodes": 386,
+        "solutions": 0,
+        "truncated": false
+      }
+    },
+    "mixed": {
+      "joint_pair": {
+        "candidate_counts": [
+          727,
+          8888
+        ],
+        "examples": [
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "ON??B?",
+              "?B???N?B?",
+              "ONH",
+              "?NH?",
+              "N?",
+              "ON?B",
+              "??N?BN?",
+              "???B",
+              "??N???",
+              "???H"
+            ],
+            "key": {
+              "2": "B",
+              "7": "N",
+              "14": "H",
+              "15": "A",
+              "20": "O"
+            },
+            "train": [
+              "ABHOB",
+              "ANHOB"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "IB??E?",
+              "?E???B?E?",
+              "IBR",
+              "?BR?",
+              "B?",
+              "IB?E",
+              "??B?EB?",
+              "???E",
+              "??B???",
+              "???R"
+            ],
+            "key": {
+              "2": "E",
+              "7": "B",
+              "14": "R",
+              "15": "A",
+              "20": "I"
+            },
+            "train": [
+              "AERIE",
+              "ABRIE"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NC??G?",
+              "?G???C?G?",
+              "NCI",
+              "?CI?",
+              "C?",
+              "NC?G",
+              "??C?GC?",
+              "???G",
+              "??C???",
+              "???I"
+            ],
+            "key": {
+              "2": "G",
+              "7": "C",
+              "14": "I",
+              "15": "A",
+              "20": "N"
+            },
+            "train": [
+              "AGING",
+              "ACING"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NP??G?",
+              "?G???P?G?",
+              "NPI",
+              "?PI?",
+              "P?",
+              "NP?G",
+              "??P?GP?",
+              "???G",
+              "??P???",
+              "???I"
+            ],
+            "key": {
+              "2": "G",
+              "7": "P",
+              "14": "I",
+              "15": "A",
+              "20": "N"
+            },
+            "train": [
+              "AGING",
+              "APING"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NW??G?",
+              "?G???W?G?",
+              "NWI",
+              "?WI?",
+              "W?",
+              "NW?G",
+              "??W?GW?",
+              "???G",
+              "??W???",
+              "???I"
+            ],
+            "key": {
+              "2": "G",
+              "7": "W",
+              "14": "I",
+              "15": "A",
+              "20": "N"
+            },
+            "train": [
+              "AGING",
+              "AWING"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "NX??G?",
+              "?G???X?G?",
+              "NXI",
+              "?XI?",
+              "X?",
+              "NX?G",
+              "??X?GX?",
+              "???G",
+              "??X???",
+              "???I"
+            ],
+            "key": {
+              "2": "G",
+              "7": "X",
+              "14": "I",
+              "15": "A",
+              "20": "N"
+            },
+            "train": [
+              "AGING",
+              "AXING"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "LB??I?",
+              "?I???B?I?",
+              "LBO",
+              "?BO?",
+              "B?",
+              "LB?I",
+              "??B?IB?",
+              "???I",
+              "??B???",
+              "???O"
+            ],
+            "key": {
+              "2": "I",
+              "7": "B",
+              "14": "O",
+              "15": "A",
+              "20": "L"
+            },
+            "train": [
+              "AIOLI",
+              "ABOLI"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EL??N?",
+              "?N???L?N?",
+              "ELD",
+              "?LD?",
+              "L?",
+              "EL?N",
+              "??L?NL?",
+              "???N",
+              "??L???",
+              "???D"
+            ],
+            "key": {
+              "2": "N",
+              "7": "L",
+              "14": "D",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ANDEN",
+              "ALDEN"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "ER??N?",
+              "?N???R?N?",
+              "ERD",
+              "?RD?",
+              "R?",
+              "ER?N",
+              "??R?NR?",
+              "???N",
+              "??R???",
+              "???D"
+            ],
+            "key": {
+              "2": "N",
+              "7": "R",
+              "14": "D",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ANDEN",
+              "ARDEN"
+            ]
+          },
+          {
+            "compatible_holdout": false,
+            "holdout": [
+              "EU??N?",
+              "?N???U?N?",
+              "EUD",
+              "?UD?",
+              "U?",
+              "EU?N",
+              "??U?NU?",
+              "???N",
+              "??U???",
+              "???D"
+            ],
+            "key": {
+              "2": "N",
+              "7": "U",
+              "14": "D",
+              "15": "A",
+              "20": "E"
+            },
+            "train": [
+              "ANDEN",
+              "AUDEN"
+            ]
+          }
+        ],
+        "holdout_compatible": 0,
+        "nodes": 1243,
+        "solutions": 515,
+        "truncated": false
+      },
+      "pair_count": 515,
+      "pairs": [
+        [
+          "ABHOB",
+          "ANHOB"
+        ],
+        [
+          "AERIE",
+          "ABRIE"
+        ],
+        [
+          "AGING",
+          "ACING"
+        ],
+        [
+          "AGING",
+          "APING"
+        ],
+        [
+          "AGING",
+          "AWING"
+        ],
+        [
+          "AGING",
+          "AXING"
+        ],
+        [
+          "AIOLI",
+          "ABOLI"
+        ],
+        [
+          "ANDEN",
+          "ALDEN"
+        ],
+        [
+          "ANDEN",
+          "ARDEN"
+        ],
+        [
+          "ANDEN",
+          "AUDEN"
+        ],
+        [
+          "ANDIN",
+          "ALDIN"
+        ],
+        [
+          "ANGON",
+          "ARGON"
+        ],
+        [
+          "ANION",
+          "APION"
+        ],
+        [
+          "ANION",
+          "AVION"
+        ],
+        [
+          "ANTON",
+          "ACTON"
+        ],
+        [
+          "ANTON",
+          "ALTON"
+        ],
+        [
+          "ANTON",
+          "ASTON"
+        ],
+        [
+          "ANTUN",
+          "ABTUN"
+        ],
+        [
+          "ARGER",
+          "ALGER"
+        ],
+        [
+          "ARGER",
+          "ANGER"
+        ],
+        [
+          "ARGER",
+          "AUGER"
+        ],
+        [
+          "ARIER",
+          "ACIER"
+        ],
+        [
+          "ARIER",
+          "ANIER"
+        ],
+        [
+          "ARMER",
+          "AIMER"
+        ],
+        [
+          "ASHES",
+          "ACHES"
+        ],
+        [
+          "ASTES",
+          "ABTES"
+        ],
+        [
+          "ASTES",
+          "ACTES"
+        ],
+        [
+          "ASTES",
+          "AKTES"
+        ],
+        [
+          "ASTES",
+          "ALTES"
+        ],
+        [
+          "ASTES",
+          "AMTES"
+        ],
+        [
+          "ASTES",
+          "ANTES"
+        ],
+        [
+          "ASTES",
+          "APTES"
+        ],
+        [
+          "ATMET",
+          "ADMET"
+        ],
+        [
+          "ATMET",
+          "ARMET"
+        ],
+        [
+          "ATOUT",
+          "ABOUT"
+        ],
+        [
+          "ATOUT",
+          "AJOUT"
+        ],
+        [
+          "BACHA",
+          "BECHA"
+        ],
+        [
+          "BACHA",
+          "BICHA"
+        ],
+        [
+          "BACHA",
+          "BUCHA"
+        ],
+        [
+          "BAISA",
+          "BOISA"
+        ],
+        [
+          "BAISA",
+          "BRISA"
+        ],
+        [
+          "BANDA",
+          "BONDA"
+        ],
+        [
+          "BARDA",
+          "BORDA"
+        ],
+        [
+          "BARDA",
+          "BURDA"
+        ],
+        [
+          "BEATE",
+          "BRATE"
+        ],
+        [
+          "BECHE",
+          "BACHE"
+        ],
+        [
+          "BECHE",
+          "BICHE"
+        ],
+        [
+          "BECHE",
+          "BOCHE"
+        ],
+        [
+          "BECHE",
+          "BUCHE"
+        ],
+        [
+          "BEGUE",
+          "BAGUE"
+        ],
+        [
+          "BEGUE",
+          "BIGUE"
+        ],
+        [
+          "BEGUE",
+          "BOGUE"
+        ],
+        [
+          "BEIDE",
+          "BRIDE"
+        ],
+        [
+          "BEIGE",
+          "BOIGE"
+        ],
+        [
+          "BEINE",
+          "BRINE"
+        ],
+        [
+          "BELGE",
+          "BALGE"
+        ],
+        [
+          "BELGE",
+          "BILGE"
+        ],
+        [
+          "BELGE",
+          "BULGE"
+        ],
+        [
+          "BERGE",
+          "BARGE"
+        ],
+        [
+          "BERGE",
+          "BORGE"
+        ],
+        [
+          "BERGE",
+          "BURGE"
+        ],
+        [
+          "BERNE",
+          "BIRNE"
+        ],
+        [
+          "BERNE",
+          "BORNE"
+        ],
+        [
+          "BESTE",
+          "BASTE"
+        ],
+        [
+          "BESTE",
+          "BUSTE"
+        ],
+        [
+          "BETHE",
+          "BATHE"
+        ],
+        [
+          "BEUGE",
+          "BAUGE"
+        ],
+        [
+          "BEUGE",
+          "BOUGE"
+        ],
+        [
+          "BEULE",
+          "BOULE"
+        ],
+        [
+          "BEULE",
+          "BRULE"
+        ],
+        [
+          "BEUTE",
+          "BAUTE"
+        ],
+        [
+          "BEUTE",
+          "BLUTE"
+        ],
+        [
+          "BEUTE",
+          "BOUTE"
+        ],
+        [
+          "BEUTE",
+          "BRUTE"
+        ],
+        [
+          "BILAI",
+          "BELAI"
+        ],
+        [
+          "BISAI",
+          "BUSAI"
+        ],
+        [
+          "BITAI",
+          "BUTAI"
+        ],
+        [
+          "BONGO",
+          "BINGO"
+        ],
+        [
+          "CABLA",
+          "CIBLA"
+        ],
+        [
+          "CABRA",
+          "COBRA"
+        ],
+        [
+          "CAGNA",
+          "COGNA"
+        ],
+        [
+          "CAOUA",
+          "CLOUA"
+        ],
+        [
+          "CAPRA",
+          "COPRA"
+        ],
+        [
+          "CAQUA",
+          "COQUA"
+        ],
+        [
+          "CARDA",
+          "CORDA"
+        ],
+        [
+          "CEASE",
+          "CHASE"
+        ],
+        [
+          "CEASE",
+          "CRASE"
+        ],
+        [
+          "CEDRE",
+          "CADRE"
+        ],
+        [
+          "CEDRE",
+          "CIDRE"
+        ],
+        [
+          "CELTE",
+          "CALTE"
+        ],
+        [
+          "CELTE",
+          "CULTE"
+        ],
+        [
+          "CERNE",
+          "CARNE"
+        ],
+        [
+          "CERNE",
+          "CORNE"
+        ],
+        [
+          "CESTE",
+          "CASTE"
+        ],
+        [
+          "CESTE",
+          "CISTE"
+        ],
+        [
+          "CIRAI",
+          "CURAI"
+        ],
+        [
+          "CITAI",
+          "COTAI"
+        ],
+        [
+          "CRIER",
+          "CHIER"
+        ],
+        [
+          "DACHA",
+          "DECHA"
+        ],
+        [
+          "DEALE",
+          "DUALE"
+        ]
+      ],
+      "prefix": {
+        "candidate_counts": [
+          40364,
+          2684,
+          235,
+          3706,
+          14540,
+          328,
+          14540,
+          3422,
+          14540,
+          2441
+        ],
+        "examples": [],
+        "holdout_compatible": 0,
+        "nodes": 236,
+        "solutions": 0,
+        "truncated": false
+      },
+      "strict": {
+        "candidate_counts": [
+          13201,
+          727,
+          146,
+          1450,
+          4323,
+          328,
+          4323,
+          1379,
+          4323,
+          829
+        ],
+        "examples": [],
+        "holdout_compatible": 0,
+        "nodes": 147,
+        "solutions": 0,
+        "truncated": false
+      }
+    }
+  },
+  "sources": {
+    "aim-extended.json": {
+      "bytes": 7200,
+      "sha256": "e3b2c277716e1a3297c39244184fc25b298f95a9aafc39e2bbd41a1643b4b506"
+    },
+    "aim-original.json": {
+      "bytes": 22690,
+      "sha256": "d4381ffc7d02682a2dd7a1bcae30c4b1d5bc8e059cda747b6b08b6311ac068b1"
+    },
+    "bma.tsv": {
+      "bytes": 4750,
+      "sha256": "c4522777a12a17addde1abf8cfae818dedfe57eeadd1ca3dbb7ca2d1833b484f"
+    },
+    "m1.tsv": {
+      "bytes": 19589,
+      "sha256": "288c1006a65cbe03fe0363e8d7c3673927a26a6d19fbe4afb0c28b3e3d3b2e05"
+    },
+    "mig87.tsv": {
+      "bytes": 6567,
+      "sha256": "8ddbb149062317d0a2674a1432ef4282b70e9cb748bf1a05e274a461a5db12e3"
+    },
+    "mig88.tsv": {
+      "bytes": 7463,
+      "sha256": "ffe977e03d0f8015dd0b7ee939c56530d8933609570c6bd724da39118b9f9e07"
+    },
+    "mig89.tsv": {
+      "bytes": 11936,
+      "sha256": "5dca561ae6b4161374f465352cdc92a8635a363486cff7491006dca6f0b2b55d"
+    }
+  }
+}

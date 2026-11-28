@@ -1,0 +1,204 @@
+{
+  "counts": {
+    "distinct": 56,
+    "interdate": 7,
+    "occurrences": 65
+  },
+  "domain": {
+    "abs_a": [
+      2,
+      128
+    ],
+    "abs_b": [
+      2,
+      16
+    ],
+    "gcd": 1,
+    "offset": "independent per advertisement; additionally common among survivors",
+    "signs": "all"
+  },
+  "results": {
+    "page_rank:0": {
+      "coordinate_count": 1143,
+      "counts": {
+        "box": 4492,
+        "engine_oracle_train": 4,
+        "modular_train": 4,
+        "span_train": 2540
+      },
+      "page_width": 565,
+      "rank_width": 37,
+      "survivors": []
+    },
+    "page_rank:1": {
+      "coordinate_count": 1143,
+      "counts": {
+        "box": 4492,
+        "engine_oracle_train": 512,
+        "modular_train": 512,
+        "span_train": 3136
+      },
+      "page_width": 565,
+      "rank_width": 37,
+      "survivors": []
+    },
+    "page_rankcolumn:0": {
+      "coordinate_count": 1345,
+      "counts": {
+        "box": 4492,
+        "engine_oracle_train": 1424,
+        "modular_train": 1424,
+        "span_train": 2560
+      },
+      "page_width": 565,
+      "rank_width": 74,
+      "survivors": []
+    },
+    "page_rankcolumn:1": {
+      "coordinate_count": 1345,
+      "counts": {
+        "box": 4492,
+        "engine_oracle_train": 2464,
+        "modular_train": 2464,
+        "span_train": 3156
+      },
+      "page_width": 565,
+      "rank_width": 74,
+      "survivors": []
+    },
+    "pagecolumn_rank:0": {
+      "coordinate_count": 1345,
+      "counts": {
+        "box": 4492,
+        "engine_oracle_train": 708,
+        "modular_train": 708,
+        "span_train": 3556
+      },
+      "page_width": 1131,
+      "rank_width": 37,
+      "survivors": []
+    },
+    "pagecolumn_rank:1": {
+      "coordinate_count": 1345,
+      "counts": {
+        "box": 4492,
+        "engine_oracle_train": 1204,
+        "modular_train": 1204,
+        "span_train": 3828
+      },
+      "page_width": 1131,
+      "rank_width": 37,
+      "survivors": []
+    }
+  },
+  "scope": "historical whitelist, synthetic exclusion metadata; partial index only",
+  "sources": [
+    {
+      "codes": [
+        2596,
+        3686,
+        2428,
+        24146,
+        35003,
+        9060,
+        21695
+      ],
+      "image": "18810929-38",
+      "sha256": "1edaab723e8ffe6bd4c3cc483a27ea80206e4d7614f5c30280f561c60d6f146c",
+      "transcription": "2596 3686 2428, 24146 35003 9060 21695."
+    },
+    {
+      "codes": [
+        3686,
+        2527,
+        31047,
+        8338,
+        6207,
+        13045,
+        25565,
+        20214,
+        18486,
+        11609,
+        10353,
+        6428,
+        13045,
+        14447,
+        23267,
+        5141
+      ],
+      "image": "18810930-38",
+      "sha256": "819643f0cb4fe5e76c8dd035c78a1cb7acb449b3be3ff530d0964e8dabe5e1bd",
+      "transcription": "3686 2527 31047; à 6 8338 pas 6207; j 13045 25565 ou 20214; moi pas 18486 av.11609 s.;mais 10353 6428 13045 14447; j'23267 enc. 5141."
+    },
+    {
+      "codes": [
+        36427,
+        29038,
+        35370,
+        29327,
+        21638,
+        9005,
+        9488,
+        18633,
+        15379,
+        20137
+      ],
+      "image": "18811013-38",
+      "sha256": "7cdf366602fd11e7c65db296dd87523898c2944f266db0b5a009ddbb48db3c37",
+      "transcription": "36427. Tout 29038 bi 35370. Mais dé 29327 21638. J'9005 9488. V. 18633 15379 de m. 20137."
+    },
+    {
+      "codes": [
+        36427,
+        34069,
+        23267,
+        5240,
+        10135,
+        16674,
+        3686,
+        15357,
+        4452,
+        17240,
+        2527,
+        26589,
+        8216,
+        15581,
+        1569,
+        20048
+      ],
+      "image": "18811018-38",
+      "sha256": "9c6d089ba11dc96b011f2aa975aff154110314f1bbc707434ce9de34ead27154",
+      "transcription": "36427 m 34069. J'23267 5240 10135 16674 av. v. et 3686 Paris 15357 d. 27 a. 31; 4452 m'y 17240 alors 2527 26589 8216 15581 et v. 1569 K L M 20048."
+    },
+    {
+      "codes": [
+        26352,
+        26582,
+        5141,
+        14591,
+        24146,
+        7168,
+        1342,
+        1381,
+        23159,
+        21055,
+        23010,
+        26426
+      ],
+      "image": "18811023-38",
+      "sha256": "27fbf1b0eb905c8b02c22c147906dbff749a3f7ce56aff25a6b89422e5d5d37e",
+      "transcription": "J'26352 26582 p 5141 14591. Je 24146 7168 gr. 1342 1381 sauf 23159. Je 21055 23010 26426."
+    },
+    {
+      "codes": [
+        22587,
+        12213,
+        2428,
+        1331
+      ],
+      "image": "18811024-38",
+      "sha256": "c9d87134e26fb90a68cb04e79c12bf25485dccd5beab35964643b357dff9b1b1",
+      "transcription": "V.22587 m 12213, Ec. ici p 2428 p 1331 Paris."
+    }
+  ]
+}

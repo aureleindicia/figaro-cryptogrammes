@@ -1,0 +1,4051 @@
+{
+  "ads": {
+    "18820112-SOUCI": {
+      "context": "Suis b. malheur, mais ne chang. jam.",
+      "groups": [
+        "KEYNQUA",
+        "JNZQSLNA",
+        "MKQ",
+        "ZBNA",
+        "JQFQU",
+        "LUXHQDUA",
+        "JNEG"
+      ],
+      "sha256": "2b99d04f2dff8706ce4d9296fd9ef1ad284ec79c50c42529bd368bcb39888164"
+    },
+    "18820406": {
+      "context": "Pensée. Rap. vs lett. 25 nov. chan. jam.",
+      "groups": [
+        "JQFQU",
+        "LUX"
+      ],
+      "sha256": "6e8f1d4637f1f45c62856f3de634393eb0ab4c3fce59d4f7aa34fa5838d04964"
+    },
+    "18820413": {
+      "context": "Etes s. pitié souff. aff. m. ne chang. pas,",
+      "groups": [
+        "QLEF",
+        "UXHQH"
+      ],
+      "sha256": "de10159f0b9df1263fd7ca9f110620dfe36a155e5f8ecfa21e7e58cad2ca23d8"
+    }
+  },
+  "lexicons": [
+    {
+      "bytes": 4006945,
+      "path": "/usr/share/dict/french",
+      "sha256": "76a83fb00e3257e3e5e2cd3643f43fa6cd79b94c9b334af495ca726088d66be9",
+      "words": 325215
+    },
+    {
+      "bytes": 3785596,
+      "path": "/usr/share/dict/ogerman",
+      "sha256": "fa271baa06e2fc89eb0e37bb574ebaf9b4b1719cd9e6e30d7243e7d2bcc3a212",
+      "words": 279250
+    },
+    {
+      "bytes": 985084,
+      "path": "/usr/share/dict/american-english",
+      "sha256": "9e66281f7e51445eab6857488ff6e3d768afffadb7fb1adbef5e4617bee4a53b",
+      "words": 73599
+    }
+  ],
+  "linette": {
+    "JESORS": {
+      "layouts": [
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            5
+          ],
+          "truncated": false
+        }
+      ],
+      "total": 0
+    },
+    "JESUIS": {
+      "layouts": [
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            5
+          ],
+          "truncated": false
+        }
+      ],
+      "total": 0
+    },
+    "NESUIS": {
+      "layouts": [
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            3,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            4,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            5,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            6,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            7,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            8,
+            5
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            0
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            2
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            3
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            4
+          ],
+          "truncated": false
+        },
+        {
+          "count": 0,
+          "examples": [],
+          "nodes": 1,
+          "split": [
+            9,
+            5
+          ],
+          "truncated": false
+        }
+      ],
+      "total": 0
+    }
+  },
+  "numeric_1875": {
+    "candidate_PREMIER": [
+      {
+        "code": 57,
+        "known": null,
+        "required": "R"
+      },
+      {
+        "code": 5,
+        "known": "O",
+        "required": "M"
+      }
+    ],
+    "frozen_key": {
+      "0": "R",
+      "1": "E",
+      "2": "M",
+      "3": "U",
+      "4": "A",
+      "5": "O",
+      "7": "I",
+      "8": "T",
+      "9": "N",
+      "11": "P",
+      "13": "V",
+      "17": "Q",
+      "20": "C",
+      "24": "D"
+    },
+    "projection": [
+      "DUNE",
+      "OUI",
+      "P?EOIER",
+      "PAR",
+      "?VER"
+    ],
+    "source": "18750923-5.jpg catalogue partiel; 57,28 unassigned",
+    "status": "No new literal value. PREMIER conflicts at known 5=O; assigning 57=R also duplicates 0."
+  },
+  "opq_homophones": {
+    "de-old": {
+      "examples": [],
+      "holdout_compatible": 0,
+      "nodes": 15,
+      "solutions": 0,
+      "truncated": false
+    },
+    "fr": {
+      "examples": [],
+      "holdout_compatible": 0,
+      "nodes": 34,
+      "solutions": 0,
+      "truncated": false
+    },
+    "mixed": {
+      "examples": [
+        {
+          "compatible": false,
+          "holdout": "?NAD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "A",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "EA",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NCD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "C",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "EC",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NDD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "D",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "ED",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NGD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "G",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "EG",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NHD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "H",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "EH",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NLD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "L",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "EL",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NMD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "M",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "EM",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NND",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "N",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "EN",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NOD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "O",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "EO",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        },
+        {
+          "compatible": false,
+          "holdout": "?NRD",
+          "key": {
+            "1": "N",
+            "2": "E",
+            "3": "G",
+            "4": "N",
+            "5": "N",
+            "6": "O",
+            "8": "S",
+            "9": "R",
+            "12": "B",
+            "13": "R",
+            "14": "D",
+            "15": "C",
+            "19": "A",
+            "20": "R",
+            "24": "M"
+          },
+          "train": [
+            "REGNEN",
+            "CEDRE",
+            "GESOGENEM",
+            "RED",
+            "BEDS",
+            "ER",
+            "REGE",
+            "AMENEES",
+            "ANSE",
+            "OREGON"
+          ]
+        }
+      ],
+      "holdout_compatible": 447,
+      "nodes": 2122,
+      "solutions": 1862,
+      "truncated": false
+    }
+  },
+  "souci": {
+    "jan_lux_split": {
+      "candidate_counts": [
+        6940,
+        1434,
+        457,
+        1533,
+        373,
+        457,
+        3704,
+        1533
+      ],
+      "examples": [
+        {
+          "compatible_holdout": false,
+          "holdout": [
+            "PAMAI",
+            "DIX",
+            "ADOM",
+            "IXHAH"
+          ],
+          "key": {
+            "A": "S",
+            "B": "U",
+            "D": "V",
+            "E": "O",
+            "F": "M",
+            "G": "N",
+            "H": "H",
+            "J": "P",
+            "K": "L",
+            "L": "D",
+            "M": "F",
+            "N": "E",
+            "Q": "A",
+            "S": "R",
+            "U": "I",
+            "X": "X",
+            "Y": "G",
+            "Z": "T"
+          },
+          "train": [
+            "LOGEAIS",
+            "PETARDES",
+            "FLA",
+            "TUES",
+            "PAMAI",
+            "DIX",
+            "HAVIS",
+            "PEON"
+          ]
+        },
+        {
+          "compatible_holdout": false,
+          "holdout": [
+            "PAVAI",
+            "DIX",
+            "ADOV",
+            "IXMAM"
+          ],
+          "key": {
+            "A": "S",
+            "B": "H",
+            "D": "C",
+            "E": "O",
+            "F": "V",
+            "G": "N",
+            "H": "M",
+            "J": "P",
+            "K": "L",
+            "L": "D",
+            "M": "F",
+            "N": "E",
+            "Q": "A",
+            "S": "R",
+            "U": "I",
+            "X": "X",
+            "Y": "G",
+            "Z": "T"
+          },
+          "train": [
+            "LOGEAIS",
+            "PETARDES",
+            "FLA",
+            "THES",
+            "PAVAI",
+            "DIX",
+            "MACIS",
+            "PEON"
+          ]
+        },
+        {
+          "compatible_holdout": false,
+          "holdout": [
+            "PAVAI",
+            "DIX",
+            "ADOV",
+            "IXMAM"
+          ],
+          "key": {
+            "A": "S",
+            "B": "U",
+            "D": "C",
+            "E": "O",
+            "F": "V",
+            "G": "N",
+            "H": "M",
+            "J": "P",
+            "K": "L",
+            "L": "D",
+            "M": "F",
+            "N": "E",
+            "Q": "A",
+            "S": "R",
+            "U": "I",
+            "X": "X",
+            "Y": "G",
+            "Z": "T"
+          },
+          "train": [
+            "LOGEAIS",
+            "PETARDES",
+            "FLA",
+            "TUES",
+            "PAVAI",
+            "DIX",
+            "MACIS",
+            "PEON"
+          ]
+        },
+        {
+          "compatible_holdout": false,
+          "holdout": [
+            "PAYAI",
+            "DIX",
+            "ADOY",
+            "IXMAM"
+          ],
+          "key": {
+            "A": "S",
+            "B": "H",
+            "D": "C",
+            "E": "O",
+            "F": "Y",
+            "G": "N",
+            "H": "M",
+            "J": "P",
+            "K": "L",
+            "L": "D",
+            "M": "F",
+            "N": "E",
+            "Q": "A",
+            "S": "R",
+            "U": "I",
+            "X": "X",
+            "Y": "G",
+            "Z": "T"
+          },
+          "train": [
+            "LOGEAIS",
+            "PETARDES",
+            "FLA",
+            "THES",
+            "PAYAI",
+            "DIX",
+            "MACIS",
+            "PEON"
+          ]
+        },
+        {
+          "compatible_holdout": false,
+          "holdout": [
+            "PAYAI",
+            "DIX",
+            "ADOY",
+            "IXHAH"
+          ],
+          "key": {
+            "A": "S",
+            "B": "U",
+            "D": "V",
+            "E": "O",
+            "F": "Y",
+            "G": "N",
+            "H": "H",
+            "J": "P",
+            "K": "L",
+            "L": "D",
+            "M": "F",
+            "N": "E",
+            "Q": "A",
+            "S": "R",
+            "U": "I",
+            "X": "X",
+            "Y": "G",
+            "Z": "T"
+          },
+          "train": [
+            "LOGEAIS",
+            "PETARDES",
+            "FLA",
+            "TUES",
+            "PAYAI",
+            "DIX",
+            "HAVIS",
+            "PEON"
+          ]
+        },
+        {
+          "compatible_holdout": false,
+          "holdout": [
+            "PAYAI",
+            "DIX",
+            "ADOY",
+            "IXMAM"
+          ],
+          "key": {
+            "A": "S",
+            "B": "U",
+            "D": "C",
+            "E": "O",
+            "F": "Y",
+            "G": "N",
+            "H": "M",
+            "J": "P",
+            "K": "L",
+            "L": "D",
+            "M": "F",
+            "N": "E",
+            "Q": "A",
+            "S": "R",
+            "U": "I",
+            "X": "X",
+            "Y": "G",
+            "Z": "T"
+          },
+          "train": [
+            "LOGEAIS",
+            "PETARDES",
+            "FLA",
+            "TUES",
+            "PAYAI",
+            "DIX",
+            "MACIS",
+            "PEON"
+          ]
+        }
+      ],
+      "holdout_compatible": 0,
+      "nodes": 1175,
+      "solutions": 6,
+      "truncated": false
+    },
+    "jan_strict": {
+      "candidate_counts": [
+        6940,
+        1434,
+        457,
+        1533,
+        373,
+        1434,
+        1533
+      ],
+      "examples": [],
+      "holdout_compatible": 0,
+      "nodes": 450,
+      "solutions": 0,
+      "truncated": false
+    },
+    "word_periodic": [
+      {
+        "candidates": 0,
+        "full": 0,
+        "period": 1,
+        "reset": true,
+        "sign": 1,
+        "top": []
+      },
+      {
+        "candidates": 0,
+        "full": 0,
+        "period": 2,
+        "reset": true,
+        "sign": 1,
+        "top": []
+      },
+      {
+        "candidates": 21,
+        "full": 0,
+        "period": 3,
+        "reset": true,
+        "sign": 1,
+        "top": [
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "MORTS",
+            [
+              23,
+              2,
+              14
+            ],
+            [
+              "NCKQOGD",
+              "MLLTQXQY",
+              "PIC",
+              "CZZD",
+              "MORTS",
+              "OSJKOPXY",
+              "MLQJ"
+            ],
+            [
+              "MORTS",
+              "OSJ"
+            ],
+            [
+              "TJQI",
+              "XVTTF"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "MATTE",
+            [
+              23,
+              16,
+              12
+            ],
+            [
+              "NOMQAID",
+              "MXNTCZQK",
+              "PUE",
+              "CLBD",
+              "MATTE",
+              "OELKARXK",
+              "MXSJ"
+            ],
+            [
+              "MATTE",
+              "OEL"
+            ],
+            [
+              "TVSI",
+              "XHVTR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "MANTE",
+            [
+              23,
+              16,
+              18
+            ],
+            [
+              "NOGQACD",
+              "MXHTCTQK",
+              "PUY",
+              "CLVD",
+              "MANTE",
+              "OEFKALXK",
+              "MXMJ"
+            ],
+            [
+              "MANTE",
+              "OEF"
+            ],
+            [
+              "TVMI",
+              "XHPTR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "LAUSE",
+            [
+              24,
+              16,
+              11
+            ],
+            [
+              "MONPAJC",
+              "LXOSCAPK",
+              "OUF",
+              "BLCC",
+              "LAUSE",
+              "NEMJASWK",
+              "LXTI"
+            ],
+            [
+              "LAUSE",
+              "NEM"
+            ],
+            [
+              "SVTH",
+              "WHWSR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "DOCKS",
+            [
+              6,
+              2,
+              3
+            ],
+            [
+              "ECVHORU",
+              "DLWKQIHY",
+              "GIN",
+              "TZKU",
+              "DOCKS",
+              "FSUBOAOY",
+              "DLBA"
+            ],
+            [
+              "DOCKS",
+              "FSU"
+            ],
+            [
+              "KJBZ",
+              "OVEKF"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 269,
+        "full": 0,
+        "period": 4,
+        "reset": true,
+        "sign": 1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PASSA",
+            [
+              20,
+              16,
+              13,
+              24
+            ],
+            [
+              "QOLPWEN",
+              "PXMSYVAC",
+              "SUD",
+              "FLAC",
+              "PASSA",
+              "REKJWNHC",
+              "PXRI"
+            ],
+            [
+              "PASSA",
+              "REK"
+            ],
+            [
+              "WVRH",
+              "AHUSN"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "CUMIN",
+            [
+              7,
+              22,
+              19,
+              8
+            ],
+            [
+              "DIFFJYH",
+              "CRGILPUS",
+              "FOX",
+              "SFUS",
+              "CUMIN",
+              "EYEZJHBS",
+              "CRLY"
+            ],
+            [
+              "CUMIN",
+              "EYE"
+            ],
+            [
+              "JPLX",
+              "NBOIA"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "TRONE",
+            [
+              16,
+              25,
+              17,
+              3
+            ],
+            [
+              "UFHKAVJ",
+              "TOINCMWX",
+              "WLZ",
+              "JCWX",
+              "TRONE",
+              "VVGEAEDX",
+              "TOND"
+            ],
+            [
+              "TRONE",
+              "VVG"
+            ],
+            [
+              "AMNC",
+              "EYQNR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "SOURD",
+            [
+              17,
+              2,
+              11,
+              25
+            ],
+            [
+              "TCNOZSP",
+              "SLORBJCB",
+              "VIF",
+              "IZCB",
+              "SOURD",
+              "USMIZBJB",
+              "SLTH"
+            ],
+            [
+              "SOURD",
+              "USM"
+            ],
+            [
+              "ZJTG",
+              "DVWRQ"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "PUISA",
+            [
+              20,
+              22,
+              23,
+              24
+            ],
+            [
+              "QIBPWYD",
+              "PRCSYPQC",
+              "SOT",
+              "FFQC",
+              "PUISA",
+              "RYAJWHXC",
+              "PRHI"
+            ],
+            [
+              "PUISA",
+              "RYA"
+            ],
+            [
+              "WPHH",
+              "ABKSN"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 6094,
+        "full": 0,
+        "period": 5,
+        "reset": true,
+        "sign": 1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PASSE",
+            [
+              20,
+              16,
+              13,
+              24,
+              16
+            ],
+            [
+              "QOLPAAK",
+              "PXMSCRXN",
+              "SUD",
+              "FLAC",
+              "PASSE",
+              "REKJAJEN",
+              "PXRI"
+            ],
+            [
+              "PASSE",
+              "REK"
+            ],
+            [
+              "WVRH",
+              "AHUSR"
+            ]
+          ],
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PASSA",
+            [
+              20,
+              16,
+              13,
+              24,
+              20
+            ],
+            [
+              "QOLPWAK",
+              "PXMSYRXN",
+              "SUD",
+              "FLAC",
+              "PASSA",
+              "REKJWJEN",
+              "PXRI"
+            ],
+            [
+              "PASSA",
+              "REK"
+            ],
+            [
+              "WVRH",
+              "AHUSN"
+            ]
+          ],
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "MAGIE",
+            [
+              23,
+              16,
+              25,
+              8,
+              16
+            ],
+            [
+              "NOZFAXK",
+              "MXAICOXB",
+              "PUR",
+              "CLOS",
+              "MAGIE",
+              "OEYZAGEB",
+              "MXFY"
+            ],
+            [
+              "MAGIE",
+              "OEY"
+            ],
+            [
+              "TVFX",
+              "XHIIR"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            "ZAMIA",
+            [
+              10,
+              16,
+              19,
+              8,
+              20
+            ],
+            [
+              "AOFFWKK",
+              "ZXGIYBXH",
+              "CUX",
+              "PLUS",
+              "ZAMIA",
+              "BEEZWTEH",
+              "ZXLY"
+            ],
+            [
+              "ZAMIA",
+              "BEE"
+            ],
+            [
+              "GVLX",
+              "KHOIN"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "YETIS",
+            [
+              11,
+              12,
+              12,
+              8,
+              2
+            ],
+            [
+              "ZSMFOJO",
+              "YBNIQABO",
+              "BYE",
+              "OPBS",
+              "YETIS",
+              "AILZOSIO",
+              "YBSY"
+            ],
+            [
+              "YETIS",
+              "AIL"
+            ],
+            [
+              "FZSX",
+              "JLVIF"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 0,
+        "full": 0,
+        "period": 1,
+        "reset": false,
+        "sign": 1,
+        "top": []
+      },
+      {
+        "candidates": 0,
+        "full": 0,
+        "period": 2,
+        "reset": false,
+        "sign": 1,
+        "top": []
+      },
+      {
+        "candidates": 21,
+        "full": 0,
+        "period": 3,
+        "reset": false,
+        "sign": 1,
+        "top": [
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "MENTI",
+            [
+              23,
+              12,
+              18
+            ],
+            [
+              "SHMVTII",
+              "MBHTGTQO",
+              "UNE",
+              "HEBI",
+              "MENTI",
+              "TXLPTRCD",
+              "XVHU"
+            ],
+            [
+              "MENTI",
+              "TXL"
+            ],
+            [
+              "TZMI",
+              "IFKEP"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "MATTE",
+            [
+              23,
+              16,
+              12
+            ],
+            [
+              "YHIBTEO",
+              "MXNTCZQK",
+              "ANA",
+              "NEXO",
+              "MATTE",
+              "ZXHVTNID",
+              "TBHQ"
+            ],
+            [
+              "MATTE",
+              "ZXH"
+            ],
+            [
+              "TVSI",
+              "ELKAV"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "TOUAS",
+            [
+              16,
+              2,
+              11
+            ],
+            [
+              "ZOWCASP",
+              "TLOAQAXY",
+              "BUO",
+              "OLLP",
+              "TOUAS",
+              "AEVWABJK",
+              "HCOE"
+            ],
+            [
+              "TOUAS",
+              "AEV"
+            ],
+            [
+              "AJTP",
+              "SMROW"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "TOPAS",
+            [
+              16,
+              2,
+              16
+            ],
+            [
+              "UOWXASK",
+              "TLJAQVXY",
+              "WUO",
+              "JLLK",
+              "TOPAS",
+              "VEVRABEK",
+              "HXOE"
+            ],
+            [
+              "TOPAS",
+              "VEV"
+            ],
+            [
+              "AJOP",
+              "SHROR"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "TOMAS",
+            [
+              16,
+              2,
+              19
+            ],
+            [
+              "ROWUASH",
+              "TLGAQSXY",
+              "TUO",
+              "GLLH",
+              "TOMAS",
+              "SEVOABBK",
+              "HUOE"
+            ],
+            [
+              "TOMAS",
+              "SEV"
+            ],
+            [
+              "AJLP",
+              "SEROO"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 269,
+        "full": 0,
+        "period": 4,
+        "reset": false,
+        "sign": 1,
+        "top": [
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "TONIE",
+            [
+              16,
+              2,
+              18,
+              8
+            ],
+            [
+              "SWILYMK",
+              "HVRAQTFK",
+              "KSI",
+              "JZVS",
+              "TONIE",
+              "JCPROLMK",
+              "HVWQ"
+            ],
+            [
+              "TONIE",
+              "JCP"
+            ],
+            [
+              "AJMX",
+              "EVPIR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "TINTE",
+            [
+              16,
+              8,
+              18,
+              23
+            ],
+            [
+              "SHIFYXK",
+              "BVCAKTQK",
+              "EST",
+              "JTVD",
+              "TINTE",
+              "DCARILXK",
+              "BVHQ"
+            ],
+            [
+              "TINTE",
+              "DCA"
+            ],
+            [
+              "ADMI",
+              "EPPTR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "TETEE",
+            [
+              16,
+              12,
+              12,
+              12
+            ],
+            [
+              "YSIBEIK",
+              "XBNAGZBK",
+              "AYE",
+              "JPBO",
+              "TETEE",
+              "ZILRERIK",
+              "XBSQ"
+            ],
+            [
+              "TETEE",
+              "ZIL"
+            ],
+            [
+              "AZST",
+              "ELVER"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "REBEC",
+            [
+              18,
+              12,
+              4,
+              12
+            ],
+            [
+              "GSGBMII",
+              "XJNYGHBI",
+              "AGE",
+              "HPJO",
+              "REBEC",
+              "ZQLPEZII",
+              "XJSO"
+            ],
+            [
+              "REBEC",
+              "ZQL"
+            ],
+            [
+              "YZAT",
+              "CLDEP"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "PINTA",
+            [
+              20,
+              8,
+              18,
+              23
+            ],
+            [
+              "SHEFYXG",
+              "BVCWKTQG",
+              "EST",
+              "FTVD",
+              "PINTA",
+              "DCANILXG",
+              "BVHM"
+            ],
+            [
+              "PINTA",
+              "DCA"
+            ],
+            [
+              "WDMI",
+              "APPTN"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 6094,
+        "full": 0,
+        "period": 5,
+        "reset": false,
+        "sign": 1,
+        "top": [
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "TETTE",
+            [
+              16,
+              12,
+              12,
+              23,
+              16
+            ],
+            [
+              "NOIBEXK",
+              "TBNTCVBO",
+              "PUA",
+              "NPQK",
+              "TETTE",
+              "VILKANIO",
+              "MXOU"
+            ],
+            [
+              "TETTE",
+              "VIL"
+            ],
+            [
+              "AZSI",
+              "EHVEK"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "TENTE",
+            [
+              16,
+              12,
+              18,
+              23,
+              16
+            ],
+            [
+              "NOIBYXK",
+              "TBHTCVBI",
+              "PUA",
+              "NJQK",
+              "TENTE",
+              "VIFKANII",
+              "MXOU"
+            ],
+            [
+              "TENTE",
+              "VIF"
+            ],
+            [
+              "AZMI",
+              "EHVYK"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "TEMPS",
+            [
+              16,
+              12,
+              19,
+              1,
+              2
+            ],
+            [
+              "JCIBXTY",
+              "TBGPQVBH",
+              "LIA",
+              "NIMY",
+              "TEMPS",
+              "VIEGONIH",
+              "ILOU"
+            ],
+            [
+              "TEMPS",
+              "VIE"
+            ],
+            [
+              "AZLE",
+              "SHVXG"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "TABLE",
+            [
+              16,
+              16,
+              4,
+              5,
+              16
+            ],
+            [
+              "FOIXMPK",
+              "TXVLCVXW",
+              "HUA",
+              "JXIK",
+              "TABLE",
+              "VETCANEW",
+              "EXOQ"
+            ],
+            [
+              "TABLE",
+              "VET"
+            ],
+            [
+              "AVAA",
+              "EHRMC"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "RENTE",
+            [
+              18,
+              12,
+              18,
+              23,
+              16
+            ],
+            [
+              "NOGBYXK",
+              "RBHTCTBI",
+              "PUY",
+              "NJQK",
+              "RENTE",
+              "TIFKALII",
+              "MXMU"
+            ],
+            [
+              "RENTE",
+              "TIF"
+            ],
+            [
+              "YZMI",
+              "EFVYK"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 1,
+        "full": 0,
+        "period": 1,
+        "reset": true,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 3,
+        "full": 0,
+        "period": 2,
+        "reset": true,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2,
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "TAXAI",
+            [
+              24,
+              10
+            ],
+            [
+              "SMEDMWC",
+              "TDDAKFPQ",
+              "QGM",
+              "DPPQ",
+              "TAXAI",
+              "RWFJMNIQ",
+              "TDYK"
+            ],
+            [
+              "TAXAI",
+              "RWF"
+            ],
+            [
+              "MFYL",
+              "ITVAV"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "PETEE",
+            [
+              2,
+              6
+            ],
+            [
+              "OQAHIAY",
+              "PHZEGJLU",
+              "MKI",
+              "ZTLU",
+              "PETEE",
+              "NABNIREU",
+              "PHUO"
+            ],
+            [
+              "PETEE",
+              "NAB"
+            ],
+            [
+              "IJUP",
+              "EXRER"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 11,
+        "full": 0,
+        "period": 3,
+        "reset": true,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "HOPAK",
+            [
+              10,
+              22,
+              6
+            ],
+            [
+              "GAWDOAQ",
+              "HRVAMJDE",
+              "EUE",
+              "RDHQ",
+              "HOPAK",
+              "FKXJORWE",
+              "HRQK"
+            ],
+            [
+              "HOPAK",
+              "FKX"
+            ],
+            [
+              "ATQL",
+              "WHNAX"
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              0
+            ],
+            "LIMEE",
+            [
+              6,
+              2,
+              9
+            ],
+            [
+              "KUTHIXU",
+              "LLSEGGHY",
+              "IOB",
+              "VXEU",
+              "LIMEE",
+              "JEUNIOAY",
+              "LLNO"
+            ],
+            [
+              "LIMEE",
+              "JEU"
+            ],
+            [
+              "ENNP",
+              "ABKER"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "SIGLE",
+            [
+              25,
+              2,
+              15
+            ],
+            [
+              "RUNOIRB",
+              "SLMLGAOY",
+              "POV",
+              "CXYB",
+              "SIGLE",
+              "QEOUIIHY",
+              "SLHV"
+            ],
+            [
+              "SIGLE",
+              "QEO"
+            ],
+            [
+              "LNHW",
+              "HBELR"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "SICLE",
+            [
+              25,
+              2,
+              19
+            ],
+            [
+              "RUJOINB",
+              "SLILGWOY",
+              "POR",
+              "CXUB",
+              "SICLE",
+              "QEKUIEHY",
+              "SLDV"
+            ],
+            [
+              "SICLE",
+              "QEK"
+            ],
+            [
+              "LNDW",
+              "HBALR"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 326,
+        "full": 0,
+        "period": 4,
+        "reset": true,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "ICEUX",
+            [
+              9,
+              8,
+              17,
+              16
+            ],
+            [
+              "HOLXBYJ",
+              "IFKUZHWK",
+              "FIT",
+              "SRWK",
+              "ICEUX",
+              "GYMDBPPK",
+              "IFFE"
+            ],
+            [
+              "ICEUX",
+              "GYM"
+            ],
+            [
+              "BHFF",
+              "XVCUK"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "TOPAI",
+            [
+              24,
+              22,
+              6,
+              10
+            ],
+            [
+              "SAWDMKU",
+              "TRVAKTHQ",
+              "QUE",
+              "DDHQ",
+              "TOPAI",
+              "RKXJMBAQ",
+              "TRQK"
+            ],
+            [
+              "TOPAI",
+              "RKX"
+            ],
+            [
+              "MTQL",
+              "IHNAV"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "PUNIE",
+            [
+              2,
+              16,
+              8,
+              2
+            ],
+            [
+              "OGULIQS",
+              "PXTIGZFY",
+              "MAC",
+              "ZJFY",
+              "PUNIE",
+              "NQVRIHYY",
+              "PXOS"
+            ],
+            [
+              "PUNIE",
+              "NQV"
+            ],
+            [
+              "IZOT",
+              "ENLIR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "PUCHE",
+            [
+              2,
+              16,
+              19,
+              3
+            ],
+            [
+              "OGJKIQH",
+              "PXIHGZUX",
+              "MAR",
+              "ZJUX",
+              "PUCHE",
+              "NQKQIHNX",
+              "PXDR"
+            ],
+            [
+              "PUCHE",
+              "NQK"
+            ],
+            [
+              "IZDS",
+              "ENAHR"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 6094,
+        "full": 0,
+        "period": 5,
+        "reset": true,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "NIMBE",
+            [
+              4,
+              2,
+              9,
+              9,
+              2
+            ],
+            [
+              "MUTEICY",
+              "NLSBGLLR",
+              "KOB",
+              "XXER",
+              "NIMBE",
+              "LEUKITER",
+              "NLNL"
+            ],
+            [
+              "NIMBE",
+              "LEU"
+            ],
+            [
+              "GNNM",
+              "CBKBR"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "NIMBA",
+            [
+              4,
+              2,
+              9,
+              9,
+              6
+            ],
+            [
+              "MUTEECY",
+              "NLSBCLLR",
+              "KOB",
+              "XXER",
+              "NIMBA",
+              "LEUKETER",
+              "NLNL"
+            ],
+            [
+              "NIMBA",
+              "LEU"
+            ],
+            [
+              "GNNM",
+              "CBKBN"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "ICEUX",
+            [
+              9,
+              8,
+              17,
+              16,
+              9
+            ],
+            [
+              "HOLXBXS",
+              "IFKUZGFJ",
+              "FIT",
+              "SRWK",
+              "ICEUX",
+              "GYMDBOYJ",
+              "IFFE"
+            ],
+            [
+              "ICEUX",
+              "GYM"
+            ],
+            [
+              "BHFF",
+              "XVCUK"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            "PUNIR",
+            [
+              2,
+              16,
+              8,
+              2,
+              15
+            ],
+            [
+              "OGULVEK",
+              "PXTITNXS",
+              "MAC",
+              "ZJFY",
+              "PUNIR",
+              "NQVRVVQS",
+              "PXOS"
+            ],
+            [
+              "PUNIR",
+              "NQV"
+            ],
+            [
+              "IZOT",
+              "ENLIE"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 1,
+        "full": 0,
+        "period": 1,
+        "reset": false,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 3,
+        "full": 0,
+        "period": 2,
+        "reset": false,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2,
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              0
+            ],
+            "TAXAI",
+            [
+              24,
+              10
+            ],
+            [
+              "SMEDMWC",
+              "HPRMYRDC",
+              "ESA",
+              "DPPQ",
+              "TAXAI",
+              "FITVAZWC",
+              "HPMW"
+            ],
+            [
+              "TAXAI",
+              "FIT"
+            ],
+            [
+              "MFYL",
+              "ITVAV"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "PETEE",
+            [
+              2,
+              6
+            ],
+            [
+              "OQAHIAY",
+              "LLVICNHY",
+              "IOE",
+              "ZTLU",
+              "PETEE",
+              "JEXREVAY",
+              "LLQS"
+            ],
+            [
+              "PETEE",
+              "JEX"
+            ],
+            [
+              "IJUP",
+              "EXRER"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 11,
+        "full": 0,
+        "period": 3,
+        "reset": false,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "SELLA",
+            [
+              25,
+              6,
+              10
+            ],
+            [
+              "GXWDLAQ",
+              "SHRLCFOU",
+              "ERE",
+              "RAHQ",
+              "SELLA",
+              "FHXJLRWB",
+              "LDXO"
+            ],
+            [
+              "SELLA",
+              "FHX"
+            ],
+            [
+              "LJMW",
+              "ATUEJ"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "SIGLE",
+            [
+              25,
+              2,
+              15
+            ],
+            [
+              "BXAYLEL",
+              "SLMLGAOY",
+              "ZRI",
+              "MALL",
+              "SIGLE",
+              "AHBELVRB",
+              "PYXS"
+            ],
+            [
+              "SIGLE",
+              "AHB"
+            ],
+            [
+              "LNHW",
+              "EOUIE"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "SICLE",
+            [
+              25,
+              2,
+              19
+            ],
+            [
+              "XXAULEH",
+              "SLILGWOY",
+              "VRI",
+              "IALH",
+              "SICLE",
+              "WHBALVNB",
+              "PUXS"
+            ],
+            [
+              "SICLE",
+              "WHB"
+            ],
+            [
+              "LNDW",
+              "EKUIA"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            "PEPIA",
+            [
+              2,
+              6,
+              6
+            ],
+            [
+              "KUWHIAU",
+              "PHVICJLU",
+              "IOE",
+              "VXHU",
+              "PEPIA",
+              "JEXNIRAY",
+              "LHUO"
+            ],
+            [
+              "PEPIA",
+              "JEX"
+            ],
+            [
+              "IJQT",
+              "AXREN"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 326,
+        "full": 0,
+        "period": 4,
+        "reset": false,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            "PESSE",
+            [
+              2,
+              6,
+              3,
+              18
+            ],
+            [
+              "NEAHHOY",
+              "LKJICMVY",
+              "INS",
+              "ZTKI",
+              "PESSE",
+              "JDLREUOY",
+              "LKES"
+            ],
+            [
+              "PESSE",
+              "JDL"
+            ],
+            [
+              "EMET",
+              "AABIN"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "SOTCH",
+            [
+              25,
+              22,
+              2,
+              8
+            ],
+            [
+              "OODRIYB",
+              "VLTLMNFB",
+              "SOC",
+              "CDLS",
+              "SOTCH",
+              "TEVUOVYB",
+              "VLOV"
+            ],
+            [
+              "SOTCH",
+              "TEV"
+            ],
+            [
+              "LTUN",
+              "HHRCU"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "PUCHE",
+            [
+              2,
+              16,
+              19,
+              3
+            ],
+            [
+              "XTAXRDY",
+              "BUYISWKY",
+              "YXH",
+              "ZJUX",
+              "PUCHE",
+              "ZNARUEDY",
+              "BUTS"
+            ],
+            [
+              "PUCHE",
+              "ZNA"
+            ],
+            [
+              "IZDS",
+              "ENAHR"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            "PTOSE",
+            [
+              2,
+              17,
+              7,
+              18
+            ],
+            [
+              "JEAWDOY",
+              "AGJIRIVY",
+              "XJS",
+              "ZIGI",
+              "PTOSE",
+              "YZLRTQOY",
+              "AGES"
+            ],
+            [
+              "PTOSE",
+              "YZL"
+            ],
+            [
+              "IYPD",
+              "EMMSR"
+            ]
+          ]
+        ]
+      },
+      {
+        "candidates": 6094,
+        "full": 0,
+        "period": 5,
+        "reset": false,
+        "sign": -1,
+        "top": [
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PUNIE",
+            [
+              2,
+              16,
+              8,
+              2,
+              2
+            ],
+            [
+              "OUAXCEY",
+              "PXTIGNXS",
+              "MOI",
+              "LRLY",
+              "PUNIE",
+              "NQVRIVQS",
+              "PLUE"
+            ],
+            [
+              "PUNIE",
+              "NQV"
+            ],
+            [
+              "IZOT",
+              "EBDCR"
+            ]
+          ],
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PUNCH",
+            [
+              2,
+              16,
+              8,
+              8,
+              25
+            ],
+            [
+              "IXAXCYB",
+              "PXTCJNXS",
+              "GRI",
+              "LRFB",
+              "PUNCH",
+              "NQVLLVQS",
+              "JOUE"
+            ],
+            [
+              "PUNCH",
+              "NQV"
+            ],
+            [
+              "IZON",
+              "HBDCL"
+            ]
+          ],
+          [
+            [
+              2,
+              0,
+              0
+            ],
+            "PITIE",
+            [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              "OUALIEY",
+              "PLZIGNLY",
+              "MOI",
+              "ZXLY",
+              "PITIE",
+              "NEBRIVEY",
+              "PLUS"
+            ],
+            [
+              "PITIE",
+              "NEB"
+            ],
+            [
+              "INUT",
+              "EBRIR"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            "PILAF",
+            [
+              2,
+              2,
+              10,
+              10,
+              1
+            ],
+            [
+              "GVALAWZ",
+              "PLRAHNLQ",
+              "EPI",
+              "ZPDZ",
+              "PILAF",
+              "NETJJVEQ",
+              "HMUS"
+            ],
+            [
+              "PILAF",
+              "NET"
+            ],
+            [
+              "AOUT",
+              "WTSIR"
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            "VEUVE",
+            [
+              22,
+              6,
+              1,
+              15,
+              2
+            ],
+            [
+              "BUGHJRY",
+              "VHAVGTHZ",
+              "ZOO",
+              "VYYY",
+              "VEUVE",
+              "TACEIBAZ",
+              "CLAO"
+            ],
+            [
+              "VEUVE",
+              "TAC"
+            ],
+            [
+              "OJVG",
+              "EHNJE"
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+}

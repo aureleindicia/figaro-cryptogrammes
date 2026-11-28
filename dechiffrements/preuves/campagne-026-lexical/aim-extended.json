@@ -1,0 +1,226 @@
+{
+  "ads": {
+    "18820627": [
+      {
+        "coordinate": "328a23",
+        "reading": "Lettre",
+        "reference_lemma": "lettre",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "428a12",
+        "reading": "Poste",
+        "reference_lemma": "poste",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "61.24",
+        "reading": "Bien",
+        "reference_lemma": "bien",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "37a2",
+        "reading": "Arrivée",
+        "reference_lemma": "arrivée",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "353.12",
+        "reading": "Merci",
+        "reference_lemma": "merci",
+        "match": true,
+        "prior_documentary": true
+      },
+      {
+        "coordinate": "61.25",
+        "reading": "Bien-aimé",
+        "reference_lemma": "bien-aimé",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "156a5",
+        "reading": "Déchiffrer",
+        "reference_lemma": "déchiffrer",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "230.27",
+        "reading": "Facture",
+        "reference_lemma": "facture",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "138.18",
+        "reading": "Couleur",
+        "reference_lemma": "couleur",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "317?23",
+        "reading": {
+          ".": "Je",
+          "a": "Joint"
+        },
+        "reference_lemma": "je",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "406a9",
+        "reading": "Penser",
+        "reference_lemma": "penser",
+        "match": true,
+        "prior_documentary": true
+      },
+      {
+        "coordinate": "540a14",
+        "reading": "Toi",
+        "reference_lemma": "toi",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "543a1",
+        "reading": "Toujours",
+        "reference_lemma": "toujours",
+        "match": true,
+        "prior_documentary": true
+      }
+    ],
+    "18820809": [
+      {
+        "coordinate": "575a11",
+        "reading": "Voyage",
+        "reference_lemma": "voyage",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "491a24",
+        "reading": "Sans-souci",
+        "reference_lemma": "sans-souci",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "462?2",
+        "reading": {
+          ".": "Reçu",
+          "a": "Redevable"
+        },
+        "reference_lemma": "reçu",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "328a23",
+        "reading": "Lettre",
+        "reference_lemma": "lettre",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "359a30",
+        "reading": "Moi",
+        "reference_lemma": "moi",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "193?24",
+        "reading": {
+          ".": "Écrire",
+          "a": "Écumer"
+        },
+        "reference_lemma": "écrire",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "317a5",
+        "reading": "Jeudi",
+        "reference_lemma": "jeudi",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "356a2",
+        "reading": "Mignonne",
+        "reference_lemma": "mignonne",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "104?13",
+        "reading": {
+          ".": "Cher",
+          "a": "Chevêche"
+        },
+        "reference_lemma": "cher",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "317?23",
+        "reading": {
+          ".": "Je",
+          "a": "Joint"
+        },
+        "reference_lemma": "je",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "575a4",
+        "reading": "Vous",
+        "reference_lemma": "vous",
+        "match": true,
+        "prior_documentary": false
+      },
+      {
+        "coordinate": "10?18",
+        "reading": {
+          ".": "Adorer",
+          "a": "Adverse"
+        },
+        "reference_lemma": "adorer",
+        "match": true,
+        "prior_documentary": false
+      }
+    ]
+  },
+  "counts": {
+    "unambiguous_new": 16,
+    "unambiguous_new_match": 16,
+    "prior_contextual": 3,
+    "ambiguous": 6,
+    "ambiguous_contains_reference": 6
+  },
+  "new_prefixes": {},
+  "sha256": {
+    "/mnt/sdcard/Download/Figaro_collab/experiments/chatgpt_landais14_messages.json": "f07117113a4fb652c4631e5ca23dee367656249aec9ab79671e96c346fb13226",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/428.png": "fe13d2167902e374051e84f20a5996675faaab7f7d1e786aa190f7cc5e0b2bb5",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/37.png": "ee6545e666ed30a74cbb4fd7e14f639d2c6af31a9e34b78f6223548b3768503d",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/156.png": "7c7cb576edf77ebf9ee68e684dcd44ec2749664e4442d5a0174ddedc510450ee",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/230.png": "ea4d49d60eebebeefc83974e9c2445d2c798d91a927522d734e0bbfd074a51cd",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/138.png": "907e163fc88f530b90182ee59e16ccf3f4080be31bdf93bb18f4b5c44e2a057b",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/540.png": "2f2a802f3c3e6ea05034ff7b954786c829f702d90b9b9a173e16376fc086be7b",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/491.png": "01343df221fbce1760939ed18db72883baf43f9389062ec65986b58b32ff0a89",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/359.png": "8758b478313e9e76abd351930914045fc2b7950195e46a9e0ac10367146a37b2",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/193.png": "f515a6feb897a72c749869426802ae91fbb0d0b4e6378f82d97e4cb62bd6a74f",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/356.png": "b550c560aaff103d7f46a375a1e4c619431a4ab9dd47143e8153cdf3e88aa7dc",
+    "/mnt/sdcard/Download/Figaro_collab/experiments/landais14_supp_pages/104.png": "d3d12b0dd350a4371abf6f59c3d51cc82406e0835d52523cd605d119df422032",
+    "/mnt/sdcard/Download/Figaro/01_Cryptogrammes/1882/18820627-AIM.jpg": "c3c41359429a1387930935a496c31565284e2d47d338fbe94f9bda7e56c90f24",
+    "/mnt/sdcard/Download/Figaro/01_Cryptogrammes/1882/18820809-AIM.jpg": "435b407be18495ade5af4bc5414cef6884e4f0ee7770c0a99219ba4c5d9743f0"
+  },
+  "limits": "Retrospective reproduction of historical clear labels. Post(e) noun and Mignonne noun require grammatical interpretation; 3 prior values are not new observations. No new confirmed decryptions."
+}

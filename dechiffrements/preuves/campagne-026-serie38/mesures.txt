@@ -1,0 +1,7 @@
+SHA256 serie38.py 1464ea443612e72a6e3f72f4c084160c6fef687c34c0df1a153af0fe1262ead2 6277
+SHA256 landais-index.json 89f58e71d9c08b26cc50071684fd41c5f77f160734d06fa7d55bbd1650f21b6c 29937
+	User time (seconds): 24.80
+	System time (seconds): 0.03
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.91
+	Maximum resident set size (kbytes): 25148
+	Exit status: 0

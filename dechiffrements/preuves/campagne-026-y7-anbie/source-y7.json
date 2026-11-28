@@ -1,0 +1,127 @@
+{
+  "name": "Y7",
+  "source": "Müller 1882/18820112-SOUCI.jpg",
+  "rows": [
+    [
+      "chiffré",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "m/3",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "x",
+      "y",
+      "z"
+    ],
+    [
+      "clair",
+      "z",
+      "y",
+      "x",
+      "v",
+      "u",
+      "t",
+      "s",
+      "r",
+      "q",
+      "p",
+      "o",
+      "n",
+      "m",
+      "l",
+      "k",
+      "j",
+      "i",
+      "h",
+      "g",
+      "f",
+      "e",
+      "d",
+      "c",
+      "b",
+      "a"
+    ]
+  ],
+  "source_refs": [
+    {
+      "image": "1882/18820112-SOUCI.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820112-SOUCI.jpg",
+      "status": "resolu_selon_source",
+      "systemes": [
+        {
+          "valeur": "Y7",
+          "libelle": "Y7"
+        }
+      ],
+      "source_archive": "sources/muller/resolus/1882.html",
+      "credit": "ae/dm",
+      "has_clear": true
+    },
+    {
+      "image": "1882/18820402.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820402.jpg",
+      "status": "sans_texte_clair_publie",
+      "systemes": [],
+      "source_archive": "sources/muller/non-resolus/1882.html",
+      "credit": null,
+      "has_clear": false
+    },
+    {
+      "image": "1882/18820406.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820406.jpg",
+      "status": "sans_texte_clair_publie",
+      "systemes": [],
+      "source_archive": "sources/muller/non-resolus/1882.html",
+      "credit": null,
+      "has_clear": false
+    },
+    {
+      "image": "1882/18820407-G.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820407-G.jpg",
+      "status": "sans_texte_clair_publie",
+      "systemes": [],
+      "source_archive": "sources/muller/non-resolus/1882.html",
+      "credit": null,
+      "has_clear": false
+    },
+    {
+      "image": "1882/18820413.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820413.jpg",
+      "status": "sans_texte_clair_publie",
+      "systemes": [],
+      "source_archive": "sources/muller/non-resolus/1882.html",
+      "credit": null,
+      "has_clear": false
+    },
+    {
+      "image": "1882/18820418.jpg",
+      "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820418.jpg",
+      "status": "sans_texte_clair_publie",
+      "systemes": [],
+      "source_archive": "sources/muller/non-resolus/1882.html",
+      "credit": null,
+      "has_clear": false
+    }
+  ],
+  "source_hashes": [
+    "a8cbafcf2f8eae2cc6550e1b0116c88951ddf98900bb7cce96389a6055742bdc  /sdcard/Download/Figaro/Audit/donnees/annonces.jsonl",
+    "e6946a386667f4c480fb76fd0ab83fcc3fe26eef5063f6345d7ab8e191d1339e  /sdcard/Download/Figaro/Audit/donnees/systemes.json"
+  ]
+}

@@ -59,14 +59,22 @@ def main():
                     s=solver.result(cp)
                     solver.oracle_fit=lambda *args:(_ for _ in ()).throw(AssertionError("terminal prefix replayed"))
                     solver.validate(cp)
+                    cold=EnumeratedUV(scope,rows,points,bound=3,miss=miss)
                     if s["accepted"]:
                         forged=unseal(cp)
                         forged["accepted"][0][1]["messages"][0]["coordinates"][0][0]=float(
                             forged["accepted"][0][1]["messages"][0]["coordinates"][0][0])
-                        cold=EnumeratedUV(scope,rows,points,bound=3,miss=miss)
                         try:cold.validate(seal(forged),guard)
                         except ValueError:pass
                         else:raise AssertionError("re-sealed non-integral witness accepted")
+                        forged=unseal(cp);forged["accepted"][0][1]=None
+                        try:cold.validate(seal(forged),guard)
+                        except ValueError:pass
+                        else:raise AssertionError("re-sealed empty accepted witness accepted")
+                    forged=unseal(cp);forged["cert_cursor"]=float(forged["cursor"])
+                    try:cold.validate(seal(forged),guard)
+                    except ValueError:pass
+                    else:raise AssertionError("re-sealed non-integer certificate cursor accepted")
                     actual={(w["U"],w["V"]) for i,w in s["accepted"]}
                     assert actual==set(expected),(points,groups,miss,actual,expected)
                     for i,w in s["accepted"]:

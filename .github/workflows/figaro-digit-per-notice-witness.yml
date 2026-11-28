@@ -1,0 +1,15 @@
+name: Figaro numeric minimal per-notice digit witnesses
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-digit-per-notice-witness.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/digit_per_notice_witness.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/digit_per_notice_witness.py

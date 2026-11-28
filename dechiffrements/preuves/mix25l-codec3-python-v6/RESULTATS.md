@@ -95,3 +95,20 @@ Ce résultat renforce la couverture des signes et coefficients copremiers non un
 
 ---
 
+
+## Validation mathématique du curseur d'ancres — validation distante
+
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46119023055
+- Run : `46119023055`
+- Job : `140899191605`
+- Commit exact testé : `b9f6f2e6256999761c1f175052124b2b5c3bd902`
+- Conclusion : `success`
+
+Le curseur `factor_page()` est maintenant contrôlé contre l'ensemble exact des offsets produits par le préfixe d'ancres déjà parcouru. Une reprise froide reconstruit cet invariant une fois ; les validations suivantes du même solver réutilisent le préfixe vérifié et ne recalculent que les nouvelles ancres. `factor_page()` valide aussi directement tout état de reprise fourni, au lieu de compter uniquement sur son appelant. Un test forge un checkpoint d'ancres re-scellé, le fait rejeter par une instance déjà chaude puis par une nouvelle instance froide.
+
+SHA-256 du moteur : `d1acbf4edffd42d0bb77c937a60c631a3630c38f75e995ef34cf9229877d79be` (58 901 octets). SHA-256 des tests : `1d2476e8e05d03eb55716435f51959c9afc1f9f5c08cd37eb213d7aacb2ee565` (24 329 octets).
+
+Cette vérification couvre le curseur d'ancres de la pagination des facteurs. Elle ne constitue pas encore une certification de tous les curseurs, index et répertoires à échelle corpus.
+
+---
+

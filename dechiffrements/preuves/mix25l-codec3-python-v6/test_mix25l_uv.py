@@ -580,6 +580,45 @@ def anchor_guard_main():
                 assert stored["fibers_ref"][1]==40 and "fibers" not in stored
             page,branches,finished=cold_vector.shared_page(w,None,guard,units=1)
             assert branches and finished
+    # Many translations, not just many coordinate fibers, must fit a bounded
+    # external store. Resume across the inline/vector boundary.
+    with TemporaryDirectory() as directory:
+        geometry=[(q,0) for q in range(90)]
+        long_rows=[row([100,102,104],0)]
+        def new_translations():
+            return EnumeratedUV(scope,long_rows,geometry,bound=3,miss=0,physical=True,
+                                factor_store=Blocks(Path(directory),max_bytes=512))
+        warm=new_translations()
+        state,w,done=warm.factor_page(2,3,None,guard,units=365)
+        assert not done and w is None
+        refs=state["alternatives_refs"]
+        assert isinstance(refs,dict) and refs["vector"][1]>64
+        cold=new_translations()
+        frozen=deepcopy(state)
+        cold._validate_factor_state(2,3,state,guard)
+        try:cold.factor_page(2,3,state,lambda:(_ for _ in ()).throw(RuntimeError("translation guard")),units=1)
+        except RuntimeError:pass
+        else:raise AssertionError("translation guard not honored")
+        assert state==frozen
+        final,w,done=cold.factor_page(2,3,state,guard,units=10000)
+        assert done and final is None and w is not None
+        assert w["messages_refs"][0]["vector"][1]==88
+        expected=cold.oracle_physical(2,3,guard)
+        assert cold._materialize_factor_witness(w,guard)==expected
+        legacy=deepcopy(w)
+        legacy["messages_refs"][0]=list(cold._translation_items(w["messages_refs"][0],guard))
+        assert cold._materialize_factor_witness(legacy,guard)==expected
+        assert max(p.stat().st_size for p in Path(directory).glob("*.json"))<=512
+        cp,branches,finished=cold.shared_page(w,None,guard,units=31)
+        assert len(branches)==31 and not finished
+        resumed=new_translations()
+        cp,tail,finished=resumed.shared_page(w,cp,guard,units=100)
+        assert finished and len(branches+tail)==88
+        assert branches+tail==list(resumed.shared_branches(legacy,guard))
+        damaged=deepcopy(w);damaged["messages_refs"][0]["vector"][1]+=1
+        try:new_translations()._validate_physical_factors(2,3,damaged,guard)
+        except ValueError:pass
+        else:raise AssertionError("false vector cardinality accepted")
     # A single warm solver may check each certificate row at generation,
     # active-prefix validation, and page flush, but never repeatedly replay
     # every completed pair on every subsequent batch.

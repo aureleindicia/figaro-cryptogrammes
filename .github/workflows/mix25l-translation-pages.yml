@@ -1,0 +1,24 @@
+name: MIX25l translation reference paging
+on:
+  push:
+    branches: [mix25l-v6-translation-pages-20261128]
+    paths:
+      - "dechiffrements/preuves/mix25l-codec3-python-v6/*.py"
+      - ".github/workflows/mix25l-translation-pages.yml"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Integrated independent suites and cold translation paging
+        working-directory: dechiffrements/preuves/mix25l-codec3-python-v6
+        run: |
+          sha256sum chatgpt_mix25l_uv.py test_mix25l_uv.py
+          wc -c chatgpt_mix25l_uv.py test_mix25l_uv.py
+          /usr/bin/time -v python -B run_tests.py

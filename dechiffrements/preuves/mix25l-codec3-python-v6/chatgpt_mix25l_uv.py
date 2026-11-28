@@ -428,6 +428,57 @@ class EnumeratedUV(ResumableUV):
             yield from self._vector_items(node["left"],guard)
             yield from self._vector_items(node["right"],guard)
 
+    # Inline lists remain accepted for older codec-3 checkpoints. New long
+    # translation sequences use the existing bounded persistent vector.
+    _translation_inline_limit=64
+
+    @staticmethod
+    def _translation_hash(h):
+        if not isinstance(h,str) or len(h)!=64 or any(c not in "0123456789abcdef" for c in h):
+            raise ValueError("factor translation hash")
+        return h
+
+    def _translation_count(self,refs,guard):
+        if isinstance(refs,list):
+            for h in refs:
+                guard();self._translation_hash(h)
+            return len(refs)
+        if not isinstance(refs,dict) or set(refs)!={"vector"}:
+            raise ValueError("factor translation reference index")
+        root=refs["vector"]
+        self._vector_node(root,guard)
+        return root[1]
+
+    def _translation_items(self,refs,guard):
+        self._translation_count(refs,guard)
+        items=refs if isinstance(refs,list) else self._vector_items(refs["vector"],guard)
+        for h in items:
+            guard();yield self._translation_hash(h)
+
+    def _translation_at(self,refs,i,guard):
+        if type(i) is not int or not 0<=i<self._translation_count(refs,guard):
+            raise ValueError("translation ordinal")
+        if isinstance(refs,list):return self._translation_hash(refs[i])
+        root=refs["vector"]
+        while True:
+            node=self._vector_node(root,guard)
+            if root[1]==1:return self._translation_hash(node[0])
+            left=node["left"]
+            if i<left[1]:root=left
+            else:i-=left[1];root=node["right"]
+
+    def _translation_append(self,refs,h,guard):
+        self._translation_hash(h);guard()
+        if isinstance(refs,list):
+            if len(refs)<self._translation_inline_limit:
+                refs.append(h);return refs
+            root=None
+            for old in refs:
+                root=self._vector_append(root,self._translation_hash(old),guard)
+        else:
+            self._translation_count(refs,guard);root=refs["vector"]
+        return {"vector":self._vector_append(root,h,guard)}
+
     def _load_factor_translation(self,h,guard):
         guard();item=self.factor_store.get(h)
         if not isinstance(item,dict) or "fibers_ref" not in item:
@@ -484,9 +535,8 @@ class EnumeratedUV(ResumableUV):
             raise ValueError("factor message page index")
         messages=[]
         for group_refs in refs:
-            if not isinstance(group_refs,list):raise ValueError("factor translation page index")
             alternatives=[]
-            for h in group_refs:
+            for h in self._translation_items(group_refs,guard):
                 item=self._load_factor_translation(h,guard)
                 fibers=item.get("fibers")
                 if not isinstance(fibers,list):raise ValueError("factor fiber block")
@@ -672,11 +722,10 @@ class EnumeratedUV(ResumableUV):
                     raise ValueError("factor alternative omission budget")
         else:
             alternatives_refs=p.get("alternatives_refs");messages_refs=p.get("messages_refs")
-            if not isinstance(alternatives_refs,list) or not isinstance(messages_refs,list) or len(messages_refs)!=group:
+            if not isinstance(messages_refs,list) or len(messages_refs)!=group:
                 raise ValueError("factor alternative page references")
-            if any(not isinstance(h,str) or len(h)!=64 for h in alternatives_refs):
-                raise ValueError("factor alternative block reference")
-            if any(not isinstance(refs,list) or not refs or any(not isinstance(h,str) or len(h)!=64 for h in refs) for refs in messages_refs):
+            self._translation_count(alternatives_refs,guard)
+            if any(not self._translation_count(refs,guard) for refs in messages_refs):
                 raise ValueError("completed factor message references")
         return True
 
@@ -695,9 +744,7 @@ class EnumeratedUV(ResumableUV):
                 raise ValueError("physical factor page identity")
             for group_refs in refs:
                 guard()
-                if not isinstance(group_refs,list) or not group_refs or any(
-                        not isinstance(h,str) or len(h)!=64 or any(c not in "0123456789abcdef" for c in h)
-                        for h in group_refs):
+                if not self._translation_count(group_refs,guard):
                     raise ValueError("physical factor page references")
             return True
         w=self._materialize_factor_witness(w,guard)
@@ -769,7 +816,7 @@ class EnumeratedUV(ResumableUV):
                 raise ValueError("foreign factor page store")
             refs=w["messages_refs"]
             def load_alt(g,i):
-                return self._load_factor_translation(refs[g][i],guard)
+                return self._load_factor_translation(self._translation_at(refs[g],i,guard),guard)
         else:
             messages=w.get("messages")
             if not isinstance(messages,list) or len(messages)!=len(self.groups):raise ValueError("association messages")
@@ -777,10 +824,10 @@ class EnumeratedUV(ResumableUV):
             counts=[]
             if "messages_refs" in w:
                 for g,group_refs in enumerate(refs):
-                    if not isinstance(group_refs,list) or not group_refs:raise ValueError("empty translation page")
+                    if not self._translation_count(group_refs,guard):raise ValueError("empty translation page")
                     prefix=[];n=0
-                    for i in range(len(group_refs)):
-                        item=load_alt(g,i);fibers=item.get("fibers")
+                    for h in self._translation_items(group_refs,guard):
+                        item=self._load_factor_translation(h,guard);fibers=item.get("fibers")
                         if not isinstance(fibers,list) or len(fibers)!=len(self.groups[g]):raise ValueError("translation fiber index")
                         present=sum(desc is not None for code,desc in fibers)
                         n+=1+(present if item.get("optional_omissions") else 0);prefix.append(n)
@@ -911,7 +958,7 @@ class EnumeratedUV(ResumableUV):
                 elif processed+1==len(g):
                     a["optional_omissions"]=self.miss-a.pop("missing")
                     if self.factor_store is None:p["alternatives"].append(a)
-                    else:p["alternatives_refs"].append(self.factor_store.put(a))
+                    else:p["alternatives_refs"]=self._translation_append(p["alternatives_refs"],self.factor_store.put(a),guard)
                     p["current"]=None
                 continue
             if p["anchor"]==key_count*(self.miss+1):
@@ -920,8 +967,8 @@ class EnumeratedUV(ResumableUV):
                     p["messages"].append(sorted(p["alternatives"],key=lambda a:a["C"]))
                     p.update(group=p["group"]+1,anchor=0,seen=[],alternatives=[])
                 else:
-                    if not p["alternatives_refs"]:return None,None,True
-                    p["messages_refs"].append(list(p["alternatives_refs"]))
+                    if not self._translation_count(p["alternatives_refs"],guard):return None,None,True
+                    p["messages_refs"].append(deepcopy(p["alternatives_refs"]))
                     p.update(group=p["group"]+1,anchor=0,seen=[],alternatives_refs=[])
                 continue
             i,j=divmod(p["anchor"],self.miss+1);p["anchor"]+=1

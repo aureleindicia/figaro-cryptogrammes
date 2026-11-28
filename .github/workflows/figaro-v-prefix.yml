@@ -1,0 +1,15 @@
+name: Figaro V first token weekday-versus-cycle 20261128
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-v-prefix.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/v_weekday_cycle.py'
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/v_weekday_cycle.py

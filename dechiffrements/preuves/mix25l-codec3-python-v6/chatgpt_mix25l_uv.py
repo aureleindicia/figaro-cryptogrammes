@@ -266,6 +266,7 @@ class EnumeratedUV(ResumableUV):
         self._verified_factor_prefix=None
         self._verified_factor_index=None
         self._verified_projection_pages={}
+        self._verified_cert_prefix=None
         self._verified_shared_radix=None
         self._verified_shared_history=None
         self.factor_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//96))
@@ -919,18 +920,74 @@ class EnumeratedUV(ResumableUV):
         else:s["cert_pages"].append([self.factor_store.put(active),len(active)])
         s["cert_active"]=[]
 
+    def _certificate_page_rows(self,page,guard):
+        guard()
+        if self.factor_store is None:
+            rows=page
+        else:
+            if not isinstance(page,list) or len(page)!=2 or not isinstance(page[0],str) or type(page[1]) is not int:
+                raise ValueError("certificate page descriptor")
+            rows=self.factor_store.get(page[0])
+            if not isinstance(rows,list) or len(rows)!=page[1]:raise ValueError("certificate page count")
+        if not isinstance(rows,list) or not 1<=len(rows)<=self.cert_page_entries:
+            raise ValueError("certificate page shape")
+        return rows
+
+    def _verify_cert_prefix(self,s,guard,*,check_blocks=False):
+        """Independently verify the certified prefix, including cold resumes.
+
+        A prefix is not trusted because its envelope is sealed. Cache only
+        complete mathematically verified pages and the bounded active page,
+        bound to the exact accepted list and the ordinal. A new/changed page
+        is verified independently. Warm validation never re-runs the oracle
+        for unchanged completed pages; explicit terminal checks still read
+        external blocks to detect storage corruption.
+        """
+        accepted=s["accepted"]
+        identity=digest(encode([self.identity,accepted]))
+        old=self._verified_cert_prefix
+        old_pages,old_active=old[1:] if old is not None and old[0]==identity else ({},(0,[]))
+        pages={};covered=0;counts=dict(divisibility=0,span=0,geometry=0)
+        def verify(i,row):
+            guard()
+            if not isinstance(row,list) or len(row)!=3 or type(row[0]) is not int or row[0]!=i:
+                raise ValueError("certificate prefix sequence")
+            if row!=self._certify_pair(i,accepted,guard):
+                raise ValueError("certificate prefix mathematical mismatch")
+            return row[1]
+        for page in s["cert_pages"]:
+            guard();page_key=(covered,digest(encode(page)))
+            cached=old_pages.get(page_key)
+            if cached is None:
+                rows=self._certificate_page_rows(page,guard)
+                partial=dict(divisibility=0,span=0,geometry=0)
+                for j,row in enumerate(rows):
+                    category=verify(covered+j,row)
+                    if category in partial:partial[category]+=1
+                cached=(len(rows),partial)
+            elif check_blocks and self.factor_store is not None:
+                self._certificate_page_rows(page,guard)
+            length,partial=cached
+            pages[page_key]=cached;covered+=length
+            for key in counts:counts[key]+=partial[key]
+        active_start=covered
+        old_start,old_rows=old_active
+        active=[]
+        for j,row in enumerate(s["cert_active"]):
+            guard();row_hash=digest(encode(row))
+            if old_start==active_start and j<len(old_rows) and old_rows[j][0]==row_hash:
+                category=old_rows[j][1]
+            else:category=verify(active_start+j,row)
+            active.append((row_hash,category))
+            if category in counts:counts[category]+=1
+            covered+=1
+        if covered!=s["cert_cursor"]:raise ValueError("certificate prefix coverage")
+        self._verified_cert_prefix=(identity,pages,(active_start,active))
+        return covered,counts
+
     def _read_certification_entries(self,s,guard):
         for page in s["cert_pages"]:
-            guard()
-            if self.factor_store is None:
-                rows=page
-            else:
-                if not isinstance(page,list) or len(page)!=2 or not isinstance(page[0],str) or type(page[1]) is not int:
-                    raise ValueError("certificate page descriptor")
-                rows=self.factor_store.get(page[0])
-                if not isinstance(rows,list) or len(rows)!=page[1]:raise ValueError("certificate page count")
-            if not isinstance(rows,list) or not 1<=len(rows)<=self.cert_page_entries:
-                raise ValueError("certificate page shape")
+            rows=self._certificate_page_rows(page,guard)
             for row in rows:
                 guard()
                 yield row
@@ -942,7 +999,15 @@ class EnumeratedUV(ResumableUV):
 
     def terminal_certificate(self,cp,guard=lambda:None):
         key=digest(encode(cp))
-        if key in self._terminal_certified:return True
+        if key in self._terminal_certified:
+            # Warm mathematical certification does not excuse a missing or
+            # corrupted external block. Read through the content-addressed store.
+            if self.factor_store is not None:
+                s=unseal(cp)
+                for row in self._read_certification_entries(s,guard):pass
+                if self.physical:
+                    for _,w in s["accepted"]:self._materialize_factor_witness(w,guard)
+            return True
         if key in self._terminal_verifying:raise ValueError("recursive terminal certificate")
         self._terminal_verifying.add(key)
         try:
@@ -976,17 +1041,10 @@ class EnumeratedUV(ResumableUV):
                 not isinstance(s.get("cert_active"),list) or s["cert_active"] or
                 not isinstance(s.get("cert_pages"),list)):
             raise ValueError("incomplete terminal certificate cursor")
-        counts=dict(divisibility=0,span=0,geometry=0)
-        covered=0
-        for i,row in enumerate(self._read_certification_entries(s,guard)):
-            guard()
-            if not isinstance(row,list) or len(row)!=3 or type(row[0]) is not int or row[0]!=i:
-                raise ValueError("terminal certificate sequence")
-            expected_row=self._certify_pair(i,accepted,guard)
-            if row!=expected_row:raise ValueError("terminal certificate mathematical mismatch")
-            if row[1] in counts:counts[row[1]]+=1
-            covered+=1
+        covered,counts=self._verify_cert_prefix(s,guard,check_blocks=True)
         if covered!=n:raise ValueError("terminal certificate coverage")
+        if self.factor_store is not None and self.physical:
+            for _,w in accepted:self._materialize_factor_witness(w,guard)
         if any(s.get(k)!=v for k,v in counts.items()):raise ValueError("terminal certificate counters")
         self._terminal_certified.add(key)
         return True
@@ -1057,11 +1115,12 @@ class EnumeratedUV(ResumableUV):
         elif s["status"]=="certifying":
             if expected=="running" or s.get("final_status")!=expected or pending is not None:
                 raise ValueError("certifying search state")
+            self._verify_cert_prefix(s,guard)
         else:
             if s["status"]!=expected or cert_cursor!=n or cert_active or s.get("final_status") is not None:
                 raise ValueError("terminal certification state")
             key=digest(encode(cp))
-            if key not in self._terminal_certified and key not in self._terminal_verifying:
+            if key not in self._terminal_verifying:
                 self.terminal_certificate(cp,guard)
         if pending is not None:
             if not self.physical or expected!="running":raise ValueError("unexpected pending association")
@@ -1095,8 +1154,9 @@ class EnumeratedUV(ResumableUV):
             if s["cert_cursor"]==s["cursor"]:
                 self._flush_certification_page(s)
                 s["status"]=s["final_status"];s["final_status"]=None
-                guard();out=seal(s);self._terminal_certified.add(digest(encode(out)))
-                return out,True
+                guard();out=seal(s)
+                self.terminal_certificate(out,guard)
+                guard();return out,True
             guard();return seal(s),False
         if s["status"]!="running":return cp,True
         for _ in range(units):

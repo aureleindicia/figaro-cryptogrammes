@@ -1,0 +1,154 @@
+﻿2026-11-28T13:41:58.3034823Z Current runner version: '2.338.2'
+2026-11-28T13:41:58.3070845Z ##[group]Runner Image Provisioner
+2026-11-28T13:41:58.3072065Z Hosted Compute Agent
+2026-11-28T13:41:58.3072766Z Version: 20261111.635
+2026-11-28T13:41:58.3073366Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-28T13:41:58.3074054Z Build Date: 2026-11-11T01:49:01Z
+2026-11-28T13:41:58.3074947Z Worker ID: {119699a9-70f1-46ab-a8d0-b23ba22449d6}
+2026-11-28T13:41:58.3075606Z Region: westus3
+2026-11-28T13:41:58.3076084Z Cloud: Azure
+2026-11-28T13:41:58.3076710Z ##[endgroup]
+2026-11-28T13:41:58.3078339Z ##[group]Operating System
+2026-11-28T13:41:58.3079092Z Ubuntu
+2026-11-28T13:41:58.3079552Z 26.04.1
+2026-11-28T13:41:58.3080055Z LTS
+2026-11-28T13:41:58.3080592Z ##[endgroup]
+2026-11-28T13:41:58.3081087Z ##[group]Runner Image
+2026-11-28T13:41:58.3081675Z Image: ubuntu-26.04
+2026-11-28T13:41:58.3082189Z Version: 20261122.9.1
+2026-11-28T13:41:58.3083654Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-28T13:41:58.3116750Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-11-28T13:41:58.3117975Z ##[endgroup]
+2026-11-28T13:41:58.3119323Z ##[group]GITHUB_TOKEN Permissions
+2026-11-28T13:41:58.3122604Z Contents: read
+2026-11-28T13:41:58.3123180Z Metadata: read
+2026-11-28T13:41:58.3123686Z Packages: read
+2026-11-28T13:41:58.3124512Z ##[endgroup]
+2026-11-28T13:41:58.3158266Z Secret source: Actions
+2026-11-28T13:41:58.3160109Z Cache mode: write
+2026-11-28T13:41:58.3161002Z Prepare workflow directory
+2026-11-28T13:41:58.3698148Z Prepare all required actions
+2026-11-28T13:41:58.3756140Z Getting action download info
+2026-11-28T13:41:58.7356992Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-28T13:41:58.9005167Z Complete job name: compare
+2026-11-28T13:41:58.9819047Z ##[group]Run actions/checkout@v4
+2026-11-28T13:41:58.9819563Z with:
+2026-11-28T13:41:58.9819881Z   repository: aureleindicia/figaro-cryptogrammes
+2026-11-28T13:41:58.9822428Z   token: ***
+2026-11-28T13:41:58.9822697Z   ssh-strict: true
+2026-11-28T13:41:58.9822970Z   ssh-user: git
+2026-11-28T13:41:58.9823246Z   persist-credentials: true
+2026-11-28T13:41:58.9823548Z   clean: true
+2026-11-28T13:41:58.9823824Z   sparse-checkout-cone-mode: true
+2026-11-28T13:41:58.9824143Z   fetch-depth: 1
+2026-11-28T13:41:58.9824551Z   fetch-tags: false
+2026-11-28T13:41:58.9824825Z   show-progress: true
+2026-11-28T13:41:58.9825102Z   lfs: false
+2026-11-28T13:41:58.9825364Z   submodules: false
+2026-11-28T13:41:58.9825643Z   set-safe-directory: true
+2026-11-28T13:41:58.9825950Z   allow-unsafe-pr-checkout: false
+2026-11-28T13:41:58.9826411Z ##[endgroup]
+2026-11-28T13:41:59.2028024Z Syncing repository: aureleindicia/figaro-cryptogrammes
+2026-11-28T13:41:59.2029989Z ##[group]Getting Git version info
+2026-11-28T13:41:59.2041309Z Working directory is '/home/runner/work/figaro-cryptogrammes/figaro-cryptogrammes'
+2026-11-28T13:41:59.2043460Z [command]/usr/bin/git version
+2026-11-28T13:41:59.2110203Z git version 2.56.1
+2026-11-28T13:41:59.2144627Z ##[endgroup]
+2026-11-28T13:41:59.2166381Z Temporarily overriding HOME='/home/runner/work/_temp/c448cfde-c298-4ad9-8f65-c2fe91b34ef1' before making global git config changes
+2026-11-28T13:41:59.2176483Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T13:41:59.2178238Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/figaro-cryptogrammes/figaro-cryptogrammes
+2026-11-28T13:41:59.2268511Z Deleting the contents of '/home/runner/work/figaro-cryptogrammes/figaro-cryptogrammes'
+2026-11-28T13:41:59.2282680Z ##[group]Initializing the repository
+2026-11-28T13:41:59.2288872Z [command]/usr/bin/git init /home/runner/work/figaro-cryptogrammes/figaro-cryptogrammes
+2026-11-28T13:41:59.2437026Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-28T13:41:59.2439145Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-28T13:41:59.2441093Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-28T13:41:59.2442060Z hint: call:
+2026-11-28T13:41:59.2476488Z hint:
+2026-11-28T13:41:59.2577211Z hint: 	git config --global init.defaultBranch <name>
+2026-11-28T13:41:59.2578077Z hint:
+2026-11-28T13:41:59.2578694Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-28T13:41:59.2579661Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-28T13:41:59.2580414Z hint:
+2026-11-28T13:41:59.2580821Z hint: 	git branch -m <name>
+2026-11-28T13:41:59.2581293Z hint:
+2026-11-28T13:41:59.2581983Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-28T13:41:59.2583350Z Initialized empty Git repository in /home/runner/work/figaro-cryptogrammes/figaro-cryptogrammes/.git/
+2026-11-28T13:41:59.2593093Z [command]/usr/bin/git remote add origin https://github.com/aureleindicia/figaro-cryptogrammes
+2026-11-28T13:41:59.2598113Z ##[endgroup]
+2026-11-28T13:41:59.2912680Z ##[group]Disabling automatic garbage collection
+2026-11-28T13:41:59.2917972Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-28T13:41:59.2920121Z ##[endgroup]
+2026-11-28T13:41:59.2920977Z ##[group]Setting up auth
+2026-11-28T13:41:59.2921843Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T13:41:59.2924950Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T13:41:59.4088619Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T13:41:59.4103113Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T13:41:59.4107950Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T13:41:59.4110151Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T13:41:59.4386302Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-28T13:41:59.4436525Z ##[endgroup]
+2026-11-28T13:41:59.4438040Z ##[group]Fetching the repository
+2026-11-28T13:41:59.4446523Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a98527060ab68301db117e6d7b8abf067b5a45ff:refs/remotes/origin/mix25-gateway-cold-guard-20261128
+2026-11-28T13:42:03.8605532Z From https://github.com/aureleindicia/figaro-cryptogrammes
+2026-11-28T13:42:03.8607727Z  * [new ref]         a98527060ab68301db117e6d7b8abf067b5a45ff -> origin/mix25-gateway-cold-guard-20261128
+2026-11-28T13:42:03.8612701Z ##[endgroup]
+2026-11-28T13:42:03.8613541Z ##[group]Determining the checkout info
+2026-11-28T13:42:03.8615649Z ##[endgroup]
+2026-11-28T13:42:03.8620871Z [command]/usr/bin/git sparse-checkout disable
+2026-11-28T13:42:03.8851323Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-28T13:42:03.8889635Z ##[group]Checking out the ref
+2026-11-28T13:42:03.8907992Z [command]/usr/bin/git checkout --progress --force -B mix25-gateway-cold-guard-20261128 refs/remotes/origin/mix25-gateway-cold-guard-20261128
+2026-11-28T13:42:04.6779573Z Switched to a new branch 'mix25-gateway-cold-guard-20261128'
+2026-11-28T13:42:04.6826450Z branch 'mix25-gateway-cold-guard-20261128' set up to track 'origin/mix25-gateway-cold-guard-20261128'.
+2026-11-28T13:42:04.6855867Z ##[endgroup]
+2026-11-28T13:42:04.6969656Z [command]/usr/bin/git log -1 --format=%H
+2026-11-28T13:42:04.6995936Z a98527060ab68301db117e6d7b8abf067b5a45ff
+2026-11-28T13:42:04.7273537Z ##[group]Run /usr/bin/time -v python -B dechiffrements/preuves/mix25-gateway-cold-guard/reproduce.py
+2026-11-28T13:42:04.7274570Z [36;1m/usr/bin/time -v python -B dechiffrements/preuves/mix25-gateway-cold-guard/reproduce.py[0m
+2026-11-28T13:42:04.7307561Z shell: /usr/bin/bash -e {0}
+2026-11-28T13:42:04.7307781Z ##[endgroup]
+2026-11-28T13:42:04.7780938Z MODE original
+2026-11-28T13:42:05.9109057Z GATEWAY_RESULT {"c": {"batches": 7}, "compiler": {"batches": 8}, "d": {"batches": 7}, "e": {"batch": 7, "failure": "no batch guard"}, "f": {"batch": 7, "failure": "no batch guard"}, "fusion": {"batches": 45}, "i": {"batch": 7, "failure": "no batch guard"}, "pagedfusion": {"batches": 37}, "warm_fusion_corruption": "accepted"}
+2026-11-28T13:42:05.9325348Z MODE corrected
+2026-11-28T13:42:06.8516824Z GATEWAY_RESULT {"c": {"batches": 7}, "compiler": {"batches": 8}, "d": {"batches": 7}, "e": {"batches": 7}, "f": {"batches": 7}, "fusion": {"batches": 45}, "i": {"batches": 7}, "pagedfusion": {"batches": 37}, "warm_fusion_corruption": "rejected"}
+2026-11-28T13:42:06.8728294Z PATCHED_HASHES {"chatgpt_mix25e_fusion.py": "e6d40672c4bfcc6d82ecf1c14812df9987de556ae46b04bda3a858d590654d9b", "chatgpt_mix25e_gateway.py": "a5ddeb811c81a84faa67180cfc5e5fddc8b375b1bb0d0141f73079ac5efe98f8", "chatgpt_mix25f_gateway.py": "eda76b8b1855ed4c5e1a942ee043b8f85c434a5ccfb95186bf92e2dbedb82d22", "chatgpt_mix25i_gateway.py": "8cbbf1765c25367860eaeed96f9563fd187251de063bad17eaf74295cf55d8e8"}
+2026-11-28T13:42:06.8799306Z 	Command being timed: "python -B dechiffrements/preuves/mix25-gateway-cold-guard/reproduce.py"
+2026-11-28T13:42:06.8800293Z 	User time (seconds): 0.51
+2026-11-28T13:42:06.8800794Z 	System time (seconds): 0.27
+2026-11-28T13:42:06.8809806Z 	Percent of CPU this job got: 36%
+2026-11-28T13:42:06.8811012Z 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.13
+2026-11-28T13:42:06.8822161Z 	Average shared text size (kbytes): 0
+2026-11-28T13:42:06.8822659Z 	Average unshared data size (kbytes): 0
+2026-11-28T13:42:06.8823001Z 	Average stack size (kbytes): 0
+2026-11-28T13:42:06.8823235Z 	Average total size (kbytes): 0
+2026-11-28T13:42:06.8823478Z 	Maximum resident set size (kbytes): 21800
+2026-11-28T13:42:06.8823767Z 	Average resident set size (kbytes): 0
+2026-11-28T13:42:06.8824033Z 	Major (requiring I/O) page faults: 0
+2026-11-28T13:42:06.8824444Z 	Minor (reclaiming a frame) page faults: 16648
+2026-11-28T13:42:06.8824718Z 	Voluntary context switches: 3861
+2026-11-28T13:42:06.8824970Z 	Involuntary context switches: 66
+2026-11-28T13:42:06.8825207Z 	Swaps: 0
+2026-11-28T13:42:06.8825397Z 	File system inputs: 8
+2026-11-28T13:42:06.8825943Z 	File system outputs: 8136
+2026-11-28T13:42:06.8826162Z 	Socket messages sent: 0
+2026-11-28T13:42:06.8826383Z 	Socket messages received: 0
+2026-11-28T13:42:06.8826534Z 	Signals delivered: 0
+2026-11-28T13:42:06.8826671Z 	Page size (bytes): 4096
+2026-11-28T13:42:06.8826806Z 	Exit status: 0
+2026-11-28T13:42:06.8919045Z Post job cleanup.
+2026-11-28T13:42:06.9781464Z [command]/usr/bin/git version
+2026-11-28T13:42:06.9855643Z git version 2.56.1
+2026-11-28T13:42:06.9890209Z Temporarily overriding HOME='/home/runner/work/_temp/004063d1-67c8-46c7-9425-db44bdcb7ebf' before making global git config changes
+2026-11-28T13:42:06.9891004Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-28T13:42:06.9891722Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/figaro-cryptogrammes/figaro-cryptogrammes
+2026-11-28T13:42:06.9957454Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-28T13:42:07.0017187Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-28T13:42:07.0467902Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-28T13:42:07.0558304Z http.https://github.com/.extraheader
+2026-11-28T13:42:07.0571597Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-28T13:42:07.0676837Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-28T13:42:07.1033655Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-28T13:42:07.1135482Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-28T13:42:07.1587433Z Cleaning up orphan processes
+2026-11-28T13:42:07.1954786Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

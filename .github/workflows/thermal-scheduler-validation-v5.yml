@@ -1,0 +1,23 @@
+name: Thermal scheduler synthetic validation v5
+on:
+  push:
+    paths:
+      - "dechiffrements/preuves/thermal-scheduler-v5/**"
+      - ".github/workflows/thermal-scheduler-validation-v5.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-sensor-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run deterministic fake-sensor tests
+        working-directory: dechiffrements/preuves/thermal-scheduler-v5
+        run: |
+          python -B test_scheduler.py
+          python -B test_native_battery.py

@@ -1,0 +1,15 @@
+name: Figaro numeric nine-symbol source alphabet
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-digit-symbol.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/digit_symbol_rank.py'
+jobs:
+  alphabet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/digit_symbol_rank.py

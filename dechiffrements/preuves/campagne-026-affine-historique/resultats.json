@@ -1,0 +1,914 @@
+{
+  "V_calendar": {
+    "bodi_predicted_weekdays": [
+      6
+    ],
+    "bodi_rank": 53,
+    "bodi_status": "OCR-only; no facsimile confirmation",
+    "epoch_weekday_candidates": [
+      2
+    ],
+    "heldout": [
+      {
+        "A": "abo",
+        "B": "bema",
+        "image": "18960901-V",
+        "publication": "1896-09-01",
+        "rank": 25,
+        "weekday": 1
+      },
+      {
+        "A": "ado",
+        "B": "bera",
+        "image": "18960903-V",
+        "publication": "1896-09-03",
+        "rank": 28,
+        "weekday": 3
+      },
+      {
+        "A": "afo",
+        "B": "beta",
+        "image": "18960904-V",
+        "publication": "1896-09-04",
+        "rank": 30,
+        "weekday": 4
+      },
+      {
+        "A": "ago",
+        "B": "beva",
+        "image": "18960905-V",
+        "publication": "1896-09-05",
+        "rank": 31,
+        "weekday": 5
+      },
+      {
+        "A": "ajo",
+        "B": "bexa",
+        "image": "18960906-V",
+        "publication": "1896-09-06",
+        "rank": 32,
+        "weekday": 6
+      },
+      {
+        "A": "abo",
+        "B": "beza",
+        "image": "18960908-V",
+        "publication": "1896-09-08",
+        "rank": 33,
+        "weekday": 1
+      },
+      {
+        "A": "aco",
+        "B": "bibu",
+        "image": "18960909-V",
+        "publication": "1896-09-09",
+        "rank": 34,
+        "weekday": 2
+      },
+      {
+        "A": "ado",
+        "B": "bidu",
+        "image": "18960910-V",
+        "publication": "1896-09-10",
+        "rank": 36,
+        "weekday": 3
+      },
+      {
+        "A": "afo",
+        "B": "bifu",
+        "image": "18960911-V",
+        "publication": "1896-09-11",
+        "rank": 37,
+        "weekday": 4
+      },
+      {
+        "A": "ago",
+        "B": "bilu",
+        "image": "18960915-V",
+        "publication": "1896-09-15",
+        "rank": 41,
+        "weekday": 5
+      },
+      {
+        "A": "ado",
+        "B": "binu",
+        "image": "18960917-V",
+        "publication": "1896-09-17",
+        "rank": 43,
+        "weekday": 3
+      }
+    ],
+    "heldout_scores": {
+      "2": 6
+    },
+    "train": [
+      {
+        "A": "afo",
+        "B": "bafo",
+        "image": "18960807-V",
+        "publication": "1896-08-07",
+        "rank": 3,
+        "weekday": 4
+      },
+      {
+        "A": "abo",
+        "B": "bako",
+        "image": "18960811-V",
+        "publication": "1896-08-11",
+        "rank": 6,
+        "weekday": 1
+      },
+      {
+        "A": "aco",
+        "B": "balo",
+        "image": "18960812-V",
+        "publication": "1896-08-12",
+        "rank": 7,
+        "weekday": 2
+      },
+      {
+        "A": "ado",
+        "B": "bamo",
+        "image": "18960813-V",
+        "publication": "1896-08-13",
+        "rank": 8,
+        "weekday": 3
+      },
+      {
+        "A": "afo",
+        "B": "bano",
+        "image": "18960814-V",
+        "publication": "1896-08-14",
+        "rank": 9,
+        "weekday": 4
+      },
+      {
+        "A": "ago",
+        "B": "bapo",
+        "image": "18960815-V",
+        "publication": "1896-08-15",
+        "rank": 10,
+        "weekday": 5
+      },
+      {
+        "A": "ajo",
+        "B": "baro",
+        "image": "18960816-V",
+        "publication": "1896-08-16",
+        "rank": 11,
+        "weekday": 6
+      },
+      {
+        "A": "abo",
+        "B": "baso",
+        "image": "18960818-V",
+        "publication": "1896-08-18",
+        "rank": 12,
+        "weekday": 1
+      },
+      {
+        "A": "aco",
+        "B": "bavo",
+        "image": "18960819-V",
+        "publication": "1896-08-19",
+        "rank": 14,
+        "weekday": 2
+      },
+      {
+        "A": "ado",
+        "B": "baxo",
+        "image": "18960820-V",
+        "publication": "1896-08-20",
+        "rank": 15,
+        "weekday": 3
+      },
+      {
+        "A": "afo",
+        "B": "bazo",
+        "image": "18960821-V",
+        "publication": "1896-08-21",
+        "rank": 16,
+        "weekday": 4
+      },
+      {
+        "A": "ago",
+        "B": "beba",
+        "image": "18960822-V",
+        "publication": "1896-08-22",
+        "rank": 17,
+        "weekday": 5
+      },
+      {
+        "A": "ajo",
+        "B": "beca",
+        "image": "18960823-V",
+        "publication": "1896-08-23",
+        "rank": 18,
+        "weekday": 6
+      },
+      {
+        "A": "abo",
+        "B": "beda",
+        "image": "18960825-V",
+        "publication": "1896-08-25",
+        "rank": 19,
+        "weekday": 1
+      },
+      {
+        "A": "aco",
+        "B": "bega",
+        "image": "18960826-V",
+        "publication": "1896-08-26",
+        "rank": 21,
+        "weekday": 2
+      },
+      {
+        "A": "ado",
+        "B": "beja",
+        "image": "18960827-V",
+        "publication": "1896-08-27",
+        "rank": 22,
+        "weekday": 3
+      },
+      {
+        "A": "afo",
+        "B": "beka",
+        "image": "18960828-V",
+        "publication": "1896-08-28",
+        "rank": 23,
+        "weekday": 4
+      },
+      {
+        "A": "ago",
+        "B": "bela",
+        "image": "18960829-V",
+        "publication": "1896-08-29",
+        "rank": 24,
+        "weekday": 5
+      }
+    ],
+    "train_scores": [
+      0,
+      1,
+      15,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  "brachet": {
+    "no1": {
+      "coefficients": [
+        "11087/141",
+        "7535/423",
+        "-11552/47"
+      ],
+      "holdout": [
+        {
+          "actual_rank": 19651,
+          "cipher": 27112,
+          "exact": false,
+          "predicted_rank": "3000061/141",
+          "word": "pensee"
+        },
+        {
+          "actual_rank": 26571,
+          "cipher": 38804,
+          "exact": false,
+          "predicted_rank": "12831440/423",
+          "word": "voir"
+        },
+        {
+          "actual_rank": 26580,
+          "cipher": 38808,
+          "exact": false,
+          "predicted_rank": "12861580/423",
+          "word": "voiture"
+        },
+        {
+          "actual_rank": 26641,
+          "cipher": 39123,
+          "exact": false,
+          "predicted_rank": "13074388/423",
+          "word": "votre"
+        },
+        {
+          "actual_rank": 26647,
+          "cipher": 39125,
+          "exact": false,
+          "predicted_rank": "13089458/423",
+          "word": "vouloir"
+        }
+      ]
+    },
+    "other": {
+      "coefficients": [
+        "3106/73",
+        "11018/73",
+        "-211751/73"
+      ],
+      "holdout": [
+        {
+          "actual_rank": 16637,
+          "cipher": 40528,
+          "exact": false,
+          "predicted_rank": "1354683/73",
+          "word": "lundi"
+        },
+        {
+          "actual_rank": 19652,
+          "cipher": 49611,
+          "exact": false,
+          "predicted_rank": "1450023/73",
+          "word": "penser"
+        },
+        {
+          "actual_rank": 24195,
+          "cipher": 62424,
+          "exact": false,
+          "predicted_rank": "1990825/73",
+          "word": "seul"
+        },
+        {
+          "actual_rank": 26650,
+          "cipher": 70830,
+          "exact": false,
+          "predicted_rank": "2317837/73",
+          "word": "vous"
+        },
+        {
+          "actual_rank": 23771,
+          "cipher": 60911,
+          "exact": false,
+          "predicted_rank": "1801001/73",
+          "word": "samedi"
+        },
+        {
+          "actual_rank": 24758,
+          "cipher": 64814,
+          "exact": false,
+          "predicted_rank": "1955189/73",
+          "word": "supplier"
+        },
+        {
+          "actual_rank": 26162,
+          "cipher": 69536,
+          "exact": false,
+          "predicted_rank": "2343567/73",
+          "word": "venir"
+        },
+        {
+          "actual_rank": 26365,
+          "cipher": 70119,
+          "exact": false,
+          "predicted_rank": "2174897/73",
+          "word": "vie"
+        }
+      ]
+    }
+  },
+  "landais": {
+    "no1": {
+      "page_rank": {
+        "coefficients": [
+          "4757/72",
+          "-4741/18",
+          "76735/36"
+        ],
+        "distinct_target_count": 431,
+        "engine": {
+          "scale": 72,
+          "scaled_coefficients": [
+            4757,
+            -18964,
+            153470
+          ],
+          "tests": [
+            {
+              "calibrated_offset": 153470,
+              "image": "18930320",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 153470,
+              "image": "18930706",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 153470,
+              "image": "18931228",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            }
+          ]
+        },
+        "holdout": [
+          {
+            "cipher": 2811,
+            "coord": "42.14",
+            "exact": false,
+            "pred": "1219",
+            "word": "Attendre"
+          },
+          {
+            "cipher": 39125,
+            "coord": "575a2",
+            "exact": false,
+            "pred": "2850817/72",
+            "word": "Vouloir (v)"
+          },
+          {
+            "cipher": 39125,
+            "coord": "575a3",
+            "exact": false,
+            "pred": "943951/24",
+            "word": "Vouloir (n)"
+          }
+        ],
+        "index_hits": {
+          "3327": [
+            [
+              "46.7",
+              [
+                "Avec"
+              ]
+            ]
+          ],
+          "18656": [
+            [
+              "282a8",
+              [
+                "Heure"
+              ]
+            ]
+          ],
+          "27112": [
+            [
+              "406a7",
+              [
+                "Pensée"
+              ]
+            ]
+          ]
+        },
+        "integer": false
+      },
+      "page_rankcolumn": {
+        "coefficients": [
+          "28013/422",
+          "-23705/211",
+          "389568/211"
+        ],
+        "distinct_target_count": 431,
+        "engine": {
+          "scale": 422,
+          "scaled_coefficients": [
+            28013,
+            -47410,
+            779136
+          ],
+          "tests": [
+            {
+              "calibrated_offset": 779136,
+              "image": "18930320",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 779136,
+              "image": "18930706",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 779136,
+              "image": "18931228",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            }
+          ]
+        },
+        "holdout": [
+          {
+            "cipher": 2811,
+            "coord": "42.14",
+            "exact": false,
+            "pred": "314101/211",
+            "word": "Attendre"
+          },
+          {
+            "cipher": 39125,
+            "coord": "575a2",
+            "exact": false,
+            "pred": "16649561/422",
+            "word": "Vouloir (v)"
+          },
+          {
+            "cipher": 39125,
+            "coord": "575a3",
+            "exact": false,
+            "pred": "16554741/422",
+            "word": "Vouloir (n)"
+          }
+        ],
+        "index_hits": {
+          "3327": [
+            [
+              "46.7",
+              [
+                "Avec"
+              ]
+            ]
+          ],
+          "18656": [
+            [
+              "282a8",
+              [
+                "Heure"
+              ]
+            ]
+          ],
+          "27112": [
+            [
+              "406a7",
+              [
+                "Pensée"
+              ]
+            ]
+          ]
+        },
+        "integer": false
+      },
+      "pagecolumn_rank": {
+        "coefficients": [
+          "23785/721",
+          "-198096/721",
+          "1597219/721"
+        ],
+        "distinct_target_count": 431,
+        "engine": {
+          "scale": 721,
+          "scaled_coefficients": [
+            23785,
+            -198096,
+            1597219
+          ],
+          "tests": [
+            {
+              "calibrated_offset": 1597219,
+              "image": "18930320",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 1597219,
+              "image": "18930706",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 1597219,
+              "image": "18931228",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            }
+          ]
+        },
+        "holdout": [
+          {
+            "cipher": 2811,
+            "coord": "42.14",
+            "exact": false,
+            "pred": "821815/721",
+            "word": "Attendre"
+          },
+          {
+            "cipher": 39125,
+            "coord": "575a2",
+            "exact": false,
+            "pred": "28577562/721",
+            "word": "Vouloir (v)"
+          },
+          {
+            "cipher": 39125,
+            "coord": "575a3",
+            "exact": false,
+            "pred": "28379466/721",
+            "word": "Vouloir (n)"
+          }
+        ],
+        "index_hits": {
+          "3327": [
+            [
+              "46.7",
+              [
+                "Avec"
+              ]
+            ]
+          ],
+          "18656": [
+            [
+              "282a8",
+              [
+                "Heure"
+              ]
+            ]
+          ],
+          "27112": [
+            [
+              "406a7",
+              [
+                "Pensée"
+              ]
+            ]
+          ]
+        },
+        "integer": false
+      }
+    },
+    "other": {
+      "page_rank": {
+        "coefficients": [
+          "22871/195",
+          "-20962/75",
+          "4395149/975"
+        ],
+        "distinct_target_count": 228,
+        "engine": {
+          "scale": 975,
+          "scaled_coefficients": [
+            114355,
+            -272506,
+            4395149
+          ],
+          "tests": [
+            {
+              "calibrated_offset": 4395149,
+              "image": "18860808-90",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 4395149,
+              "image": "18860901-77",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 4395149,
+              "image": "18860917-77",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            }
+          ]
+        },
+        "holdout": [
+          {
+            "cipher": 69536,
+            "coord": "565a15",
+            "exact": false,
+            "pred": "21639378/325",
+            "word": "Venir"
+          },
+          {
+            "cipher": 23029,
+            "coord": "193.24",
+            "exact": false,
+            "pred": "1328368/65",
+            "word": "Écrire"
+          },
+          {
+            "cipher": 6934,
+            "coord": "61.25",
+            "exact": false,
+            "pred": "4558154/975",
+            "word": "Bien-aimé"
+          },
+          {
+            "cipher": 49611,
+            "coord": "406a8",
+            "exact": false,
+            "pred": "3741787/75",
+            "word": "Penser (nom)"
+          }
+        ],
+        "index_hits": {
+          "5521": [
+            [
+              "42.14",
+              [
+                "Attendre"
+              ]
+            ]
+          ],
+          "49611": [
+            [
+              "406a9",
+              [
+                "Penser (verbe)"
+              ]
+            ]
+          ],
+          "70830": [
+            [
+              "575a4",
+              [
+                "Vous"
+              ]
+            ]
+          ]
+        },
+        "integer": false
+      },
+      "page_rankcolumn": {
+        "coefficients": [
+          "249929/2119",
+          "-20962/163",
+          "8832149/2119"
+        ],
+        "distinct_target_count": 228,
+        "engine": {
+          "scale": 2119,
+          "scaled_coefficients": [
+            249929,
+            -272506,
+            8832149
+          ],
+          "tests": [
+            {
+              "calibrated_offset": 8832149,
+              "image": "18860808-90",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 8832149,
+              "image": "18860901-77",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 8832149,
+              "image": "18860917-77",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            }
+          ]
+        },
+        "holdout": [
+          {
+            "cipher": 69536,
+            "coord": "565a15",
+            "exact": false,
+            "pred": "141594348/2119",
+            "word": "Venir"
+          },
+          {
+            "cipher": 23029,
+            "coord": "193.24",
+            "exact": false,
+            "pred": "269866/13",
+            "word": "Écrire"
+          },
+          {
+            "cipher": 6934,
+            "coord": "61.25",
+            "exact": false,
+            "pred": "10452518/2119",
+            "word": "Bien-aimé"
+          },
+          {
+            "cipher": 49611,
+            "coord": "406a8",
+            "exact": false,
+            "pred": "8128517/163",
+            "word": "Penser (nom)"
+          }
+        ],
+        "index_hits": {
+          "5521": [
+            [
+              "42.14",
+              [
+                "Attendre"
+              ]
+            ]
+          ],
+          "49611": [
+            [
+              "406a9",
+              [
+                "Penser (verbe)"
+              ]
+            ]
+          ],
+          "70830": [
+            [
+              "575a4",
+              [
+                "Vous"
+              ]
+            ]
+          ]
+        },
+        "integer": false
+      },
+      "pagecolumn_rank": {
+        "coefficients": [
+          "22871/391",
+          "-566231/1955",
+          "396303/85"
+        ],
+        "distinct_target_count": 228,
+        "engine": {
+          "scale": 1955,
+          "scaled_coefficients": [
+            114355,
+            -566231,
+            9114969
+          ],
+          "tests": [
+            {
+              "calibrated_offset": 9114969,
+              "image": "18860808-90",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 9114969,
+              "image": "18860901-77",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            },
+            {
+              "calibrated_offset": 9114969,
+              "image": "18860917-77",
+              "offsets": [],
+              "status": "incompatible_fixed_pair"
+            }
+          ]
+        },
+        "holdout": [
+          {
+            "cipher": 69536,
+            "coord": "565a15",
+            "exact": false,
+            "pred": "129957009/1955",
+            "word": "Venir"
+          },
+          {
+            "cipher": 23029,
+            "coord": "193.24",
+            "exact": false,
+            "pred": "7933291/391",
+            "word": "Écrire"
+          },
+          {
+            "cipher": 6934,
+            "coord": "61.25",
+            "exact": false,
+            "pred": "8910504/1955",
+            "word": "Bien-aimé"
+          },
+          {
+            "cipher": 49611,
+            "coord": "406a8",
+            "exact": false,
+            "pred": "97555736/1955",
+            "word": "Penser (nom)"
+          }
+        ],
+        "index_hits": {
+          "5521": [
+            [
+              "42.14",
+              [
+                "Attendre"
+              ]
+            ]
+          ],
+          "49611": [
+            [
+              "406a9",
+              [
+                "Penser (verbe)"
+              ]
+            ]
+          ],
+          "70830": [
+            [
+              "575a4",
+              [
+                "Vous"
+              ]
+            ]
+          ]
+        },
+        "integer": false
+      }
+    }
+  }
+}

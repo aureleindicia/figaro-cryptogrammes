@@ -1,0 +1,9 @@
+# Campagne 026 — contrôle historique affine
+
+Commit exécuté 9a525720dc6af735198784344d8719e19554ecef; run 46137377264, job 140955597592, succès. CPU 0,45 s utilisateur, 0,01 s système; 0,53 s mur; RSS 26104 Kio. Les TSV des 81 annonces numériques et 55 V sont identiques aux sources locales selon SHA-256. Index Landais dérivé des 1345 coordonnées, source SHA256 628272ec6efb8ab2657d89393c3f2f134cd21da4c438b0284b79c3393edf6caf. Aucun VTA, pas de calcul scientifique Android.
+
+Brachet: calibration sur trois conjectures lexicales par famille, rang base 9 et coefficients rationnels. 0/5 et 0/8 contrôles rétrospectifs exacts. Landais: trois dispositions, trois ancrages par famille, 0/21 contrôles; aucun hit lexical supplémentaire. Les six paires affines calibrées, mises à l'échelle entière, sont incompatibles avec chacune des trois annonces réservées de leur famille sur l'index partiel, même avec un code distinct omis et offset libre par annonce (0/18); oracle indépendant concordant. Appel direct des paires fixées, non recherche exhaustive de la boîte du constructeur. Les ancres sont conjecturales; ces exclusions ne réfutent ni tous les dictionnaires ni les pages non indexées. Les contrôles sont distincts de la calibration mais déjà connus historiquement, non aveugles.
+
+V: hypothèse de même référent pour A et B adjacents: 15/18 avant septembre, 6/11 en septembre pour le décalage 2; règle universelle rejetée sur transcriptions. BODI (rang 53) donnerait dimanche, mais OCR seulement, fac-similé illisible/non obtenu. Pas de nouvelle attribution.
+
+Résultats complets dans resultats.json; empreintes et chronométrage dans mesures.txt. Vérification visuelle de huit annonces (18790703-5225, 18790911-444, 18930706, 18930217, 18930401, 18940719-M, 18860917-77, 18860901-77) et pages Landais 46,282,406,575. Aucun changement de catalogue, 295 confirmations.

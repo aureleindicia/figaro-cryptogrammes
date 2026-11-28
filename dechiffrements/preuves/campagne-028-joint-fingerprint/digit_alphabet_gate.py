@@ -21,7 +21,12 @@ for name in inputs:
         all_ids.add(date);year=date[:4];assert year in ("1879","1886")
         z=out["by_year"].setdefault(year,{"announcements":0,"tokens":0,"distinct":set(),"all_have_zero":0,"nonleading_zero_tokens":0,"zero_distinct":set(),"unmodified_brachet_compatible_tokens":0,"leading_zero_padded":0})
         z["announcements"]+=1
-        raw=re.findall(r"(?<![0-9])([0-9]{4,5})(?![0-9])",row["chiffre"])
+        s=row["chiffre"]
+        # The 19 July correction names two *printed* code numbers but is
+        # metatext, not two transmitted cipher tokens. Correct 17 July.
+        if date=="18860719-90":s=s.replace("Le 17 lis 64835, non 64325","")
+        if date=="18860717-90":s=s.replace("64325","64835")
+        raw=re.findall(r"(?<![0-9])([0-9]{4,5})(?![0-9])",s)
         # Frozen historical source format: 1879 padded to five, 1886 decimal.
         for value in raw:
             norm=str(int(value))

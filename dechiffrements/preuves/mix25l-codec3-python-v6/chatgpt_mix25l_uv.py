@@ -783,10 +783,27 @@ class EnumeratedUV(ResumableUV):
         if stored is not None and self.physical:stored=self._materialize_factor_witness(stored,guard)
         if witness is not None and self.physical and self.shared:
             witness["association"]="shared_retained_code"
-        if witness!=stored:
-            raise ValueError("independent terminal witness mismatch")
-        return [i,"geometry" if witness is None else "accepted",
-                None if witness is None else digest(encode(witness))]
+        if (witness is None)!=(stored is None):
+            raise ValueError("independent terminal existence mismatch")
+        if stored is not None:
+            if self.physical:
+                if witness!=stored:raise ValueError("independent physical factor mismatch")
+            else:
+                if ((stored.get("U"),stored.get("V"))!=(u,v) or
+                        not isinstance(stored.get("messages"),list) or len(stored["messages"])!=len(self.groups)):
+                    raise ValueError("stored numeric witness identity")
+                for group,message in zip(self.groups,stored["messages"]):
+                    guard()
+                    if (not isinstance(message,dict) or type(message.get("C")) is not int or
+                            not isinstance(message.get("coordinates"),list) or
+                            not isinstance(message.get("omitted"),list) or
+                            sorted([x for x,q,r in message["coordinates"]]+message["omitted"])!=group or
+                            len(message["omitted"])>self.miss or any(
+                                (q,r) not in self.rows or x!=message["C"]+u*q+v*r
+                                for x,q,r in message["coordinates"])):
+                        raise ValueError("stored numeric witness arithmetic")
+        return [i,"geometry" if stored is None else "accepted",
+                None if stored is None else digest(encode(stored))]
 
     def _flush_certification_page(self,s):
         active=s["cert_active"]

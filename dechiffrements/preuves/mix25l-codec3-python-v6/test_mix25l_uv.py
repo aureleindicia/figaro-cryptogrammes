@@ -232,6 +232,7 @@ def anchor_guard_main():
     """Miss+1 theorem, repeated occurrences and global association negatives."""
     archive={"image_ids":[f"1880{i:04d}-VTA.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive);guard=lambda:None
+    def row(g,i):return {"image":f"anchor-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))}
     points=[(0,0),(1,0),(0,1),(3,0),(2,1)]
     # U=2,V=3 gives projections 0,2,3,6,7.  The two messages have
     # individually valid, unique offsets (10 and 8), but code 10 maps to

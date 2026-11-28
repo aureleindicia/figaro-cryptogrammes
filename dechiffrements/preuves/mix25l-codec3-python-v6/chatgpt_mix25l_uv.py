@@ -5,6 +5,7 @@ A result excludes only the declared finite coefficient box and index.
 from pathlib import Path
 from math import gcd
 from copy import deepcopy
+from bisect import bisect_right
 from heapq import merge
 from chatgpt_mix25k_numeric import candidate_scales
 from chatgpt_mix25h_radix import checked_codes

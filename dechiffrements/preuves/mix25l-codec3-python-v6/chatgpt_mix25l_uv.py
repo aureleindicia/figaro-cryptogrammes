@@ -217,6 +217,20 @@ class ResumableUV:
     def batch(self,cp,guard,units=1):
         if type(units) is not int or units<1:raise ValueError("units")
         guard();s=deepcopy(self.validate(cp,guard))
+        if s["status"]=="certifying":
+            accepted={i:w for i,w in s["accepted"]}
+            for _ in range(units):
+                if s["cert_cursor"]>=s["cursor"]:break
+                guard();row=self._certify_pair(s["cert_cursor"],accepted,guard)
+                s["cert_active"].append(row);s["cert_cursor"]+=1
+                if len(s["cert_active"])>=self.cert_page_entries:
+                    self._flush_certification_page(s)
+            if s["cert_cursor"]==s["cursor"]:
+                self._flush_certification_page(s)
+                s["status"]=s["final_status"];s["final_status"]=None
+                guard();out=seal(s);self._terminal_certified.add(digest(encode(out)))
+                return out,True
+            guard();return seal(s),False
         if s["status"]!="running":return cp,True
         for _ in range(units):
             guard();u,v=self.pair(s["cursor"])
@@ -230,7 +244,7 @@ class ResumableUV:
             if s["status"]=="compatible":break
             if s["cursor"]==self.total:s["status"]="impossible_in_box";break
             if s["cursor"]==self.limit:s["status"]="truncated";break
-        guard();return seal(s),s["status"]!="running"
+        guard();return seal(s),s["status"] not in ("running","certifying")
     def result(self,cp):return deepcopy(self.validate(cp))
     def scheduled_batch(self,scheduler,job,units=1):
         return scheduler.run_one(job,self.identity,self.initial(),lambda cp,g:self.batch(cp,g,units),validate_checkpoint=self.terminal_certificate)
@@ -248,9 +262,11 @@ class EnumeratedUV(ResumableUV):
         self.physical=physical
         self.shared=shared
         self.factor_store=factor_store
+        self._terminal_verifying=set()
         self.factor_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//96))
-        store_config=None if factor_store is None else {"type":type(factor_store).__name__,"max_bytes":getattr(factor_store,"max_bytes",None),"page_entries":self.factor_page_entries}
-        self.identity=digest(encode([self.identity,"all_pairs_v5",physical,shared,store_config]))
+        self.cert_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//128))
+        store_config=None if factor_store is None else {"type":type(factor_store).__name__,"max_bytes":getattr(factor_store,"max_bytes",None),"page_entries":self.factor_page_entries,"cert_page_entries":self.cert_page_entries}
+        self.identity=digest(encode([self.identity,"all_pairs_v6",physical,shared,store_config]))
     def physical_alternatives(self,u,v,guard):
         w=super().physical_alternatives(u,v,guard)
         if w is None or not self.shared:return w
@@ -677,7 +693,8 @@ class EnumeratedUV(ResumableUV):
         guard();return seal(s),out,s["cursor"]==total
     def initial(self):
         return seal(dict(codec=3,identity=self.identity,cursor=0,divisibility=0,
-                         span=0,geometry=0,accepted=[],pending=None,status="running"))
+                         span=0,geometry=0,accepted=[],pending=None,status="running",
+                         cert_cursor=0,cert_pages=[],cert_active=[],final_status=None))
     def factor_page(self,u,v,state,guard,units=1):
         """Persistent local factors, one coordinate or code per work unit.
 
@@ -745,9 +762,109 @@ class EnumeratedUV(ResumableUV):
             return None,dict(U=u,V=v,messages_refs=p["messages_refs"],
                              store_identity=self.identity),True
         return p,None,False
+
+    def _certify_pair(self,i,accepted,guard):
+        """Independent anchor-free check for one coefficient pair."""
+        u,v=self.pair(i)
+        if gcd(abs(u),abs(v)) not in self.scales:
+            if i in accepted:raise ValueError("filtered pair has a stored witness")
+            witness=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
+            if witness is not None:raise ValueError("divisibility filter rejected an independent witness")
+            return [i,"divisibility",None]
+        if abs(u)*self.P+abs(v)*self.R<self.minspan:
+            if i in accepted:raise ValueError("filtered pair has a stored witness")
+            witness=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
+            if witness is not None:raise ValueError("span filter rejected an independent witness")
+            return [i,"span",None]
+        witness=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
+        if witness is not None and self.physical and self.shared and not self.oracle_shared_exists(witness,guard):
+            witness=None
+        stored=accepted.get(i)
+        if stored is not None and self.physical:stored=self._materialize_factor_witness(stored,guard)
+        if witness is not None and self.physical and self.shared:
+            witness["association"]="shared_retained_code"
+        if witness!=stored:
+            raise ValueError("independent terminal witness mismatch")
+        return [i,"geometry" if witness is None else "accepted",
+                None if witness is None else digest(encode(witness))]
+
+    def _flush_certification_page(self,s):
+        active=s["cert_active"]
+        if not active:return
+        if self.factor_store is None:s["cert_pages"].append(active)
+        else:s["cert_pages"].append([self.factor_store.put(active),len(active)])
+        s["cert_active"]=[]
+
+    def _read_certification_entries(self,s,guard):
+        for page in s["cert_pages"]:
+            guard()
+            if self.factor_store is None:
+                rows=page
+            else:
+                if not isinstance(page,list) or len(page)!=2 or not isinstance(page[0],str) or type(page[1]) is not int:
+                    raise ValueError("certificate page descriptor")
+                rows=self.factor_store.get(page[0])
+                if not isinstance(rows,list) or len(rows)!=page[1]:raise ValueError("certificate page count")
+            if not isinstance(rows,list) or not 1<=len(rows)<=self.cert_page_entries:
+                raise ValueError("certificate page shape")
+            for row in rows:
+                guard()
+                yield row
+        if not isinstance(s.get("cert_active"),list) or len(s["cert_active"])>=self.cert_page_entries:
+            raise ValueError("certificate active page")
+        for row in s["cert_active"]:
+            guard()
+            yield row
+
+    def terminal_certificate(self,cp,guard=lambda:None):
+        key=digest(encode(cp))
+        if key in self._terminal_certified:return True
+        if key in self._terminal_verifying:raise ValueError("recursive terminal certificate")
+        self._terminal_verifying.add(key)
+        try:
+            return self._terminal_certificate_check(cp,guard)
+        finally:
+            self._terminal_verifying.discard(key)
+
+    def _terminal_certificate_check(self,cp,guard):
+        s=unseal(cp)
+        if s.get("codec")!=3 or s.get("identity")!=self.identity or s.get("status") not in (
+                "exhaustive_in_box","impossible_in_box","truncated"):
+            raise ValueError("not a terminal MIX25l checkpoint")
+        n=s.get("cursor");accepted=s.get("accepted")
+        if type(n) is not int or not 0<=n<=min(self.total,self.limit) or not isinstance(accepted,list):
+            raise ValueError("terminal search cursor")
+        if any(type(s.get(k)) is not int or s[k]<0 for k in ("divisibility","span","geometry")):
+            raise ValueError("terminal search counters")
+        if n!=len(accepted)+sum(s[k] for k in ("divisibility","span","geometry")):
+            raise ValueError("terminal search coverage")
+        last=-1
+        for item in accepted:
+            if not isinstance(item,list) or len(item)!=2 or type(item[0]) is not int or not last<item[0]<n:
+                raise ValueError("terminal accepted order")
+            last=item[0]
+        expected=("exhaustive_in_box" if accepted else "impossible_in_box") if n==self.total else "truncated" if n==self.limit else None
+        if expected is None or s["status"]!=expected or s.get("final_status") is not None or s.get("pending") is not None:
+            raise ValueError("terminal search status")
+        if s.get("cert_cursor")!=n or s.get("cert_active"):
+            raise ValueError("incomplete terminal certificate cursor")
+        accepted_map={i:w for i,w in accepted};counts=dict(divisibility=0,span=0,geometry=0)
+        covered=0
+        for i,row in enumerate(self._read_certification_entries(s,guard)):
+            guard()
+            if not isinstance(row,list) or len(row)!=3 or row[0]!=i:
+                raise ValueError("terminal certificate sequence")
+            expected_row=self._certify_pair(i,accepted_map,guard)
+            if row!=expected_row:raise ValueError("terminal certificate mathematical mismatch")
+            if row[1] in counts:counts[row[1]]+=1
+            covered+=1
+        if covered!=n:raise ValueError("terminal certificate coverage")
+        if any(s.get(k)!=v for k,v in counts.items()):raise ValueError("terminal certificate counters")
+        self._terminal_certified.add(key)
+        return True
+
     def validate(self,cp,guard=lambda:None):
         s=unseal(cp)
-        if digest(encode(cp)) in self._terminal_certified:return s
         if s.get("codec")!=3 or s.get("identity")!=self.identity:
             raise ValueError("foreign enumeration checkpoint")
         n=s["cursor"];a=s["accepted"]
@@ -784,41 +901,36 @@ class EnumeratedUV(ResumableUV):
                 if sorted([x for x,q,r in m["coordinates"]]+m["omitted"])!=g or len(m["omitted"])>self.miss or any((q,r) not in self.rows or x!=m["C"]+u*q+v*r for x,q,r in m["coordinates"]):
                     raise ValueError("invalid witness")
         expected=("exhaustive_in_box" if a else "impossible_in_box") if n==self.total else "truncated" if n==self.limit else "running"
-        if s["status"]!=expected:raise ValueError("status mismatch")
-        certificate_key=digest(encode(cp))
-        # A terminal negative claim must account for rejected pairs too.
-        # This audit deliberately replays the finite prefix; a seal alone
-        # cannot establish mathematical completeness.
-        if expected!="running" and certificate_key not in self._terminal_certified:
-            accepted={i:w for i,w in a}
-            counts=dict(divisibility=0,span=0,geometry=0)
-            for i in range(n):
-                guard();u,v=self.pair(i)
-                if gcd(abs(u),abs(v)) not in self.scales:
-                    rejected=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
-                    if rejected is not None:raise ValueError("divisibility filter rejected a physical witness")
-                    counts["divisibility"]+=1
-                elif abs(u)*self.P+abs(v)*self.R<self.minspan:
-                    rejected=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
-                    if rejected is not None:raise ValueError("span filter rejected a physical witness")
-                    counts["span"]+=1
-                else:
-                    w=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
-                    if w is not None and self.physical and self.shared and not self.oracle_shared_exists(w,guard):
-                        w=None
-                    if w is None:counts["geometry"]+=1
-                    if self.physical and w is not None and self.shared:
-                        w["association"]="shared_retained_code"
-                    if self.physical:
-                        stored=accepted.get(i)
-                        if stored is not None:stored=self._materialize_factor_witness(stored,guard)
-                        if w!=stored:raise ValueError("terminal candidate coverage mismatch")
-                    elif (w is None)!=(i not in accepted):
-                        raise ValueError("terminal candidate coverage mismatch")
-                    continue
-                if i in accepted:raise ValueError("filtered candidate accepted")
-            if any(s[k]!=v for k,v in counts.items()):raise ValueError("terminal rejection counters mismatch")
-        pending=s["pending"]
+        pending=s.get("pending")
+        cert_cursor=s.get("cert_cursor");cert_pages=s.get("cert_pages");cert_active=s.get("cert_active")
+        if type(cert_cursor) is not int or not 0<=cert_cursor<=n or not isinstance(cert_pages,list) or not isinstance(cert_active,list):
+            raise ValueError("certification cursor shape")
+        cert_count=0
+        for page in cert_pages:
+            if self.factor_store is None:
+                if not isinstance(page,list) or not 1<=len(page)<=self.cert_page_entries:
+                    raise ValueError("inline certificate page shape")
+                cert_count+=len(page)
+            else:
+                if (not isinstance(page,list) or len(page)!=2 or not isinstance(page[0],str) or
+                        len(page[0])!=64 or type(page[1]) is not int or not 1<=page[1]<=self.cert_page_entries):
+                    raise ValueError("external certificate page descriptor")
+                cert_count+=page[1]
+        cert_count+=len(cert_active)
+        if cert_count!=cert_cursor or len(cert_active)>=self.cert_page_entries:
+            raise ValueError("certification prefix cardinality")
+        if s["status"]=="running":
+            if expected!="running" or cert_cursor or cert_pages or cert_active or s.get("final_status") is not None:
+                raise ValueError("running certification state")
+        elif s["status"]=="certifying":
+            if expected=="running" or s.get("final_status")!=expected or pending is not None:
+                raise ValueError("certifying search state")
+        else:
+            if s["status"]!=expected or cert_cursor!=n or cert_active or s.get("final_status") is not None:
+                raise ValueError("terminal certification state")
+            key=digest(encode(cp))
+            if key not in self._terminal_certified and key not in self._terminal_verifying:
+                self.terminal_certificate(cp,guard)
         if pending is not None:
             if not self.physical or expected!="running":raise ValueError("unexpected pending association")
             u,v=self.pair(n)
@@ -835,11 +947,24 @@ class EnumeratedUV(ResumableUV):
                 expected=digest(encode([self.identity,"shared_page_v1",w]))
                 if page.get("identity")!=expected or type(page.get("cursor")) is not int or type(page.get("total")) is not int or not 0<=page["cursor"]<=page["total"]:
                     raise ValueError("pending association cursor mismatch")
-        if expected!="running":self._terminal_certified.add(certificate_key)
         return s
     def batch(self,cp,guard,units=1):
         if type(units) is not int or units<1:raise ValueError("units")
         guard();s=deepcopy(self.validate(cp,guard))
+        if s["status"]=="certifying":
+            accepted={i:w for i,w in s["accepted"]}
+            for _ in range(units):
+                if s["cert_cursor"]>=s["cursor"]:break
+                guard();row=self._certify_pair(s["cert_cursor"],accepted,guard)
+                s["cert_active"].append(row);s["cert_cursor"]+=1
+                if len(s["cert_active"])>=self.cert_page_entries:
+                    self._flush_certification_page(s)
+            if s["cert_cursor"]==s["cursor"]:
+                self._flush_certification_page(s)
+                s["status"]=s["final_status"];s["final_status"]=None
+                guard();out=seal(s);self._terminal_certified.add(digest(encode(out)))
+                return out,True
+            guard();return seal(s),False
         if s["status"]!="running":return cp,True
         for _ in range(units):
             if s["cursor"]>=min(self.total,self.limit):break
@@ -873,8 +998,8 @@ class EnumeratedUV(ResumableUV):
                 else:s["accepted"].append([i,w])
             s["cursor"]+=1
         n=s["cursor"]
-        if n==self.total:s["status"]="exhaustive_in_box" if s["accepted"] else "impossible_in_box"
-        elif n==self.limit:s["status"]="truncated"
+        if n==self.total:s["final_status"]="exhaustive_in_box" if s["accepted"] else "impossible_in_box";s["status"]="certifying"
+        elif n==self.limit:s["final_status"]="truncated";s["status"]="certifying"
         guard();return seal(s),s["status"]!="running"
 
     def result(self,cp):

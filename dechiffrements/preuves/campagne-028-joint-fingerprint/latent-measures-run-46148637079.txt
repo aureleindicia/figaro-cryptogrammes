@@ -1,0 +1,5 @@
+2026-11-28T13:14:52.4700453Z 	User time (seconds): 2.14
+2026-11-28T13:14:52.4700667Z 	System time (seconds): 0.00
+2026-11-28T13:14:52.4701168Z 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.15
+2026-11-28T13:14:52.4702392Z 	Maximum resident set size (kbytes): 25704
+2026-11-28T13:14:52.4705388Z 	Exit status: 0

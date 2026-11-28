@@ -218,7 +218,7 @@ def paging_main():
     for points in ([(0,0),(1,0),(0,1),(3,-2),(2,1)],[(0,0),(0,2),(0,4),(0,6)]):
         for u,v in ((2,3),(-3,2)):
             a=sorted(set(70+u*q+v*r for q,r in points))[:4]
-            for b in (a,[x+1 for x in a],a[:-1]+[a[-1]+7]):
+            for b in (a,[x+1 for x in a],a[:-1]+[a[-1]+7],a[:-1],a+[a[-1]],a[::-1]):
                 groups=[a+[a[0]],b]
                 rows=[{"image":f"page-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))} for i,g in enumerate(groups)]
                 solver=EnumeratedUV(scope,rows,points,bound=3,miss=1,physical=True,shared=True)
@@ -256,6 +256,34 @@ def paging_main():
                     actual[w["U"],w["V"]]=found
                 assert actual==expected
                 cases+=1;solutions+=sum(map(len,expected.values()))
+    # Incorrect segmentation and cross-message reassociation: split one
+    # four-code message into two shorter messages and retain a translated
+    # third message. The independent assignment oracle remains coordinate-first.
+    points=[(0,0),(1,0),(0,1),(2,1)]
+    for u,v in ((2,3),(-2,3)):
+        a=sorted(set(70+u*q+v*r for q,r in points))
+        groups=[a[:2],a[2:],[x+11 for x in a]]
+        rows=[{"image":f"seg-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))} for i,g in enumerate(groups)]
+        solver=EnumeratedUV(scope,rows,points,bound=3,miss=1,physical=True,shared=True)
+        expected=global_oracle(groups,points,3,1)
+        cp=solver.initial()
+        while True:
+            cp,done=solver.batch(cp,guard,1)
+            if done:break
+        actual={}
+        for i,w in solver.result(cp)["accepted"]:
+            page=None;found=set()
+            while True:
+                page,branches,finished=solver.shared_page(w,page,guard,units=1)
+                for branch in branches:
+                    xs=[x for x,p in branch["fibers"]]
+                    for coords in product(*(p for x,p in branch["fibers"])):
+                        found.add((tuple(branch["C"]),tuple(map(tuple,branch["omitted"])),
+                                   tuple(zip(xs,map(tuple,coords)))))
+                if finished:break
+            actual[w["U"],w["V"]]=found
+        assert actual==expected,(groups,actual.keys(),expected.keys())
+        cases+=1;solutions+=sum(map(len,expected.values()))
     assert intermediate>0
     print("MIX25l codec3 JSON paging:",cases,"cases;",solutions,"solutions;",intermediate,"pending checkpoints")
 

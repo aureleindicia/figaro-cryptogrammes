@@ -1,0 +1,16 @@
+name: Physical source rank and literal adjacency
+on:
+  push:
+    branches: [figaro-028-physical-ranks-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/physical_ranks.py'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/brachet-diplomatic-windows.tsv'
+      - '.github/workflows/figaro-028-physical.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/physical_ranks.py

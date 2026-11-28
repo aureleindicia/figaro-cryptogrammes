@@ -949,11 +949,15 @@ class EnumeratedUV(ResumableUV):
         last=-1
         for item in a:
             guard()
+            if not isinstance(item,list) or len(item)!=2:raise ValueError("candidate record shape")
             i,w=item
-            if type(i) is not int or not last<i<n:raise ValueError("candidate order")
+            if type(i) is not int or not isinstance(w,dict) or not last<i<n:
+                raise ValueError("candidate order or witness shape")
             last=i
             u,v=self.pair(i)
-            if (w["U"],w["V"])!=(u,v):raise ValueError("witness identity")
+            if (type(w.get("U")) is not int or type(w.get("V")) is not int or
+                    (w.get("U"),w.get("V"))!=(u,v)):
+                raise ValueError("witness identity")
             if self.physical:
                 if self.factor_store is not None and "messages_refs" in w:
                     if w.get("store_identity")!=self.identity or len(w["messages_refs"])!=len(self.groups):

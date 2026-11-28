@@ -1,0 +1,15 @@
+name: Figaro numeric July 1886 Brachet segment-to-holdout transfer
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-numeric-segment-transfer.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/numeric_segment_transfer.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/numeric_segment_transfer.py

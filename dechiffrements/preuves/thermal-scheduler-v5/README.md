@@ -5,3 +5,6 @@ This snapshot validates the post-fsync, pre-replace and post-directory-fsync tel
 Run with Python 3.12: `python -B test_scheduler.py && python -B test_native_battery.py`.
 
 No real Android sensor, battery API or shared-storage guarantee is exercised.
+
+
+The scheduler now records an explicit per-job state (`pending`, `finished`, or `error`) in scheduler-state.json and returns it as an additional `state` field while preserving the existing `status` and checkpoint schema. A preflight administrative PAUSE/no-sensor refusal is not mislabeled as a worker error; failures after entering the guarded batch and interrupted in-flight recovery are recorded as error. Synthetic tests only; this does not validate live Android sensors or shared storage.

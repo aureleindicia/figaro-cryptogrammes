@@ -1,0 +1,12 @@
+name: MIX25 gateway cold guard
+on:
+  push:
+    paths:
+      - '.github/workflows/mix25-gateway-cold-guard.yml'
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/mix25-gateway-cold-guard/reproduce.py

@@ -427,6 +427,20 @@ class EnumeratedUV(ResumableUV):
         else:
             yield from self._vector_items(node["left"],guard)
             yield from self._vector_items(node["right"],guard)
+    def _vector_at(self,ref,index,guard):
+        """Read one item from a persistent vector in logarithmic time."""
+        if (not isinstance(ref,list) or len(ref)!=2 or type(index) is not int or
+                not 0<=index<ref[1]):
+            raise IndexError(index)
+        node=self._vector_node(ref,guard)
+        while ref[1]>1:
+            left,right=node["left"],node["right"]
+            if index<left[1]:
+                ref=left
+            else:
+                index-=left[1];ref=right
+            node=self._vector_node(ref,guard)
+        return node[0]
 
     # Inline lists remain accepted for older codec-3 checkpoints. New long
     # translation sequences use the existing bounded persistent vector.
@@ -805,13 +819,14 @@ class EnumeratedUV(ResumableUV):
     def shared_page(self,w,cp,guard,units=1,*,_validate_only=False):
         """Enumerate bounded pages of translation/omission combinations.
 
-        A mixed-radix cursor indexes local translation/omission choices, not
-        coordinate products. Prefix radices are committed once in the cursor;
-        resumption loads only the selected translation blocks and fibers.
+        For externally stored translations, cumulative radices are themselves
+        a content-addressed persistent vector. Checkpoints retain only one
+        root per message; old inline-prefix checkpoints remain readable.
         """
         if type(units) is not int or units<1 or type(_validate_only) is not bool:raise ValueError("units")
         identity=digest(encode([self.identity,"shared_page_v1",w]))
-        if "messages_refs" in w:
+        paged="messages_refs" in w
+        if paged:
             if self.factor_store is None or w.get("store_identity")!=self.identity:
                 raise ValueError("foreign factor page store")
             refs=w["messages_refs"]
@@ -821,40 +836,81 @@ class EnumeratedUV(ResumableUV):
             messages=w.get("messages")
             if not isinstance(messages,list) or len(messages)!=len(self.groups):raise ValueError("association messages")
         if self._verified_shared_radix is None or self._verified_shared_radix[0]!=identity:
-            counts=[]
-            if "messages_refs" in w:
-                for g,group_refs in enumerate(refs):
+            if paged:
+                roots=[]
+                for group_refs in refs:
                     if not self._translation_count(group_refs,guard):raise ValueError("empty translation page")
-                    prefix=[];n=0
+                    root=None;running=0
                     for h in self._translation_items(group_refs,guard):
                         item=self._load_factor_translation(h,guard);fibers=item.get("fibers")
-                        if not isinstance(fibers,list) or len(fibers)!=len(self.groups[g]):raise ValueError("translation fiber index")
+                        if not isinstance(fibers,list) or len(fibers)!=len(self.groups[len(roots)]):
+                            raise ValueError("translation fiber index")
                         present=sum(desc is not None for code,desc in fibers)
-                        n+=1+(present if item.get("optional_omissions") else 0);prefix.append(n)
-                    counts.append(prefix)
+                        running+=1+(present if item.get("optional_omissions") else 0)
+                        root=self._vector_append(root,running,guard)
+                    if root is None or root[1]!=self._translation_count(group_refs,guard):
+                        raise ValueError("association radix vector coverage")
+                    roots.append(root)
+                self._verified_shared_radix=(identity,"paged",roots)
             else:
+                counts=[]
                 for ms in messages:
                     prefix=[];n=0
                     for item in ms:
                         guard();present=sum(bool(points) for code,points in item["fibers"])
                         n+=1+(present if item["optional_omissions"] else 0);prefix.append(n)
+                    if not prefix:raise ValueError("empty association radix")
                     counts.append(prefix)
-            self._verified_shared_radix=(identity,counts)
-        prefixes=self._verified_shared_radix[1]
+                self._verified_shared_radix=(identity,"inline",counts)
+        mode=self._verified_shared_radix[1]
+        if paged:
+            if mode!="paged":raise ValueError("association radix mode")
+            prefix_refs=self._verified_shared_radix[2]
+            radices=[self._vector_at(root,root[1]-1,guard) for root in prefix_refs]
+        else:
+            if mode!="inline":raise ValueError("association radix mode")
+            prefixes=self._verified_shared_radix[2]
+            radices=[prefix[-1] for prefix in prefixes]
         total=1
-        for prefix in prefixes:total*=prefix[-1]
+        for radix in radices:total*=radix
         start_hash=digest(encode([identity,"shared_page_start"]))
         if cp is None:
             if _validate_only:raise ValueError("absent association cursor")
-            s=dict(identity=identity,cursor=0,total=total,prefixes=prefixes,history_hash=start_hash)
-        else:s=unseal(cp)
-        if (s.get("identity")!=identity or s.get("total")!=total or s.get("prefixes")!=prefixes or
+            s=dict(identity=identity,cursor=0,total=total,history_hash=start_hash)
+            if paged:s["prefix_refs"]=prefix_refs
+            else:s["prefixes"]=prefixes
+        else:
+            s=unseal(cp)
+            if paged and "prefixes" in s and "prefix_refs" not in s:
+                # One-way cold migration from the earlier inline checkpoint
+                # representation. Verify it exactly before replacing it.
+                legacy=[list(self._vector_items(root,guard)) for root in prefix_refs]
+                if s.get("prefixes")!=legacy:raise ValueError("legacy association radix mismatch")
+                s.pop("prefixes");s["prefix_refs"]=prefix_refs
+        if (s.get("identity")!=identity or s.get("total")!=total or
                 type(s.get("cursor")) is not int or not 0<=s["cursor"]<=total):
             raise ValueError("foreign or invalid association cursor")
+        if paged:
+            if s.get("prefix_refs")!=prefix_refs or "prefixes" in s:
+                raise ValueError("association radix reference mismatch")
+        elif s.get("prefixes")!=prefixes or "prefix_refs" in s:
+            raise ValueError("association radix mismatch")
         def selected(g,j):
-            prefix=prefixes[g];i=bisect_right(prefix,j);base=0 if i==0 else prefix[i-1]
+            if paged:
+                root=prefix_refs[g];lo,hi=0,root[1]
+                while lo<hi:
+                    mid=(lo+hi)//2
+                    if self._vector_at(root,mid,guard)<=j:lo=mid+1
+                    else:hi=mid
+                i=lo
+                if i>=root[1]:raise ValueError("association radix cursor")
+                base=0 if i==0 else self._vector_at(root,i-1,guard)
+            else:
+                prefix=prefixes[g];i=bisect_right(prefix,j)
+                if i>=len(prefix):raise ValueError("association radix cursor")
+                base=0 if i==0 else prefix[i-1]
             option=j-base
-            item=load_alt(g,i) if "messages_refs" in w else w["messages"][g][i]
+            item=load_alt(g,i) if paged else messages[g][i]
             fibers=item["fibers"]
             missing=[x for x,desc in fibers if not desc]
             present=[x for x,desc in fibers if desc]
@@ -863,13 +919,18 @@ class EnumeratedUV(ResumableUV):
             extra=None if option==0 else present[option-1]
             return item,sorted(missing+([] if extra is None else [extra]))
         def points_for(desc):
-            if "messages_refs" not in w:return desc
+            if not paged:return desc
             if desc is None:return []
             return list(self._vector_items(desc,guard))
         def one(ordinal):
             guard();n=ordinal;indices=[]
-            for prefix in reversed(prefixes):
-                n,j=divmod(n,prefix[-1]);indices.append(j)
+            if paged:
+                for root in reversed(prefix_refs):
+                    radix=self._vector_at(root,root[1]-1,guard)
+                    n,j=divmod(n,radix);indices.append(j)
+            else:
+                for prefix in reversed(prefixes):
+                    n,j=divmod(n,prefix[-1]);indices.append(j)
             domains={};translations=[];omissions=[];ok=True
             for g,j in enumerate(reversed(indices)):
                 guard();m,omit=selected(g,j)

@@ -1,0 +1,119 @@
+{
+  "experiments": [
+    {
+      "all_dates_common_key_count": 0,
+      "anchor_codes": [
+        69536
+      ],
+      "candidate_source_index_examples": [
+        42449,
+        42459,
+        42469,
+        42479,
+        42489,
+        42499,
+        42919,
+        43119,
+        43149,
+        43159,
+        43169,
+        43179,
+        43189,
+        43199,
+        43219,
+        43249
+      ],
+      "construction": "18790703-5225",
+      "construction_key_count": 191,
+      "construction_token_count": 14,
+      "name": "1879-5225-July",
+      "ordered_controls": [
+        {
+          "control": "18790710-5225",
+          "control_tokens": 10,
+          "keys_control_alone": 1960,
+          "keys_cumulative_with_all_prior_controls": 0,
+          "keys_train_and_control": 0,
+          "train_and_control_impossible": true
+        },
+        {
+          "control": "18790717-5225",
+          "control_tokens": 10,
+          "keys_control_alone": 302,
+          "keys_cumulative_with_all_prior_controls": 0,
+          "keys_train_and_control": 0,
+          "train_and_control_impossible": true
+        },
+        {
+          "control": "18790724-5225",
+          "control_tokens": 10,
+          "keys_control_alone": 693,
+          "keys_cumulative_with_all_prior_controls": 0,
+          "keys_train_and_control": 36,
+          "train_and_control_impossible": false
+        },
+        {
+          "control": "18790731-5225",
+          "control_tokens": 17,
+          "keys_control_alone": 66,
+          "keys_cumulative_with_all_prior_controls": 0,
+          "keys_train_and_control": 0,
+          "train_and_control_impossible": true
+        }
+      ],
+      "source_index_candidates_if_train_only": 191
+    },
+    {
+      "all_dates_common_key_count": 160,
+      "anchor_codes": [
+        69536
+      ],
+      "candidate_source_index_examples": [
+        56912,
+        56913,
+        56946,
+        56949,
+        56952,
+        56953,
+        56956,
+        56959,
+        56962,
+        56963,
+        56966,
+        56969,
+        56972,
+        56973,
+        56976,
+        56979
+      ],
+      "construction": "18860721-90",
+      "construction_key_count": 1020,
+      "construction_token_count": 10,
+      "name": "1886-90-July",
+      "ordered_controls": [
+        {
+          "control": "18860731-90",
+          "control_tokens": 15,
+          "keys_control_alone": 1951,
+          "keys_cumulative_with_all_prior_controls": 160,
+          "keys_train_and_control": 160,
+          "train_and_control_impossible": false
+        }
+      ],
+      "source_index_candidates_if_train_only": 1020
+    }
+  ],
+  "limitations": "The same-key-across-dates hypothesis is conditional, not a given. The holdouts' ciphertext was historically known, and no held-out plaintext labels were available. Positive keys are necessary-only and do not identify actual Brachet entries. No new decipherment.",
+  "model": "single additive offset k modulo 100000 constant across dates in same series",
+  "rss_kib": 17692,
+  "sources": {
+    "5225-444-transcriptions.tsv": {
+      "bytes": 2572,
+      "sha256": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a"
+    },
+    "77-90-transcriptions.tsv": {
+      "bytes": 6300,
+      "sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68"
+    }
+  }
+}

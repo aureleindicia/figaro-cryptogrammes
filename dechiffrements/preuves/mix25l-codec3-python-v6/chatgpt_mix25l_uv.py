@@ -264,6 +264,8 @@ class EnumeratedUV(ResumableUV):
         self.factor_store=factor_store
         self._terminal_verifying=set()
         self._verified_factor_prefix=None
+        self._verified_shared_radix=None
+        self._verified_shared_history=None
         self.factor_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//96))
         self.cert_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//128))
         store_config=None if factor_store is None else {"type":type(factor_store).__name__,"max_bytes":getattr(factor_store,"max_bytes",None),"page_entries":self.factor_page_entries,"cert_page_entries":self.cert_page_entries}
@@ -640,7 +642,7 @@ class EnumeratedUV(ResumableUV):
         else:
             messages=w.get("messages")
             if not isinstance(messages,list) or len(messages)!=len(self.groups):raise ValueError("association messages")
-        if cp is None:
+        if self._verified_shared_radix is None or self._verified_shared_radix[0]!=identity:
             counts=[]
             if "messages_refs" in w:
                 for g,group_refs in enumerate(refs):
@@ -659,17 +661,13 @@ class EnumeratedUV(ResumableUV):
                         guard();present=sum(bool(points) for code,points in item["fibers"])
                         n+=1+(present if item["optional_omissions"] else 0);prefix.append(n)
                     counts.append(prefix)
-            total=1
-            for prefix in counts:total*=prefix[-1]
-            s=dict(identity=identity,cursor=0,total=total,prefixes=counts)
+            self._verified_shared_radix=(identity,counts)
+        prefixes=self._verified_shared_radix[1]
+        total=1
+        for prefix in prefixes:total*=prefix[-1]
+        if cp is None:s=dict(identity=identity,cursor=0,total=total,prefixes=prefixes)
         else:s=unseal(cp)
-        prefixes=s.get("prefixes");total=1
-        if not isinstance(prefixes,list) or len(prefixes)!=len(self.groups):raise ValueError("association radix shape")
-        for prefix in prefixes:
-            if not isinstance(prefix,list) or not prefix or any(type(x) is not int or x<1 for x in prefix) or any(a>=b for a,b in zip(prefix,prefix[1:])):
-                raise ValueError("association radix values")
-            total*=prefix[-1]
-        if (s.get("identity")!=identity or s.get("total")!=total or
+        if (s.get("identity")!=identity or s.get("total")!=total or s.get("prefixes")!=prefixes or
                 type(s.get("cursor")) is not int or not 0<=s["cursor"]<=total):
             raise ValueError("foreign or invalid association cursor")
         def selected(g,j):

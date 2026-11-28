@@ -85,12 +85,14 @@ class Scheduler:
             if cp["finished"] and validate_checkpoint is None:
                 raise ValueError("terminal checkpoint requires solver validation")
             previous=read_json(self.state,{"phase":"paused","last_end":None})
-            def persist(phase):
-                atomic_json(self.state,{"phase":phase,"last_end":self.clock()})
+            def persist(phase,job_state=None):
+                data={"phase":phase,"last_end":self.clock()}
+                if job_state is not None:data.update(job=job,job_state=job_state)
+                atomic_json(self.state,data)
             last=previous["last_end"];now=self.clock()
             # Crash/in-flight state or clock reset: impose a fresh cooldown.
             if previous["phase"]!="paused" or (last is not None and (not finite(last) or now<last)):
-                persist("paused");raise Paused("interrupted state; new cooldown")
+                persist("paused","error");raise Paused("interrupted state; new cooldown")
             if last is not None and now-last<self.cooldown:
                 raise Paused("cooldown not elapsed")
             deadline=None;last_stamp=None
@@ -118,15 +120,15 @@ class Scheduler:
                 last_stamp=stamp
             try:
                 check(start=True)
-                persist("in_flight")
+                persist("in_flight","pending")
                 deadline=self.clock()+self.batch_seconds
                 def guard():check()
                 if validate_checkpoint is not None:
                     if validate_checkpoint(cp["checkpoint"],guard)!=cp["finished"]:
                         raise ValueError("checkpoint terminal state mismatch")
                 if cp["finished"]:
-                    persist("paused")
-                    return {"status":"finished","batches":cp["batches"]}
+                    persist("paused","finished")
+                    return {"status":"finished","state":"finished","batches":cp["batches"]}
                 result,finished=worker(cp["checkpoint"],guard)
                 if type(finished) is not bool:raise ValueError("finished must be boolean")
                 if validate_checkpoint is not None and validate_checkpoint(result,guard)!=finished:
@@ -144,8 +146,9 @@ class Scheduler:
                 atomic_json(cp_path,{"manifest":manifest_sha,"checkpoint":result,
                                     "finished":finished,"batches":cp["batches"]+1},
                             before_replace=commit_guard,after_replace=final_guard)
-                persist("paused")
-                return {"status":"finished" if finished else "checkpointed","batches":cp["batches"]+1}
+                job_state="finished" if finished else "pending"
+                persist("paused",job_state)
+                return {"status":"finished" if finished else "checkpointed","state":job_state,"batches":cp["batches"]+1}
             except BaseException:
-                persist("paused")
+                persist("paused","error")
                 raise

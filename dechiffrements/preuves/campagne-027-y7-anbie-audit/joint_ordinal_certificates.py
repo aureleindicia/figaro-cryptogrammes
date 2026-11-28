@@ -21,7 +21,7 @@ pairs=[("GRANCS","LIGNE"),("DRANCS","LBGNE"),("GRANCS","LBGNE"),("DRANCS","LIGNE
 def make_extra(a,b):
     return tuple(sorted(set(
         [(c,m,p) for c,m,p in zip("CNAOIT",[2,3,0,0,0,2],a)]+
-        [(c,m,p) for c,m,p in zip("NBSOE",[0,0,0,0,0],b)
+        [(c,m,p) for c,m,p in zip("NBSOE",[0,0,0,0,0],b)]
     )))
 def witness(cs,opts,ordered,allowed,extra,mode):
     ex=collections.defaultdict(list)

@@ -1,0 +1,92 @@
+{
+  "adjacent_decreases_count": 2,
+  "chronological_rank_occurrences": 48,
+  "decreases": [
+    {
+      "left": {
+        "date": "18960911",
+        "group": "bizu",
+        "image": "18960911-V",
+        "position": 2,
+        "rank": 50
+      },
+      "rank_difference": -9,
+      "right": {
+        "date": "18960915",
+        "group": "bilu",
+        "image": "18960915-V",
+        "position": 0,
+        "rank": 41
+      }
+    },
+    {
+      "left": {
+        "date": "18960915",
+        "group": "bivu",
+        "image": "18960915-V",
+        "position": 1,
+        "rank": 48
+      },
+      "rank_difference": -6,
+      "right": {
+        "date": "18960915",
+        "group": "bimu",
+        "image": "18960915-V",
+        "position": 2,
+        "rank": 42
+      }
+    }
+  ],
+  "examples_18960911": [
+    {
+      "date": "18960911",
+      "group": "bifu",
+      "image": "18960911-V",
+      "position": 0,
+      "rank": 37
+    },
+    {
+      "date": "18960911",
+      "group": "bitu",
+      "image": "18960911-V",
+      "position": 1,
+      "rank": 47
+    },
+    {
+      "date": "18960911",
+      "group": "bizu",
+      "image": "18960911-V",
+      "position": 2,
+      "rank": 50
+    }
+  ],
+  "examples_18960915": [
+    {
+      "date": "18960915",
+      "group": "bilu",
+      "image": "18960915-V",
+      "position": 0,
+      "rank": 41
+    },
+    {
+      "date": "18960915",
+      "group": "bivu",
+      "image": "18960915-V",
+      "position": 1,
+      "rank": 48
+    },
+    {
+      "date": "18960915",
+      "group": "bimu",
+      "image": "18960915-V",
+      "position": 2,
+      "rank": 42
+    }
+  ],
+  "global_inversions": 16,
+  "limits": "Only rejects the hypothesis that every B-group occurrence denotes a consecutively increasing global message ID in printed order. References to old/future IDs, codebook indices and independent counters are not excluded. No plaintext.",
+  "rss_kib": 17152,
+  "sha256": "3466f9ad3e50ccf51780aee34e8e576bd776e72cb0e384be519b7c14e64d83b8",
+  "source": "v-corps-source-20261128.tsv",
+  "strict_increasing_counter_consistent": false
+}

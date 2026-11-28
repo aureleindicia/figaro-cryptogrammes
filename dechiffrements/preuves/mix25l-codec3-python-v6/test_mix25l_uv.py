@@ -357,7 +357,7 @@ def anchor_guard_main():
         except ValueError:pass
         else:raise AssertionError("re-sealed association radix accepted")
         cold_radix=EnumeratedUV(scope,shared_rows,points,bound=3,miss=0,physical=True,shared=True,
-                                factor_store=Blocks(shared_directory,max_bytes=1024))
+                                factor_store=Blocks(Path(directory),max_bytes=1024))
         try:cold_radix.shared_page(stored_w,seal(forged_radix),guard,units=1)
         except ValueError:pass
         else:raise AssertionError("cold association radix accepted")

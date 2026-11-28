@@ -1,0 +1,497 @@
+{
+  "announcements": 32,
+  "five_digit_occurrences": 253,
+  "impossible_announcements": 2,
+  "limitations": "Only a constant decimal ADDITIVE offset with carry modulo 100000 within each announcement is tested. A different offset PER CODE, digitwise offsets, book renumbering, source codes with zeros, page/rank/column, different historical sources, and word-level transforms are not excluded. S is any 5-digit number without zero, a permissive superset of Brachet printed labels; zero survivors gives rigorous conditional exclusion. Positive survivors are not verified dictionary entries or plaintext.",
+  "model": "C=(S+k)%100000, S is five digits each in 1..9, k fixed inside each announcement",
+  "possible_announcements": 30,
+  "possible_source_labels": 59049,
+  "rows": [
+    {
+      "distinct_five_digit_codes": 14,
+      "five_digit_occurrences": 14,
+      "id": "18790703-5225",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        6037,
+        6047,
+        6057,
+        6067,
+        6077,
+        6087,
+        6237,
+        6247,
+        6257,
+        6267,
+        6277,
+        6287
+      ],
+      "offsets_remaining": 191,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 10,
+      "five_digit_occurrences": 10,
+      "id": "18790710-5225",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 1960,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 10,
+      "five_digit_occurrences": 10,
+      "id": "18790717-5225",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        1422,
+        1437,
+        1442,
+        1447,
+        1452,
+        1457,
+        1462,
+        1467,
+        1472,
+        1477,
+        1482,
+        1487
+      ],
+      "offsets_remaining": 302,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 10,
+      "five_digit_occurrences": 10,
+      "id": "18790724-5225",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        1037,
+        1045,
+        1047,
+        1055,
+        1057,
+        1065,
+        1067,
+        1075,
+        1077,
+        1085,
+        1087,
+        34537
+      ],
+      "offsets_remaining": 693,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 16,
+      "five_digit_occurrences": 17,
+      "id": "18790731-5225",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        75139,
+        75145,
+        75149,
+        75155,
+        75159,
+        75165,
+        75169,
+        75175,
+        75179,
+        75185,
+        75189,
+        75239
+      ],
+      "offsets_remaining": 66,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 4,
+      "five_digit_occurrences": 4,
+      "id": "18790904-444",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 18360,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 12,
+      "five_digit_occurrences": 13,
+      "id": "18790911-444",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        2432,
+        2438,
+        2442,
+        2448,
+        2452,
+        2458,
+        2462,
+        2468,
+        2472,
+        2478,
+        2482,
+        2488
+      ],
+      "offsets_remaining": 224,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 2,
+      "five_digit_occurrences": 2,
+      "id": "18790916-444",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 33792,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 4,
+      "five_digit_occurrences": 4,
+      "id": "18790918-444",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 23744,
+      "source": "5225-444-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 5,
+      "five_digit_occurrences": 5,
+      "id": "18860713-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 9108,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 25,
+      "five_digit_occurrences": 25,
+      "id": "18860717-90",
+      "impossible": true,
+      "inclusion_minimal_unsat_core": [
+        26924,
+        38206,
+        40020,
+        46307,
+        50622,
+        51809,
+        53121,
+        62425,
+        62528,
+        62722
+      ],
+      "key_sample": [],
+      "offsets_remaining": 0,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 3,
+      "five_digit_occurrences": 3,
+      "id": "18860718-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 20515,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 7,
+      "five_digit_occurrences": 7,
+      "id": "18860719-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 2280,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 10,
+      "five_digit_occurrences": 10,
+      "id": "18860721-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        223,
+        224,
+        243,
+        244,
+        247,
+        250,
+        253,
+        254,
+        257,
+        260,
+        263,
+        264
+      ],
+      "offsets_remaining": 1020,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 9,
+      "five_digit_occurrences": 9,
+      "id": "18860727-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 1950,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 11,
+      "five_digit_occurrences": 15,
+      "id": "18860731-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 1951,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 4,
+      "five_digit_occurrences": 4,
+      "id": "18860804-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 12614,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 16,
+      "five_digit_occurrences": 16,
+      "id": "18860808-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        1612,
+        1613,
+        3037,
+        3042,
+        3043,
+        3047,
+        3052,
+        3053,
+        3057,
+        3062,
+        3063,
+        3067
+      ],
+      "offsets_remaining": 100,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 12,
+      "five_digit_occurrences": 14,
+      "id": "18860814-77",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        12438,
+        12440,
+        12448,
+        12450,
+        12458,
+        12460,
+        12468,
+        12470,
+        12478,
+        12480,
+        12488,
+        12490
+      ],
+      "offsets_remaining": 204,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 10,
+      "five_digit_occurrences": 12,
+      "id": "18860815-77",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        35,
+        38,
+        39,
+        45,
+        48,
+        49,
+        55,
+        58,
+        59,
+        65,
+        68,
+        69
+      ],
+      "offsets_remaining": 1386,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 17,
+      "five_digit_occurrences": 17,
+      "id": "18860828-77",
+      "impossible": true,
+      "inclusion_minimal_unsat_core": [
+        23033,
+        25618,
+        27528,
+        43216,
+        48309,
+        51811,
+        62918,
+        69424,
+        69726,
+        70119
+      ],
+      "key_sample": [],
+      "offsets_remaining": 0,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 3,
+      "five_digit_occurrences": 3,
+      "id": "18860901-77",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 19250,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 4,
+      "five_digit_occurrences": 4,
+      "id": "18860903-77",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 12312,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 11,
+      "five_digit_occurrences": 11,
+      "id": "18860907-77",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [
+        1533,
+        1536,
+        1538,
+        1541,
+        1543,
+        1546,
+        1548,
+        1551,
+        1553,
+        1556,
+        1558,
+        1561
+      ],
+      "offsets_remaining": 1425,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 3,
+      "five_digit_occurrences": 3,
+      "id": "18860910-77",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 24960,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 3,
+      "five_digit_occurrences": 3,
+      "id": "18860917-77",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 25376,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 3,
+      "five_digit_occurrences": 3,
+      "id": "18861019-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 25432,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 4,
+      "five_digit_occurrences": 4,
+      "id": "18861024-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 9700,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 1,
+      "five_digit_occurrences": 1,
+      "id": "18861101-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 59049,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 0,
+      "five_digit_occurrences": 0,
+      "id": "18861104-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 100000,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 0,
+      "five_digit_occurrences": 0,
+      "id": "18861223-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 100000,
+      "source": "77-90-transcriptions.tsv"
+    },
+    {
+      "distinct_five_digit_codes": 0,
+      "five_digit_occurrences": 0,
+      "id": "18861231-90",
+      "impossible": false,
+      "inclusion_minimal_unsat_core": [],
+      "key_sample": [],
+      "offsets_remaining": 100000,
+      "source": "77-90-transcriptions.tsv"
+    }
+  ],
+  "rss_kib": 17804,
+  "source_digit_alphabet": "123456789",
+  "source_files": {
+    "5225-444-transcriptions.tsv": {
+      "bytes": 2572,
+      "sha256": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a"
+    },
+    "77-90-transcriptions.tsv": {
+      "bytes": 6300,
+      "sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68"
+    }
+  },
+  "tested_key_count": 100000,
+  "untestable_announcements": 3
+}

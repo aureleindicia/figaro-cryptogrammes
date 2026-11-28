@@ -901,19 +901,22 @@ class EnumeratedUV(ResumableUV):
             raise ValueError("terminal search coverage")
         last=-1
         for item in accepted:
-            if not isinstance(item,list) or len(item)!=2 or type(item[0]) is not int or not last<item[0]<n:
+            if (not isinstance(item,list) or len(item)!=2 or type(item[0]) is not int or
+                    not isinstance(item[1],dict) or not last<item[0]<n):
                 raise ValueError("terminal accepted order")
             last=item[0]
         expected=("exhaustive_in_box" if accepted else "impossible_in_box") if n==self.total else "truncated" if n==self.limit else None
         if expected is None or s["status"]!=expected or s.get("final_status") is not None or s.get("pending") is not None:
             raise ValueError("terminal search status")
-        if s.get("cert_cursor")!=n or s.get("cert_active"):
+        if (type(s.get("cert_cursor")) is not int or s["cert_cursor"]!=n or
+                not isinstance(s.get("cert_active"),list) or s["cert_active"] or
+                not isinstance(s.get("cert_pages"),list)):
             raise ValueError("incomplete terminal certificate cursor")
         accepted_map={i:w for i,w in accepted};counts=dict(divisibility=0,span=0,geometry=0)
         covered=0
         for i,row in enumerate(self._read_certification_entries(s,guard)):
             guard()
-            if not isinstance(row,list) or len(row)!=3 or row[0]!=i:
+            if not isinstance(row,list) or len(row)!=3 or type(row[0]) is not int or row[0]!=i:
                 raise ValueError("terminal certificate sequence")
             expected_row=self._certify_pair(i,accepted_map,guard)
             if row!=expected_row:raise ValueError("terminal certificate mathematical mismatch")

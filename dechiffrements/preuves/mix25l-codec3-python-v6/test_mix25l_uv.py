@@ -291,9 +291,23 @@ def anchor_guard_main():
                 found_pending=True
                 while not done:
                     cp,done=cold.batch(cp,guard,1)
+                accepted_body=unseal(cp)["accepted"]
+                assert accepted_body and all("messages_refs" in w and "messages" not in w for i,w in accepted_body)
+                public=cold.result(cp)
+                assert public["accepted"] and all(w["messages"] for i,w in public["accepted"])
                 break
             if done:break
         assert found_pending
+        shared_rows=[row([10,12,13],0),row([10,12,13],1)]
+        shared_store=EnumeratedUV(scope,shared_rows,points,bound=3,miss=0,physical=True,
+                                   shared=True,factor_store=Blocks(Path(directory),max_bytes=1024))
+        shared_cp=shared_store.initial()
+        for _ in range(1000):
+            shared_cp,shared_done=shared_store.batch(shared_cp,guard,1)
+            if shared_done:break
+        else:raise AssertionError("shared paged factor resume failed")
+        shared_result=shared_store.result(shared_cp)
+        assert shared_result["accepted"] and all(w["association"]=="shared_retained_code" for i,w in shared_result["accepted"])
     # Directly enumerate every valid offset and verify one of the first
     # miss+1 distinct codes must be retained.
     for miss in (0,1):

@@ -1,9 +1,9 @@
 # MIX25l / MIX25k — résultats distants v6
 
-- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46116789955
-- Run : `46116789955`
-- Job : `140892326763`
-- Commit exact testé : `cf22c40ca0bfb91b2e6a125651132d5120351a06`
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46117326826
+- Run : `46117326826`
+- Job : `140893952503`
+- Commit exact testé : `a2394530fe739e22064b7e44ffc0073b30d23203`
 - Environnement : GitHub Actions, Ubuntu, CPython 3.12.16
 - Conclusion observée : `success`
 
@@ -17,11 +17,12 @@
 - Pagination JSON : 12 cas, 1 448 solutions et 6 998 checkpoints intermédiaires sérialisés/revalidés.
 - Contrôles `miss + 1`, répétitions de codes, budget d'omissions, association globale négative et faux terminaux re-scellés : PASS.
 - Reprise froide de l'index : buckets de projections immuables SHA-256, reprise par nouvel objet `Blocks`/solver : PASS.
+- Index de projections paginé : pages triées et scindées sur 96 coordonnées, reprise froide au milieu de l'index par une nouvelle instance : PASS.
 - Reprise froide des facteurs : translations et fibres conservées en blocs immuables, références seules dans le checkpoint, puis matérialisation contrôlée pour `result()` : PASS.
 - Associations globales : curseur mixed-radix sérialisable ; les reprises relisent seulement les traductions/fibres sélectionnées au lieu de reconstruire tout le produit à chaque page : PASS.
 - Intégrité après certification : corruption d'un bloc de traduction après un premier résultat certifié rejetée lors du second accès : PASS.
 - Faux curseur re-scellé : augmentation de `row` sans bucket correspondant rejetée : PASS.
-- Base étendue : 32 coordonnées, huit codes distincts, coefficients copremiers non unitaires `(7, -11)` ; égalité exacte entre alternatives paginées et oracle physique indépendant : PASS.
+- Base étendue : 96 coordonnées, huit codes distincts, coefficients copremiers non unitaires `(7, 11)` ; égalité exacte entre alternatives paginées et oracle physique indépendant : PASS.
 
 ## Empreintes du code testé
 
@@ -29,8 +30,8 @@ Valeurs calculées par `hashlib.sha256` sur le runner, sur le contenu exact du c
 
 | Fichier | SHA-256 | Octets |
 |---|---|---:|
-| `chatgpt_mix25l_uv.py` | `c54f485528245fe4e928809ed5926b6f56ca2717033bbbe771f42b9587bb57dd` | 46385 |
-| `test_mix25l_uv.py` | `58b086d1c01fe4f5c1706667d2f23c4c1b3c5d8856412bf299a430d1c9655c79` | 21264 |
+| `chatgpt_mix25l_uv.py` | `b3ac171e491048c2ac0fce87f059e8f5ba2f46f8c1f2f1bd00dff84b8cb3b6c7` | 49323 |
+| `test_mix25l_uv.py` | `617c903b42e53285c62baa0464433d18f04a586eca632d8bdf12025f5773ddbd` | 21667 |
 | `chatgpt_mix25d_store.py` | `b25e50d9a99c1eb3d5c99809e3047f2c6d182ee21423e7eb6c8e39f313841a51` | 6350 |
 | `chatgpt_mix25k_numeric.py` | `41b97c42f3989be92dd303aa9d7487a266c0fee53231743c526d3360f2e457ec` | 12934 |
 | `chatgpt_mix25j_physical.py` | `85ec91516a671d8e54b8dd262b208b50fe92f983a6aa022efc9ff2b4dcaf6d3d` | 5989 |

@@ -1,0 +1,15 @@
+name: Figaro V primary gap and secondary reference mechanics
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-v-gap-references.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/v_gap_references.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/v_gap_references.py

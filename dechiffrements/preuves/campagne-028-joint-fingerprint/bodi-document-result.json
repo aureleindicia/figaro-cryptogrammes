@@ -1,0 +1,14 @@
+{
+  "run": 46150491428,
+  "job": 140995846137,
+  "commit": "95ebfc7cf1b010d879e8d9ce503f400145886edd",
+  "source": "https://gallica.bnf.fr/RequestDigitalElement?O=bpt6k2837802&E=ALTO&Deb=6",
+  "target": "BODI 25 September 1896 page 6",
+  "status": "http_error",
+  "http_code": 403,
+  "cpu_user": 0.06,
+  "cpu_system": 0.01,
+  "elapsed": 0.29,
+  "rss_kib": 25092,
+  "interpretation": "Workflow completed but acquisition failed; no facsimile or plaintext obtained."
+}

@@ -1,6 +1,8 @@
 name: MIX25 gateway cold guard
 on:
   push:
+    branches:
+      - mix25-gateway-cold-guard-20261128
     paths:
       - '.github/workflows/mix25-gateway-cold-guard.yml'
       - 'dechiffrements/preuves/mix25-gateway-cold-guard/**'
@@ -10,4 +12,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: /usr/bin/time -v python -B dechiffrements/preuves/mix25-gateway-cold-guard/reproduce.py
+      - name: Verify original versus corrected (synthetic only)
+        run: /usr/bin/time -v python -B dechiffrements/preuves/mix25-gateway-cold-guard/reproduce.py
+      - name: Materialize SHA-pinned corrected source files
+        run: /usr/bin/time -v python -B dechiffrements/preuves/mix25-gateway-cold-guard/materialize_patches.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mix25-gateway-corrected-synthetic-only
+          path: dechiffrements/preuves/mix25-gateway-cold-guard/patched-bundle/
+          if-no-files-found: error

@@ -78,3 +78,20 @@ Valeurs calculées par `hashlib.sha256` sur le runner, sur le contenu exact du c
 ## Limites non levées
 
 Ce succès valide uniquement les suites synthétiques et domaines finis ci-dessus. Il ne démontre toujours pas : certificat terminal externe indépendant vérifiable à froid sans rejouer la recherche ; pagination du catalogue de références et des métadonnées de fibres/alternatives à échelle corpus ; budgets cumulés globaux sur très grandes bases ; validation intégrée des gateways c/d/e/f/i ; scheduler sur capteur réel ou stockage Android ; ni aucune clé historique. L'index de références et les références d'alternatives restent des métadonnées en mémoire. Le dossier `v6` est une branche candidate isolée, pas une publication sur `main`. Aucun catalogue ni compteur de 295 déchiffrements confirmés n'a été modifié.
+
+## Extension de l'oracle long signé — validation distante
+
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46118780433
+- Run : `46118780433`
+- Job : `140898427484`
+- Commit exact testé : `ed718c3eb228d675e3f8f99a57254e6c52a2e6db`
+- Conclusion : `success`
+
+Le test de reprise froide de l'index paginé a été étendu à 96 coordonnées pour les quatre couples copremiers non unitaires `(7,11)`, `(7,-11)`, `(-7,11)` et `(-7,-11)`. Chaque cas construit des codes positifs via translation, interrompt l'indexation après 48 coordonnées, reprend avec un nouveau solver et un nouveau `Blocks`, puis compare exactement les facteurs matérialisés à `oracle_physical()`.
+
+SHA-256 du test étendu : `85cf5b5c6e17ec4d620b07d308d431a8653ad04bdd7c0fff399ddf6452c7f5d4` (23 277 octets). Le moteur testé reste identique : `9ece85afee031cb8c4bdf24ce77e15bfdcd1bfee229432c215643c163d805225` (57 577 octets).
+
+Ce résultat renforce la couverture des signes et coefficients copremiers non unitaires, mais ne couvre pas à lui seul tous les cas adversariaux de la demande globale.
+
+---
+

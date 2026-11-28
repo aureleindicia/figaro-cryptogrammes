@@ -263,6 +263,7 @@ class EnumeratedUV(ResumableUV):
         self.shared=shared
         self.factor_store=factor_store
         self._terminal_verifying=set()
+        self._verified_factor_prefix=None
         self.factor_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//96))
         self.cert_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//128))
         store_config=None if factor_store is None else {"type":type(factor_store).__name__,"max_bytes":getattr(factor_store,"max_bytes",None),"page_entries":self.factor_page_entries,"cert_page_entries":self.cert_page_entries}
@@ -490,6 +491,24 @@ class EnumeratedUV(ResumableUV):
             if len(coords)!=row or len(set(coords))!=row:raise ValueError("factor prefix cardinality")
         if any(type(c) is not int for c in seen) or len(set(seen))!=len(seen):
             raise ValueError("factor anchor set")
+        prefix_identity=digest(encode([self._factor_identity(u,v),row,group,
+                                       index_pages if self.factor_store is not None else index]))
+        cached=self._verified_factor_prefix
+        if cached is not None and cached[0]==prefix_identity and anchor>=cached[1]:
+            expected_seen=set(cached[2]);start=cached[1]
+        else:
+            expected_seen=set();start=0
+        for ordinal in range(start,anchor):
+            guard();i,j=divmod(ordinal,self.miss+1)
+            if i>=key_count:raise ValueError("factor anchor exceeds indexed keys")
+            expected_seen.add(self.groups[group][j]-int(self._factor_key_at(p,i,guard)))
+        if expected_seen!=set(seen):raise ValueError("factor anchor prefix does not match cursor")
+        if current is not None:
+            if anchor==0:raise ValueError("factor in-flight translation without anchor")
+            i,j=divmod(anchor-1,self.miss+1)
+            expected_c=self.groups[group][j]-int(self._factor_key_at(p,i,guard))
+            if current.get("C")!=expected_c:raise ValueError("factor in-flight anchor mismatch")
+        self._verified_factor_prefix=(prefix_identity,anchor,frozenset(expected_seen))
         if current is not None:
             if not isinstance(current,dict) or type(current.get("C")) is not int:
                 raise ValueError("factor in-flight translation")
@@ -715,6 +734,7 @@ class EnumeratedUV(ResumableUV):
         identity=self._factor_identity(u,v)
         if p.get("identity") not in (None,identity):raise ValueError("foreign factor cursor")
         p["identity"]=identity
+        if state is not None:self._validate_factor_state(u,v,p,guard)
         for _ in range(units):
             guard()
             if p["row"]<len(self.rows):

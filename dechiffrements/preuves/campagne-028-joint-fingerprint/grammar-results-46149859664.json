@@ -1,0 +1,1585 @@
+{
+  "numeric": {
+    "strict": {
+      "training": 12,
+      "held": 2,
+      "direct_training": 3,
+      "direct_held": 1,
+      "training_best": 8,
+      "trained_offsets": [
+        45,
+        48
+      ],
+      "held_offset_hits": {
+        "45": 1,
+        "48": 1
+      },
+      "null_mean": 1,
+      "null_p": 1,
+      "rows": [
+        {
+          "id": "18860713-90",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "1026",
+          "left": "je",
+          "context": ". 5522 d. t. 63622 je 1026, je 24709 t. 12413 pe",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        },
+        {
+          "id": "18860713-90",
+          "coord": [
+            247,
+            9
+          ],
+          "raw": "24709",
+          "left": "je",
+          "context": " t. 63622 je 1026, je 24709 t. 12413 pet. 50622 ;",
+          "subject": 1,
+          "brunswik_person": 1,
+          "direct_match": true
+        }
+      ],
+      "training_rows": [
+        {
+          "id": "18790703-5225",
+          "coord": [
+            659,
+            2
+          ],
+          "raw": "65902",
+          "left": "je",
+          "context": "Je 65902 01026 ma 19609 une fo",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18790703-5225",
+          "coord": [
+            55,
+            21
+          ],
+          "raw": "05521",
+          "left": "je",
+          "context": "609 une fois 25230 je 05521 tes 41005 22805 et te",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790703-5225",
+          "coord": [
+            695,
+            36
+          ],
+          "raw": "69536",
+          "left": "je",
+          "context": "4 de 49611 à moi ; je 69536 54030 te 70612 21733 ",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18790710-5225",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "01026",
+          "left": "je",
+          "context": "rojets. Sans 44912 je 01026 mon 34718 je 51223 la",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790710-5225",
+          "coord": [
+            512,
+            23
+          ],
+          "raw": "51223",
+          "left": "je",
+          "context": "je 01026 mon 34718 je 51223 la 28812 ayez 14923 d",
+          "subject": 1,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18790717-5225",
+          "coord": [
+            526,
+            18
+          ],
+          "raw": "52618",
+          "left": "vous",
+          "context": " de l’27214 dont vous 52618 la 70119.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790724-5225",
+          "coord": [
+            38,
+            29
+          ],
+          "raw": "03829",
+          "left": "je",
+          "context": "Je 03829 53901 69536 62424 243",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790731-5225",
+          "coord": [
+            240,
+            17
+          ],
+          "raw": "24017",
+          "left": "vous",
+          "context": "37 26538 ; 64814 vous 24017 ; suis obl. 24017 309",
+          "subject": 2,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18790904-444",
+          "coord": [
+            267,
+            23
+          ],
+          "raw": "26723",
+          "left": "je",
+          "context": "ivant convention ; je 26723, je 01026 et je suis ",
+          "subject": 1,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18790904-444",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "01026",
+          "left": "je",
+          "context": "ention ; je 26723, je 01026 et je suis 70326 2663",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790911-444",
+          "coord": [
+            496,
+            11
+          ],
+          "raw": "49611",
+          "left": "je",
+          "context": "Bien 40216 je 49611 à 70830 et à 70830 62",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18790911-444",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "01026",
+          "left": "j’",
+          "context": "17 et prév. 54315 ; j’01026 ; 51110.",
+          "subject": 1,
+          "brunswik_person": 2
+        }
+      ]
+    },
+    "relaxed": {
+      "training": 13,
+      "held": 39,
+      "direct_training": 4,
+      "direct_held": 16,
+      "training_best": 9,
+      "trained_offsets": [
+        45,
+        48
+      ],
+      "held_offset_hits": {
+        "45": 12,
+        "48": 11
+      },
+      "null_mean": 14.651,
+      "null_p": 0.3423288355822089,
+      "rows": [
+        {
+          "id": "18860713-90",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "1026",
+          "left": "je",
+          "context": ". 5522 d. t. 63622 je 1026, je 24709 t. 12413 pe",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        },
+        {
+          "id": "18860713-90",
+          "coord": [
+            247,
+            9
+          ],
+          "raw": "24709",
+          "left": "je",
+          "context": " t. 63622 je 1026, je 24709 t. 12413 pet. 50622 ;",
+          "subject": 1,
+          "brunswik_person": 1,
+          "direct_match": true
+        },
+        {
+          "id": "18860719-90",
+          "coord": [
+            290,
+            13
+          ],
+          "raw": "29013",
+          "left": "v.",
+          "context": "1 ap. 5 38206 ; p. v. 29013 j. v. 23023 m. 13720 ",
+          "subject": 2,
+          "brunswik_person": null,
+          "direct_match": false
+        },
+        {
+          "id": "18860719-90",
+          "coord": [
+            230,
+            23
+          ],
+          "raw": "23023",
+          "left": "v.",
+          "context": "6 ; p. v. 29013 j. v. 23023 m. 13720 ; à 67229 m ",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18860721-90",
+          "coord": [
+            695,
+            36
+          ],
+          "raw": "69536",
+          "left": "j",
+          "context": " 64821 surt. 59019. j 69536 qu. 3019. v 9129 1023",
+          "subject": 1,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18860721-90",
+          "coord": [
+            91,
+            29
+          ],
+          "raw": "9129",
+          "left": "v",
+          "context": ". j 69536 qu. 3019. v 9129 1023 d m. 70119.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860727-90",
+          "coord": [
+            137,
+            20
+          ],
+          "raw": "13720",
+          "left": "v.",
+          "context": "cm et jam 27923 d. v. 13720 ; éc. p. res. à la 42",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18860731-90",
+          "coord": [
+            45,
+            13
+          ],
+          "raw": "4513",
+          "left": "j.",
+          "context": ". Sauf contr. abs. j. 4513 38101 même 34202 ; si",
+          "subject": 1,
+          "brunswik_person": null,
+          "direct_match": false
+        },
+        {
+          "id": "18860731-90",
+          "coord": [
+            45,
+            13
+          ],
+          "raw": "4513",
+          "left": "j",
+          "context": " v. pas 69536 38101 j 4513 anc 69521 et part. s ",
+          "subject": 1,
+          "brunswik_person": null,
+          "direct_match": false
+        },
+        {
+          "id": "18860731-90",
+          "coord": [
+            679,
+            21
+          ],
+          "raw": "67921",
+          "left": "v.",
+          "context": "34202 suiv. circ ; v. 67921 dab. 12128. calc tem ",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860731-90",
+          "coord": [
+            123,
+            18
+          ],
+          "raw": "12318",
+          "left": "v.",
+          "context": "17129 p. res 64529 v. 12318 ou 34202 si néc.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860804-90",
+          "coord": [
+            45,
+            13
+          ],
+          "raw": "4513",
+          "left": "j",
+          "context": " ren proj si r nouv j 4513 v 3017 p 5521 v 50622",
+          "subject": 1,
+          "brunswik_person": null,
+          "direct_match": false
+        },
+        {
+          "id": "18860804-90",
+          "coord": [
+            30,
+            17
+          ],
+          "raw": "3017",
+          "left": "v",
+          "context": "oj si r nouv j 4513 v 3017 p 5521 v 50622 ; 1372",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18860804-90",
+          "coord": [
+            506,
+            22
+          ],
+          "raw": "50622",
+          "left": "v",
+          "context": " 4513 v 3017 p 5521 v 50622 ; 13720 62323 m 70119",
+          "subject": 2,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18860808-90",
+          "coord": [
+            458,
+            4
+          ],
+          "raw": "45804",
+          "left": "v.",
+          "context": "90. Av. v. 45804 27404 ? env. m. 21608",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860808-90",
+          "coord": [
+            457,
+            36
+          ],
+          "raw": "45736",
+          "left": "v.",
+          "context": " 27525 64835 ; cr. v. 45736 fer. 65026 16525 ? no",
+          "subject": 2,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18860808-90",
+          "coord": [
+            689,
+            36
+          ],
+          "raw": "68936",
+          "left": "j",
+          "context": "n, t us 2518 m 1224 j 68936 40025 50506 d 5522, 2",
+          "subject": 1,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18860814-77",
+          "coord": [
+            78,
+            31
+          ],
+          "raw": "7831",
+          "left": "j",
+          "context": "l. 18 34805 d 44322 j 7831 jam.",
+          "subject": 1,
+          "brunswik_person": 1,
+          "direct_match": true
+        },
+        {
+          "id": "18860815-77",
+          "coord": [
+            587,
+            21
+          ],
+          "raw": "58721",
+          "left": "v",
+          "context": "77. v 58721 m 4514 prof ; si v m ",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860815-77",
+          "coord": [
+            556,
+            13
+          ],
+          "raw": "55613",
+          "left": "v",
+          "context": "; pas 1 min m 13720 v 55613 ; 15434 j v 3019 et v",
+          "subject": 2,
+          "brunswik_person": null,
+          "direct_match": false
+        },
+        {
+          "id": "18860815-77",
+          "coord": [
+            30,
+            19
+          ],
+          "raw": "3019",
+          "left": "v",
+          "context": "0 v 55613 ; 15434 j v 3019 et v parl à 31521 ; l",
+          "subject": 2,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18860815-77",
+          "coord": [
+            592,
+            31
+          ],
+          "raw": "59231",
+          "left": "n.",
+          "context": " lis. ceci 2518 d. n. 59231 44017.",
+          "subject": 1,
+          "brunswik_person": 1,
+          "direct_match": true
+        },
+        {
+          "id": "18860828-77",
+          "coord": [
+            125,
+            9
+          ],
+          "raw": "12509",
+          "left": "v.",
+          "context": "e j. voud. 69424 à v. 12509 v. 23033 et v. 32918 ",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18860828-77",
+          "coord": [
+            230,
+            33
+          ],
+          "raw": "23033",
+          "left": "v.",
+          "context": ". 69424 à v. 12509 v. 23033 et v. 32918 pl. vite ",
+          "subject": 2,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18860828-77",
+          "coord": [
+            329,
+            18
+          ],
+          "raw": "32918",
+          "left": "v.",
+          "context": " 12509 v. 23033 et v. 32918 pl. vite à f. d. 6611",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860828-77",
+          "coord": [
+            256,
+            18
+          ],
+          "raw": "25618",
+          "left": "v.",
+          "context": " 27528 51811 62918 v. 25618 ; di. m. 69726 ; 4830",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860828-77",
+          "coord": [
+            634,
+            21
+          ],
+          "raw": "63421",
+          "left": "v.",
+          "context": ". 69726 ; 48309 m. v. 63421 ; j. v. 57142 m. 1372",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860828-77",
+          "coord": [
+            571,
+            42
+          ],
+          "raw": "57142",
+          "left": "v.",
+          "context": "9 m. v. 63421 ; j. v. 57142 m. 13720 m. 70119 j. ",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18860828-77",
+          "coord": [
+            15,
+            24
+          ],
+          "raw": "1524",
+          "left": "v.",
+          "context": " 13720 m. 70119 j. v. 1524 et v. 3010.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860828-77",
+          "coord": [
+            30,
+            10
+          ],
+          "raw": "3010",
+          "left": "v.",
+          "context": "0119 j. v. 1524 et v. 3010.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860901-77",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "1026",
+          "left": "v.",
+          "context": "0 15803 l. v. ? j. v. 1026 m. 6934.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860903-77",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "1026",
+          "left": "j.",
+          "context": "3820 j. m. 1310 et j. 1026.",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        },
+        {
+          "id": "18860907-77",
+          "coord": [
+            55,
+            21
+          ],
+          "raw": "5521",
+          "left": "j.",
+          "context": " d. 63820 d. 26722 j. 5521 v. 41005 22805 m. 511",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        },
+        {
+          "id": "18860907-77",
+          "coord": [
+            410,
+            5
+          ],
+          "raw": "41005",
+          "left": "v.",
+          "context": "0 d. 26722 j. 5521 v. 41005 22805 m. 5117 1026.",
+          "subject": 2,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18860917-77",
+          "coord": [
+            556,
+            13
+          ],
+          "raw": "55613",
+          "left": "v.",
+          "context": "90 ; jam. m. 49609 v. 55613 j. v. 1026 et v. 3010",
+          "subject": 2,
+          "brunswik_person": null,
+          "direct_match": false
+        },
+        {
+          "id": "18860917-77",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "1026",
+          "left": "v.",
+          "context": " 49609 v. 55613 j. v. 1026 et v. 3010.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18860917-77",
+          "coord": [
+            30,
+            10
+          ],
+          "raw": "3010",
+          "left": "v.",
+          "context": "5613 j. v. 1026 et v. 3010.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18861024-90",
+          "coord": [
+            249,
+            10
+          ],
+          "raw": "24910",
+          "left": "j",
+          "context": "90 j 24910 52424 6425 j 3121 b. ",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        },
+        {
+          "id": "18861024-90",
+          "coord": [
+            31,
+            21
+          ],
+          "raw": "3121",
+          "left": "j",
+          "context": " j 24910 52424 6425 j 3121 b. pl. 29535 q. 61323",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        }
+      ],
+      "training_rows": [
+        {
+          "id": "18790703-5225",
+          "coord": [
+            659,
+            2
+          ],
+          "raw": "65902",
+          "left": "je",
+          "context": "Je 65902 01026 ma 19609 une fo",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18790703-5225",
+          "coord": [
+            55,
+            21
+          ],
+          "raw": "05521",
+          "left": "je",
+          "context": "609 une fois 25230 je 05521 tes 41005 22805 et te",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790703-5225",
+          "coord": [
+            695,
+            36
+          ],
+          "raw": "69536",
+          "left": "je",
+          "context": "4 de 49611 à moi ; je 69536 54030 te 70612 21733 ",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18790710-5225",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "01026",
+          "left": "je",
+          "context": "rojets. Sans 44912 je 01026 mon 34718 je 51223 la",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790710-5225",
+          "coord": [
+            512,
+            23
+          ],
+          "raw": "51223",
+          "left": "je",
+          "context": "je 01026 mon 34718 je 51223 la 28812 ayez 14923 d",
+          "subject": 1,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18790717-5225",
+          "coord": [
+            526,
+            18
+          ],
+          "raw": "52618",
+          "left": "vous",
+          "context": " de l’27214 dont vous 52618 la 70119.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790724-5225",
+          "coord": [
+            38,
+            29
+          ],
+          "raw": "03829",
+          "left": "je",
+          "context": "Je 03829 53901 69536 62424 243",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790731-5225",
+          "coord": [
+            240,
+            17
+          ],
+          "raw": "24017",
+          "left": "vous",
+          "context": "37 26538 ; 64814 vous 24017 ; suis obl. 24017 309",
+          "subject": 2,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18790904-444",
+          "coord": [
+            267,
+            23
+          ],
+          "raw": "26723",
+          "left": "je",
+          "context": "ivant convention ; je 26723, je 01026 et je suis ",
+          "subject": 1,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18790904-444",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "01026",
+          "left": "je",
+          "context": "ention ; je 26723, je 01026 et je suis 70326 2663",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790911-444",
+          "coord": [
+            496,
+            11
+          ],
+          "raw": "49611",
+          "left": "je",
+          "context": "Bien 40216 je 49611 à 70830 et à 70830 62",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18790911-444",
+          "coord": [
+            10,
+            26
+          ],
+          "raw": "01026",
+          "left": "j’",
+          "context": "17 et prév. 54315 ; j’01026 ; 51110.",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18790918-444",
+          "coord": [
+            486,
+            18
+          ],
+          "raw": "48618",
+          "left": "v.",
+          "context": ". moi sav. av. que v. 48618 ; éc. Paris ; me 5461",
+          "subject": 2,
+          "brunswik_person": 2
+        }
+      ]
+    }
+  },
+  "no1": {
+    "strict": {
+      "training": 5,
+      "held": 0,
+      "direct_training": 0,
+      "direct_held": 0,
+      "training_best": 4,
+      "trained_offsets": [
+        45
+      ],
+      "held_offset_hits": {
+        "45": 0
+      },
+      "null_mean": 0,
+      "null_p": 1,
+      "rows": [],
+      "training_rows": [
+        {
+          "id": "18930107",
+          "coord": [
+            29,
+            11
+          ],
+          "raw": "29,11",
+          "left": "j'",
+          "context": "ait 84,8 v 248,35. J' 29,11 v 256,4 ab.",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930112",
+          "coord": [
+            140,
+            32
+          ],
+          "raw": "140,32",
+          "left": "j'",
+          "context": " au 239,14 206,40. J' 140,32 30,13 145,4 mais ne v",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930122",
+          "coord": [
+            264,
+            24
+          ],
+          "raw": "264,24",
+          "left": "je",
+          "context": "Je 264,24 389,4 234,27 212,6 33",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930212",
+          "coord": [
+            144,
+            61
+          ],
+          "raw": "144,61",
+          "left": "j'",
+          "context": " 271,16 le p 286,9 J' 144,61 q m 234,27 62,25. 15,",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930217",
+          "coord": [
+            28,
+            11
+          ],
+          "raw": "28,11",
+          "left": "j'",
+          "context": "31,13 251,9 270,16 J' 28,11 v 202,50 p 154,24 109",
+          "subject": 1,
+          "brunswik_person": 3
+        }
+      ]
+    },
+    "relaxed": {
+      "training": 33,
+      "held": 16,
+      "direct_training": 14,
+      "direct_held": 3,
+      "training_best": 17,
+      "trained_offsets": [
+        3,
+        53
+      ],
+      "held_offset_hits": {
+        "3": 6,
+        "53": 6
+      },
+      "null_mean": 6.159,
+      "null_p": 1,
+      "rows": [
+        {
+          "id": "18930604",
+          "coord": [
+            10,
+            51
+          ],
+          "raw": "10,51",
+          "left": "v",
+          "context": "J v 10,51 30,7 mais 346,21 de 3",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18930616",
+          "coord": [
+            355,
+            28
+          ],
+          "raw": "355,28",
+          "left": "v",
+          "context": "9,25. Très 346,18 j v 355,28 de 80,24 33,2 v 111,6",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18930616",
+          "coord": [
+            111,
+            6
+          ],
+          "raw": "111,6",
+          "left": "v",
+          "context": "55,28 de 80,24 33,2 v 111,6.",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18930625",
+          "coord": [
+            112,
+            43
+          ],
+          "raw": "112,43",
+          "left": "j",
+          "context": "J 112,43 v 262,20. 168,7 10,53",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        },
+        {
+          "id": "18930625",
+          "coord": [
+            262,
+            20
+          ],
+          "raw": "262,20",
+          "left": "v",
+          "context": "J 112,43 v 262,20. 168,7 10,53 252,24 2",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18930706",
+          "coord": [
+            28,
+            11
+          ],
+          "raw": "28,11",
+          "left": "v.",
+          "context": "391,25 v. q. j. v. 28,11 en 388,8 291,17 21 13",
+          "subject": 2,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18930709",
+          "coord": [
+            28,
+            11
+          ],
+          "raw": "28,11",
+          "left": "v.",
+          "context": "J. v. 28,11 228,5 en 388,8 117,22",
+          "subject": 2,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18930716",
+          "coord": [
+            265,
+            24
+          ],
+          "raw": "265,24",
+          "left": "j.",
+          "context": "251,7 194,3. 227,1 j. 265,24 p. 3 338,12. 344,21 1",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        },
+        {
+          "id": "18930721",
+          "coord": [
+            19,
+            3
+          ],
+          "raw": "19,3",
+          "left": "v.",
+          "context": "V. 19,3 ! j. v. 9,4 et j. 346",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18930721",
+          "coord": [
+            9,
+            4
+          ],
+          "raw": "9,4",
+          "left": "v.",
+          "context": "V. 19,3 ! j. v. 9,4 et j. 346,21. 14,34 6",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18930721",
+          "coord": [
+            346,
+            21
+          ],
+          "raw": "346,21",
+          "left": "j.",
+          "context": "9,3 ! j. v. 9,4 et j. 346,21. 14,34 68,19 ne m. 23",
+          "subject": 1,
+          "brunswik_person": 2,
+          "direct_match": false
+        },
+        {
+          "id": "18930725",
+          "coord": [
+            391,
+            25
+          ],
+          "raw": "391,25",
+          "left": "v.",
+          "context": "8 211,36 186,56 q. v. 391,25. Géo.",
+          "subject": 2,
+          "brunswik_person": 3,
+          "direct_match": false
+        },
+        {
+          "id": "18931116",
+          "coord": [
+            10,
+            51
+          ],
+          "raw": "10,51",
+          "left": "v.",
+          "context": "m'y 323,19 psq. j. v. 10,51 p. tjs !",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        },
+        {
+          "id": "18931228",
+          "coord": [
+            130,
+            40
+          ],
+          "raw": "130,40",
+          "left": "v.",
+          "context": "21 et de 271,12 j. v. 130,40 av. 314,29 17,7 et v.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18931228",
+          "coord": [
+            293,
+            35
+          ],
+          "raw": "293,35",
+          "left": "v.",
+          "context": "av. 314,29 17,7 et v. 293,35 en 178,4 de 123,42 d.",
+          "subject": 2,
+          "brunswik_person": 2,
+          "direct_match": true
+        },
+        {
+          "id": "18931228",
+          "coord": [
+            251,
+            9
+          ],
+          "raw": "251,9",
+          "left": "v.",
+          "context": "178,4 de 123,42 d. v. 251,9.",
+          "subject": 2,
+          "brunswik_person": 1,
+          "direct_match": false
+        }
+      ],
+      "training_rows": [
+        {
+          "id": "18921130",
+          "coord": [
+            155,
+            24
+          ],
+          "raw": "155,24",
+          "left": "v",
+          "context": "77,43 v 155,24 . 265,4 . 221,12 . 21",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18921207",
+          "coord": [
+            389,
+            30
+          ],
+          "raw": "389,30",
+          "left": "v.",
+          "context": ",25 ou 379,9 339,9 v. 389,30. Avez 304,27. Devons-",
+          "subject": 2,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18921207",
+          "coord": [
+            4,
+            25
+          ],
+          "raw": "4,25",
+          "left": "n.",
+          "context": "vez 304,27. Devons-n. 4,25 352,26 108,1 donc 42,",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18921215",
+          "coord": [
+            313,
+            29
+          ],
+          "raw": "313,29",
+          "left": "v",
+          "context": "Pas osé v 313,29 223,1 113,19 v 155,24",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18921215",
+          "coord": [
+            155,
+            24
+          ],
+          "raw": "155,24",
+          "left": "v",
+          "context": "313,29 223,1 113,19 v 155,24 347,21 ki.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18921216",
+          "coord": [
+            3,
+            22
+          ],
+          "raw": "3,22",
+          "left": "v",
+          "context": "314,21 v 3,22 382,40 et 61,47 199,7",
+          "subject": 2,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930106",
+          "coord": [
+            11,
+            51
+          ],
+          "raw": "11,51",
+          "left": "v",
+          "context": " 23,1 148,7 345,15. V 11,51 77,31 v m' 11,51 ba.",
+          "subject": 2,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18930107",
+          "coord": [
+            248,
+            35
+          ],
+          "raw": "248,35",
+          "left": "v",
+          "context": "8,15. Pas fait 84,8 v 248,35. J' 29,11 v 256,4 ab.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930107",
+          "coord": [
+            29,
+            11
+          ],
+          "raw": "29,11",
+          "left": "j'",
+          "context": "ait 84,8 v 248,35. J' 29,11 v 256,4 ab.",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930107",
+          "coord": [
+            256,
+            4
+          ],
+          "raw": "256,4",
+          "left": "v",
+          "context": " v 248,35. J' 29,11 v 256,4 ab.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930110",
+          "coord": [
+            136,
+            19
+          ],
+          "raw": "136,19",
+          "left": "v",
+          "context": "119,48 en 125,49 de v 136,19 mais 313,18 3,28 n 11",
+          "subject": 2,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930110",
+          "coord": [
+            136,
+            19
+          ],
+          "raw": "136,19",
+          "left": "v",
+          "context": " ces 82,10 ai 84,41 v 136,19 sans 118,52 v 248,35.",
+          "subject": 2,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930110",
+          "coord": [
+            248,
+            35
+          ],
+          "raw": "248,35",
+          "left": "v",
+          "context": " 136,19 sans 118,52 v 248,35. 300,33 115,24 ? cd.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930112",
+          "coord": [
+            140,
+            32
+          ],
+          "raw": "140,32",
+          "left": "j'",
+          "context": " au 239,14 206,40. J' 140,32 30,13 145,4 mais ne v",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930112",
+          "coord": [
+            1,
+            7
+          ],
+          "raw": "1,7",
+          "left": "v",
+          "context": "30,13 145,4 mais ne v 1,7 265,8. Ai 362,9 le 28",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930112",
+          "coord": [
+            269,
+            1
+          ],
+          "raw": "269,1",
+          "left": "v",
+          "context": "le 286,9. 113,19 de v 269,1. 141,16 295,4 ef.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930122",
+          "coord": [
+            264,
+            24
+          ],
+          "raw": "264,24",
+          "left": "je",
+          "context": "Je 264,24 389,4 234,27 212,6 33",
+          "subject": 1,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930122",
+          "coord": [
+            343,
+            1
+          ],
+          "raw": "343,1",
+          "left": "v",
+          "context": "34,27 212,6 334,34. V 343,1 m' 30,2 gh.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930127",
+          "coord": [
+            343,
+            1
+          ],
+          "raw": "343,1",
+          "left": "v.",
+          "context": "t me vaut mieux q. v. 343,1 ik.",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930212",
+          "coord": [
+            295,
+            4
+          ],
+          "raw": "295,4",
+          "left": "v",
+          "context": " 305,3 32,27 16,7 à v 295,4 mais 233,32 v 271,16 ",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930212",
+          "coord": [
+            271,
+            16
+          ],
+          "raw": "271,16",
+          "left": "v",
+          "context": "v 295,4 mais 233,32 v 271,16 le p 286,9 J' 144,61 ",
+          "subject": 2,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930212",
+          "coord": [
+            144,
+            61
+          ],
+          "raw": "144,61",
+          "left": "j'",
+          "context": " 271,16 le p 286,9 J' 144,61 q m 234,27 62,25. 15,",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930213",
+          "coord": [
+            217,
+            4
+          ],
+          "raw": "217,4",
+          "left": "v",
+          "context": "37,3 234,22 69,19 p v 217,4 29,14 32,27 17,45 77,",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930213",
+          "coord": [
+            263,
+            20
+          ],
+          "raw": "263,20",
+          "left": "v",
+          "context": "4 32,27 17,45 77,43 v 263,20 no.",
+          "subject": 2,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18930217",
+          "coord": [
+            28,
+            11
+          ],
+          "raw": "28,11",
+          "left": "j'",
+          "context": "31,13 251,9 270,16 J' 28,11 v 202,50 p 154,24 109",
+          "subject": 1,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930217",
+          "coord": [
+            202,
+            50
+          ],
+          "raw": "202,50",
+          "left": "v",
+          "context": "1,9 270,16 J' 28,11 v 202,50 p 154,24 109,17 382,8",
+          "subject": 2,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930217",
+          "coord": [
+            391,
+            25
+          ],
+          "raw": "391,25",
+          "left": "v",
+          "context": "6,46 301,7 et 76,34 v 391,25 M 74,21 est 291,17 du",
+          "subject": 2,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930219",
+          "coord": [
+            316,
+            32
+          ],
+          "raw": "316,32",
+          "left": "v",
+          "context": ",34 33,2 d' 12,26 à v 316,32. 312,29 si 264,8 146,",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930226",
+          "coord": [
+            381,
+            27
+          ],
+          "raw": "381,27",
+          "left": "v",
+          "context": "220,19 68,14 14,34. V 381,27 62,14 165,4 237,32 q ",
+          "subject": 2,
+          "brunswik_person": null
+        },
+        {
+          "id": "18930320",
+          "coord": [
+            216,
+            4
+          ],
+          "raw": "216,4",
+          "left": "v",
+          "context": "Ai 125,12 50,28 v 216,4. 263,28 ! V m 377,17 ",
+          "subject": 2,
+          "brunswik_person": 2
+        },
+        {
+          "id": "18930504",
+          "coord": [
+            96,
+            2
+          ],
+          "raw": "96,2",
+          "left": "v",
+          "context": ". 235,27 322,12. Si v 96,2 316,32 287,9 101,18 1",
+          "subject": 2,
+          "brunswik_person": 3
+        },
+        {
+          "id": "18930504",
+          "coord": [
+            14,
+            34
+          ],
+          "raw": "14,34",
+          "left": "v",
+          "context": "7,9 101,18 145,15 d v 14,34 198,7 249,35 147,7 et",
+          "subject": 2,
+          "brunswik_person": 1
+        },
+        {
+          "id": "18930507",
+          "coord": [
+            10,
+            51
+          ],
+          "raw": "10,51",
+          "left": "v",
+          "context": "194,2. J s 54,34 et v 10,51 360,16 m l.",
+          "subject": 2,
+          "brunswik_person": 1
+        }
+      ]
+    }
+  },
+  "limits": "Immediate pronoun is only a possible grammatical subject: code may be a particle/adverb or multiword phrase. Abbreviations j/v/n are ambiguous. Conditional compatibility, not a literal plaintext or unconditional refutation. Offset model is a sensitivity test, not historical rule."
+}

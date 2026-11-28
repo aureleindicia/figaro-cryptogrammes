@@ -1,0 +1,15 @@
+name: Figaro numeric July 1879 and 1886 additive-key transfer
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-digit-offset-transfer.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/digit_offset_transfer.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/digit_offset_transfer.py

@@ -1,0 +1,27 @@
+name: Historical lexical transfer OPQ AIM M1 MIG
+on:
+  push:
+    branches: [figaro-historical-affine-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-026-lexical/historical_lexical.py'
+      - 'dechiffrements/preuves/campagne-026-lexical/*.tsv'
+      - 'dechiffrements/preuves/campagne-026-lexical/aim-*.json'
+      - '.github/workflows/figaro-historical-lexical.yml'
+jobs:
+  lexical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Obtain explicit lexical filters
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends wfrench wogerman wngerman wamerican
+          dpkg-query -W wfrench wogerman wngerman wamerican
+          ls -l /usr/share/dict
+      - name: Run exact constraints on selected historical corpus
+        working-directory: dechiffrements/preuves/campagne-026-lexical
+        run: /usr/bin/time -v python -B historical_lexical.py

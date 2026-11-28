@@ -1,0 +1,1161 @@
+{
+  "width_1879": {
+    "ads": 9,
+    "tokens": 95,
+    "lengths": {
+      "5": 95
+    },
+    "low_count": 11,
+    "padded": 11,
+    "low_examples": [
+      [
+        "18790703-5225",
+        "01026"
+      ],
+      [
+        "18790703-5225",
+        "05521"
+      ],
+      [
+        "18790710-5225",
+        "01026"
+      ],
+      [
+        "18790717-5225",
+        "06711"
+      ],
+      [
+        "18790717-5225",
+        "07602"
+      ],
+      [
+        "18790724-5225",
+        "03829"
+      ],
+      [
+        "18790731-5225",
+        "02133"
+      ],
+      [
+        "18790731-5225",
+        "03829"
+      ],
+      [
+        "18790904-444",
+        "01026"
+      ],
+      [
+        "18790911-444",
+        "01026"
+      ],
+      [
+        "18790918-444",
+        "05521"
+      ]
+    ],
+    "exact_epoch_format": true
+  },
+  "width_1886": {
+    "ads": 23,
+    "tokens": 221,
+    "lengths": {
+      "4": 52,
+      "5": 169
+    },
+    "low_count": 52,
+    "padded": 0,
+    "low_examples": [
+      [
+        "18860713-90",
+        "5522"
+      ],
+      [
+        "18860713-90",
+        "1026"
+      ],
+      [
+        "18860717-90",
+        "6703"
+      ],
+      [
+        "18860717-90",
+        "5515"
+      ],
+      [
+        "18860717-90",
+        "9532"
+      ],
+      [
+        "18860718-90",
+        "2133"
+      ],
+      [
+        "18860718-90",
+        "1103"
+      ],
+      [
+        "18860719-90",
+        "1026"
+      ],
+      [
+        "18860721-90",
+        "3019"
+      ],
+      [
+        "18860721-90",
+        "9129"
+      ],
+      [
+        "18860721-90",
+        "1023"
+      ],
+      [
+        "18860727-90",
+        "2518"
+      ],
+      [
+        "18860727-90",
+        "3005"
+      ],
+      [
+        "18860727-90",
+        "4405"
+      ],
+      [
+        "18860727-90",
+        "7602"
+      ],
+      [
+        "18860727-90",
+        "1025"
+      ],
+      [
+        "18860731-90",
+        "4513"
+      ],
+      [
+        "18860731-90",
+        "4513"
+      ],
+      [
+        "18860804-90",
+        "4513"
+      ],
+      [
+        "18860804-90",
+        "3017"
+      ],
+      [
+        "18860804-90",
+        "5521"
+      ],
+      [
+        "18860808-90",
+        "2201"
+      ],
+      [
+        "18860808-90",
+        "2518"
+      ],
+      [
+        "18860808-90",
+        "1224"
+      ],
+      [
+        "18860808-90",
+        "5522"
+      ],
+      [
+        "18860814-77",
+        "2518"
+      ],
+      [
+        "18860814-77",
+        "2330"
+      ],
+      [
+        "18860814-77",
+        "7831"
+      ],
+      [
+        "18860815-77",
+        "4514"
+      ],
+      [
+        "18860815-77",
+        "1524"
+      ],
+      [
+        "18860815-77",
+        "3019"
+      ],
+      [
+        "18860815-77",
+        "2510"
+      ],
+      [
+        "18860815-77",
+        "2133"
+      ],
+      [
+        "18860815-77",
+        "2518"
+      ],
+      [
+        "18860828-77",
+        "1524"
+      ],
+      [
+        "18860828-77",
+        "3010"
+      ],
+      [
+        "18860901-77",
+        "1026"
+      ],
+      [
+        "18860901-77",
+        "6934"
+      ],
+      [
+        "18860903-77",
+        "1233"
+      ],
+      [
+        "18860903-77",
+        "3007"
+      ],
+      [
+        "18860903-77",
+        "1310"
+      ],
+      [
+        "18860903-77",
+        "1026"
+      ],
+      [
+        "18860907-77",
+        "5521"
+      ],
+      [
+        "18860907-77",
+        "5117"
+      ],
+      [
+        "18860907-77",
+        "1026"
+      ],
+      [
+        "18860910-77",
+        "6934"
+      ],
+      [
+        "18860917-77",
+        "1026"
+      ],
+      [
+        "18860917-77",
+        "3010"
+      ],
+      [
+        "18861019-90",
+        "1224"
+      ],
+      [
+        "18861024-90",
+        "6425"
+      ],
+      [
+        "18861024-90",
+        "3121"
+      ],
+      [
+        "18861101-90",
+        "5522"
+      ]
+    ],
+    "exact_epoch_format": true
+  },
+  "shared": [
+    {
+      "value": 1026,
+      "form_1879": "01026",
+      "form_1886": "1026"
+    },
+    {
+      "value": 2133,
+      "form_1879": "02133",
+      "form_1886": "2133"
+    },
+    {
+      "value": 5521,
+      "form_1879": "05521",
+      "form_1886": "5521"
+    },
+    {
+      "value": 7602,
+      "form_1879": "07602",
+      "form_1886": "7602"
+    },
+    {
+      "value": 11501,
+      "form_1879": "11501",
+      "form_1886": "11501"
+    },
+    {
+      "value": 13720,
+      "form_1879": "13720",
+      "form_1886": "13720"
+    },
+    {
+      "value": 14923,
+      "form_1879": "14923",
+      "form_1886": "14923"
+    },
+    {
+      "value": 22805,
+      "form_1879": "22805",
+      "form_1886": "22805"
+    },
+    {
+      "value": 38101,
+      "form_1879": "38101",
+      "form_1886": "38101"
+    },
+    {
+      "value": 38206,
+      "form_1879": "38206",
+      "form_1886": "38206"
+    },
+    {
+      "value": 41005,
+      "form_1879": "41005",
+      "form_1886": "41005"
+    },
+    {
+      "value": 42802,
+      "form_1879": "42802",
+      "form_1886": "42802"
+    },
+    {
+      "value": 49126,
+      "form_1879": "49126",
+      "form_1886": "49126"
+    },
+    {
+      "value": 50506,
+      "form_1879": "50506",
+      "form_1886": "50506"
+    },
+    {
+      "value": 50622,
+      "form_1879": "50622",
+      "form_1886": "50622"
+    },
+    {
+      "value": 63421,
+      "form_1879": "63421",
+      "form_1886": "63421"
+    },
+    {
+      "value": 67229,
+      "form_1879": "67229",
+      "form_1886": "67229"
+    },
+    {
+      "value": 69536,
+      "form_1879": "69536",
+      "form_1886": "69536"
+    },
+    {
+      "value": 70119,
+      "form_1879": "70119",
+      "form_1886": "70119"
+    }
+  ],
+  "numeric": [
+    {
+      "split": 1,
+      "swap": false,
+      "base": 1,
+      "train": {
+        "minimum": 56924,
+        "max_page": 7,
+        "max_rank": 9705,
+        "invalid_count": 11,
+        "first_invalid": [
+          [
+            "18790703-5225",
+            "01026",
+            0,
+            1026
+          ],
+          [
+            "18790703-5225",
+            "05521",
+            0,
+            5521
+          ],
+          [
+            "18790710-5225",
+            "01026",
+            0,
+            1026
+          ],
+          [
+            "18790717-5225",
+            "06711",
+            0,
+            6711
+          ]
+        ]
+      },
+      "full": {
+        "minimum": 58321,
+        "max_page": 7,
+        "max_rank": 9726,
+        "invalid_count": 63,
+        "first_invalid": [
+          [
+            "18790703-5225",
+            "01026",
+            0,
+            1026
+          ],
+          [
+            "18790703-5225",
+            "05521",
+            0,
+            5521
+          ],
+          [
+            "18790710-5225",
+            "01026",
+            0,
+            1026
+          ],
+          [
+            "18790717-5225",
+            "06711",
+            0,
+            6711
+          ]
+        ]
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": false,
+          "full_possible": false
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 1,
+      "swap": false,
+      "base": 0,
+      "train": {
+        "minimum": 64534,
+        "max_page": 7,
+        "max_rank": 9705,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 67861,
+        "max_page": 7,
+        "max_rank": 9726,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": false,
+          "full_possible": false
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 1,
+      "swap": true,
+      "base": 1,
+      "train": {
+        "minimum": 9916,
+        "max_page": 9705,
+        "max_rank": 7,
+        "invalid_count": 11,
+        "first_invalid": [
+          [
+            "18790703-5225",
+            "01026",
+            1026,
+            0
+          ],
+          [
+            "18790703-5225",
+            "05521",
+            5521,
+            0
+          ],
+          [
+            "18790710-5225",
+            "01026",
+            1026,
+            0
+          ],
+          [
+            "18790717-5225",
+            "06711",
+            6711,
+            0
+          ]
+        ]
+      },
+      "full": {
+        "minimum": 10225,
+        "max_page": 9726,
+        "max_rank": 7,
+        "invalid_count": 63,
+        "first_invalid": [
+          [
+            "18790703-5225",
+            "01026",
+            1026,
+            0
+          ],
+          [
+            "18790703-5225",
+            "05521",
+            5521,
+            0
+          ],
+          [
+            "18790710-5225",
+            "01026",
+            1026,
+            0
+          ],
+          [
+            "18790717-5225",
+            "06711",
+            6711,
+            0
+          ]
+        ]
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": false,
+          "full_possible": false
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 1,
+      "swap": true,
+      "base": 0,
+      "train": {
+        "minimum": 9989,
+        "max_page": 9705,
+        "max_rank": 7,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 10411,
+        "max_page": 9726,
+        "max_rank": 7,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": true,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 2,
+      "swap": false,
+      "base": 1,
+      "train": {
+        "minimum": 28615,
+        "max_page": 70,
+        "max_rank": 933,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 50330,
+        "max_page": 70,
+        "max_rank": 936,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": false,
+          "full_possible": false
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 2,
+      "swap": false,
+      "base": 0,
+      "train": {
+        "minimum": 28665,
+        "max_page": 70,
+        "max_rank": 933,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 50400,
+        "max_page": 70,
+        "max_rank": 936,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": false,
+          "full_possible": false
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 2,
+      "swap": true,
+      "base": 1,
+      "train": {
+        "minimum": 3909,
+        "max_page": 933,
+        "max_rank": 70,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 7310,
+        "max_page": 936,
+        "max_rank": 70,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": true,
+          "full_possible": true
+        }
+      }
+    },
+    {
+      "split": 2,
+      "swap": true,
+      "base": 0,
+      "train": {
+        "minimum": 3985,
+        "max_page": 933,
+        "max_rank": 70,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 7481,
+        "max_page": 936,
+        "max_rank": 70,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": true,
+          "full_possible": true
+        }
+      }
+    },
+    {
+      "split": 3,
+      "swap": false,
+      "base": 1,
+      "train": {
+        "minimum": 2072,
+        "max_page": 708,
+        "max_rank": 38,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 4218,
+        "max_page": 708,
+        "max_rank": 42,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": true,
+          "full_possible": true
+        }
+      }
+    },
+    {
+      "split": 3,
+      "swap": false,
+      "base": 0,
+      "train": {
+        "minimum": 2151,
+        "max_page": 708,
+        "max_rank": 38,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 4410,
+        "max_page": 708,
+        "max_rank": 42,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": true,
+          "full_possible": true
+        }
+      }
+    },
+    {
+      "split": 3,
+      "swap": true,
+      "base": 1,
+      "train": {
+        "minimum": 17818,
+        "max_page": 38,
+        "max_rank": 708,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 22320,
+        "max_page": 42,
+        "max_rank": 708,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 3,
+      "swap": true,
+      "base": 0,
+      "train": {
+        "minimum": 17852,
+        "max_page": 38,
+        "max_rank": 708,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 22360,
+        "max_page": 42,
+        "max_rank": 708,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 4,
+      "swap": false,
+      "base": 1,
+      "train": {
+        "minimum": 7335,
+        "max_page": 7083,
+        "max_rank": 9,
+        "invalid_count": 13,
+        "first_invalid": [
+          [
+            "18790703-5225",
+            "25230",
+            2523,
+            0
+          ],
+          [
+            "18790703-5225",
+            "54030",
+            5403,
+            0
+          ],
+          [
+            "18790717-5225",
+            "51110",
+            5111,
+            0
+          ],
+          [
+            "18790717-5225",
+            "15210",
+            1521,
+            0
+          ]
+        ]
+      },
+      "full": {
+        "minimum": 7807,
+        "max_page": 7083,
+        "max_rank": 9,
+        "invalid_count": 32,
+        "first_invalid": [
+          [
+            "18790703-5225",
+            "25230",
+            2523,
+            0
+          ],
+          [
+            "18790703-5225",
+            "54030",
+            5403,
+            0
+          ],
+          [
+            "18790717-5225",
+            "51110",
+            5111,
+            0
+          ],
+          [
+            "18790717-5225",
+            "15210",
+            1521,
+            0
+          ]
+        ]
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": false,
+          "full_possible": false
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 4,
+      "swap": false,
+      "base": 0,
+      "train": {
+        "minimum": 7405,
+        "max_page": 7083,
+        "max_rank": 9,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 8003,
+        "max_page": 7083,
+        "max_rank": 9,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": true,
+          "full_possible": true
+        }
+      }
+    },
+    {
+      "split": 4,
+      "swap": true,
+      "base": 1,
+      "train": {
+        "minimum": 58860,
+        "max_page": 9,
+        "max_rank": 7083,
+        "invalid_count": 13,
+        "first_invalid": [
+          [
+            "18790703-5225",
+            "25230",
+            0,
+            2523
+          ],
+          [
+            "18790703-5225",
+            "54030",
+            0,
+            5403
+          ],
+          [
+            "18790717-5225",
+            "51110",
+            0,
+            5111
+          ],
+          [
+            "18790717-5225",
+            "15210",
+            0,
+            1521
+          ]
+        ]
+      },
+      "full": {
+        "minimum": 61253,
+        "max_page": 9,
+        "max_rank": 7083,
+        "invalid_count": 32,
+        "first_invalid": [
+          [
+            "18790703-5225",
+            "25230",
+            0,
+            2523
+          ],
+          [
+            "18790703-5225",
+            "54030",
+            0,
+            5403
+          ],
+          [
+            "18790717-5225",
+            "51110",
+            0,
+            5111
+          ],
+          [
+            "18790717-5225",
+            "15210",
+            0,
+            1521
+          ]
+        ]
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": false,
+          "full_possible": false
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": 4,
+      "swap": true,
+      "base": 0,
+      "train": {
+        "minimum": 65953,
+        "max_page": 9,
+        "max_rank": 7083,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 68346,
+        "max_page": 9,
+        "max_rank": 7083,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": false,
+          "full_possible": false
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    }
+  ],
+  "no1": [
+    {
+      "split": null,
+      "swap": false,
+      "base": 1,
+      "train": {
+        "minimum": 6093,
+        "max_page": 391,
+        "max_rank": 61,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 6819,
+        "max_page": 391,
+        "max_rank": 61,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": true,
+          "full_possible": true
+        }
+      }
+    },
+    {
+      "split": null,
+      "swap": false,
+      "base": 0,
+      "train": {
+        "minimum": 6319,
+        "max_page": 391,
+        "max_rank": 61,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 7067,
+        "max_page": 391,
+        "max_rank": 61,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": true,
+          "full_possible": true
+        }
+      }
+    },
+    {
+      "split": null,
+      "swap": true,
+      "base": 1,
+      "train": {
+        "minimum": 16960,
+        "max_page": 61,
+        "max_rank": 391,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 17724,
+        "max_page": 61,
+        "max_rank": 391,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    },
+    {
+      "split": null,
+      "swap": true,
+      "base": 0,
+      "train": {
+        "minimum": 17015,
+        "max_page": 61,
+        "max_rank": 391,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "full": {
+        "minimum": 17780,
+        "max_page": 61,
+        "max_rank": 391,
+        "invalid_count": 0,
+        "first_invalid": []
+      },
+      "source_capacity_tests": {
+        "Brachet_1851": {
+          "train_possible": true,
+          "full_possible": true
+        },
+        "Brunswik_4digit_upper_bound": {
+          "train_possible": false,
+          "full_possible": false
+        }
+      }
+    }
+  ],
+  "limits": "Conditional on contiguous page numbers, one distinct slot per rank, nonempty pages and no page numbering gaps. Capacity fit is necessary not sufficient. Formatting does not identify a key or prove same semantics."
+}

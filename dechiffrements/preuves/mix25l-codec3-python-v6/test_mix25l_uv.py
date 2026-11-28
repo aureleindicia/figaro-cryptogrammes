@@ -335,6 +335,17 @@ def anchor_guard_main():
         shared_result=shared_store.result(shared_cp)
         assert shared_result["accepted"] and all(w["association"]=="shared_retained_code" for i,w in shared_result["accepted"])
         stored_w=unseal(shared_cp)["accepted"][0][1]
+        radix_cp,_,_=shared_store.shared_page(stored_w,None,guard,units=1)
+        forged_radix=unseal(radix_cp);forged_radix["prefixes"][0][-1]+=1
+        forged_radix["total"]*=forged_radix["prefixes"][0][-1]//(forged_radix["prefixes"][0][-1]-1)
+        try:shared_store.shared_page(stored_w,seal(forged_radix),guard,units=1)
+        except ValueError:pass
+        else:raise AssertionError("re-sealed association radix accepted")
+        cold_radix=EnumeratedUV(scope,shared_rows,shared_points,bound=3,miss=0,physical=True,shared=True,
+                                factor_store=Blocks(shared_directory,max_bytes=1024))
+        try:cold_radix.shared_page(stored_w,seal(forged_radix),guard,units=1)
+        except ValueError:pass
+        else:raise AssertionError("cold association radix accepted")
         block=stored_w["messages_refs"][0][0]
         shared_store.factor_store.path(block).write_bytes(b"[]")
         try:shared_store.result(shared_cp)

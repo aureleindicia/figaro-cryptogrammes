@@ -35,7 +35,7 @@ def main():
     assert family_fit([a,b],rows,max_bases=0)["status"]=="truncated"
     assert family_fit([a,[100,111,122,133]],rows)["status"]=="impossible_full_index"
     assert family_fit([[1,2]],rows)["status"]=="unsupported"
-    archive={"image_ids":[f"1880{i:04d}-VTA.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
+    archive={"image_ids":[f"SYNTHETIC-SCOPE-{i:04d}.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive)
     valid={"image":"toy-38.jpg","cipher":"7 17 27 37","tokens":["7","17","27","37"]}
     assert screen_family(scope,[valid],rows)["status"]=="compatible"

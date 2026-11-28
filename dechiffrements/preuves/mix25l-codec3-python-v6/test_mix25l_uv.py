@@ -375,7 +375,7 @@ def anchor_guard_main():
                 except ValueError:pass
                 else:raise AssertionError("re-sealed paged factor prefix accepted")
                 found_pending=True
-                cert_resumed=False
+                cert_resumed=False;cert_page_attack=False
                 while not done:
                     cp,done=cold.batch(cp,guard,1)
                     progress=unseal(cp)
@@ -383,6 +383,18 @@ def anchor_guard_main():
                         cold=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
                                           factor_store=Blocks(Path(directory),max_bytes=1024))
                         cold.validate(cp,guard)
+                        forged_cert=deepcopy(progress)
+                        first=forged_cert["cert_active"][0]
+                        first[1]="span" if first[1]!="span" else "geometry"
+                        fresh=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
+                                           factor_store=Blocks(Path(directory),max_bytes=1024))
+                        try:fresh.batch(seal(forged_cert),guard,1)
+                        except ValueError:pass
+                        else:raise AssertionError("re-sealed active certificate promoted")
+                        # A warm validator must not trust a modified active page.
+                        try:cold.validate(seal(forged_cert),guard)
+                        except ValueError:pass
+                        else:raise AssertionError("warm forged certificate prefix accepted")
                         frozen=deepcopy(cp);interrupt_count=[0]
                         def interrupt_certificate():
                             interrupt_count[0]+=1
@@ -392,7 +404,19 @@ def anchor_guard_main():
                         else:raise AssertionError("certificate guard did not interrupt")
                         assert cp==frozen
                         cert_resumed=True
-                assert cert_resumed and unseal(cp)["cert_pages"]
+                    if progress["status"]=="certifying" and progress["cert_pages"] and not cert_page_attack:
+                        forged_cert=deepcopy(progress)
+                        h,n=forged_cert["cert_pages"][0]
+                        fake_page=store.get(h)
+                        fake_page[0][1]="span" if fake_page[0][1]!="span" else "geometry"
+                        forged_cert["cert_pages"][0]=[store.put(fake_page),n]
+                        fresh=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
+                                           factor_store=Blocks(Path(directory),max_bytes=1024))
+                        try:fresh.batch(seal(forged_cert),guard,1)
+                        except ValueError:pass
+                        else:raise AssertionError("re-sealed completed certificate page promoted")
+                        cert_page_attack=True
+                assert cert_resumed and cert_page_attack and unseal(cp)["cert_pages"]
                 accepted_body=unseal(cp)["accepted"]
                 assert accepted_body and all("messages_refs" in w and "messages" not in w for i,w in accepted_body)
                 cold_terminal=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
@@ -439,6 +463,16 @@ def anchor_guard_main():
         try:cold_radix.shared_page(stored_w,seal(forged_radix),guard,units=1)
         except ValueError:pass
         else:raise AssertionError("cold association radix accepted")
+        # Cached terminal identity must not hide a damaged certificate block.
+        shared_store.terminal_certificate(shared_cp,guard)
+        certificate_block=unseal(shared_cp)["cert_pages"][0][0]
+        certificate_path=shared_store.factor_store.path(certificate_block)
+        raw_certificate=certificate_path.read_bytes()
+        certificate_path.write_bytes(b"[]")
+        try:shared_store.terminal_certificate(shared_cp,guard)
+        except ValueError:pass
+        else:raise AssertionError("warm certificate cache hid block corruption")
+        certificate_path.write_bytes(raw_certificate)
         block=stored_w["messages_refs"][0][0]
         shared_store.factor_store.path(block).write_bytes(b"[]")
         try:shared_store.result(shared_cp)
@@ -511,6 +545,23 @@ def anchor_guard_main():
             try:new_prefix().factor_page(2,3,forged,guard,units=1)
             except ValueError:pass
             else:raise AssertionError("re-sealed foreign coordinate prefix accepted")
+    # A single warm solver may check each certificate row at generation,
+    # active-prefix validation, and page flush, but never repeatedly replay
+    # every completed pair on every subsequent batch.
+    counted=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True)
+    counts={}
+    original=counted._certify_pair
+    def track(i,accepted,guard):
+        counts[i]=counts.get(i,0)+1
+        return original(i,accepted,guard)
+    counted._certify_pair=track
+    cp_counted=counted.initial()
+    while True:
+        cp_counted,done=counted.batch(cp_counted,guard,1)
+        if done:break
+    assert set(counts)==set(range(counted.total)) and max(counts.values())<=3,counts
+    counted.terminal_certificate(cp_counted,guard)
+    assert max(counts.values())<=3
     # Directly enumerate every valid offset and verify one of the first
     # miss+1 distinct codes must be retained.
     for miss in (0,1):

@@ -17,7 +17,7 @@ def main():
             cases+=1
     # Signed model witnesses, checked in original coordinate system.
     coordinates=[(0,0),(1,2),(2,0),(3,1),(4,2)]
-    archive={"image_ids":[f"1880{i:04d}-VTA.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
+    archive={"image_ids":[f"SYNTHETIC-SCOPE-{i:04d}.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive)
     def row(a,i=0):return {"image":f"toy-{i}.jpg","cipher":" ".join(map(str,a)),"tokens":list(map(str,a))}
     for sq,sr in ((1,1),(-1,1),(1,-1),(-1,-1)):

@@ -1,0 +1,823 @@
+{
+  "all_notices": [
+    {
+      "boundaries": [
+        1,
+        5,
+        10
+      ],
+      "id": "18790703-5225",
+      "min_segments": 4,
+      "tokens": 14
+    },
+    {
+      "boundaries": [
+        3
+      ],
+      "id": "18790710-5225",
+      "min_segments": 2,
+      "tokens": 10
+    },
+    {
+      "boundaries": [
+        4,
+        5,
+        8
+      ],
+      "id": "18790717-5225",
+      "min_segments": 4,
+      "tokens": 10
+    },
+    {
+      "boundaries": [
+        2,
+        6
+      ],
+      "id": "18790724-5225",
+      "min_segments": 3,
+      "tokens": 10
+    },
+    {
+      "boundaries": [
+        1,
+        3,
+        8,
+        12,
+        13
+      ],
+      "id": "18790731-5225",
+      "min_segments": 6,
+      "tokens": 17
+    },
+    {
+      "boundaries": [
+        1,
+        2,
+        3
+      ],
+      "id": "18790904-444",
+      "min_segments": 4,
+      "tokens": 4
+    },
+    {
+      "boundaries": [
+        5
+      ],
+      "id": "18790911-444",
+      "min_segments": 2,
+      "tokens": 13
+    },
+    {
+      "boundaries": [],
+      "id": "18790916-444",
+      "min_segments": 1,
+      "tokens": 2
+    },
+    {
+      "boundaries": [],
+      "id": "18790918-444",
+      "min_segments": 1,
+      "tokens": 4
+    },
+    {
+      "boundaries": [
+        2
+      ],
+      "id": "18860713-90",
+      "min_segments": 2,
+      "tokens": 5
+    },
+    {
+      "boundaries": [
+        1,
+        6,
+        11,
+        15
+      ],
+      "id": "18860717-90",
+      "min_segments": 5,
+      "tokens": 25
+    },
+    {
+      "boundaries": [],
+      "id": "18860718-90",
+      "min_segments": 1,
+      "tokens": 3
+    },
+    {
+      "boundaries": [
+        6
+      ],
+      "id": "18860719-90",
+      "min_segments": 2,
+      "tokens": 7
+    },
+    {
+      "boundaries": [
+        1
+      ],
+      "id": "18860721-90",
+      "min_segments": 2,
+      "tokens": 10
+    },
+    {
+      "boundaries": [
+        2,
+        5
+      ],
+      "id": "18860727-90",
+      "min_segments": 3,
+      "tokens": 9
+    },
+    {
+      "boundaries": [
+        5,
+        6,
+        8,
+        12,
+        13
+      ],
+      "id": "18860731-90",
+      "min_segments": 6,
+      "tokens": 15
+    },
+    {
+      "boundaries": [
+        2
+      ],
+      "id": "18860804-90",
+      "min_segments": 2,
+      "tokens": 4
+    },
+    {
+      "boundaries": [
+        3,
+        7,
+        11,
+        12
+      ],
+      "id": "18860808-90",
+      "min_segments": 5,
+      "tokens": 16
+    },
+    {
+      "boundaries": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11
+      ],
+      "id": "18860814-77",
+      "min_segments": 8,
+      "tokens": 14
+    },
+    {
+      "boundaries": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "id": "18860815-77",
+      "min_segments": 5,
+      "tokens": 12
+    },
+    {
+      "boundaries": [
+        3,
+        5,
+        7,
+        11,
+        15,
+        16
+      ],
+      "id": "18860828-77",
+      "min_segments": 7,
+      "tokens": 17
+    },
+    {
+      "boundaries": [
+        1
+      ],
+      "id": "18860901-77",
+      "min_segments": 2,
+      "tokens": 3
+    },
+    {
+      "boundaries": [
+        2
+      ],
+      "id": "18860903-77",
+      "min_segments": 2,
+      "tokens": 4
+    },
+    {
+      "boundaries": [
+        7,
+        8
+      ],
+      "id": "18860907-77",
+      "min_segments": 3,
+      "tokens": 11
+    },
+    {
+      "boundaries": [],
+      "id": "18860910-77",
+      "min_segments": 1,
+      "tokens": 3
+    },
+    {
+      "boundaries": [],
+      "id": "18860917-77",
+      "min_segments": 1,
+      "tokens": 3
+    },
+    {
+      "boundaries": [],
+      "id": "18861019-90",
+      "min_segments": 1,
+      "tokens": 3
+    },
+    {
+      "boundaries": [],
+      "id": "18861024-90",
+      "min_segments": 1,
+      "tokens": 4
+    },
+    {
+      "boundaries": [],
+      "id": "18861101-90",
+      "min_segments": 1,
+      "tokens": 1
+    },
+    {
+      "boundaries": [],
+      "id": "18861104-90",
+      "min_segments": 0,
+      "tokens": 0
+    },
+    {
+      "boundaries": [],
+      "id": "18861223-90",
+      "min_segments": 0,
+      "tokens": 0
+    },
+    {
+      "boundaries": [],
+      "id": "18861231-90",
+      "min_segments": 0,
+      "tokens": 0
+    }
+  ],
+  "files": {
+    "5225-444-transcriptions.tsv": {
+      "bytes": 2572,
+      "sha256": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a"
+    },
+    "77-90-transcriptions.tsv": {
+      "bytes": 6300,
+      "sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68"
+    }
+  },
+  "limitations": "Bound 12111 is inferred, not physically established; 51851 physically printed. Lower bound on key changes depends on this source morphology and absence of zeros. The rule permits arbitrary change points and is not historically attributed. A representative key generates numerical labels that are not verified printed Brachet entries. No held-out plaintext, no confirmed lexeme, no predictive source identification.",
+  "min_segments_distribution": {
+    "0": 3,
+    "1": 8,
+    "2": 8,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 2,
+    "7": 1,
+    "8": 1
+  },
+  "model": "Source original Brachet 1851 12111..51851 digits 1..9, C=(S+k_segment)%100000, arbitrary contiguous segment boundaries, phase starts each ad",
+  "notices": 32,
+  "rss_kib": 22040,
+  "source_capacity_permissive": 26119,
+  "special_notices": [
+    {
+      "boundaries": [
+        1,
+        5,
+        10
+      ],
+      "id": "18790703-5225",
+      "min_segments": 4,
+      "segments": [
+        {
+          "admissible_key_count": 26119,
+          "code_count": 1,
+          "end_exclusive": 1,
+          "representative_key": 14051,
+          "source_numbers": [
+            51851
+          ],
+          "start": 0
+        },
+        {
+          "admissible_key_count": 3498,
+          "code_count": 4,
+          "end_exclusive": 5,
+          "representative_key": 1011,
+          "source_numbers": [
+            18598,
+            24219,
+            39994,
+            21794
+          ],
+          "start": 1
+        },
+        {
+          "admissible_key_count": 2568,
+          "code_count": 5,
+          "end_exclusive": 10,
+          "representative_key": 20615,
+          "source_numbers": [
+            44199,
+            28996,
+            48921,
+            33415,
+            49997
+          ],
+          "start": 5
+        },
+        {
+          "admissible_key_count": 110,
+          "code_count": 4,
+          "end_exclusive": 14,
+          "representative_key": 9060,
+          "source_numbers": [
+            12673,
+            29146,
+            51851,
+            31468
+          ],
+          "start": 10
+        }
+      ],
+      "sequence": [
+        65902,
+        19609,
+        25230,
+        41005,
+        22805,
+        64814,
+        49611,
+        69536,
+        54030,
+        70612,
+        21733,
+        38206,
+        60911,
+        40528
+      ],
+      "source_file": "5225-444-transcriptions.tsv",
+      "tokens": 14
+    },
+    {
+      "boundaries": [
+        2,
+        6
+      ],
+      "id": "18790724-5225",
+      "min_segments": 3,
+      "segments": [
+        {
+          "admissible_key_count": 9797,
+          "code_count": 2,
+          "end_exclusive": 2,
+          "representative_key": 17685,
+          "source_numbers": [
+            36216,
+            51851
+          ],
+          "start": 0
+        },
+        {
+          "admissible_key_count": 54,
+          "code_count": 4,
+          "end_exclusive": 6,
+          "representative_key": 11083,
+          "source_numbers": [
+            51341,
+            13226,
+            49828,
+            51849
+          ],
+          "start": 2
+        },
+        {
+          "admissible_key_count": 212,
+          "code_count": 4,
+          "end_exclusive": 10,
+          "representative_key": 424,
+          "source_numbers": [
+            12586,
+            33384,
+            51796,
+            13999
+          ],
+          "start": 6
+        }
+      ],
+      "sequence": [
+        53901,
+        69536,
+        62424,
+        24309,
+        60911,
+        62932,
+        13010,
+        33808,
+        52220,
+        14423
+      ],
+      "source_file": "5225-444-transcriptions.tsv",
+      "tokens": 10
+    },
+    {
+      "boundaries": [
+        1,
+        6,
+        11,
+        15
+      ],
+      "id": "18860717-90",
+      "min_segments": 5,
+      "segments": [
+        {
+          "admissible_key_count": 26119,
+          "code_count": 1,
+          "end_exclusive": 1,
+          "representative_key": 5,
+          "source_numbers": [
+            15699
+          ],
+          "start": 0
+        },
+        {
+          "admissible_key_count": 1440,
+          "code_count": 5,
+          "end_exclusive": 6,
+          "representative_key": 13138,
+          "source_numbers": [
+            39983,
+            33169,
+            22978,
+            49287,
+            51697
+          ],
+          "start": 1
+        },
+        {
+          "admissible_key_count": 1025,
+          "code_count": 5,
+          "end_exclusive": 11,
+          "representative_key": 93926,
+          "source_numbers": [
+            49876,
+            32998,
+            21179,
+            29289,
+            18284
+          ],
+          "start": 6
+        },
+        {
+          "admissible_key_count": 5482,
+          "code_count": 4,
+          "end_exclusive": 15,
+          "representative_key": 10871,
+          "source_numbers": [
+            51657,
+            39751,
+            33643,
+            51851
+          ],
+          "start": 11
+        },
+        {
+          "admissible_key_count": 54,
+          "code_count": 10,
+          "end_exclusive": 25,
+          "representative_key": 2235,
+          "source_numbers": [
+            34969,
+            15895,
+            48596,
+            35971,
+            34291,
+            37785,
+            16469,
+            49574,
+            12688,
+            24487
+          ],
+          "start": 15
+        }
+      ],
+      "sequence": [
+        15704,
+        53121,
+        46307,
+        36116,
+        62425,
+        64835,
+        43802,
+        26924,
+        15105,
+        23215,
+        12210,
+        62528,
+        50622,
+        44514,
+        62722,
+        37204,
+        18130,
+        50831,
+        38206,
+        36526,
+        40020,
+        18704,
+        51809,
+        14923,
+        26722
+      ],
+      "source_file": "77-90-transcriptions.tsv",
+      "tokens": 25
+    },
+    {
+      "boundaries": [
+        1
+      ],
+      "id": "18860721-90",
+      "min_segments": 2,
+      "segments": [
+        {
+          "admissible_key_count": 26119,
+          "code_count": 1,
+          "end_exclusive": 1,
+          "representative_key": 0,
+          "source_numbers": [
+            28211
+          ],
+          "start": 0
+        },
+        {
+          "admissible_key_count": 270,
+          "code_count": 9,
+          "end_exclusive": 10,
+          "representative_key": 20123,
+          "source_numbers": [
+            44712,
+            23679,
+            26985,
+            15619,
+            37785,
+            44698,
+            38896,
+            49413,
+            49996
+          ],
+          "start": 1
+        }
+      ],
+      "sequence": [
+        28211,
+        64835,
+        43802,
+        47108,
+        35742,
+        57908,
+        64821,
+        59019,
+        69536,
+        70119
+      ],
+      "source_file": "77-90-transcriptions.tsv",
+      "tokens": 10
+    },
+    {
+      "boundaries": [
+        5,
+        6,
+        8,
+        12,
+        13
+      ],
+      "id": "18860731-90",
+      "min_segments": 6,
+      "segments": [
+        {
+          "admissible_key_count": 1020,
+          "code_count": 5,
+          "end_exclusive": 5,
+          "representative_key": 18203,
+          "source_numbers": [
+            19898,
+            15999,
+            51333,
+            19898,
+            51318
+          ],
+          "start": 0
+        },
+        {
+          "admissible_key_count": 26119,
+          "code_count": 1,
+          "end_exclusive": 6,
+          "representative_key": 0,
+          "source_numbers": [
+            12128
+          ],
+          "start": 5
+        },
+        {
+          "admissible_key_count": 2577,
+          "code_count": 2,
+          "end_exclusive": 8,
+          "representative_key": 16070,
+          "source_numbers": [
+            18132,
+            51851
+          ],
+          "start": 6
+        },
+        {
+          "admissible_key_count": 2180,
+          "code_count": 4,
+          "end_exclusive": 12,
+          "representative_key": 3,
+          "source_numbers": [
+            12125,
+            42728,
+            42799,
+            17126
+          ],
+          "start": 8
+        },
+        {
+          "admissible_key_count": 26119,
+          "code_count": 1,
+          "end_exclusive": 13,
+          "representative_key": 12678,
+          "source_numbers": [
+            51851
+          ],
+          "start": 12
+        },
+        {
+          "admissible_key_count": 7654,
+          "code_count": 2,
+          "end_exclusive": 15,
+          "representative_key": 3,
+          "source_numbers": [
+            12315,
+            34199
+          ],
+          "start": 13
+        }
+      ],
+      "sequence": [
+        38101,
+        34202,
+        69536,
+        38101,
+        69521,
+        12128,
+        34202,
+        67921,
+        12128,
+        42731,
+        42802,
+        17129,
+        64529,
+        12318,
+        34202
+      ],
+      "source_file": "77-90-transcriptions.tsv",
+      "tokens": 15
+    },
+    {
+      "boundaries": [
+        3,
+        5,
+        7,
+        11,
+        15,
+        16
+      ],
+      "id": "18860828-77",
+      "min_segments": 7,
+      "segments": [
+        {
+          "admissible_key_count": 4634,
+          "code_count": 3,
+          "end_exclusive": 3,
+          "representative_key": 17573,
+          "source_numbers": [
+            31553,
+            25643,
+            51851
+          ],
+          "start": 0
+        },
+        {
+          "admissible_key_count": 12653,
+          "code_count": 2,
+          "end_exclusive": 5,
+          "representative_key": 34,
+          "source_numbers": [
+            12475,
+            22999
+          ],
+          "start": 3
+        },
+        {
+          "admissible_key_count": 3183,
+          "code_count": 2,
+          "end_exclusive": 7,
+          "representative_key": 14264,
+          "source_numbers": [
+            18654,
+            51851
+          ],
+          "start": 5
+        },
+        {
+          "admissible_key_count": 290,
+          "code_count": 4,
+          "end_exclusive": 11,
+          "representative_key": 12929,
+          "source_numbers": [
+            14599,
+            38882,
+            49989,
+            12689
+          ],
+          "start": 7
+        },
+        {
+          "admissible_key_count": 2773,
+          "code_count": 4,
+          "end_exclusive": 15,
+          "representative_key": 18310,
+          "source_numbers": [
+            51416,
+            29999,
+            45111,
+            38832
+          ],
+          "start": 11
+        },
+        {
+          "admissible_key_count": 26119,
+          "code_count": 1,
+          "end_exclusive": 16,
+          "representative_key": 1,
+          "source_numbers": [
+            13719
+          ],
+          "start": 15
+        },
+        {
+          "admissible_key_count": 26119,
+          "code_count": 1,
+          "end_exclusive": 17,
+          "representative_key": 18268,
+          "source_numbers": [
+            51851
+          ],
+          "start": 16
+        }
+      ],
+      "sequence": [
+        49126,
+        43216,
+        69424,
+        12509,
+        23033,
+        32918,
+        66115,
+        27528,
+        51811,
+        62918,
+        25618,
+        69726,
+        48309,
+        63421,
+        57142,
+        13720,
+        70119
+      ],
+      "source_file": "77-90-transcriptions.tsv",
+      "tokens": 17
+    }
+  ],
+  "tokens": 253,
+  "total_min_segments": 87
+}

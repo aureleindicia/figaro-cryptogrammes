@@ -1,0 +1,600 @@
+"""MIX25l: finite signed two-coefficient physical-index search.
+Independent offsets per message; optional one omitted distinct code.
+A result excludes only the declared finite coefficient box and index.
+"""
+from pathlib import Path
+from math import gcd
+from copy import deepcopy
+from heapq import merge
+from chatgpt_mix25k_numeric import candidate_scales
+from chatgpt_mix25h_radix import checked_codes
+from chatgpt_mix25d_store import seal, unseal, digest, encode
+
+def _offset_stream(code,projections):
+    for projection in reversed(projections):
+        yield code-projection
+
+class ResumableUV:
+    def __init__(self,scope,rows,coordinates,*,bound,miss=0,pair_limit=1000000,guard=lambda:None):
+        if type(bound) is not int or not 2<=bound<=10000:raise ValueError("coefficient bound")
+        if type(pair_limit) is not int or pair_limit<1:raise ValueError("pair budget")
+        ids,_=checked_codes(scope,rows,guard)
+        for row in rows:
+            if "".join(c for c in row["cipher"] if "0"<=c<="9")!="".join(row["tokens"]):
+                raise ValueError("numeric payload mismatch")
+        self.groups=[sorted(set(map(int,row["tokens"]))) for row in rows]
+        self.scale=candidate_scales(self.groups,miss,guard)
+        if self.scale["status"]!="compatible_congruence":raise ValueError("unsupported code counts")
+        if not isinstance(coordinates,(list,tuple)) or not coordinates or len(coordinates)>10000 or any(not isinstance(p,(list,tuple)) or len(p)!=2 or any(type(x) is not int or abs(x)>10**6 for x in p) for p in coordinates):
+            raise ValueError("invalid index")
+        self.rows=sorted(set(map(tuple,coordinates)))
+        self.axis=tuple(range(-bound,-1))+tuple(range(2,bound+1))
+        self.total=len(self.axis)**2;self.limit=pair_limit;self.miss=miss
+        self._terminal_certified=set()
+        self.scales=set(self.scale["scales"])
+        q,r=zip(*self.rows);self.P=max(q)-min(q);self.R=max(r)-min(r)
+        self.minspan=max(min(s[-1]-s[0] for s in (g[:i]+g[i+1:] for i in range(len(g)))) if miss else g[-1]-g[0] for g in self.groups)
+        here=Path(__file__).resolve().parent
+        files=("chatgpt_mix25l_uv.py","chatgpt_mix25k_numeric.py","chatgpt_mix25h_radix.py","chatgpt_mix25d_store.py","chatgpt_mix25b_engine.py","chatgpt_mix25_scope.py","chatgpt_mix24_scope.py","chatgpt_mix25j_physical.py")
+        self.identity=digest(encode(dict(codec=1,rows=rows,index=self.rows,bound=bound,miss=miss,budget=pair_limit,scope=[sorted(getattr(scope,k)) for k in ("ids","stems","aliases","ciphers","texts")],sources={f:digest((here/f).read_bytes()) for f in files})))
+    def initial(self):
+        return seal(dict(codec=1,identity=self.identity,cursor=0,divisibility=0,span=0,geometry=0,checked=0,status="running",witness=None))
+    def validate(self,cp,guard=lambda:None):
+        s=unseal(cp)
+        if digest(encode(cp)) in self._terminal_certified:return s
+        if s.get("codec")!=1 or s.get("identity")!=self.identity:raise ValueError("foreign checkpoint")
+        fields=("cursor","divisibility","span","geometry","checked")
+        if any(type(s.get(k)) is not int or s[k]<0 for k in fields):raise ValueError("invalid counters")
+        n=s["cursor"]
+        if n>min(self.total,self.limit) or n!=sum(s[k] for k in fields[1:]):raise ValueError("cursor mismatch")
+        status=s["status"]
+        if status=="running" and (n>=min(self.total,self.limit) or s["witness"] is not None):raise ValueError("running state")
+        if status=="truncated" and (n!=self.limit or n>=self.total or s["witness"] is not None):raise ValueError("budget state")
+        if status=="impossible_in_box" and (n!=self.total or s["witness"] is not None):raise ValueError("exhaustion state")
+        if status=="compatible":
+            w=s["witness"]
+            if not isinstance(w,dict) or not n or s["checked"]!=1:raise ValueError("witness state")
+            u,v=self.pair(n-1)
+            if (w["U"],w["V"])!=(u,v) or len(w["messages"])!=len(self.groups):raise ValueError("witness mismatch")
+            for g,m in zip(self.groups,w["messages"]):
+                if sorted([x for x,q,r in m["coordinates"]]+m["omitted"])!=g or len(m["omitted"])>self.miss or any((q,r) not in self.rows or x!=m["C"]+u*q+v*r for x,q,r in m["coordinates"]):raise ValueError("bad witness")
+        elif status not in ("running","truncated","impossible_in_box"):raise ValueError("unknown state")
+        if status!="compatible" and s["checked"]!=0:raise ValueError("unexpected accepted count")
+        if status!="running" and digest(encode(cp)) not in self._terminal_certified:
+            self.terminal_certificate(cp,guard)
+        return s
+    def pair(self,n):
+        i,j=divmod(n,len(self.axis));return self.axis[i],self.axis[j]
+    def physical_alternatives(self,u,v,guard):
+        """Exact factorization for independent occurrences and distinct-code
+        mismatch budget. Empty fibers are mandatory mismatches; optional
+        omissions of matching codes are allowed up to the remaining budget.
+        No cross-message equality of physical locations is assumed.
+        """
+        index={}
+        for q,r in self.rows:
+            guard();index.setdefault(u*q+v*r,[]).append([q,r])
+        messages=[]
+        for g in self.groups:
+            seen=set();alternatives=[]
+            for i in range(self.miss+1):
+                for a in index:
+                    guard()
+                    c=g[i]-a
+                    if c in seen:continue
+                    seen.add(c)
+                    fibers=[];missing=0
+                    for x in g:
+                        guard();coords=index.get(x-c,[])
+                        fibers.append([x,coords])
+                        missing+=not coords
+                        if missing>self.miss:break
+                    else:
+                        alternatives.append(dict(C=c,fibers=fibers,
+                                                 optional_omissions=self.miss-missing))
+            if not alternatives:return None
+            messages.append(sorted(alternatives,key=lambda a:a["C"]))
+        return dict(U=u,V=v,messages=messages)
+
+    def fit(self,u,v,guard):
+        index={}
+        for q,r in self.rows:
+            guard();index.setdefault(u*q+v*r,(q,r))
+        result=[]
+        for g in self.groups:
+            found=None;seen=set()
+            # At least one of miss+1 distinct anchors must be retained.
+            for i in range(self.miss+1):
+                for a in index:
+                    guard()
+                    c=g[i]-a
+                    if c in seen:continue
+                    seen.add(c);fit=[];omitted=[]
+                    for x in g:
+                        guard()
+                        if x-c in index:fit.append([x,*index[x-c]])
+                        else:
+                            omitted.append(x)
+                            if len(omitted)>self.miss:break
+                    else:
+                        found=dict(C=c,coordinates=fit,omitted=omitted);break
+                if found is not None:break
+            if found is None:return None
+            result.append(found)
+        return dict(U=u,V=v,messages=result)
+
+    def oracle_fit(self,u,v,guard):
+        """Independent existence oracle: enumerate every feasible offset C.
+
+        Unlike fit(), this does not use the first miss+1 anchors.  Every valid
+        C equals x-projection for at least one retained distinct code x, so
+        merging all code/projection offset streams is complete without a
+        numeric interval scan.
+        Omissions are counted once per distinct numeric code, never per
+        repeated printed occurrence.
+        """
+        projections={u*q+v*r:(q,r) for q,r in self.rows}
+        if not projections:return None
+        values=sorted(projections);result=[]
+        for g in self.groups:
+            found=None
+            streams=[_offset_stream(x,values) for x in g]
+            previous=None
+            for c in merge(*streams):
+                if c==previous:continue
+                previous=c
+                guard();coordinates=[];omitted=[]
+                for x in g:
+                    point=projections.get(x-c)
+                    if point is None:
+                        omitted.append(x)
+                        if len(omitted)>self.miss:break
+                    else:coordinates.append([x,*point])
+                else:
+                    found=dict(C=c,coordinates=coordinates,omitted=omitted)
+                    break
+            if found is None:return None
+            result.append(found)
+        return dict(U=u,V=v,messages=result)
+
+    def terminal_certificate(self,cp,guard=lambda:None):
+        """Verify a terminal claim by an anchor-free finite-domain oracle."""
+        key=digest(encode(cp))
+        if key in self._terminal_certified:return True
+        s=unseal(cp)
+        if s.get("codec")!=1 or s.get("identity")!=self.identity:
+            raise ValueError("foreign checkpoint")
+        status=s.get("status");n=s.get("cursor")
+        if status=="running":return False
+        if status not in ("compatible","truncated","impossible_in_box"):
+            raise ValueError("uncertified terminal status")
+        if type(n) is not int or not 0<=n<=min(self.total,self.limit):
+            raise ValueError("terminal cursor")
+        counts=dict(divisibility=0,span=0,geometry=0,checked=0)
+        witness=s.get("witness")
+        for i in range(n):
+            guard();u,v=self.pair(i)
+            if gcd(abs(u),abs(v)) not in self.scales:
+                if self.oracle_fit(u,v,guard) is not None:
+                    raise ValueError("divisibility filter rejected a physical witness")
+                counts["divisibility"]+=1;continue
+            if abs(u)*self.P+abs(v)*self.R<self.minspan:
+                if self.oracle_fit(u,v,guard) is not None:
+                    raise ValueError("span filter rejected a physical witness")
+                counts["span"]+=1;continue
+            w=self.oracle_fit(u,v,guard)
+            if w is None:
+                counts["geometry"]+=1;continue
+            if status=="compatible" and i==n-1:
+                counts["checked"]+=1
+            else:
+                raise ValueError("false terminal exclusion: oracle found a witness")
+        if any(s.get(k)!=v for k,v in counts.items()):
+            raise ValueError("terminal counters disagree with independent oracle")
+        if status=="compatible":
+            if n==0 or witness is None or (witness.get("U"),witness.get("V"))!=self.pair(n-1):
+                raise ValueError("missing terminal witness")
+            # Validate the selected witness itself; oracle_fit establishes
+            # existence independently but need not choose the same C.
+            if len(witness.get("messages",[]))!=len(self.groups):
+                raise ValueError("terminal witness shape")
+            for g,m in zip(self.groups,witness["messages"]):
+                if sorted([x for x,q,r in m["coordinates"]]+m["omitted"])!=g:
+                    raise ValueError("terminal witness coverage")
+                if len(m["omitted"])>self.miss or any(
+                    (q,r) not in self.rows or x!=m["C"]+witness["U"]*q+witness["V"]*r
+                    for x,q,r in m["coordinates"]):
+                    raise ValueError("terminal witness arithmetic")
+        elif status=="impossible_in_box":
+            if n!=self.total or witness is not None:
+                raise ValueError("impossibility outside complete box")
+        elif status=="truncated":
+            if n!=self.limit or n>=self.total or witness is not None:
+                raise ValueError("truncation boundary")
+        self._terminal_certified.add(key)
+        return True
+    def batch(self,cp,guard,units=1):
+        if type(units) is not int or units<1:raise ValueError("units")
+        guard();s=deepcopy(self.validate(cp,guard))
+        if s["status"]!="running":return cp,True
+        for _ in range(units):
+            guard();u,v=self.pair(s["cursor"])
+            if gcd(abs(u),abs(v)) not in self.scales:k="divisibility"
+            elif abs(u)*self.P+abs(v)*self.R<self.minspan:k="span"
+            else:
+                w=self.fit(u,v,guard)
+                if w is None:k="geometry"
+                else:k="checked";s.update(status="compatible",witness=w)
+            s[k]+=1;s["cursor"]+=1
+            if s["status"]=="compatible":break
+            if s["cursor"]==self.total:s["status"]="impossible_in_box";break
+            if s["cursor"]==self.limit:s["status"]="truncated";break
+        guard();return seal(s),s["status"]!="running"
+    def result(self,cp):return deepcopy(self.validate(cp))
+    def scheduled_batch(self,scheduler,job,units=1):
+        return scheduler.run_one(job,self.identity,self.initial(),lambda cp,g:self.batch(cp,g,units),validate_checkpoint=self.terminal_certificate)
+
+class EnumeratedUV(ResumableUV):
+    """All compatible coefficient pairs, one witness per pair, not all keys.
+    Separate identity/codec; first-witness legacy checkpoints stay untouched.
+    """
+    def __init__(self,*args,physical=False,shared=False,**kwargs):
+        super().__init__(*args,**kwargs)
+        if type(physical) is not bool:raise ValueError("physical mode")
+        if type(shared) is not bool or shared and not physical:raise ValueError("shared mode")
+        self.physical=physical
+        self.shared=shared
+        self.identity=digest(encode([self.identity,"all_pairs_v4",physical,shared]))
+    def physical_alternatives(self,u,v,guard):
+        w=super().physical_alternatives(u,v,guard)
+        if w is None or not self.shared:return w
+        # A retained code denotes the same physical coordinate everywhere.
+        # Keep the local factors and an explicit equality join, not a product.
+        w["association"]="shared_retained_code"
+        # A compatibility query must establish that the join is nonempty.
+        if not self.oracle_shared_exists(w,guard):return None
+        return w
+
+    def oracle_physical(self,u,v,guard):
+        """Anchor-free exact factor oracle over every integer offset C."""
+        index={}
+        for q,r in self.rows:
+            guard();index.setdefault(u*q+v*r,[]).append([q,r])
+        if not index:return None
+        values=sorted(index);messages=[]
+        for g in self.groups:
+            alternatives=[];streams=[_offset_stream(x,values) for x in g]
+            previous=None
+            for c in merge(*streams):
+                if c==previous:continue
+                previous=c
+                guard();fibers=[];missing=0
+                for x in g:
+                    pts=index.get(x-c,[])
+                    fibers.append([x,pts]);missing+=not pts
+                    if missing>self.miss:break
+                else:
+                    alternatives.append(dict(C=c,fibers=fibers,
+                                             optional_omissions=self.miss-missing))
+            if not alternatives:return None
+            messages.append(alternatives)
+        return dict(U=u,V=v,messages=messages)
+
+    def oracle_shared_exists(self,w,guard):
+        """Independent DFS join; repeated retained codes share one coordinate.
+
+        Omission budgets are per message and per distinct code.  A code
+        omitted in one message imposes no equality constraint there; if it is
+        retained in two messages, the physical-coordinate sets must intersect.
+        """
+        options=[]
+        for messages in w["messages"]:
+            local=[]
+            for m in messages:
+                guard();fibers=m["fibers"]
+                missing=[x for x,pts in fibers if not pts]
+                optional=[None]+([x for x,pts in fibers if pts]
+                                 if m["optional_omissions"] else [])
+                for extra in optional:
+                    local.append((m,set(missing+([] if extra is None else [extra]))))
+            if not local:return False
+            options.append(local)
+        def join(depth,domains):
+            guard()
+            if depth==len(options):return True
+            for m,omitted in options[depth]:
+                nxt=dict(domains);ok=True
+                for x,pts in m["fibers"]:
+                    if x in omitted:continue
+                    values=set(map(tuple,pts))
+                    if x in nxt:values.intersection_update(nxt[x])
+                    if not values:ok=False;break
+                    nxt[x]=values
+                if ok and join(depth+1,nxt):return True
+            return False
+        return join(0,{})
+
+    def _factor_identity(self,u,v):
+        return digest(encode([self.identity,"factor_page_v1",u,v]))
+
+    def _validate_factor_state(self,u,v,p,guard):
+        if not isinstance(p,dict) or p.get("identity") not in (None,self._factor_identity(u,v)):
+            raise ValueError("foreign factor cursor")
+        row=p.get("row");group=p.get("group");anchor=p.get("anchor")
+        index=p.get("index");seen=p.get("seen");current=p.get("current")
+        if type(row) is not int or not 0<=row<=len(self.rows):raise ValueError("factor row cursor")
+        if type(group) is not int or not 0<=group<len(self.groups):raise ValueError("factor group cursor")
+        if type(anchor) is not int or anchor<0:raise ValueError("factor anchor cursor")
+        if not isinstance(index,dict) or not isinstance(seen,list):raise ValueError("factor index state")
+        keys=sorted(index,key=int)
+        if anchor>len(keys)*(self.miss+1) or len(seen)>anchor:
+            raise ValueError("factor anchor coverage")
+        coords=[]
+        for key,points in index.items():
+            guard()
+            if not isinstance(key,str) or not key.lstrip("-").isdigit() or not isinstance(points,list):
+                raise ValueError("factor projection bucket")
+            for point in points:
+                if not isinstance(point,list) or len(point)!=2 or tuple(point) not in self.rows:
+                    raise ValueError("factor coordinate")
+                if str(u*point[0]+v*point[1])!=key:raise ValueError("factor projection mismatch")
+                coords.append(tuple(point))
+        if len(coords)!=row or len(set(coords))!=row:raise ValueError("factor prefix cardinality")
+        if any(type(c) is not int for c in seen) or len(set(seen))!=len(seen):
+            raise ValueError("factor anchor set")
+        if current is not None:
+            if not isinstance(current,dict) or type(current.get("C")) is not int:
+                raise ValueError("factor in-flight translation")
+            fibers=current.get("fibers");missing=current.get("missing")
+            if not isinstance(fibers,list) or not 0<=len(fibers)<=len(self.groups[group]):
+                raise ValueError("factor in-flight fibers")
+            if type(missing) is not int or missing!=sum(not pts for x,pts in fibers):
+                raise ValueError("factor in-flight omissions")
+            for j,item in enumerate(fibers):
+                if not isinstance(item,list) or len(item)!=2 or item[0]!=self.groups[group][j]:
+                    raise ValueError("factor in-flight code order")
+                if item[1]!=index.get(str(item[0]-current["C"]),[]):
+                    raise ValueError("factor in-flight fiber mismatch")
+        alternatives=p.get("alternatives")
+        if not isinstance(alternatives,list):raise ValueError("factor alternatives")
+        for item in alternatives:
+            if not isinstance(item,dict) or type(item.get("C")) is not int:
+                raise ValueError("factor alternative shape")
+            fibers=item.get("fibers")
+            if not isinstance(fibers,list) or len(fibers)!=len(self.groups[group]):
+                raise ValueError("factor alternative coverage")
+            if item.get("optional_omissions")!=self.miss-sum(not pts for x,pts in fibers):
+                raise ValueError("factor alternative omission budget")
+        return True
+
+    def terminal_certificate(self,cp,guard=lambda:None):
+        """Codec-3 terminal status is certified by the independent validator."""
+        if digest(encode(cp)) in self._terminal_certified:return True
+        s=self.validate(cp,guard)
+        return s["status"] in ("exhaustive_in_box","impossible_in_box","truncated")
+
+    def scheduled_batch(self,scheduler,job,units=1):
+        return scheduler.run_one(job,self.identity,self.initial(),
+            lambda cp,g:self.batch(cp,g,units),
+            validate_checkpoint=self.terminal_certificate)
+    def shared_branches(self,w,guard):
+        """Compatibility iterator backed by the same serializable page cursor."""
+        cp=None
+        while True:
+            cp,branches,done=self.shared_page(w,cp,guard,units=64)
+            yield from branches
+            if done:return
+
+    def shared_page(self,w,cp,guard,units=1):
+        """Enumerate bounded pages of translation/omission combinations.
+
+        A mixed-radix cursor indexes choices, not coordinate products.
+        Returned factors represent every point in each intersected fiber.
+        The seal detects corruption, not malicious re-sealing of a cursor.
+        """
+        if type(units) is not int or units<1:raise ValueError("units")
+        identity=digest(encode([self.identity,"shared_page_v1",w]))
+        choices=[]
+        for ms in w["messages"]:
+            local=[]
+            for m in ms:
+                guard()
+                missing=[x for x,p in m["fibers"] if not p]
+                optional=[None]+([x for x,p in m["fibers"] if p] if m["optional_omissions"] else [])
+                for extra in optional:
+                    guard()
+                    local.append((m,sorted(missing+([] if extra is None else [extra]))))
+            choices.append(local)
+        total=1
+        for local in choices:total*=len(local)
+        s=dict(identity=identity,cursor=0,total=total) if cp is None else unseal(cp)
+        if s.get("identity")!=identity or s.get("total")!=total or type(s.get("cursor")) is not int or not 0<=s["cursor"]<=total:
+            raise ValueError("foreign or invalid association cursor")
+        out=[]
+        for ordinal in range(s["cursor"],min(total,s["cursor"]+units)):
+            guard();n=ordinal;indices=[]
+            for local in reversed(choices):
+                n,j=divmod(n,len(local));indices.append(j)
+            domains={};translations=[];omissions=[];ok=True
+            for local,j in zip(choices,reversed(indices)):
+                guard();m,omit=local[j]
+                translations.append(m["C"]);omissions.append(omit)
+                for x,p in m["fibers"]:
+                    guard()
+                    if x in omit:continue
+                    pts=set(map(tuple,p))
+                    if x in domains:pts &= domains[x]
+                    if not pts:ok=False;break
+                    domains[x]=pts
+                if not ok:break
+            if ok:out.append(dict(C=translations,omitted=omissions,
+                                  fibers=[[x,sorted(p)] for x,p in sorted(domains.items())]))
+        s=dict(s,cursor=min(total,s["cursor"]+units))
+        guard();return seal(s),out,s["cursor"]==total
+    def initial(self):
+        return seal(dict(codec=3,identity=self.identity,cursor=0,divisibility=0,
+                         span=0,geometry=0,accepted=[],pending=None,status="running"))
+    def factor_page(self,u,v,state,guard,units=1):
+        """Persistent local factors, one coordinate or code per work unit.
+
+        Every valid translation maps at least one of the first miss+1
+        distinct codes. Enumerate these anchors without assuming a surviving
+        pair. The state is untrusted until independently certified.
+        """
+        if type(units) is not int or units<1:raise ValueError("units")
+        p=deepcopy(state) if state is not None else dict(row=0,index={},group=0,
+            anchor=0,seen=[],current=None,messages=[],alternatives=[])
+        identity=self._factor_identity(u,v)
+        if p.get("identity") not in (None,identity):raise ValueError("foreign factor cursor")
+        p["identity"]=identity
+        for _ in range(units):
+            guard()
+            if p["row"]<len(self.rows):
+                q,r=self.rows[p["row"]];p["row"]+=1
+                p["index"].setdefault(str(u*q+v*r),[]).append([q,r])
+                continue
+            if p["group"]==len(self.groups):break
+            g=self.groups[p["group"]];keys=sorted(p["index"],key=int)
+            if p["current"] is not None:
+                a=p["current"];x=g[len(a["fibers"])];pts=p["index"].get(str(x-a["C"]),[])
+                a["fibers"].append([x,pts]);a["missing"]+=not pts
+                if a["missing"]>self.miss:p["current"]=None
+                elif len(a["fibers"])==len(g):
+                    a["optional_omissions"]=self.miss-a.pop("missing")
+                    p["alternatives"].append(a);p["current"]=None
+                continue
+            if p["anchor"]==len(keys)*(self.miss+1):
+                if not p["alternatives"]:return None,None,True
+                p["messages"].append(sorted(p["alternatives"],key=lambda a:a["C"]))
+                p.update(group=p["group"]+1,anchor=0,seen=[],alternatives=[])
+                continue
+            i,j=divmod(p["anchor"],len(keys));p["anchor"]+=1
+            c=g[i]-int(keys[j])
+            if c not in p["seen"]:
+                p["seen"].append(c);p["current"]=dict(C=c,fibers=[],missing=0)
+        if p["group"]==len(self.groups):
+            return None,dict(U=u,V=v,messages=p["messages"]),True
+        return p,None,False
+    def validate(self,cp,guard=lambda:None):
+        s=unseal(cp)
+        if digest(encode(cp)) in self._terminal_certified:return s
+        if s.get("codec")!=3 or s.get("identity")!=self.identity:
+            raise ValueError("foreign enumeration checkpoint")
+        n=s["cursor"];a=s["accepted"]
+        if type(n) is not int or not 0<=n<=min(self.total,self.limit):
+            raise ValueError("cursor")
+        if any(type(s[k]) is not int or s[k]<0 for k in ("divisibility","span","geometry")):
+            raise ValueError("counters")
+        if not isinstance(a,list) or n!=len(a)+sum(s[k] for k in ("divisibility","span","geometry")):
+            raise ValueError("coverage mismatch")
+        last=-1
+        for item in a:
+            guard()
+            i,w=item
+            if type(i) is not int or not last<i<n:raise ValueError("candidate order")
+            last=i
+            u,v=self.pair(i)
+            if (w["U"],w["V"])!=(u,v) or len(w["messages"])!=len(self.groups):
+                raise ValueError("witness shape")
+            if self.physical:
+                expected_w=self.oracle_physical(u,v,guard)
+                if self.shared:
+                    if expected_w is None or not self.oracle_shared_exists(expected_w,guard):
+                        raise ValueError("accepted candidate has no global physical join")
+                    expected_w["association"]="shared_retained_code"
+                if w!=expected_w:raise ValueError("physical alternatives mismatch")
+                continue
+            for g,m in zip(self.groups,w["messages"]):
+                if sorted([x for x,q,r in m["coordinates"]]+m["omitted"])!=g or len(m["omitted"])>self.miss or any((q,r) not in self.rows or x!=m["C"]+u*q+v*r for x,q,r in m["coordinates"]):
+                    raise ValueError("invalid witness")
+        expected=("exhaustive_in_box" if a else "impossible_in_box") if n==self.total else "truncated" if n==self.limit else "running"
+        if s["status"]!=expected:raise ValueError("status mismatch")
+        certificate_key=digest(encode(cp))
+        # A terminal negative claim must account for rejected pairs too.
+        # This audit deliberately replays the finite prefix; a seal alone
+        # cannot establish mathematical completeness.
+        if expected!="running" and certificate_key not in self._terminal_certified:
+            accepted={i:w for i,w in a}
+            counts=dict(divisibility=0,span=0,geometry=0)
+            for i in range(n):
+                guard();u,v=self.pair(i)
+                if gcd(abs(u),abs(v)) not in self.scales:
+                    rejected=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
+                    if rejected is not None:raise ValueError("divisibility filter rejected a physical witness")
+                    counts["divisibility"]+=1
+                elif abs(u)*self.P+abs(v)*self.R<self.minspan:
+                    rejected=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
+                    if rejected is not None:raise ValueError("span filter rejected a physical witness")
+                    counts["span"]+=1
+                else:
+                    w=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
+                    if w is not None and self.physical and self.shared and not self.oracle_shared_exists(w,guard):
+                        w=None
+                    if w is None:counts["geometry"]+=1
+                    if self.physical and w is not None and self.shared:
+                        w["association"]="shared_retained_code"
+                    if self.physical:
+                        if w!=accepted.get(i):raise ValueError("terminal candidate coverage mismatch")
+                    elif (w is None)!=(i not in accepted):
+                        raise ValueError("terminal candidate coverage mismatch")
+                    continue
+                if i in accepted:raise ValueError("filtered candidate accepted")
+            if any(s[k]!=v for k,v in counts.items()):raise ValueError("terminal rejection counters mismatch")
+        pending=s["pending"]
+        if pending is not None:
+            if not self.physical or expected!="running":raise ValueError("unexpected pending association")
+            u,v=self.pair(n)
+            if pending.get("phase")=="factors":
+                if not isinstance(pending.get("state"),dict):raise ValueError("missing factor cursor")
+                self._validate_factor_state(u,v,pending["state"],guard)
+                return s
+            w=self.oracle_physical(u,v,guard)
+            if w is None:raise ValueError("pending impossible local factors")
+            w["association"]="shared_retained_code"
+            if pending["factors"]!=w:raise ValueError("pending factors mismatch")
+            if pending["page"] is not None:
+                page=unseal(pending["page"])
+                expected=digest(encode([self.identity,"shared_page_v1",w]))
+                if page.get("identity")!=expected or type(page.get("cursor")) is not int or type(page.get("total")) is not int or not 0<=page["cursor"]<=page["total"]:
+                    raise ValueError("pending association cursor mismatch")
+        if expected!="running":self._terminal_certified.add(certificate_key)
+        return s
+    def batch(self,cp,guard,units=1):
+        if type(units) is not int or units<1:raise ValueError("units")
+        guard();s=deepcopy(self.validate(cp,guard))
+        if s["status"]!="running":return cp,True
+        for _ in range(units):
+            if s["cursor"]>=min(self.total,self.limit):break
+            guard();i=s["cursor"];u,v=self.pair(i)
+            if gcd(abs(u),abs(v)) not in self.scales:s["divisibility"]+=1
+            elif abs(u)*self.P+abs(v)*self.R<self.minspan:s["span"]+=1
+            else:
+                if self.physical:
+                    p=s["pending"]
+                    if p is None or p.get("phase")=="factors":
+                        state,w,done=self.factor_page(u,v,None if p is None else p["state"],guard,units=1)
+                        if not done:
+                            s["pending"]=dict(phase="factors",state=state)
+                            continue
+                        s["pending"]=None
+                        if w is not None and self.shared:
+                            w["association"]="shared_retained_code"
+                            s["pending"]=dict(factors=w,page=None)
+                            continue
+                    else:
+                        w=p["factors"]
+                        page,branches,done=self.shared_page(w,p["page"],guard,units=1)
+                        if not branches and not done:
+                            p["page"]=page
+                            continue
+                        s["pending"]=None
+                        if not branches:w=None
+                else:
+                    w=self.physical_alternatives(u,v,guard) if self.physical else self.fit(u,v,guard)
+                if w is None:s["geometry"]+=1
+                else:s["accepted"].append([i,w])
+            s["cursor"]+=1
+        n=s["cursor"]
+        if n==self.total:s["status"]="exhaustive_in_box" if s["accepted"] else "impossible_in_box"
+        elif n==self.limit:s["status"]="truncated"
+        guard();return seal(s),s["status"]!="running"

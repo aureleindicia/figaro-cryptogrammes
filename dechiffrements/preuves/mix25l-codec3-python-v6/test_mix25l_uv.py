@@ -335,6 +335,21 @@ def anchor_guard_main():
         shared_result=shared_store.result(shared_cp)
         assert shared_result["accepted"] and all(w["association"]=="shared_retained_code" for i,w in shared_result["accepted"])
         stored_w=unseal(shared_cp)["accepted"][0][1]
+        inline_shared=EnumeratedUV(scope,shared_rows,points,bound=3,miss=0,physical=True,shared=True)
+        toy_fibers=[[10,[[0,0]]],[12,[[1,0]]],[13,[[0,1]]]]
+        toy_alt=lambda c:dict(C=c,optional_omissions=0,fibers=deepcopy(toy_fibers))
+        toy_w=dict(messages=[[toy_alt(0),toy_alt(1)],[toy_alt(2),toy_alt(3)]])
+        radix_cp,_,_=inline_shared.shared_page(toy_w,None,guard,units=1)
+        cursor_state=unseal(radix_cp)
+        assert cursor_state["cursor"]==1 and cursor_state["total"]==4
+        forged_cursor=deepcopy(cursor_state);forged_cursor["cursor"]+=1
+        try:inline_shared.shared_page(toy_w,seal(forged_cursor),guard,units=1)
+        except ValueError:pass
+        else:raise AssertionError("re-sealed inline association cursor accepted")
+        cold_cursor=EnumeratedUV(scope,shared_rows,points,bound=3,miss=0,physical=True,shared=True)
+        try:cold_cursor.shared_page(toy_w,seal(forged_cursor),guard,units=1)
+        except ValueError:pass
+        else:raise AssertionError("cold inline association cursor accepted")
         radix_cp,_,_=shared_store.shared_page(stored_w,None,guard,units=1)
         forged_radix=unseal(radix_cp);forged_radix["prefixes"][0][-1]+=1
         forged_radix["total"]*=forged_radix["prefixes"][0][-1]//(forged_radix["prefixes"][0][-1]-1)

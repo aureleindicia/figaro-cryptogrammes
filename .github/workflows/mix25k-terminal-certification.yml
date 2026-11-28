@@ -1,0 +1,21 @@
+name: MIX25k terminal certificate validation
+on:
+  push:
+    paths:
+      - "dechiffrements/preuves/mix25k-terminal-certification/**"
+      - ".github/workflows/mix25k-terminal-certification.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  numeric-physical-certification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run independent radix and terminal-certificate tests
+        working-directory: dechiffrements/preuves/mix25k-terminal-certification
+        run: python -B run_tests.py

@@ -1,0 +1,25 @@
+name: MIX25l scheduler integration synthetic
+on:
+  push:
+    branches: [mix25l-v6-scheduler-integration-20261128]
+    paths:
+      - "dechiffrements/preuves/mix25l-codec3-python-v6/test_scheduler_codec3.py"
+      - ".github/workflows/mix25l-scheduler-integration.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate actual scheduler with codec3 and independent oracle
+        working-directory: dechiffrements/preuves/mix25l-codec3-python-v6
+        run: |
+          sha256sum chatgpt_mix25l_uv.py test_scheduler_codec3.py ../thermal-scheduler-v5/scheduler.py
+          wc -c chatgpt_mix25l_uv.py test_scheduler_codec3.py ../thermal-scheduler-v5/scheduler.py
+          /usr/bin/time -v python -B test_scheduler_codec3.py

@@ -335,6 +335,39 @@ class EnumeratedUV(ResumableUV):
         if not isinstance(points,list) or len(points)!=desc[1]:raise ValueError("factor bucket count")
         return points
 
+    def _materialize_factor_witness(self,w,guard):
+        if not isinstance(w,dict):raise ValueError("physical factor witness")
+        if "messages" in w:return w
+        if self.factor_store is None or w.get("store_identity")!=self.identity:
+            raise ValueError("foreign factor page references")
+        refs=w.get("messages_refs")
+        if not isinstance(refs,list) or len(refs)!=len(self.groups):
+            raise ValueError("factor message page index")
+        messages=[]
+        for group_refs in refs:
+            if not isinstance(group_refs,list):raise ValueError("factor translation page index")
+            alternatives=[]
+            for h in group_refs:
+                guard();item=self.factor_store.get(h)
+                if not isinstance(item,dict):raise ValueError("factor translation block")
+                fibers=item.get("fibers")
+                if not isinstance(fibers,list):raise ValueError("factor fiber block")
+                expanded=[]
+                for code,desc in fibers:
+                    if desc is None:points=[]
+                    else:
+                        if not isinstance(desc,list) or len(desc)!=2:raise ValueError("factor fiber descriptor")
+                        points=self.factor_store.get(desc[0])
+                        if not isinstance(points,list) or len(points)!=desc[1]:raise ValueError("factor fiber block count")
+                    expanded.append([code,points])
+                item=dict(item,fibers=expanded)
+                alternatives.append(item)
+            alternatives.sort(key=lambda item:item["C"])
+            messages.append(alternatives)
+        out=dict(U=w.get("U"),V=w.get("V"),messages=messages)
+        if "association" in w:out["association"]=w["association"]
+        return out
+
     def _validate_factor_state(self,u,v,p,guard):
         if not isinstance(p,dict) or p.get("identity") not in (None,self._factor_identity(u,v)):
             raise ValueError("foreign factor cursor")
@@ -381,23 +414,37 @@ class EnumeratedUV(ResumableUV):
             fibers=current.get("fibers");missing=current.get("missing")
             if not isinstance(fibers,list) or not 0<=len(fibers)<=len(self.groups[group]):
                 raise ValueError("factor in-flight fibers")
-            if type(missing) is not int or missing!=sum(not pts for x,pts in fibers):
+            if type(missing) is not int or missing!=sum(
+                    (desc is None) if self.factor_store is not None else (not pts)
+                    for x,pts in fibers for desc in ([pts] if self.factor_store is not None else [None])):
                 raise ValueError("factor in-flight omissions")
             for j,item in enumerate(fibers):
                 if not isinstance(item,list) or len(item)!=2 or item[0]!=self.groups[group][j]:
                     raise ValueError("factor in-flight code order")
-                if item[1]!=self._factor_points(p,str(item[0]-current["C"]),guard):
-                    raise ValueError("factor in-flight fiber mismatch")
-        alternatives=p.get("alternatives")
-        if not isinstance(alternatives,list):raise ValueError("factor alternatives")
-        for item in alternatives:
-            if not isinstance(item,dict) or type(item.get("C")) is not int:
-                raise ValueError("factor alternative shape")
-            fibers=item.get("fibers")
-            if not isinstance(fibers,list) or len(fibers)!=len(self.groups[group]):
-                raise ValueError("factor alternative coverage")
-            if item.get("optional_omissions")!=self.miss-sum(not pts for x,pts in fibers):
-                raise ValueError("factor alternative omission budget")
+                expected_key=str(item[0]-current["C"])
+                if self.factor_store is None:
+                    if item[1]!=self._factor_points(p,expected_key,guard):raise ValueError("factor in-flight fiber mismatch")
+                elif item[1]!=p["index_refs"].get(expected_key):
+                    raise ValueError("factor in-flight fiber reference mismatch")
+        if self.factor_store is None:
+            alternatives=p.get("alternatives")
+            if not isinstance(alternatives,list):raise ValueError("factor alternatives")
+            for item in alternatives:
+                if not isinstance(item,dict) or type(item.get("C")) is not int:
+                    raise ValueError("factor alternative shape")
+                fibers=item.get("fibers")
+                if not isinstance(fibers,list) or len(fibers)!=len(self.groups[group]):
+                    raise ValueError("factor alternative coverage")
+                if item.get("optional_omissions")!=self.miss-sum(not pts for x,pts in fibers):
+                    raise ValueError("factor alternative omission budget")
+        else:
+            alternatives_refs=p.get("alternatives_refs");messages_refs=p.get("messages_refs")
+            if not isinstance(alternatives_refs,list) or not isinstance(messages_refs,list) or len(messages_refs)!=group:
+                raise ValueError("factor alternative page references")
+            if any(not isinstance(h,str) or len(h)!=64 for h in alternatives_refs):
+                raise ValueError("factor alternative block reference")
+            if any(not isinstance(refs,list) or not refs or any(not isinstance(h,str) or len(h)!=64 for h in refs) for refs in messages_refs):
+                raise ValueError("completed factor message references")
         return True
 
     def _validate_physical_factors(self,u,v,w,guard):
@@ -408,6 +455,7 @@ class EnumeratedUV(ResumableUV):
         association cursor is pending repeated the entire projection and
         translation search on every batch, defeating factor_page().
         """
+        w=self._materialize_factor_witness(w,guard)
         if not isinstance(w,dict) or (w.get("U"),w.get("V"))!=(u,v):
             raise ValueError("physical factor identity")
         messages=w.get("messages")
@@ -468,8 +516,9 @@ class EnumeratedUV(ResumableUV):
         """
         if type(units) is not int or units<1:raise ValueError("units")
         identity=digest(encode([self.identity,"shared_page_v1",w]))
+        expanded=self._materialize_factor_witness(w,guard)
         choices=[]
-        for ms in w["messages"]:
+        for ms in expanded["messages"]:
             local=[]
             for m in ms:
                 guard()
@@ -519,7 +568,11 @@ class EnumeratedUV(ResumableUV):
         p=deepcopy(state) if state is not None else dict(row=0,
             index={} if self.factor_store is None else None,
             index_refs={} if self.factor_store is not None else None,keys=[],group=0,
-            anchor=0,seen=[],current=None,messages=[],alternatives=[])
+            anchor=0,seen=[],current=None,
+            messages=[] if self.factor_store is None else None,
+            alternatives=[] if self.factor_store is None else None,
+            messages_refs=[] if self.factor_store is not None else None,
+            alternatives_refs=[] if self.factor_store is not None else None)
         identity=self._factor_identity(u,v)
         if p.get("identity") not in (None,identity):raise ValueError("foreign factor cursor")
         p["identity"]=identity
@@ -541,24 +594,38 @@ class EnumeratedUV(ResumableUV):
             if p["group"]==len(self.groups):break
             g=self.groups[p["group"]];keys=self._factor_index_keys(p)
             if p["current"] is not None:
-                a=p["current"];x=g[len(a["fibers"])];pts=self._factor_points(p,str(x-a["C"]),guard)
-                a["fibers"].append([x,pts]);a["missing"]+=not pts
+                a=p["current"];x=g[len(a["fibers"])];key=str(x-a["C"])
+                if self.factor_store is None:
+                    pts=self._factor_points(p,key,guard);fiber=pts;missing=not pts
+                else:
+                    fiber=p["index_refs"].get(key);missing=fiber is None
+                a["fibers"].append([x,fiber]);a["missing"]+=missing
                 if a["missing"]>self.miss:p["current"]=None
                 elif len(a["fibers"])==len(g):
                     a["optional_omissions"]=self.miss-a.pop("missing")
-                    p["alternatives"].append(a);p["current"]=None
+                    if self.factor_store is None:p["alternatives"].append(a)
+                    else:p["alternatives_refs"].append(self.factor_store.put(a))
+                    p["current"]=None
                 continue
             if p["anchor"]==len(keys)*(self.miss+1):
-                if not p["alternatives"]:return None,None,True
-                p["messages"].append(sorted(p["alternatives"],key=lambda a:a["C"]))
-                p.update(group=p["group"]+1,anchor=0,seen=[],alternatives=[])
+                if self.factor_store is None:
+                    if not p["alternatives"]:return None,None,True
+                    p["messages"].append(sorted(p["alternatives"],key=lambda a:a["C"]))
+                    p.update(group=p["group"]+1,anchor=0,seen=[],alternatives=[])
+                else:
+                    if not p["alternatives_refs"]:return None,None,True
+                    p["messages_refs"].append(list(p["alternatives_refs"]))
+                    p.update(group=p["group"]+1,anchor=0,seen=[],alternatives_refs=[])
                 continue
             i,j=divmod(p["anchor"],len(keys));p["anchor"]+=1
             c=g[i]-int(keys[j])
             if c not in p["seen"]:
                 p["seen"].append(c);p["current"]=dict(C=c,fibers=[],missing=0)
         if p["group"]==len(self.groups):
-            return None,dict(U=u,V=v,messages=p["messages"]),True
+            if self.factor_store is None:
+                return None,dict(U=u,V=v,messages=p["messages"]),True
+            return None,dict(U=u,V=v,messages_refs=p["messages_refs"],
+                             store_identity=self.identity),True
         return p,None,False
     def validate(self,cp,guard=lambda:None):
         s=unseal(cp)
@@ -579,9 +646,13 @@ class EnumeratedUV(ResumableUV):
             if type(i) is not int or not last<i<n:raise ValueError("candidate order")
             last=i
             u,v=self.pair(i)
-            if (w["U"],w["V"])!=(u,v) or len(w["messages"])!=len(self.groups):
-                raise ValueError("witness shape")
+            if (w["U"],w["V"])!=(u,v):raise ValueError("witness identity")
             if self.physical:
+                if self.factor_store is not None and "messages_refs" in w:
+                    if w.get("store_identity")!=self.identity or len(w["messages_refs"])!=len(self.groups):
+                        raise ValueError("paged witness shape")
+                elif not isinstance(w.get("messages"),list) or len(w["messages"])!=len(self.groups):
+                    raise ValueError("witness shape")
                 # Running checkpoints receive a bounded structural check.
                 # The independent anchor-free oracle is reserved for the
                 # terminal certificate below; replaying it for every already
@@ -590,6 +661,7 @@ class EnumeratedUV(ResumableUV):
                 if self.shared and w.get("association")!="shared_retained_code":
                     raise ValueError("accepted candidate association mode")
                 continue
+            if len(w.get("messages",[]))!=len(self.groups):raise ValueError("witness shape")
             for g,m in zip(self.groups,w["messages"]):
                 if sorted([x for x,q,r in m["coordinates"]]+m["omitted"])!=g or len(m["omitted"])>self.miss or any((q,r) not in self.rows or x!=m["C"]+u*q+v*r for x,q,r in m["coordinates"]):
                     raise ValueError("invalid witness")
@@ -620,7 +692,9 @@ class EnumeratedUV(ResumableUV):
                     if self.physical and w is not None and self.shared:
                         w["association"]="shared_retained_code"
                     if self.physical:
-                        if w!=accepted.get(i):raise ValueError("terminal candidate coverage mismatch")
+                        stored=accepted.get(i)
+                        if stored is not None:stored=self._materialize_factor_witness(stored,guard)
+                        if w!=stored:raise ValueError("terminal candidate coverage mismatch")
                     elif (w is None)!=(i not in accepted):
                         raise ValueError("terminal candidate coverage mismatch")
                     continue
@@ -684,3 +758,10 @@ class EnumeratedUV(ResumableUV):
         if n==self.total:s["status"]="exhaustive_in_box" if s["accepted"] else "impossible_in_box"
         elif n==self.limit:s["status"]="truncated"
         guard();return seal(s),s["status"]!="running"
+
+    def result(self,cp):
+        s=deepcopy(self.validate(cp))
+        if self.physical and self.factor_store is not None:
+            for item in s["accepted"]:
+                item[1]=self._materialize_factor_witness(item[1],lambda:None)
+        return s

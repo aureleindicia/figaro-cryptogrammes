@@ -1,0 +1,14 @@
+name: Landais 1861 public Kardecpedia download
+on:
+  push:
+    branches: [figaro-aim-landais-1861-20261128]
+    paths:
+      - '.github/workflows/figaro-landais-1861-kardec.yml'
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: command -v pdftoppm || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-032-landais-1861/acquire-kardec.py

@@ -1,0 +1,15 @@
+name: Figaro Brachet complete nine-token physical codebook roundtrip
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-numeric-complete-nine.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/numeric_complete_nine_verify.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/numeric_complete_nine_verify.py

@@ -1,0 +1,14 @@
+name: Figaro numeric digit alphabet gate 20261128
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-digit-gate.yml'
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/digit_alphabet_gate.py

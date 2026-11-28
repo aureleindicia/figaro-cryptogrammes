@@ -1,0 +1,15 @@
+name: External exact numeric witnesses
+on:
+  push:
+    branches: [figaro-028-independent-witness-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/external_witness.py'
+      - '.github/workflows/figaro-028-witness.yml'
+permissions:
+  contents: read
+jobs:
+  locate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/external_witness.py

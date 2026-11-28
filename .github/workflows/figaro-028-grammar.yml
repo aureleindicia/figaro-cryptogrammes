@@ -1,0 +1,15 @@
+name: Historical grammar suffix model
+on:
+  push:
+    branches: [figaro-028-independent-witness-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/brunswik_grammar.py'
+      - '.github/workflows/figaro-028-grammar.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/brunswik_grammar.py

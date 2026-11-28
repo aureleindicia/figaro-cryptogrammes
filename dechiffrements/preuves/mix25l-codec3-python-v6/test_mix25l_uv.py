@@ -60,18 +60,19 @@ def main():
                     solver.oracle_fit=lambda *args:(_ for _ in ()).throw(AssertionError("terminal prefix replayed"))
                     solver.validate(cp)
                     cold=EnumeratedUV(scope,rows,points,bound=3,miss=miss)
+                    terminal_base=deepcopy(unseal(cp))
                     if s["accepted"]:
-                        forged=deepcopy(unseal(cp))
+                        forged=deepcopy(terminal_base)
                         forged["accepted"][0][1]["messages"][0]["coordinates"][0][0]=float(
                             forged["accepted"][0][1]["messages"][0]["coordinates"][0][0])
                         try:cold.validate(seal(forged),guard)
                         except ValueError:pass
                         else:raise AssertionError("re-sealed non-integral witness accepted")
-                        forged=deepcopy(unseal(cp));forged["accepted"][0][1]=None
+                        forged=deepcopy(terminal_base);forged["accepted"][0][1]=None
                         try:cold.validate(seal(forged),guard)
                         except ValueError:pass
                         else:raise AssertionError("re-sealed empty accepted witness accepted")
-                    forged=deepcopy(unseal(cp));forged["cert_cursor"]=float(forged["cursor"])
+                    forged=deepcopy(terminal_base);forged["cert_cursor"]=float(forged["cursor"])
                     try:cold.validate(seal(forged),guard)
                     except ValueError:pass
                     else:raise AssertionError("re-sealed non-integer certificate cursor accepted")

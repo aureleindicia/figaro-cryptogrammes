@@ -1,0 +1,8 @@
+# Brachet, Dictionnaire chiffré, Garnier, Paris, 1851; Google Books volume b6NAAAAAcAAJ.
+# Exact edition and last printed page verified visually against two original page images, 2026-11-28.
+# Source: https://books.google.fr/books?id=b6NAAAAAcAAJ&pg=PA301
+# Folio 301 has ZOO (51836), ZZ (51851), and the word FIN.
+# These are printed code labels, not inferred page/rank coordinates.
+# image_local_path	printed_page	printed_entry	printed_headword	last_number_of_edition	image_bytes	image_sha256	visual_end_marker
+experiments/book11_brachet_anchors/Brachet1851-301.png	301	51851	Zz-	51851	24972	048fea81689121795f662ffc8eb37f7670fb8b20cb6a8b658bb434ed322f8bf7	FIN
+experiments/book11_brachet/Brachet1851-300.png	300	51822	Zigzag	0	46780	5dd4bb4de4e11c778aca8f0451fb05cd25cb97f847e34c161527dc5e57cf73c2	CONTINUES

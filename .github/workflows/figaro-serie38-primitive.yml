@@ -1,0 +1,19 @@
+name: Series 38 primitive nonunit historical search
+on:
+  push:
+    branches: [figaro-historical-affine-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-026-serie38/serie38.py'
+      - '.github/workflows/figaro-serie38-primitive.yml'
+jobs:
+  historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Search actual historical ads
+        working-directory: dechiffrements/preuves/campagne-026-serie38/
+        run: /usr/bin/time -v python -B serie38.py

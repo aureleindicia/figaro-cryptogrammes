@@ -1,0 +1,839 @@
+{
+  "numeric": [
+    {
+      "orientation": 1,
+      "train_ads": 9,
+      "held_ads": 23,
+      "min_slots_training": 2072,
+      "min_slots_full": 4218,
+      "anchor_count": 11,
+      "feasible_partial_assignments": 23040,
+      "best": 11,
+      "winners": 36,
+      "survive_held_capacity": 36,
+      "conditional_predictions": [
+        {
+          "coord": [
+            10,
+            23
+          ],
+          "new_code": true,
+          "count": 687,
+          "source_intervals": [
+            [
+              12145,
+              12987
+            ]
+          ],
+          "documented_entries": [
+            [
+              12984,
+              "Aim-"
+            ],
+            [
+              12987,
+              "Aimant"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            10,
+            25
+          ],
+          "new_code": true,
+          "count": 687,
+          "source_intervals": [
+            [
+              12147,
+              12989
+            ]
+          ],
+          "documented_entries": [
+            [
+              12984,
+              "Aim-"
+            ],
+            [
+              12987,
+              "Aimant"
+            ],
+            [
+              12989,
+              "Aimatiser"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            55,
+            15
+          ],
+          "new_code": true,
+          "count": 1042,
+          "source_intervals": [
+            [
+              13236,
+              14623
+            ]
+          ],
+          "documented_entries": [
+            [
+              14623,
+              "Attel-"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            496,
+            9
+          ],
+          "new_code": true,
+          "count": 2768,
+          "source_intervals": [
+            [
+              36249,
+              39964
+            ]
+          ],
+          "documented_entries": [
+            [
+              39962,
+              "Pens-"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            695,
+            21
+          ],
+          "new_code": true,
+          "count": 1282,
+          "source_intervals": [
+            [
+              48199,
+              49883
+            ]
+          ],
+          "documented_entries": [
+            [
+              49883,
+              "Vénerie"
+            ]
+          ]
+        }
+      ],
+      "conditional_extra": [
+        {
+          "coord": [
+            648,
+            21
+          ],
+          "source_code": 47977,
+          "compatible": 36,
+          "witnesses": [
+            "18860721-90"
+          ]
+        },
+        {
+          "coord": [
+            648,
+            35
+          ],
+          "source_code": 47993,
+          "compatible": 36,
+          "witnesses": [
+            "18860717-90",
+            "18860721-90",
+            "18860808-90"
+          ]
+        },
+        {
+          "coord": [
+            695,
+            21
+          ],
+          "source_code": 49883,
+          "compatible": 36,
+          "witnesses": [
+            "18860731-90"
+          ]
+        },
+        {
+          "coord": [
+            695,
+            21
+          ],
+          "source_code": 49926,
+          "compatible": 0,
+          "witnesses": [
+            "18860731-90"
+          ]
+        },
+        {
+          "coord": [
+            624,
+            25
+          ],
+          "source_code": 47275,
+          "compatible": 18,
+          "witnesses": [
+            "18860717-90"
+          ]
+        }
+      ],
+      "local_gap_certificates": [
+        {
+          "a": [
+            648,
+            14
+          ],
+          "b": [
+            648,
+            21
+          ],
+          "source_gap": 7,
+          "cipher_gap": 7,
+          "minimum_omissions": 0,
+          "possible": true
+        },
+        {
+          "a": [
+            648,
+            14
+          ],
+          "b": [
+            648,
+            35
+          ],
+          "source_gap": 21,
+          "cipher_gap": 21,
+          "minimum_omissions": 0,
+          "possible": true
+        },
+        {
+          "a": [
+            695,
+            36
+          ],
+          "b": [
+            695,
+            21
+          ],
+          "source_gap": -15,
+          "cipher_gap": 15,
+          "minimum_omissions": -30,
+          "possible": false
+        },
+        {
+          "a": [
+            624,
+            24
+          ],
+          "b": [
+            624,
+            25
+          ],
+          "source_gap": 1,
+          "cipher_gap": 1,
+          "minimum_omissions": 0,
+          "possible": true
+        }
+      ]
+    },
+    {
+      "orientation": -1,
+      "train_ads": 9,
+      "held_ads": 23,
+      "min_slots_training": 2072,
+      "min_slots_full": 4218,
+      "anchor_count": 11,
+      "feasible_partial_assignments": 23040,
+      "best": 11,
+      "winners": 36,
+      "survive_held_capacity": 36,
+      "conditional_predictions": [
+        {
+          "coord": [
+            10,
+            23
+          ],
+          "new_code": true,
+          "count": 1037,
+          "source_intervals": [
+            [
+              12987,
+              14468
+            ]
+          ],
+          "documented_entries": [
+            [
+              12987,
+              "Aimant"
+            ],
+            [
+              12989,
+              "Aimatiser"
+            ],
+            [
+              12991,
+              "Aimer"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            10,
+            25
+          ],
+          "new_code": true,
+          "count": 1037,
+          "source_intervals": [
+            [
+              12985,
+              14466
+            ]
+          ],
+          "documented_entries": [
+            [
+              12987,
+              "Aimant"
+            ],
+            [
+              12989,
+              "Aimatiser"
+            ],
+            [
+              12991,
+              "Aimer"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            55,
+            15
+          ],
+          "new_code": true,
+          "count": 3219,
+          "source_intervals": [
+            [
+              14634,
+              18999
+            ]
+          ],
+          "documented_entries": [
+            [
+              14895,
+              "Avec"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            496,
+            9
+          ],
+          "new_code": true,
+          "count": 3792,
+          "source_intervals": [
+            [
+              39964,
+              46246
+            ]
+          ],
+          "documented_entries": [
+            [
+              39965,
+              "Pensée"
+            ],
+            [
+              39966,
+              "Penser"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            695,
+            21
+          ],
+          "new_code": true,
+          "count": 152,
+          "source_intervals": [
+            [
+              49926,
+              51214
+            ]
+          ],
+          "documented_entries": []
+        }
+      ],
+      "conditional_extra": [
+        {
+          "coord": [
+            648,
+            21
+          ],
+          "source_code": 47977,
+          "compatible": 0,
+          "witnesses": [
+            "18860721-90"
+          ]
+        },
+        {
+          "coord": [
+            648,
+            35
+          ],
+          "source_code": 47993,
+          "compatible": 0,
+          "witnesses": [
+            "18860717-90",
+            "18860721-90",
+            "18860808-90"
+          ]
+        },
+        {
+          "coord": [
+            695,
+            21
+          ],
+          "source_code": 49883,
+          "compatible": 0,
+          "witnesses": [
+            "18860731-90"
+          ]
+        },
+        {
+          "coord": [
+            695,
+            21
+          ],
+          "source_code": 49926,
+          "compatible": 36,
+          "witnesses": [
+            "18860731-90"
+          ]
+        },
+        {
+          "coord": [
+            624,
+            25
+          ],
+          "source_code": 47275,
+          "compatible": 0,
+          "witnesses": [
+            "18860717-90"
+          ]
+        }
+      ],
+      "local_gap_certificates": [
+        {
+          "a": [
+            648,
+            14
+          ],
+          "b": [
+            648,
+            21
+          ],
+          "source_gap": -7,
+          "cipher_gap": 7,
+          "minimum_omissions": -14,
+          "possible": false
+        },
+        {
+          "a": [
+            648,
+            14
+          ],
+          "b": [
+            648,
+            35
+          ],
+          "source_gap": -21,
+          "cipher_gap": 21,
+          "minimum_omissions": -42,
+          "possible": false
+        },
+        {
+          "a": [
+            695,
+            36
+          ],
+          "b": [
+            695,
+            21
+          ],
+          "source_gap": 15,
+          "cipher_gap": 15,
+          "minimum_omissions": 0,
+          "possible": true
+        },
+        {
+          "a": [
+            624,
+            24
+          ],
+          "b": [
+            624,
+            25
+          ],
+          "source_gap": -1,
+          "cipher_gap": 1,
+          "minimum_omissions": -2,
+          "possible": false
+        }
+      ]
+    }
+  ],
+  "no1": [
+    {
+      "orientation": 1,
+      "train_ads": 37,
+      "held_ads": 12,
+      "min_slots_training": 6093,
+      "min_slots_full": 6819,
+      "anchor_count": 6,
+      "feasible_partial_assignments": 192,
+      "best": 6,
+      "winners": 6,
+      "survive_held_capacity": 6,
+      "conditional_predictions": [
+        {
+          "coord": [
+            33,
+            2
+          ],
+          "new_code": false,
+          "count": 103,
+          "source_intervals": [
+            [
+              14744,
+              14867
+            ]
+          ],
+          "documented_entries": []
+        },
+        {
+          "coord": [
+            388,
+            8
+          ],
+          "new_code": false,
+          "count": 12,
+          "source_intervals": [
+            [
+              51518,
+              51531
+            ]
+          ],
+          "documented_entries": [
+            [
+              51518,
+              "Voisin"
+            ],
+            [
+              51521,
+              "Voisine"
+            ],
+            [
+              51524,
+              "Voiture"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            391,
+            25
+          ],
+          "new_code": false,
+          "count": 205,
+          "source_intervals": [
+            [
+              51594,
+              51851
+            ]
+          ],
+          "documented_entries": [
+            [
+              51594,
+              "Voué"
+            ],
+            [
+              51595,
+              "Vouée"
+            ],
+            [
+              51598,
+              "Vouloir"
+            ],
+            [
+              51612,
+              "Vous"
+            ]
+          ]
+        }
+      ],
+      "conditional_extra": [
+        {
+          "coord": [
+            388,
+            8
+          ],
+          "source_code": 51524,
+          "compatible": 6,
+          "witnesses": [
+            "18930706",
+            "18930709"
+          ]
+        },
+        {
+          "coord": [
+            391,
+            25
+          ],
+          "source_code": 51598,
+          "compatible": 6,
+          "witnesses": [
+            "18930706",
+            "18930725"
+          ]
+        },
+        {
+          "coord": [
+            271,
+            12
+          ],
+          "source_code": 39965,
+          "compatible": 6,
+          "witnesses": [
+            "18931228"
+          ]
+        }
+      ],
+      "local_gap_certificates": [
+        {
+          "a": [
+            388,
+            4
+          ],
+          "b": [
+            388,
+            8
+          ],
+          "source_gap": 9,
+          "cipher_gap": 4,
+          "minimum_omissions": 5,
+          "possible": true
+        },
+        {
+          "a": [
+            391,
+            23
+          ],
+          "b": [
+            391,
+            25
+          ],
+          "source_gap": 6,
+          "cipher_gap": 2,
+          "minimum_omissions": 4,
+          "possible": true
+        }
+      ]
+    },
+    {
+      "orientation": -1,
+      "train_ads": 37,
+      "held_ads": 12,
+      "min_slots_training": 6093,
+      "min_slots_full": 6819,
+      "anchor_count": 6,
+      "feasible_partial_assignments": 192,
+      "best": 6,
+      "winners": 6,
+      "survive_held_capacity": 6,
+      "conditional_predictions": [
+        {
+          "coord": [
+            33,
+            2
+          ],
+          "new_code": false,
+          "count": 2561,
+          "source_intervals": [
+            [
+              14933,
+              18487
+            ]
+          ],
+          "documented_entries": []
+        },
+        {
+          "coord": [
+            388,
+            8
+          ],
+          "new_code": false,
+          "count": 15777,
+          "source_intervals": [
+            [
+              26831,
+              51499
+            ]
+          ],
+          "documented_entries": [
+            [
+              35846,
+              "Lundi"
+            ],
+            [
+              39962,
+              "Pens-"
+            ],
+            [
+              39965,
+              "Pensée"
+            ],
+            [
+              39966,
+              "Penser"
+            ],
+            [
+              46653,
+              "Samedi"
+            ],
+            [
+              47274,
+              "Seul"
+            ],
+            [
+              47275,
+              "Seule"
+            ],
+            [
+              47276,
+              "Seulement"
+            ],
+            [
+              47969,
+              "Supplier"
+            ],
+            [
+              47977,
+              "Supposer"
+            ],
+            [
+              47993,
+              "Surannée"
+            ],
+            [
+              49883,
+              "Vénerie"
+            ],
+            [
+              49899,
+              "Venir"
+            ],
+            [
+              51255,
+              "Vie"
+            ],
+            [
+              51266,
+              "Viendrai"
+            ]
+          ]
+        },
+        {
+          "coord": [
+            391,
+            25
+          ],
+          "new_code": false,
+          "count": 33,
+          "source_intervals": [
+            [
+              51554,
+              51589
+            ]
+          ],
+          "documented_entries": []
+        }
+      ],
+      "conditional_extra": [
+        {
+          "coord": [
+            388,
+            8
+          ],
+          "source_code": 51524,
+          "compatible": 0,
+          "witnesses": [
+            "18930706",
+            "18930709"
+          ]
+        },
+        {
+          "coord": [
+            391,
+            25
+          ],
+          "source_code": 51598,
+          "compatible": 0,
+          "witnesses": [
+            "18930706",
+            "18930725"
+          ]
+        },
+        {
+          "coord": [
+            271,
+            12
+          ],
+          "source_code": 39965,
+          "compatible": 6,
+          "witnesses": [
+            "18931228"
+          ]
+        }
+      ],
+      "local_gap_certificates": [
+        {
+          "a": [
+            388,
+            4
+          ],
+          "b": [
+            388,
+            8
+          ],
+          "source_gap": -9,
+          "cipher_gap": 4,
+          "minimum_omissions": -13,
+          "possible": false
+        },
+        {
+          "a": [
+            391,
+            23
+          ],
+          "b": [
+            391,
+            25
+          ],
+          "source_gap": -6,
+          "cipher_gap": 2,
+          "minimum_omissions": -8,
+          "possible": false
+        }
+      ]
+    }
+  ],
+  "limits": "Deletion-only subsequence on minimum-size page layout. Unknown lexical labels; all anchors and extra glosses retrospective and conditional. Predicted rank domains from training layout, not unique full page layout. No source attribution."
+}

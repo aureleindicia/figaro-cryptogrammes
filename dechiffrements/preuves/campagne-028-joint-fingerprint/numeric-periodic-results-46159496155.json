@@ -1,0 +1,465 @@
+{
+  "actual_source_entries_not_verified": true,
+  "input_files": {
+    "5225-444-transcriptions.tsv": {
+      "sha256": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a",
+      "size": 2572
+    },
+    "77-90-transcriptions.tsv": {
+      "sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68",
+      "size": 6300
+    }
+  },
+  "limitations": "Phases derived only from significant 5-digit tokens, not original mixed 4/5 length fields. Four periods tested, no historical proof of alternating key. Bounds and 1-9 morphology necessary but do not validate actual Brachet entries. A successful periodic model is not a plaintext decipherment. May produce many false positives. Distinct keyword conventions and codebook derivatives remain untested.",
+  "model": "five-significant-digit codes, 1..9 printed label 12111..51851, additive offsets alternating by code token count, phase restart each notice",
+  "one_notice_tests": [
+    {
+      "id": "18860721-90",
+      "periods": [
+        {
+          "common_keys_per_phase": [
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18860721-90",
+              "keys_per_phase": [
+                0
+              ],
+              "token_count": 10
+            }
+          ],
+          "period": 1,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            2691
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            [
+              20120,
+              20121,
+              20122,
+              20123
+            ]
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18860721-90",
+              "keys_per_phase": [
+                0,
+                2691
+              ],
+              "token_count": 10
+            }
+          ],
+          "period": 2,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            2809,
+            3640
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            [
+              13020,
+              13021,
+              13023,
+              13024
+            ],
+            [
+              17909,
+              17910,
+              17911,
+              17913
+            ]
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18860721-90",
+              "keys_per_phase": [
+                0,
+                2809,
+                3640
+              ],
+              "token_count": 10
+            }
+          ],
+          "period": 3,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            6834,
+            8520,
+            11736
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            [
+              18270,
+              18271,
+              18272,
+              18273
+            ],
+            [
+              14823,
+              14824,
+              14825,
+              14826
+            ],
+            [
+              7170,
+              7171,
+              7172,
+              7173
+            ]
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18860721-90",
+              "keys_per_phase": [
+                0,
+                6834,
+                8520,
+                11736
+              ],
+              "token_count": 10
+            }
+          ],
+          "period": 4,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        }
+      ]
+    }
+  ],
+  "pair_tests": [
+    {
+      "ids": [
+        "18790703-5225",
+        "18790724-5225"
+      ],
+      "period_results": [
+        {
+          "common_keys_per_phase": [
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18790703-5225",
+              "keys_per_phase": [
+                0
+              ],
+              "token_count": 14
+            },
+            {
+              "all_phases_feasible": false,
+              "id": "18790724-5225",
+              "keys_per_phase": [
+                0
+              ],
+              "token_count": 10
+            }
+          ],
+          "period": 1,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18790703-5225",
+              "keys_per_phase": [
+                0,
+                0
+              ],
+              "token_count": 14
+            },
+            {
+              "all_phases_feasible": false,
+              "id": "18790724-5225",
+              "keys_per_phase": [
+                0,
+                0
+              ],
+              "token_count": 10
+            }
+          ],
+          "period": 2,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            0,
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            [],
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18790703-5225",
+              "keys_per_phase": [
+                2632,
+                0,
+                0
+              ],
+              "token_count": 14
+            },
+            {
+              "all_phases_feasible": false,
+              "id": "18790724-5225",
+              "keys_per_phase": [
+                0,
+                765,
+                9206
+              ],
+              "token_count": 10
+            }
+          ],
+          "period": 3,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            [],
+            [],
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18790703-5225",
+              "keys_per_phase": [
+                0,
+                0,
+                3060,
+                2688
+              ],
+              "token_count": 14
+            },
+            {
+              "all_phases_feasible": false,
+              "id": "18790724-5225",
+              "keys_per_phase": [
+                9768,
+                0,
+                0,
+                14865
+              ],
+              "token_count": 10
+            }
+          ],
+          "period": 4,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        }
+      ]
+    },
+    {
+      "ids": [
+        "18860721-90",
+        "18860731-90"
+      ],
+      "period_results": [
+        {
+          "common_keys_per_phase": [
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18860721-90",
+              "keys_per_phase": [
+                0
+              ],
+              "token_count": 10
+            },
+            {
+              "all_phases_feasible": false,
+              "id": "18860731-90",
+              "keys_per_phase": [
+                0
+              ],
+              "token_count": 15
+            }
+          ],
+          "period": 1,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18860721-90",
+              "keys_per_phase": [
+                0,
+                2691
+              ],
+              "token_count": 10
+            },
+            {
+              "all_phases_feasible": false,
+              "id": "18860731-90",
+              "keys_per_phase": [
+                0,
+                0
+              ],
+              "token_count": 15
+            }
+          ],
+          "period": 2,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            0,
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            [],
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18860721-90",
+              "keys_per_phase": [
+                0,
+                2809,
+                3640
+              ],
+              "token_count": 10
+            },
+            {
+              "all_phases_feasible": false,
+              "id": "18860731-90",
+              "keys_per_phase": [
+                2187,
+                0,
+                0
+              ],
+              "token_count": 15
+            }
+          ],
+          "period": 3,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        },
+        {
+          "common_keys_per_phase": [
+            0,
+            0,
+            1013,
+            0
+          ],
+          "first_examples_of_shared_offsets": [
+            [],
+            [],
+            [
+              17685,
+              17687,
+              17688,
+              17689
+            ],
+            []
+          ],
+          "per_notice": [
+            {
+              "all_phases_feasible": false,
+              "id": "18860721-90",
+              "keys_per_phase": [
+                0,
+                6834,
+                8520,
+                11736
+              ],
+              "token_count": 10
+            },
+            {
+              "all_phases_feasible": false,
+              "id": "18860731-90",
+              "keys_per_phase": [
+                0,
+                1923,
+                1350,
+                0
+              ],
+              "token_count": 15
+            }
+          ],
+          "period": 4,
+          "possible_key_tuples": 0,
+          "shared_periodic_key_feasible": false
+        }
+      ]
+    }
+  ],
+  "periods_predeclared": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "rss_kib": 147560,
+  "source_label_capacity_upper_bound": 26119
+}

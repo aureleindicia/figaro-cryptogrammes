@@ -1,0 +1,561 @@
+{
+  "corpus_count": 53,
+  "known_y7_controls": 0,
+  "new_y7_targets": 3,
+  "non_y7_controls": 50,
+  "image_hashes": "verified from source files on runner",
+  "key": "Atbash 25 letters excluding W; ciphertext 3 maps to plaintext M",
+  "discovery_limit": "OCR is used only to rank candidates. No OCR-derived string is a decryption or proof. Every hit requires image review.",
+  "records": [
+    {
+      "image": "1882/18820107.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "PARC. Attends lundi ave¢ impatience, dites heure?\nA I1.M:Meyrcidetoutce Zt%ue vsavez fail pr.moi.575A4\n\no 15.28 de tout 114A27 406A9 & vs 46.766A2 tiche-\nrai de vous 419.5 543A1 souhaite pasde989. R.Y.",
+      "atbash_25_literal": "JZHX. Zffulvg nelvq zdu¢ qmjzfqulxu, vqfug ruehu?\nZ Q1.M:Mubhxqvufkefxu Af%eu dgzdua tzqn jh.mkq.575Z4\n\nk 15.28 vu fkef 114Z27 406Z9 & dg 46.766Z2 fqxru-\nhzq vu dkeg 419.5 54MZ1 gkerzqfu jzgvu989. H.B.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820120-AIM.jpg",
+      "muller_classification": "partiel_texte_publie",
+      "muller_systems": [
+        "AIM"
+      ],
+      "ocr": "{ L. 28 a 17pas 102 2x 437,0 serai 565,21 4 379,\ne 31 163 a 17 et 448 14 m 463 a 17 faites votre\npossible R. Y. :\n\nR ———————————— ————————————————————— i —————",
+      "atbash_25_literal": "{ N. 28 z 17jzg 102 2c 4M7,0 guhzq 565,21 4 M79,\nu M1 16M z 17 uf 448 14 m 46M z 17 tzqfug dkfhu\njkggqynu H. B. :\n\nH ———————————— ————————————————————— q —————",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820203-42.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "42 — 39886 n6 B756 19cm BTtt 3988b n6 Qidt thio bf\nsiboob ¢i5f nb {749¢hb 87 Bh{5{6 2688b 3m6cob.",
+      "atbash_25_literal": "42 — M9886 l6 Y756 19xm YFff M988y l6 Iqvf frqk yt\ngqykky ¢q5t ly {749¢ry 87 Yr{5{6 2688y Mm6xky.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820209-JN22.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "J. N. 22. Pas de voy. en a. T5. 100. 50. 13. 90.- 40.",
+      "atbash_25_literal": "P. L. 22. Jzg vu dkb. ul z. F5. 100. 50. 1M. 90.- 40.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820211.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "M045712n2;12 d85n6jj58;n7 128, 19n5jidn78n.",
+      "atbash_25_literal": "M045712l2;12 v85l6pp58;l7 128, 19l5pqvl78l.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820216-AIM.jpg",
+      "muller_classification": "partiel_texte_publie",
+      "muller_systems": [
+        "AIM"
+      ],
+      "ocr": "AI M.vs406 a7 b4ll a 6 m 353.12 b 401 2 19 d\n535'5. 25 m 575 a 4 b 15 a 28 x 61. 21 r 534, 23\np 50 a5 m 329, 25 b 400. 10 Ry. 3",
+      "atbash_25_literal": "ZQ M.dg406 z7 y4nn z 6 m M5M.12 y 401 2 19 v\n5M5'5. 25 m 575 z 4 y 15 z 28 c 61. 21 h 5M4, 2M\nj 50 z5 m M29, 25 y 400. 10 Hb. M",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820304-ABM.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "A B M. — 3ani821d10x42172u6329.",
+      "atbash_25_literal": "Z Y M. — Mzlq821v10c42172e6M29.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820307-42.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "42 — F63ebt 87f5¢ 46jTef brefe?sf bTebt tr %poo r2\nfm66 t5e36 oTtf 1586 fT4re 2rod2 hg rhe 47eobja.",
+      "atbash_25_literal": "42 — T6Muyf 87t5¢ 46pFut yhutu?gt yFuyf fh %jkk h2\ntm66 f5uM6 kFft 1586 tF4hu 2hkv2 rs hru 47ukypz.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820309-7.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "7 — gbt Toh h5fm grlp 89 467e orj64 h52685tt grp tr\n# 8p3m 89 2orhbet crf 27464 d5ti64 8rej Tcd coam f.",
+      "atbash_25_literal": "7 — syf Fkr r5tm shnj 89 467u khp64 r52685ff shj fh\n# 8jMm 89 2khryuf xht 27464 v5fq64 8hup Fxv xkzm t.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820311-7.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "— Orea frt66 .358’4676 2736 TaT5¢ 37cerf 05j6 8re6\n7t7ct {15 87 26886 T4rc66 173d 46875¢ 3mTo6f.",
+      "atbash_25_literal": "— Khuz thf66 .M58’4676 27M6 FzF5¢ M7xuht 05p6 8hu6\n7f7xf {15 87 26886 F4hx66 17Mv 46875¢ MmFk6t.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820402.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Teonb:ic iabmenab inlinlnt ei ie tenab ebcéne ie\n- gnelne ie oab gat ne tnl macame Inaci eo\ncemaoce négnoct mnb ce tlbie. Anbie.",
+      "atbash_25_literal": "Fukly:qx qzymulzy qlnqlnlf uq qu fulzy uyxélu qu\n- slunlu qu kzy szf lu fln mzxzmu Qlzxq uk\nxumzkxu léslkxf mly xu fnyqu. Zlyqu.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820405.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "261 2868, dn78,n 212,n5 8,1 T,nj 95137,0861,1 8,1675.",
+      "atbash_25_literal": "261 2868, vl78,l 212,l5 8,1 F,lp 951M7,0861,1 8,1675.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820406.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Pensce. Rap. vs lett. 25 nov. chan. jam. jqfqu lux. j.!",
+      "atbash_25_literal": "Julgxu. Hzj. dg nuff. 25 lkd. xrzl. pzm. pitie nec. p.!",
+      "lexicon_hits": [
+        "pitie"
+      ],
+      "is_known_y7_control": false,
+      "is_new_target": true
+    },
+    {
+      "image": "1882/18820407-2.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "2 n 7,125216,1d. 2n 7. 12 4861, ol 2n 7,53. nbdid\nT'no7. 9n5j. . :",
+      "atbash_25_literal": "2 l 7,125216,1v. 2l 7. 12 4861, kn 2l 7,5M. lyvqv\nF'lk7. 9l5p. . :",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820407-G.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "_Gz'_zz 33 223 2323 2 :\nat mnoev einbne inlie tlbi enaoit nbsoe. Anig_.",
+      "atbash_25_literal": "_Sa'_aa MM 22M 2M2M 2 :\nzf mlkud uqlylu qlnqu fnyq ulzkqf lygku. Zlqs_.",
+      "lexicon_hits": [
+        "sa"
+      ],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820413.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Etes 8.pitié souff. aff. m. ne chang. pas, glef. uxhqh.",
+      "atbash_25_literal": "Ufug 8.jqfqé gkett. ztt. m. lu xrzls. jzg, snut. ecrir.",
+      "lexicon_hits": [
+        "ecrir"
+      ],
+      "is_known_y7_control": false,
+      "is_new_target": true
+    },
+    {
+      "image": "1882/18820415.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "8,19062;171212,17,0861,10134 n4867,j719n5;.",
+      "atbash_25_literal": "8,19062;171212,17,0861,101M4 l4867,p719l5;.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820418.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "21 ke 28 jz 5 1q 12 jnefk 2dzl 5 rue. A. X, .",
+      "atbash_25_literal": "21 ou 28 pa 5 1i 12 pluto 2van 5 heu. Z. C, .",
+      "lexicon_hits": [
+        "ou"
+      ],
+      "is_known_y7_control": false,
+      "is_new_target": true
+    },
+    {
+      "image": "1882/18820427-JN22.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "J. N.22.— Dés n'av. pas vue. 100. 50. 75. 90. 40. 13.",
+      "atbash_25_literal": "P. L.22.— Vég l'zd. jzg deu. 100. 50. 75. 90. 40. 1M.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820428-PAUL.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "PAUL. — H7ef grp tr 8p3m 2660 8p7hdh7estiet 15\n{75t sprd 275eb 46 845 74587c 87 26886 156j 75866.",
+      "atbash_25_literal": "JZEN. — R7ut shj fh 8jMm 2660 8j7rvr7ugfquf 15\n{75f gjhv 275uy 46 845 74587x 87 26886 156p 75866.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820430-PAUL.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "PAUL. — 3r86 8g errS ferbt.3bes rikb 8b 8refe.cTd\nb7t {b tp5t bbethh bLBbLS orp TeLorptog 8z orjb.",
+      "atbash_25_literal": "JZEN. — Mh86 8s uhhG tuhyf.Myug hqoy 8y 8hutu.xFv\ny7f {y fj5f yyufrr yNYyNG khj FuNkhjfks 8a khpy.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820506-7.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "7 — cbhq rc]% mb56e tr h5tbe7407 chamf 7pq;>tf7 T\n| 46h7c46 ebjbeSe 4rpoact 2 nrpeq 7 ope4d TareTT",
+      "atbash_25_literal": "7 — xyri hx]% my56u fh r5fyu7407 xrzmt 7ji;>ft7 F\n| 46r7x46 uypyuGu 4hjkzxf 2 lhjui 7 kju4v FzhuFF",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820520.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Bd75917 P65 t7 vO84 p645 103d8 5084 p904 ¢839'j9045\nt73v9ST pI35TTH 64475575 H6SHT45. 2",
+      "atbash_25_literal": "Yv75917 J65 f7 dK84 j645 10Mv8 5084 j904 ¢8M9'p9045\nf7Md9GF jQM5FFR 64475575 R6GRF45. 2",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820601-5.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "5 viscysiq vld hneqch jlbghd oclgf vhqgh lugh.",
+      "atbash_25_literal": "5 dqgxbgqi dnv rluixr pnysrv kxnst drisr nesr.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820604-B.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "B 274c8 h9337 176647 6685 d75'7§&7:7 57468 17446557\no 48263ch7 £73vO87 t90t 298 d635 bB’GT4 190.",
+      "atbash_25_literal": "Y 274x8 r9MM7 176647 6685 v75'7§&7:7 57468 17446557\nk 4826Mxr7 £7MdK87 f90f 298 v6M5 yY’SF4 190.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820607-42.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "/'2.— J6pl 16 07ttpebe tpe 3rhhpedre 6foret 2 Ge27celt\n{ sg)S Tjret 616 6f spd crpt tr8S6L ferS8b6t fp bbpl\nh6etbe 7 8rd 46875) 61 4561}_1_)9)1’_ cerpt npaGe.",
+      "atbash_25_literal": "/'2.— P6jn 16 07ffjuyu fju Mhrrjuvhu 6tkhuf 2 Su27xunf\n{ gs)G Fphuf 616 6t gjv xhjf fh8G6N tuhG8y6f tj yyjn\nr6ufyu 7 8hv 46875) 61 4561}_1_)9)1’_ xuhjf ljzSu.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820608-PAUL.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Paul. Idothink of rpe 05ff0o6 aSeo tell m6e mrh much\n5 orj6 grp no news yet of 88 hardly t66¢ mé6e. '",
+      "atbash_25_literal": "Jzen. Qvkfrqlo kt hju 05tt0k6 zGuk funn m6u mhr mexr\n5 khp6 shj lk luwg buf kt 88 rzhvnb f66¢ mé6u. '",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820610-PAUL.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Paul — 156¢ bb6et6 7 {rd5 6t 87 j56 3erdt 83 Se Orj6.",
+      "atbash_25_literal": "Jzen — 156¢ yy6uf6 7 {hv5 6f 87 p56 Muhvf 8M Gu Khp6.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820613-7.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "7 h7cf %gp tr gp(im 4ref 2rea’f 86 173d 7t %rrc\nbrtt5106 37cerf 2re36 ebfpec 875t e6f56cie6d bTt.",
+      "atbash_25_literal": "7 r7xt %sj fh sj(qm 4hut 2huz’t 86 17Mv 7f %hhx\nyhff5106 M7xuht 2huM6 uytjux 875f u6t56xqu6v yFf.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820615-7.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "7 TS5 abefl 06T e6j 458 tr treeg tmrpo4 tp226e 86 165ca\nThT7g 3pos6 36tf 815 26886 3m6e56 8re 78rpe.",
+      "atbash_25_literal": "7 FG5 zyutn 06F u6p 458 fh fhuus fmhjk4 fj226u 86 165xz\nFrF7s Mjkg6 M6ft 815 26886 Mm6u56 8hu 78hju.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820617-PAUL.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "E}AUL. 173d 468 606j6¢c S5e75 458 3m7T06f 3r86 8rc4Tg\nrc6 875tre Orca 72[6e grp 8g 467ebtf 45206.",
+      "atbash_25_literal": "U}ZEN. 17Mv 468 606p6¢x G5u75 458 Mm7F06t Mh86 8hx4Fs\nhx6 875fhu Khxz 72[6u shj 8s 467uyft 45206.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820701-5.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "51quhuiq sg vhs eh blquh hbfhdgeh blgb bh klgdhe.",
+      "atbash_25_literal": "51iereqi gs drg ur ynier rytrvsur ynsy yr onsvru.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820702-LC15.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "L.C.45.— 5uadiiutdtyné8wyremdwytwia6ivste3w3t.",
+      "atbash_25_literal": "N.X.45.— 5ezvqqefvfblé8wbhumvwbfwqz6qdgfuMwMf.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820708-B.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "B. Tc485 v8t7 193 58173¢7 27 d715917 16d947. |",
+      "atbash_25_literal": "Y. Fx485 d8f7 19M 5817M¢7 27 v715917 16v947. |",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820708-JN22.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "3?N. 22. Ve de bon. mai p vue reg. 100. 13. 75. 90.",
+      "atbash_25_literal": "M?L. 22. Du vu ykl. mzq j deu hus. 100. 1M. 75. 90.",
+      "lexicon_hits": [
+        "du"
+      ],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820714-M.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "}is7£2b955606{17661b200613 16v423b265m42317231617\n231660436p474129516h4236m2006192.",
+      "atbash_25_literal": "}qg7£2y955606{17661y20061M 16d42My265m42M172M1617\n2M16604M6j474129516r42M6m2006192.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820718.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "C9mm651vli318m95b95ch672p65‘364c6006982142m616\n5v926s95¢9687d453363h423673392g56192.",
+      "atbash_25_literal": "X9mm651dnqM18m95y95xr672j65‘M64x6006982142m616\n5d926g95¢9687v45MM6Mr42M67MM92s56192.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820722.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "'_ 6742325282616d619532065¢632j6561423pT6v6586v423\n5b265i65v926n195096871981651267. _",
+      "atbash_25_literal": "'_ 6742M25282616v6195M2065¢6M2p656142MjF6d6586d42M\n5y265q65d926l195096871981651267. _",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820812.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "8,11,n5j95138,1. 2'n...2087,2171j5017,2,6j1334801.",
+      "atbash_25_literal": "8,11,l5p951M8,1. 2'l...2087,2171p5017,2,6p1MM4801.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820822-B.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "B. — C9045g7 t6d947 t73v987 193g b68574:",
+      "atbash_25_literal": "Y. — X9045s7 f6v947 f7Md987 19Ms y68574:",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18820908-B.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "B 57468 5627d8 t4683 v15837t t6827 f9117273t.",
+      "atbash_25_literal": "Y 57468 5627v8 f468M d158M7f f6827 t911727Mf.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821010-LINETTE.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "LINETTE. 19.3. 2.16.6.2.%.4.3_.14'.2.17.2.5.19.18.6.2.",
+      "atbash_25_literal": "NQLUFFU. 19.M. 2.16.6.2.%.4.M_.14'.2.17.2.5.19.18.6.2.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821012-42.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": ". 42 —173d 2054756brst better come Bre47g Tt pro-\nbably obliged' r22536 t1{pe47g j dont 2roeaéf orjé\ngrp 700’8z m67ef 8g h526 busy here ber36t 1pe67p.",
+      "atbash_25_literal": ". 42 —17Mv 2054756yhgf yuffuh xkmu Yhu47s Ff jhk-\nyzynb kynqsuv' h225M6 f1{ju47s p vklf 2hkuzét khpé\nshj 700’8a m67ut 8s r526 yegb ruhu yuhM6f 1ju67j.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821023.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Hemhjrs gecbstsjducm fshehgraas shiet tqbs,",
+      "atbash_25_literal": "Rumrphg suxygfgpvexm tgrurshzzg grquf fiyg,",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821026.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "V.21, 4208, 20, Fgcbs. Dak, Amsterdam, lettres, 192.",
+      "atbash_25_literal": "D.21, 4208, 20, Tsxyg. Vzo, Zmgfuhvzm, nuffhug, 192.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821030.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Ushbs Bdjx jddtsher28merjscqjdm gsogshdrbt, -",
+      "atbash_25_literal": "Egryg Yvpc pvvfgruh28muhpgxipvm sgksgrvhyf, -",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821111-CH.jpg",
+      "muller_classification": "partiel_texte_publie",
+      "muller_systems": [
+        "VE"
+      ],
+      "ocr": "G H. — Suis bien triste. Panse toujours a vous.\n+Ecrivezlonguement.Xgrdmkelnquurgegzfiaxgpx",
+      "atbash_25_literal": "S R. — Geqg yqul fhqgfu. Jzlgu fkepkehg z dkeg.\n+Uxhqduanklseumulf.Cshvmounlieehsusatqzcsjc",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821114-JN22.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "J N 22. 100. 13. 75. 90. 40. ofirante d'un 1. p. q. p.",
+      "atbash_25_literal": "P L 22. 100. 1M. 75. 90. 40. ktqhzlfu v'el 1. j. i. j.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821209-42.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Ji2, 86e35, 874786, 3., o., jrfe6, o6ffe6; crf, orca,\n4 Gerpam, j6pl, Tjr5e, 85epf36, spb. 275t, {6,\naTe46, 8re, 3rbpe, frpf, 6¢cf5, n6, {T4reb.",
+      "atbash_25_literal": "Pq2, 86uM5, 874786, M., k., phtu6, k6ttu6; xht, khxz,\n4 Suhjzm, p6jn, Fph5u, 85ujtM6, gjy. 275f, {6,\nzFu46, 8hu, Mhyju, thjt, 6¢xt5, l6, {F4huy.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821212-PAUL.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": ".I)»\\UL. Good lotter this time so sorry not be 7406\nhebf6 Orp6 grp 467eog 47g Te4 cSamf 8g T4re64 h526",
+      "atbash_25_literal": ".Q)»\\EN. Skkv nkffuh frqg fqmu gk gkhhb lkf yu 7406\nruyt6 Khj6 shj 467uks 47s Fu4 xGzmt 8s F4hu64 r526",
+      "lexicon_hits": [
+        "en"
+      ],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821215-42.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": ",2 Tr 3mTaebe cr 06ff g6tf6e 70075t bpebe brefeTdbf\n42 b1t 6p BrpeTab 6136 rpidd 3607 obj 458 troe\n5¢jdf6 n f7 b6etb6 8rd Tpttd BrpeeTdt t7ct prd.",
+      "atbash_25_literal": ",2 Fh MmFzuyu xh 06tt s6ft6u 70075f yjuyu yhutuFvyt\n42 y1f 6j YhjuFzy 61M6 hjqvv M607 kyp 458 fhku\n5¢pvt6 l t7 y6ufy6 8hv Fjffv YhjuuFvf f7xf jhv.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821217-PAUL.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "Paul-52-e5467p-crf-rb6c-rc6-3r86- fme66-87g-ebfpec-\nlcog - 8re47g - 8rechea - jopl - 378m6be - ebfrpe-h7ct-\ngrp-tr-cp3m-orjbea-h526-heb{6t-mptiicd-4T50g.",
+      "atbash_25_literal": "Jzen-52-u5467j-xht-hy6x-hx6-Mh86- tmu66-87s-uytjux-\nnxks - 8hu47s - 8huxruz - pkjn - M78m6yu - uythju-r7xf-\nshj-fh-xjMm-khpyuz-r526-ruy{6f-mjfqqxv-4F50s.",
+      "lexicon_hits": [],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    },
+    {
+      "image": "1882/18821224-5.jpg",
+      "muller_classification": "sans_texte_clair_publie",
+      "muller_systems": [],
+      "ocr": "beqdbhfifqhs dqjciqf biguh ysigf uhuh bhfhdgch\nsjixghuhgﬁh kl?;dhq\\'lcl?mb yulglmcbph nphegh.",
+      "atbash_25_literal": "yuivyrtqtirg vipxqit yqser bgqst erer yrtrvsxr\ngpqcsrersﬁr on?;vri\\'nxn?my bensnmxyjr ljrusr.",
+      "lexicon_hits": [
+        "on"
+      ],
+      "is_known_y7_control": false,
+      "is_new_target": false
+    }
+  ]
+}

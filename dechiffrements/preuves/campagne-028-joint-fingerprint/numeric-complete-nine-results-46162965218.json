@@ -1,0 +1,365 @@
+{
+  "conclusion": "Exact numeric roundtrips but NO independently confirmed decoded French passage, key or dictionary attribution. All candidate keys produce at least two incomplete entry stems among nine significant tokens. The physical entry EXISTENCE is mostly tautological under a contiguous all-nozero Brachet codebook; content and grammar are the discriminants, and none supplies coherent text. Prefixes could be part of a word-forming convention not tested, so do not claim formal impossibility. Four candidate offsets selected after lexical windows; 264 other offsets not lexically transcribed.",
+  "four_keys_selected_retroactively": true,
+  "heldout_notice": "18860731-90.jpg",
+  "heldout_repeated_codes": {
+    "34202": 3,
+    "38101": 2
+  },
+  "key_tests": [
+    {
+      "incomplete_stems_in_nine_codes": 2,
+      "key": 21543,
+      "lexemes": [
+        {
+          "cipher": 64835,
+          "entry": "Punch",
+          "kind": "word",
+          "page": 237,
+          "printed_code": 43292
+        },
+        {
+          "cipher": 43802,
+          "entry": "Culpabilité",
+          "kind": "word",
+          "page": 77,
+          "printed_code": 22259
+        },
+        {
+          "cipher": 47108,
+          "entry": "Eig-",
+          "kind": "prefix",
+          "page": 105,
+          "printed_code": 25565
+        },
+        {
+          "cipher": 35742,
+          "entry": "Argu-",
+          "kind": "prefix",
+          "page": 19,
+          "printed_code": 14199
+        },
+        {
+          "cipher": 57908,
+          "entry": "Marbrière",
+          "kind": "word",
+          "page": 187,
+          "printed_code": 36365
+        },
+        {
+          "cipher": 64821,
+          "entry": "Pulmonique",
+          "kind": "word",
+          "page": 237,
+          "printed_code": 43278
+        },
+        {
+          "cipher": 59019,
+          "entry": "Montre",
+          "kind": "word",
+          "page": 197,
+          "printed_code": 37476
+        },
+        {
+          "cipher": 69536,
+          "entry": "Surannée",
+          "kind": "word",
+          "page": 277,
+          "printed_code": 47993
+        },
+        {
+          "cipher": 70119,
+          "entry": "Tiède",
+          "kind": "word",
+          "page": 281,
+          "printed_code": 48576
+        }
+      ],
+      "numeric_roundtrip_exact": true,
+      "repeated_holdout_31july": [
+        {
+          "cipher": 38101,
+          "entry": "Boutoir",
+          "kind": "noun",
+          "printed_code": 16558
+        },
+        {
+          "cipher": 34202,
+          "entry": "Adverbial",
+          "kind": "adjective",
+          "printed_code": 12659
+        }
+      ]
+    },
+    {
+      "incomplete_stems_in_nine_codes": 2,
+      "key": 21544,
+      "lexemes": [
+        {
+          "cipher": 64835,
+          "entry": "Punaise",
+          "kind": "word",
+          "page": 237,
+          "printed_code": 43291
+        },
+        {
+          "cipher": 43802,
+          "entry": "Culotter",
+          "kind": "word",
+          "page": 77,
+          "printed_code": 22258
+        },
+        {
+          "cipher": 47108,
+          "entry": "Ei-",
+          "kind": "prefix",
+          "page": 105,
+          "printed_code": 25564
+        },
+        {
+          "cipher": 35742,
+          "entry": "Argousin",
+          "kind": "word",
+          "page": 19,
+          "printed_code": 14198
+        },
+        {
+          "cipher": 57908,
+          "entry": "Marbrier",
+          "kind": "word",
+          "page": 187,
+          "printed_code": 36364
+        },
+        {
+          "cipher": 64821,
+          "entry": "Pulmonie",
+          "kind": "word",
+          "page": 237,
+          "printed_code": 43277
+        },
+        {
+          "cipher": 59019,
+          "entry": "Montr-",
+          "kind": "prefix",
+          "page": 197,
+          "printed_code": 37475
+        },
+        {
+          "cipher": 69536,
+          "entry": "Suranné",
+          "kind": "word",
+          "page": 277,
+          "printed_code": 47992
+        },
+        {
+          "cipher": 70119,
+          "entry": "Tic",
+          "kind": "word",
+          "page": 281,
+          "printed_code": 48575
+        }
+      ],
+      "numeric_roundtrip_exact": true,
+      "repeated_holdout_31july": [
+        {
+          "cipher": 38101,
+          "entry": "Boutisse",
+          "kind": "noun",
+          "printed_code": 16557
+        },
+        {
+          "cipher": 34202,
+          "entry": "Adverbe",
+          "kind": "noun",
+          "printed_code": 12658
+        }
+      ]
+    },
+    {
+      "incomplete_stems_in_nine_codes": 4,
+      "key": 21547,
+      "lexemes": [
+        {
+          "cipher": 64835,
+          "entry": "Pun-",
+          "kind": "prefix",
+          "page": 237,
+          "printed_code": 43288
+        },
+        {
+          "cipher": 43802,
+          "entry": "Culot",
+          "kind": "word",
+          "page": 77,
+          "printed_code": 22255
+        },
+        {
+          "cipher": 47108,
+          "entry": "Eh-",
+          "kind": "prefix",
+          "page": 105,
+          "printed_code": 25561
+        },
+        {
+          "cipher": 35742,
+          "entry": "Argot-",
+          "kind": "prefix",
+          "page": 18,
+          "printed_code": 14195
+        },
+        {
+          "cipher": 57908,
+          "entry": "Marbré",
+          "kind": "word",
+          "page": 187,
+          "printed_code": 36361
+        },
+        {
+          "cipher": 64821,
+          "entry": "Pullul-",
+          "kind": "prefix",
+          "page": 237,
+          "printed_code": 43274
+        },
+        {
+          "cipher": 59019,
+          "entry": "Montée",
+          "kind": "word",
+          "page": 197,
+          "printed_code": 37472
+        },
+        {
+          "cipher": 69536,
+          "entry": "Surabondant",
+          "kind": "word",
+          "page": 277,
+          "printed_code": 47989
+        },
+        {
+          "cipher": 70119,
+          "entry": "Thèse",
+          "kind": "word",
+          "page": 281,
+          "printed_code": 48572
+        }
+      ],
+      "numeric_roundtrip_exact": true,
+      "repeated_holdout_31july": [
+        {
+          "cipher": 38101,
+          "entry": "Boute-selle",
+          "kind": "noun",
+          "printed_code": 16554
+        },
+        {
+          "cipher": 34202,
+          "entry": "Adulatique (mer.)?",
+          "kind": "uncertain_word",
+          "printed_code": 12655
+        }
+      ]
+    },
+    {
+      "incomplete_stems_in_nine_codes": 2,
+      "key": 21550,
+      "lexemes": [
+        {
+          "cipher": 64835,
+          "entry": "Pulvérisation",
+          "kind": "word",
+          "page": 237,
+          "printed_code": 43285
+        },
+        {
+          "cipher": 43802,
+          "entry": "Culée",
+          "kind": "word",
+          "page": 77,
+          "printed_code": 22252
+        },
+        {
+          "cipher": 47108,
+          "entry": "Égyptien-enne",
+          "kind": "word",
+          "page": 105,
+          "printed_code": 25558
+        },
+        {
+          "cipher": 35742,
+          "entry": "Argile",
+          "kind": "word",
+          "page": 18,
+          "printed_code": 14192
+        },
+        {
+          "cipher": 57908,
+          "entry": "Marbr-",
+          "kind": "prefix",
+          "page": 187,
+          "printed_code": 36358
+        },
+        {
+          "cipher": 64821,
+          "entry": "Puissant",
+          "kind": "word",
+          "page": 236,
+          "printed_code": 43271
+        },
+        {
+          "cipher": 59019,
+          "entry": "Montant",
+          "kind": "word",
+          "page": 197,
+          "printed_code": 37469
+        },
+        {
+          "cipher": 69536,
+          "entry": "Suprême",
+          "kind": "word",
+          "page": 277,
+          "printed_code": 47986
+        },
+        {
+          "cipher": 70119,
+          "entry": "Thésauris-",
+          "kind": "prefix",
+          "page": 281,
+          "printed_code": 48569
+        }
+      ],
+      "numeric_roundtrip_exact": true,
+      "repeated_holdout_31july": [
+        {
+          "cipher": 38101,
+          "entry": "Bouteille",
+          "kind": "noun",
+          "printed_code": 16551
+        },
+        {
+          "cipher": 34202,
+          "entry": "Aduler",
+          "kind": "verb_infinitive",
+          "printed_code": 12652
+        }
+      ]
+    }
+  ],
+  "nine_cipher_codes": [
+    64835,
+    43802,
+    47108,
+    35742,
+    57908,
+    64821,
+    59019,
+    69536,
+    70119
+  ],
+  "original_notice": "18860721-90.jpg",
+  "physical_tsv_bytes": 4207,
+  "physical_tsv_sha256": "020f71bf5241355a9710594a64b8351fc4f68744dfd006a93ff4fa302aa0f307",
+  "prior_heldout_key_count": 264,
+  "rss_kib": 17372,
+  "source_input_sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68",
+  "source_original_edition": "Brachet Garnier 1851, b6NAAAAAcAAJ"
+}

@@ -1,0 +1,213 @@
+{
+  "all_six_segmentations": 2002,
+  "cipher_significant_tokens": [
+    38101,
+    34202,
+    69536,
+    38101,
+    69521,
+    12128,
+    34202,
+    67921,
+    12128,
+    42731,
+    42802,
+    17129,
+    64529,
+    12318,
+    34202
+  ],
+  "feasible_six_segmentations": 2,
+  "input_bytes": 6300,
+  "input_sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68",
+  "limitations": "Two solutions to artificially fixed 6-segment constraints are not a historical key identification. Original punctuated strings and data known before preregistration; all physical labels in allowed numerical range may not be printed words; existence and grammar unverified.",
+  "original_edition": "Brachet Garnier 1851 original number domain 12111..51851 no zeros",
+  "printed_semicolon_boundaries": [
+    2,
+    5,
+    7,
+    9,
+    11
+  ],
+  "rss_kib": 19580,
+  "source": "18860731-90",
+  "survivors": [
+    {
+      "cuts": [
+        5,
+        6,
+        8,
+        12,
+        13
+      ],
+      "matches_with_real_semicolons": [
+        5
+      ],
+      "mismatches_with_real_semicolons": [
+        6,
+        8,
+        12,
+        13
+      ],
+      "missed_printed_semicolons": [
+        2,
+        7,
+        9,
+        11
+      ],
+      "segments": [
+        {
+          "end": 5,
+          "offset_count": 1020,
+          "representative_offset": 18203,
+          "representative_source_labels": [
+            19898,
+            15999,
+            51333,
+            19898,
+            51318
+          ],
+          "start": 0
+        },
+        {
+          "end": 6,
+          "offset_count": 26119,
+          "representative_offset": 0,
+          "representative_source_labels": [
+            12128
+          ],
+          "start": 5
+        },
+        {
+          "end": 8,
+          "offset_count": 2577,
+          "representative_offset": 16070,
+          "representative_source_labels": [
+            18132,
+            51851
+          ],
+          "start": 6
+        },
+        {
+          "end": 12,
+          "offset_count": 2180,
+          "representative_offset": 3,
+          "representative_source_labels": [
+            12125,
+            42728,
+            42799,
+            17126
+          ],
+          "start": 8
+        },
+        {
+          "end": 13,
+          "offset_count": 26119,
+          "representative_offset": 12678,
+          "representative_source_labels": [
+            51851
+          ],
+          "start": 12
+        },
+        {
+          "end": 15,
+          "offset_count": 7654,
+          "representative_offset": 3,
+          "representative_source_labels": [
+            12315,
+            34199
+          ],
+          "start": 13
+        }
+      ]
+    },
+    {
+      "cuts": [
+        5,
+        7,
+        8,
+        12,
+        13
+      ],
+      "matches_with_real_semicolons": [
+        5,
+        7
+      ],
+      "mismatches_with_real_semicolons": [
+        8,
+        12,
+        13
+      ],
+      "missed_printed_semicolons": [
+        2,
+        9,
+        11
+      ],
+      "segments": [
+        {
+          "end": 5,
+          "offset_count": 1020,
+          "representative_offset": 18203,
+          "representative_source_labels": [
+            19898,
+            15999,
+            51333,
+            19898,
+            51318
+          ],
+          "start": 0
+        },
+        {
+          "end": 7,
+          "offset_count": 7780,
+          "representative_offset": 3,
+          "representative_source_labels": [
+            12125,
+            34199
+          ],
+          "start": 5
+        },
+        {
+          "end": 8,
+          "offset_count": 26119,
+          "representative_offset": 16070,
+          "representative_source_labels": [
+            51851
+          ],
+          "start": 7
+        },
+        {
+          "end": 12,
+          "offset_count": 2180,
+          "representative_offset": 3,
+          "representative_source_labels": [
+            12125,
+            42728,
+            42799,
+            17126
+          ],
+          "start": 8
+        },
+        {
+          "end": 13,
+          "offset_count": 26119,
+          "representative_offset": 12678,
+          "representative_source_labels": [
+            51851
+          ],
+          "start": 12
+        },
+        {
+          "end": 15,
+          "offset_count": 7654,
+          "representative_offset": 3,
+          "representative_source_labels": [
+            12315,
+            34199
+          ],
+          "start": 13
+        }
+      ]
+    }
+  ]
+}

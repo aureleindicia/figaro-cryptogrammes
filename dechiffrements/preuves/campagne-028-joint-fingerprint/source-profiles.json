@@ -1,0 +1,131 @@
+[
+  {
+    "name": "Brachet 1851",
+    "edition": "Dictionnaire chiffré, Garnier, Paris, 1851",
+    "source": "https://books.google.fr/books?id=b6NAAAAAcAAJ",
+    "printed_pages": 301,
+    "physical": true,
+    "raw": "base9-5",
+    "raw_min": 12111,
+    "raw_max": 51851,
+    "capacity": 26119,
+    "capacity_kind": "conditional on inferred first code 12111; continuous base-nine",
+    "columns": [
+      2
+    ],
+    "sample_pages": {
+      "270": [
+        44,
+        44
+      ],
+      "276": [
+        44,
+        44
+      ],
+      "277": [
+        44,
+        44
+      ],
+      "297": [
+        44,
+        44
+      ],
+      "298": [
+        44,
+        44
+      ]
+    },
+    "features": [
+      "alphabetic order",
+      "numbered incomplete stems",
+      "separate masculine/feminine forms",
+      "two columns",
+      "no zero digit"
+    ]
+  },
+  {
+    "name": "Brunswik",
+    "edition": "Dictionnaire pour la correspondance télégraphique secrète, Google Books witness TzpWAAAAcAAJ; date not independently rechecked in this campaign",
+    "source": "https://books.google.fr/books?id=TzpWAAAAcAAJ",
+    "printed_pages": null,
+    "physical": true,
+    "raw": "decimal-4",
+    "raw_min": 0,
+    "raw_max": 9999,
+    "capacity": 10000,
+    "capacity_kind": "upper bound if unique four-digit code slots",
+    "columns": [
+      1,
+      2
+    ],
+    "sample_pages": {
+      "3": [
+        50,
+        50
+      ],
+      "4": [
+        50
+      ],
+      "5": [
+        50
+      ]
+    },
+    "features": [
+      "syllabic table 0000-0099",
+      "conjugation 0100-0179",
+      "gender 0180-0182",
+      "punctuation 0183-0188",
+      "reference 0189-0199 to page 109"
+    ]
+  },
+  {
+    "name": "Landais 1860",
+    "edition": "Petit dictionnaire des dictionnaires français illustré, 1860, archived witness bub_gb_nST0CrtfIkEC",
+    "source": "https://archive.org/details/bub_gb_nST0CrtfIkEC",
+    "printed_pages": null,
+    "physical": true,
+    "raw": null,
+    "capacity": null,
+    "columns": [
+      2
+    ],
+    "sample_pages": {},
+    "features": [
+      "two columns",
+      "bold headwords",
+      "same headword can occur as distinct entries",
+      "AIM page/rank/column convention established locally; no transfer assumed",
+      "575a4 vous"
+    ]
+  },
+  {
+    "name": "Beaujean 1875",
+    "edition": "Dictionnaire de la langue française, abrégé du Littré, Paris Hachette, 1875, IV-1294-104 p.",
+    "source": "https://ccfr.bnf.fr/portailccfr/ark:/16871/0016659527",
+    "printed_pages": 1294,
+    "physical": false,
+    "raw": null,
+    "capacity": null,
+    "columns": [],
+    "sample_pages": {},
+    "features": [
+      "exact bibliographic notice",
+      "no physical entry evidence for this edition"
+    ]
+  },
+  {
+    "name": "Hocquart 1824",
+    "edition": "Petit dictionnaire de la langue française, 2e éd., Paris Saintin 1824, 424 p., BnF X-13857",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb306087995",
+    "printed_pages": 424,
+    "physical": false,
+    "raw": null,
+    "capacity": null,
+    "columns": [],
+    "sample_pages": {},
+    "features": [
+      "exact bibliographic notice",
+      "physical-only notice; no digital access verified"
+    ]
+  }
+]

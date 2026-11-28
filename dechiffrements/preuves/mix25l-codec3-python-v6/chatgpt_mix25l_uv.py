@@ -248,7 +248,8 @@ class EnumeratedUV(ResumableUV):
         self.physical=physical
         self.shared=shared
         self.factor_store=factor_store
-        store_config=None if factor_store is None else {"type":type(factor_store).__name__,"max_bytes":getattr(factor_store,"max_bytes",None)}
+        self.factor_page_entries=64 if factor_store is None else max(1,min(64,(getattr(factor_store,"max_bytes",6144)-256)//96))
+        store_config=None if factor_store is None else {"type":type(factor_store).__name__,"max_bytes":getattr(factor_store,"max_bytes",None),"page_entries":self.factor_page_entries}
         self.identity=digest(encode([self.identity,"all_pairs_v5",physical,shared,store_config]))
     def physical_alternatives(self,u,v,guard):
         w=super().physical_alternatives(u,v,guard)
@@ -323,11 +324,71 @@ class EnumeratedUV(ResumableUV):
         return digest(encode([self.identity,"factor_page_v1",u,v]))
 
     def _factor_index_keys(self,p):
-        return p["keys"] if self.factor_store is not None else sorted(p["index"],key=int)
+        return p["index_count"] if self.factor_store is not None else len(p["index"])
+
+    def _projection_rows(self,p,i,guard):
+        desc=p["index_pages"][i]
+        guard();rows=self.factor_store.get(desc[2])
+        if (not isinstance(rows,list) or len(rows)!=desc[3] or not rows or
+                rows[0][0]!=desc[0] or rows[-1][0]!=desc[1] or
+                any(int(a[0])>=int(b[0]) for a,b in zip(rows,rows[1:])) or
+                sum(r[2] for r in rows)!=desc[4]):
+            raise ValueError("projection page descriptor")
+        return rows
+
+    def _factor_ref_for_key(self,p,key,guard):
+        value=int(key);pages=p["index_pages"]
+        if not pages:return None
+        starts=[int(d[0]) for d in pages];i=bisect_right(starts,value)-1
+        if i<0:return None
+        desc=pages[i]
+        if value>int(desc[1]):return None
+        rows=self._projection_rows(p,i,guard);lo=0;hi=len(rows)
+        while lo<hi:
+            mid=(lo+hi)//2
+            if int(rows[mid][0])<value:lo=mid+1
+            else:hi=mid
+        if lo<len(rows) and rows[lo][0]==key:return [rows[lo][1],rows[lo][2]]
+        return None
+
+    def _factor_key_at(self,p,index,guard):
+        if self.factor_store is None:return sorted(p["index"],key=int)[index]
+        if type(index) is not int or not 0<=index<p["index_count"]:raise IndexError(index)
+        for i,desc in enumerate(p["index_pages"]):
+            if index<desc[3]:return self._projection_rows(p,i,guard)[index][0]
+            index-=desc[3]
+        raise ValueError("projection key cursor")
+
+    def _projection_put(self,p,key,point,guard):
+        pages=p["index_pages"];value=int(key)
+        if pages:
+            starts=[int(d[0]) for d in pages];i=max(0,bisect_right(starts,value)-1)
+            if value>int(pages[i][1]) and i+1<len(pages):i+=1
+            rows=self._projection_rows(p,i,guard)
+        else:i=0;rows=[]
+        lo=0;hi=len(rows)
+        while lo<hi:
+            mid=(lo+hi)//2
+            if int(rows[mid][0])<value:lo=mid+1
+            else:hi=mid
+        if lo<len(rows) and rows[lo][0]==key:
+            points=self.factor_store.get(rows[lo][1]);points.append(point)
+            rows[lo]=[key,self.factor_store.put(points),len(points)]
+        else:
+            rows.insert(lo,[key,self.factor_store.put([point]),1]);p["index_count"]+=1
+        def descriptor(part):
+            return [part[0][0],part[-1][0],self.factor_store.put(part),len(part),sum(r[2] for r in part)]
+        if len(rows)>self.factor_page_entries:
+            middle=len(rows)//2;pages[i:i+1]=[descriptor(rows[:middle]),descriptor(rows[middle:])]
+        else:
+            new=descriptor(rows)
+            if pages:pages[i]=new
+            else:pages.append(new)
+        p["index_pages"]=pages
 
     def _factor_points(self,p,key,guard):
         if self.factor_store is None:return p["index"].get(key,[])
-        desc=p["index_refs"].get(key)
+        desc=self._factor_ref_for_key(p,key,guard)
         if desc is None:return []
         guard()
         if not isinstance(desc,list) or len(desc)!=2 or not isinstance(desc[0],str) or type(desc[1]) is not int:
@@ -373,7 +434,7 @@ class EnumeratedUV(ResumableUV):
         if not isinstance(p,dict) or p.get("identity") not in (None,self._factor_identity(u,v)):
             raise ValueError("foreign factor cursor")
         row=p.get("row");group=p.get("group");anchor=p.get("anchor")
-        index=p.get("index");index_refs=p.get("index_refs");keys=p.get("keys")
+        index=p.get("index");index_pages=p.get("index_pages");index_count=p.get("index_count")
         seen=p.get("seen");current=p.get("current")
         if type(row) is not int or not 0<=row<=len(self.rows):raise ValueError("factor row cursor")
         if type(group) is not int or not 0<=group<len(self.groups):raise ValueError("factor group cursor")
@@ -381,19 +442,23 @@ class EnumeratedUV(ResumableUV):
         if not isinstance(seen,list):raise ValueError("factor index state")
         if self.factor_store is None:
             if not isinstance(index,dict):raise ValueError("factor index state")
-            keys=sorted(index,key=int)
+            key_count=len(index)
         else:
-            if index is not None or not isinstance(index_refs,dict) or not isinstance(keys,list):
+            if index is not None or not isinstance(index_pages,list) or type(index_count) is not int or index_count<0:
                 raise ValueError("paged factor index state")
-            if row<len(self.rows):
-                if keys:raise ValueError("premature factor key index")
-            elif keys!=sorted(index_refs,key=int):raise ValueError("factor key index mismatch")
-            if sum(d[1] for d in index_refs.values() if isinstance(d,list) and len(d)==2 and type(d[1]) is int)!=row:
-                raise ValueError("factor bucket prefix cardinality")
-            for key,desc in index_refs.items():
-                if not isinstance(key,str) or not key.lstrip("-").isdigit() or not isinstance(desc,list) or len(desc)!=2 or not isinstance(desc[0],str) or type(desc[1]) is not int or desc[1]<1:
-                    raise ValueError("factor bucket descriptor")
-        if anchor>len(keys)*(self.miss+1) or len(seen)>anchor:
+            key_count=0;point_count=0;previous=None
+            for desc in index_pages:
+                if (not isinstance(desc,list) or len(desc)!=5 or
+                        not isinstance(desc[0],str) or not desc[0].lstrip("-").isdigit() or
+                        not isinstance(desc[1],str) or not desc[1].lstrip("-").isdigit() or
+                        int(desc[0])>int(desc[1]) or not isinstance(desc[2],str) or len(desc[2])!=64 or
+                        type(desc[3]) is not int or not 1<=desc[3]<=self.factor_page_entries or
+                        type(desc[4]) is not int or desc[4]<desc[3] or
+                        (previous is not None and int(previous)>=int(desc[0]))):
+                    raise ValueError("projection page index descriptor")
+                previous=desc[1];key_count+=desc[3];point_count+=desc[4]
+            if key_count!=index_count or point_count!=row:raise ValueError("projection page prefix cardinality")
+        if anchor>key_count*(self.miss+1) or len(seen)>anchor:
             raise ValueError("factor anchor coverage")
         if self.factor_store is None:
             coords=[]
@@ -425,7 +490,7 @@ class EnumeratedUV(ResumableUV):
                 expected_key=str(item[0]-current["C"])
                 if self.factor_store is None:
                     if item[1]!=self._factor_points(p,expected_key,guard):raise ValueError("factor in-flight fiber mismatch")
-                elif item[1]!=p["index_refs"].get(expected_key):
+                elif item[1]!=self._factor_ref_for_key(p,expected_key,guard):
                     raise ValueError("factor in-flight fiber reference mismatch")
         if self.factor_store is None:
             alternatives=p.get("alternatives")
@@ -623,7 +688,8 @@ class EnumeratedUV(ResumableUV):
         if type(units) is not int or units<1:raise ValueError("units")
         p=deepcopy(state) if state is not None else dict(row=0,
             index={} if self.factor_store is None else None,
-            index_refs={} if self.factor_store is not None else None,keys=[],group=0,
+            index_pages=[] if self.factor_store is not None else None,
+            index_count=0 if self.factor_store is not None else None,group=0,
             anchor=0,seen=[],current=None,
             messages=[] if self.factor_store is None else None,
             alternatives=[] if self.factor_store is None else None,
@@ -640,21 +706,16 @@ class EnumeratedUV(ResumableUV):
                 if self.factor_store is None:
                     p["index"].setdefault(projection,[]).append([q,r])
                 else:
-                    old=p["index_refs"].get(projection)
-                    points=[] if old is None else self.factor_store.get(old[0])
-                    points.append([q,r])
-                    p["index_refs"][projection]=[self.factor_store.put(points),len(points)]
-                if p["row"]==len(self.rows) and self.factor_store is not None:
-                    p["keys"]=sorted(p["index_refs"],key=int)
+                    self._projection_put(p,projection,[q,r],guard)
                 continue
             if p["group"]==len(self.groups):break
-            g=self.groups[p["group"]];keys=self._factor_index_keys(p)
+            g=self.groups[p["group"]];key_count=self._factor_index_keys(p)
             if p["current"] is not None:
                 a=p["current"];x=g[len(a["fibers"])];key=str(x-a["C"])
                 if self.factor_store is None:
                     pts=self._factor_points(p,key,guard);fiber=pts;missing=not pts
                 else:
-                    fiber=p["index_refs"].get(key);missing=fiber is None
+                    fiber=self._factor_ref_for_key(p,key,guard);missing=fiber is None
                 a["fibers"].append([x,fiber]);a["missing"]+=missing
                 if a["missing"]>self.miss:p["current"]=None
                 elif len(a["fibers"])==len(g):
@@ -663,7 +724,7 @@ class EnumeratedUV(ResumableUV):
                     else:p["alternatives_refs"].append(self.factor_store.put(a))
                     p["current"]=None
                 continue
-            if p["anchor"]==len(keys)*(self.miss+1):
+            if p["anchor"]==key_count*(self.miss+1):
                 if self.factor_store is None:
                     if not p["alternatives"]:return None,None,True
                     p["messages"].append(sorted(p["alternatives"],key=lambda a:a["C"]))
@@ -673,8 +734,9 @@ class EnumeratedUV(ResumableUV):
                     p["messages_refs"].append(list(p["alternatives_refs"]))
                     p.update(group=p["group"]+1,anchor=0,seen=[],alternatives_refs=[])
                 continue
-            i,j=divmod(p["anchor"],len(keys));p["anchor"]+=1
-            c=g[i]-int(keys[j])
+            i,j=divmod(p["anchor"],self.miss+1);p["anchor"]+=1
+            projection=self._factor_key_at(p,i,guard)
+            c=g[j]-int(projection)
             if c not in p["seen"]:
                 p["seen"].append(c);p["current"]=dict(C=c,fibers=[],missing=0)
         if p["group"]==len(self.groups):

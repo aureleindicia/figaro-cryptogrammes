@@ -1,0 +1,9 @@
+# MIX25l — pagination des références longues de translation
+
+Run 46139818058, job 140963036072, succès. Commit exécuté 09c121f17061eddae0e1e334e0f488731f772e4b. Base vérifiée a25d230bc9abb8e60720880c660fb10f7b34ac8d. Aucun test local Android.
+
+Les références des alternatives étaient des listes croissantes. À la 65e translation, elles migrent vers le vecteur persistant content-addressed déjà testé sur les fibres. Les listes anciennes restent lisibles; API publiques inchangées. Le nouveau test réalise 88 translations (90 coordonnées, 3 codes), interrompt après franchissement du seuil, contrôle garde/immutabilité, termine à froid, compare au résultat de l'oracle indépendant, vérifie la lecture d'une représentation historique inline, la borne de 512 octets pour chaque bloc, le partage en 31 puis 57 branches sans perte ni duplication, et rejette une cardinalité de racine falsifiée. Les anciennes suites intégrées ont été rejouées car le moteur a changé.
+
+Moteur SHA256 80928d9c722fcdb7c7cccf5f55a4b88d1fe06897d996f5404794854bca2d7389, 73369 octets. Test SHA256 5283608bf1a880c6e7cb03c22a141311d23e9aed3afa635f25775fcd00f2c03b, 40285 octets. CPU user 52.00 s, système 1.24 s, mur 57.06 s, RSS 27288 Kio. Pas de comparaison de performance contrôlée avec v6 antérieure.
+
+Limites : seul le niveau des références de translation est paginé ici. Le tableau des groupes, les radices cumulées, l'historique à froid des associations, la liste seen, certains descripteurs et certificats restent monolithiques ou nécessitent relecture. Le contrôle structurel de racine n'est pas une preuve de complétude; les feuilles sont validées lors de leur lecture, et l'oracle terminal demeure indispensable. Aucun nouveau certificat gateway/scheduler, aucune certification thermique physique. Pas de remplacement du moteur Android ni de merge automatique. Aucun déchiffrement nouveau issu de tests synthétiques.

@@ -1,0 +1,35 @@
+80928d9c722fcdb7c7cccf5f55a4b88d1fe06897d996f5404794854bca2d7389  chatgpt_mix25l_uv.py
+5283608bf1a880c6e7cb03c22a141311d23e9aed3afa635f25775fcd00f2c03b  test_mix25l_uv.py
+ 73369 chatgpt_mix25l_uv.py
+ 40285 test_mix25l_uv.py
+MIX25 production StrictScope: synthetic ID, aliases, signature, plaintext and ciphertext exclusions PASS
+MIX25j: oracle 1260 cases, independent offsets, cap, witnesses and scope OK
+MIX25k: scale oracles 140 signed/resumed witnesses, guard, scope and integrity
+MIX25l independent coefficient oracle and witness membership: 72 cases
+MIX25l exact translation and fiber equality: 96 cases
+MIX25l shared physical assignments: 72 cases; 1587 solutions
+MIX25l codec3 JSON paging: 34 cases; 6874 solutions; 23022 pending checkpoints; 30 cold restarts
+MIX25l miss+1, repeated-code budget, global-join negative and re-sealed terminal rejection: OK
+MIX25l/MIX25k remote Python suite v6: PASS
+SHA256 chatgpt_mix24_scope.py c3c080c8d2b97cc3eed32e4660c9d1bb92d6845bae7e24b3fb36a5ae111217ff 1220
+SHA256 chatgpt_mix25_engine.py dac7e55b70b4533cc19df5641cb2db9861c19224bda3eadffda614831db4a9cb 6672
+SHA256 chatgpt_mix25_factor.py 17596abce072cc621fc77fe8f041017010287e755b6d8fc2f49a802e33a4ce54 9822
+SHA256 chatgpt_mix25_lm.py 027e8a619c4d98d43f99634820d20bb2786199548dcb351bdc3190825cd1cb1a 1895
+SHA256 chatgpt_mix25_scope.py 5b721b192c833734c5a4680a80fa4f3db3bfc117cd776b7af40282eff028b614 2342
+SHA256 chatgpt_mix25_words.py eb615e6880aa91f70f714c87ccb5e229d21e676dcf687191a28b34b9396309c3 2627
+SHA256 chatgpt_mix25b_engine.py 15f45e9c69c191728fe52d55bfe461b3d028fa2b5554cfbeedd9267c21489fa3 12784
+SHA256 chatgpt_mix25b_exact.py d5cf980b32928c46f0becd447e7dc6ef1b9e6b2c52f5b0f082fcddc9df1d69dd 3732
+SHA256 chatgpt_mix25d_store.py 3f9bda787b2dcb3551dc18335a817a0b1e30f19b7c0ed595f650277ea5cd644b 6351
+SHA256 chatgpt_mix25h_radix.py 866ff0f11c5ea199e0b888242e021ffd5c58c95c49eaf8d9bf48b273e1adff42 7330
+SHA256 chatgpt_mix25j_physical.py 85ec91516a671d8e54b8dd262b208b50fe92f983a6aa022efc9ff2b4dcaf6d3d 5989
+SHA256 chatgpt_mix25k_numeric.py 41b97c42f3989be92dd303aa9d7487a266c0fee53231743c526d3360f2e457ec 12934
+SHA256 chatgpt_mix25l_uv.py 80928d9c722fcdb7c7cccf5f55a4b88d1fe06897d996f5404794854bca2d7389 73369
+SHA256 run_tests.py f88932246019841b90f43da97ed7731d32a8ed71e863daf022fb5445d5310f7f 1731
+SHA256 test_mix25j_physical.py 10793cd6579dfa978e09de8eafc630d0dae243ae6c9f3fd3204ba9062944a110 2503
+SHA256 test_mix25k_numeric.py bcd4e27226b4a628fe2b007ddd0dab5161dbf98566942978a128ccaaad16aa02 3721
+SHA256 test_mix25l_uv.py 5283608bf1a880c6e7cb03c22a141311d23e9aed3afa635f25775fcd00f2c03b 40285
+	User time (seconds): 52.00
+	System time (seconds): 1.24
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:57.06
+	Maximum resident set size (kbytes): 27288
+	Exit status: 0

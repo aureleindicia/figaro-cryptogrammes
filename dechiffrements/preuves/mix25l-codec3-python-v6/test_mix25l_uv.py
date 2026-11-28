@@ -313,6 +313,14 @@ def anchor_guard_main():
                         cold=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
                                           factor_store=Blocks(Path(directory),max_bytes=1024))
                         cold.validate(cp,guard)
+                        frozen=deepcopy(cp);interrupt_count=[0]
+                        def interrupt_certificate():
+                            interrupt_count[0]+=1
+                            if interrupt_count[0]==3:raise RuntimeError("certificate guard interruption")
+                        try:cold.batch(cp,interrupt_certificate,1)
+                        except RuntimeError:pass
+                        else:raise AssertionError("certificate guard did not interrupt")
+                        assert cp==frozen
                         cert_resumed=True
                 assert cert_resumed and unseal(cp)["cert_pages"]
                 accepted_body=unseal(cp)["accepted"]
@@ -382,6 +390,17 @@ def anchor_guard_main():
             assert not done and long_w is None and state["row"]==48 and len(state["index_pages"])>1
             mid,_,mid_done=long_solver.factor_page(long_u,long_v,state,guard,units=96)
             assert not mid_done and mid["row"]==96 and mid["anchor"]>0 and mid["seen"]
+            interrupted_solver=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
+                                             factor_store=Blocks(long_directory,max_bytes=1024))
+            interrupted_solver._validate_factor_state(long_u,long_v,mid,guard)
+            frozen_mid=deepcopy(mid);interrupt_count=[0]
+            def interrupt_factor():
+                interrupt_count[0]+=1
+                if interrupt_count[0]==8:raise RuntimeError("factor guard interruption")
+            try:interrupted_solver.factor_page(long_u,long_v,mid,interrupt_factor,units=20)
+            except RuntimeError:pass
+            else:raise AssertionError("factor guard did not interrupt")
+            assert mid==frozen_mid
             cold_mid=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
                                   factor_store=Blocks(long_directory,max_bytes=1024))
             cold_mid._validate_factor_state(long_u,long_v,mid,guard)

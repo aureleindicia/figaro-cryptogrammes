@@ -1,0 +1,679 @@
+{
+  "all_notices": [
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        7
+      ],
+      "clause_sizes": [
+        7,
+        7
+      ],
+      "full_notice_one_offset": false,
+      "id": "18790703-5225",
+      "possible_offsets_per_clause": [
+        0,
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [],
+      "clause_sizes": [
+        10
+      ],
+      "full_notice_one_offset": false,
+      "id": "18790710-5225",
+      "possible_offsets_per_clause": [
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        3,
+        4
+      ],
+      "clause_sizes": [
+        3,
+        1,
+        6
+      ],
+      "full_notice_one_offset": false,
+      "id": "18790717-5225",
+      "possible_offsets_per_clause": [
+        4831,
+        26119,
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [],
+      "clause_sizes": [
+        10
+      ],
+      "full_notice_one_offset": false,
+      "id": "18790724-5225",
+      "possible_offsets_per_clause": [
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        2,
+        4,
+        9,
+        16
+      ],
+      "clause_sizes": [
+        2,
+        2,
+        5,
+        7,
+        1
+      ],
+      "full_notice_one_offset": false,
+      "id": "18790731-5225",
+      "possible_offsets_per_clause": [
+        14288,
+        0,
+        0,
+        0,
+        26119
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        0
+      ],
+      "clause_sizes": [
+        0,
+        4
+      ],
+      "full_notice_one_offset": false,
+      "id": "18790904-444",
+      "possible_offsets_per_clause": [
+        100000,
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        7,
+        9,
+        12,
+        12
+      ],
+      "clause_sizes": [
+        7,
+        2,
+        3,
+        0,
+        1
+      ],
+      "full_notice_one_offset": false,
+      "id": "18790911-444",
+      "possible_offsets_per_clause": [
+        0,
+        11053,
+        761,
+        100000,
+        26119
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [],
+      "clause_sizes": [
+        2
+      ],
+      "full_notice_one_offset": true,
+      "id": "18790916-444",
+      "possible_offsets_per_clause": [
+        7920
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "clause_sizes": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "full_notice_one_offset": true,
+      "id": "18790918-444",
+      "possible_offsets_per_clause": [
+        100000,
+        26119,
+        26119,
+        100000,
+        18163
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        5
+      ],
+      "clause_sizes": [
+        5,
+        0
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860713-90",
+      "possible_offsets_per_clause": [
+        0,
+        100000
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        4,
+        6,
+        10,
+        17,
+        18,
+        21,
+        23
+      ],
+      "clause_sizes": [
+        4,
+        2,
+        4,
+        7,
+        1,
+        3,
+        2,
+        2
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860717-90",
+      "possible_offsets_per_clause": [
+        440,
+        17524,
+        1805,
+        0,
+        26119,
+        10859,
+        3157,
+        13248
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [
+        2
+      ],
+      "clause_sizes": [
+        2,
+        1
+      ],
+      "full_notice_one_offset": true,
+      "id": "18860718-90",
+      "possible_offsets_per_clause": [
+        14936,
+        26119
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [
+        0,
+        3,
+        6
+      ],
+      "clause_sizes": [
+        0,
+        3,
+        3,
+        1
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860719-90",
+      "possible_offsets_per_clause": [
+        100000,
+        189,
+        9249,
+        26119
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [
+        3
+      ],
+      "clause_sizes": [
+        3,
+        7
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860721-90",
+      "possible_offsets_per_clause": [
+        521,
+        524
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        5,
+        6,
+        7
+      ],
+      "clause_sizes": [
+        5,
+        1,
+        1,
+        2
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860727-90",
+      "possible_offsets_per_clause": [
+        0,
+        26119,
+        26119,
+        16349
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        2,
+        5,
+        7,
+        9,
+        11
+      ],
+      "clause_sizes": [
+        2,
+        3,
+        2,
+        2,
+        2,
+        4
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860731-90",
+      "possible_offsets_per_clause": [
+        16665,
+        3108,
+        7780,
+        0,
+        18912,
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        1
+      ],
+      "clause_sizes": [
+        1,
+        3
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860804-90",
+      "possible_offsets_per_clause": [
+        26119,
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        5,
+        10
+      ],
+      "clause_sizes": [
+        5,
+        5,
+        6
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860808-90",
+      "possible_offsets_per_clause": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [],
+      "clause_sizes": [
+        14
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860814-77",
+      "possible_offsets_per_clause": [
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        1,
+        2,
+        4,
+        6,
+        9
+      ],
+      "clause_sizes": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860815-77",
+      "possible_offsets_per_clause": [
+        26119,
+        26119,
+        0,
+        9671,
+        17280,
+        4678
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [
+        11,
+        12,
+        14
+      ],
+      "clause_sizes": [
+        11,
+        1,
+        2,
+        3
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860828-77",
+      "possible_offsets_per_clause": [
+        0,
+        26119,
+        10136,
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [],
+      "clause_sizes": [
+        3
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860901-77",
+      "possible_offsets_per_clause": [
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [],
+      "clause_sizes": [
+        4
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860903-77",
+      "possible_offsets_per_clause": [
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": false,
+      "boundaries": [],
+      "clause_sizes": [
+        11
+      ],
+      "full_notice_one_offset": false,
+      "id": "18860907-77",
+      "possible_offsets_per_clause": [
+        0
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [],
+      "clause_sizes": [
+        3
+      ],
+      "full_notice_one_offset": true,
+      "id": "18860910-77",
+      "possible_offsets_per_clause": [
+        7872
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [
+        1
+      ],
+      "clause_sizes": [
+        1,
+        2
+      ],
+      "full_notice_one_offset": true,
+      "id": "18860917-77",
+      "possible_offsets_per_clause": [
+        26119,
+        16659
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [
+        1
+      ],
+      "clause_sizes": [
+        1,
+        2
+      ],
+      "full_notice_one_offset": true,
+      "id": "18861019-90",
+      "possible_offsets_per_clause": [
+        26119,
+        10909
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [],
+      "clause_sizes": [
+        4
+      ],
+      "full_notice_one_offset": true,
+      "id": "18861024-90",
+      "possible_offsets_per_clause": [
+        376
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [],
+      "clause_sizes": [
+        1
+      ],
+      "full_notice_one_offset": true,
+      "id": "18861101-90",
+      "possible_offsets_per_clause": [
+        26119
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [],
+      "clause_sizes": [
+        0
+      ],
+      "full_notice_one_offset": true,
+      "id": "18861104-90",
+      "possible_offsets_per_clause": [
+        100000
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [
+        0
+      ],
+      "clause_sizes": [
+        0,
+        0
+      ],
+      "full_notice_one_offset": true,
+      "id": "18861223-90",
+      "possible_offsets_per_clause": [
+        100000,
+        100000
+      ]
+    },
+    {
+      "all_clauses_feasible": true,
+      "boundaries": [
+        0
+      ],
+      "clause_sizes": [
+        0,
+        0
+      ],
+      "full_notice_one_offset": true,
+      "id": "18861231-90",
+      "possible_offsets_per_clause": [
+        100000,
+        100000
+      ]
+    }
+  ],
+  "input_shas": {
+    "5225-444-transcriptions.tsv": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a",
+    "77-90-transcriptions.tsv": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68"
+  },
+  "july21": {
+    "all_clauses_feasible": true,
+    "all_tokens": [
+      28211,
+      64835,
+      43802,
+      47108,
+      35742,
+      57908,
+      64821,
+      59019,
+      69536,
+      70119
+    ],
+    "boundaries": [
+      3
+    ],
+    "clause_sizes": [
+      3,
+      7
+    ],
+    "full_notice_one_offset": false,
+    "id": "18860721-90",
+    "possible_offsets_per_clause": [
+      521,
+      524
+    ]
+  },
+  "july31": {
+    "all_clauses_feasible": false,
+    "all_tokens": [
+      38101,
+      34202,
+      69536,
+      38101,
+      69521,
+      12128,
+      34202,
+      67921,
+      12128,
+      42731,
+      42802,
+      17129,
+      64529,
+      12318,
+      34202
+    ],
+    "boundaries": [
+      2,
+      5,
+      7,
+      9,
+      11
+    ],
+    "clause_sizes": [
+      2,
+      3,
+      2,
+      2,
+      2,
+      4
+    ],
+    "full_notice_one_offset": false,
+    "id": "18860731-90",
+    "possible_offsets_per_clause": [
+      16665,
+      3108,
+      7780,
+      0,
+      18912,
+      0
+    ]
+  },
+  "july31_adversarial_equal_segment_count": {
+    "6": {
+      "feasible_segmentations": 2,
+      "feasible_with_cut_after_first_five_tokens": 2,
+      "fraction_feasible": 0.000999000999000999,
+      "tested_segmentations": 2002
+    }
+  },
+  "july31_first_two_clauses_common_keys": 1020,
+  "limitations": "Ciphertexts and punctuation known before model. Semicolons alone may not mark historical cipher resets, short clauses are easily feasible, no physical word entries/grammatical passages verified; source lower bound provisional and source-number set is permissive. Failure doesn't refute variable keys or a renumbered book.",
+  "notices": 32,
+  "notices_all_clauses_feasible": 13,
+  "notices_any_impossible_clause": [
+    "18790703-5225",
+    "18790710-5225",
+    "18790717-5225",
+    "18790724-5225",
+    "18790731-5225",
+    "18790904-444",
+    "18790911-444",
+    "18860713-90",
+    "18860717-90",
+    "18860727-90",
+    "18860731-90",
+    "18860804-90",
+    "18860808-90",
+    "18860814-77",
+    "18860815-77",
+    "18860828-77",
+    "18860901-77",
+    "18860903-77",
+    "18860907-77"
+  ],
+  "notices_with_semicolon": 21,
+  "rss_kib": 20872,
+  "rule": "Brachet 1851 12111..51851 no zero, one additive offset per literal-semicolon-delimited clause, no edits",
+  "significant_tokens": 253
+}

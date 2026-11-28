@@ -269,3 +269,16 @@ Limites : environnement historique de preuve v6 utilise encore des shims de scop
 - MIX25j 1260, MIX25k 140, MIX25l 72/96/72/34 (1587 et 6874 solutions, 23022 checkpoints, 30 reprises froides). CPU utilisateur 36,53 s, système 0,21 s, mur 37,61 s, RSS 26 248 Kio, sortie 0.
 
 Le module de stockage distant comportait 6350 octets, le local 6351 (saut de ligne final, contenu des 131 lignes identique). La différence d'empreinte doit être réconciliée avant l'intégration exacte. Les anciennes archives et checkpoints restent intacts ; l'identité dépendante des sources change volontairement entre versions, ce n'est pas une migration automatique. Le banc reste synthétique ; aucune nouvelle lecture historique confirmée.
+
+
+## Vecteurs persistants bornés et intégration dans le workspace actif
+
+- Commit exact testé : `0227020bf75489c386652ce54d9bea0cdaceaa5a`.
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46136414416 ; job `140952606811` success.
+- Moteur blob `abf5801500c3094af59b35df639f6e963232e890`, SHA256 `19d4ebd4e13d0a5c81e15782e96040a9d83f8f2aab5bc2d3eb335ec363e98639`, 71 564 octets.
+- Tests blob `22aa02ec5ed80662f6d15d89d7f982583d992395`, SHA256 `309f1b060cf898a8b54cf03bebfdd2e7bc2d89c4ace747222d6c798ecad795b2`, 38 054 octets.
+- Store de production réconcilié octet pour octet : SHA256 `3f9bda787b2dcb3551dc18335a817a0b1e30f19b7c0ed595f650277ea5cd644b`, 6351 octets.
+- Vecteurs immuables avec cardinalités d'arbre vérifiées, écriture de la frontière droite logarithmique et lecture sous guard/SHA-256. Tests nouveaux : collision de 160 coordonnées, translation à 40 codes, blocs <=512 octets, reprise froide au milieu des projections ou fibres, interruption et égalité avec oracle physique indépendant. Les trois suites et scope de production passent ; 34 cas de pagination, 6874 solutions, 23022 checkpoints, 30 reprises froides. CPU utilisateur 64,11 s, système 0,78 s ; mur 69,03 s ; RSS 27204 Kio, sortie 0. Le surcoût des écritures content-addressed est observé ; aucune accélération globale revendiquée.
+- Workspace Android : snapshot des deux fichiers antérieurs sous `experiments/snapshots/mix25l-pre-reconcile-caf3c18` (moteur SHA256 caf3c18f936a98ee851b8850c29e01d440eb463eb9f748c0107c698a0efaf336, tests e3a26599184f65994f5f8fa83378a140508d3d9e1e48feae0be2111084fb1ab9). Le moteur et les tests actifs ont été remplacés par les deux blobs exacts, vérifiés par sha256sum et wc, aucun test Python Android. PAUSE conservée.
+
+**Limites ouvertes.** Listes de témoins acceptés et de descripteurs/radices toujours intégrées dans certains checkpoints ; l'API matérialise les résultats complets sur demande. Relecture indépendante d'un historique de jointure en reprise froide encore proportionnelle au préfixe. Cache des sous-arbres borné par entrées (4096), pas une borne RSS ni une garantie universelle de non-relecture. Certificats indépendants synthétiques, aucune nouvelle preuve historique, pas de validation physique du stockage Android, aucun merge sur main.

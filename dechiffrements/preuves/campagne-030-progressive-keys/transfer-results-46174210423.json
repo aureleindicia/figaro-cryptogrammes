@@ -1,0 +1,435 @@
+{
+  "key": [
+    86906,
+    21
+  ],
+  "notices": 49,
+  "transfers": [
+    "18921215",
+    "18921216",
+    "18930127",
+    "18930522"
+  ],
+  "first_counterexamples": [
+    {
+      "image": "18921127",
+      "failure": {
+        "position": 0,
+        "cipher": "391,2",
+        "source": 52196
+      }
+    },
+    {
+      "image": "18921129",
+      "failure": {
+        "position": 0,
+        "cipher": "271,16",
+        "source": 40210
+      }
+    },
+    {
+      "image": "18921130",
+      "failure": {
+        "position": 0,
+        "cipher": "77,43",
+        "source": 20837
+      }
+    },
+    {
+      "image": "18921202",
+      "failure": {
+        "position": 0,
+        "cipher": "30,13",
+        "source": 16107
+      }
+    },
+    {
+      "image": "18921203",
+      "failure": {
+        "position": 1,
+        "cipher": "52,31",
+        "source": 18304
+      }
+    },
+    {
+      "image": "18921207",
+      "failure": {
+        "position": 6,
+        "cipher": "379,9",
+        "source": 50877
+      }
+    },
+    {
+      "image": "18921210",
+      "failure": {
+        "position": 1,
+        "cipher": "261,30",
+        "source": 39203
+      }
+    },
+    {
+      "image": "18921213",
+      "failure": {
+        "position": 0,
+        "cipher": "169,7",
+        "source": 30001
+      }
+    },
+    {
+      "image": "18921218",
+      "failure": {
+        "position": 1,
+        "cipher": "209,44",
+        "source": 34017
+      }
+    },
+    {
+      "image": "18921230",
+      "failure": {
+        "position": 0,
+        "cipher": "271,16",
+        "source": 40210
+      }
+    },
+    {
+      "image": "18930106",
+      "failure": {
+        "position": 2,
+        "cipher": "375,28",
+        "source": 50580
+      }
+    },
+    {
+      "image": "18930107",
+      "failure": {
+        "position": 2,
+        "cipher": "313,18",
+        "source": 44370
+      }
+    },
+    {
+      "image": "18930110",
+      "failure": {
+        "position": 1,
+        "cipher": "84,33",
+        "source": 21506
+      }
+    },
+    {
+      "image": "18930122",
+      "failure": {
+        "position": 1,
+        "cipher": "389,4",
+        "source": 51977
+      }
+    },
+    {
+      "image": "18930212",
+      "failure": {
+        "position": 0,
+        "cipher": "75,21",
+        "source": 20615
+      }
+    },
+    {
+      "image": "18930213",
+      "failure": {
+        "position": 2,
+        "cipher": "290,17",
+        "source": 42069
+      }
+    },
+    {
+      "image": "18930217",
+      "failure": {
+        "position": 0,
+        "cipher": "76,10",
+        "source": 20704
+      }
+    },
+    {
+      "image": "18930219",
+      "failure": {
+        "position": 1,
+        "cipher": "225,27",
+        "source": 35600
+      }
+    },
+    {
+      "image": "18930226",
+      "failure": {
+        "position": 0,
+        "cipher": "65,26",
+        "source": 19620
+      }
+    },
+    {
+      "image": "18930305",
+      "failure": {
+        "position": 0,
+        "cipher": "270,16",
+        "source": 40110
+      }
+    },
+    {
+      "image": "18930306",
+      "failure": {
+        "position": 1,
+        "cipher": "2,28",
+        "source": 13301
+      }
+    },
+    {
+      "image": "18930308",
+      "failure": {
+        "position": 0,
+        "cipher": "270,16",
+        "source": 40110
+      }
+    },
+    {
+      "image": "18930320",
+      "failure": {
+        "position": 0,
+        "cipher": "125,12",
+        "source": 25606
+      }
+    },
+    {
+      "image": "18930401",
+      "failure": {
+        "position": 0,
+        "cipher": "89,44",
+        "source": 22038
+      }
+    },
+    {
+      "image": "18930413",
+      "failure": {
+        "position": 2,
+        "cipher": "174,12",
+        "source": 30464
+      }
+    },
+    {
+      "image": "18930425",
+      "failure": {
+        "position": 0,
+        "cipher": "390,2",
+        "source": 52096
+      }
+    },
+    {
+      "image": "18930504",
+      "failure": {
+        "position": 0,
+        "cipher": "182,26",
+        "source": 31320
+      }
+    },
+    {
+      "image": "18930507",
+      "failure": {
+        "position": 0,
+        "cipher": "89,44",
+        "source": 22038
+      }
+    },
+    {
+      "image": "18930514",
+      "failure": {
+        "position": 1,
+        "cipher": "279,12",
+        "source": 40985
+      }
+    },
+    {
+      "image": "18930520",
+      "failure": {
+        "position": 3,
+        "cipher": "274,5",
+        "source": 40436
+      }
+    },
+    {
+      "image": "18930528",
+      "failure": {
+        "position": 1,
+        "cipher": "319,34",
+        "source": 45007
+      }
+    },
+    {
+      "image": "18930601",
+      "failure": {
+        "position": 3,
+        "cipher": "360,3",
+        "source": 49034
+      }
+    },
+    {
+      "image": "18930604",
+      "failure": {
+        "position": 1,
+        "cipher": "30,7",
+        "source": 16080
+      }
+    },
+    {
+      "image": "18930611",
+      "failure": {
+        "position": 0,
+        "cipher": "220,12",
+        "source": 35106
+      }
+    },
+    {
+      "image": "18930616",
+      "failure": {
+        "position": 9,
+        "cipher": "141,7",
+        "source": 27012
+      }
+    },
+    {
+      "image": "18930622",
+      "failure": {
+        "position": 5,
+        "cipher": "23,11",
+        "source": 15300
+      }
+    },
+    {
+      "image": "18930625",
+      "failure": {
+        "position": 3,
+        "cipher": "10,53",
+        "source": 14084
+      }
+    },
+    {
+      "image": "18930706",
+      "failure": {
+        "position": 0,
+        "cipher": "391,25",
+        "source": 52219
+      }
+    },
+    {
+      "image": "18930709",
+      "failure": {
+        "position": 0,
+        "cipher": "28,11",
+        "source": 15905
+      }
+    },
+    {
+      "image": "18930716",
+      "failure": {
+        "position": 1,
+        "cipher": "53,31",
+        "source": 18404
+      }
+    },
+    {
+      "image": "18930721",
+      "failure": {
+        "position": 5,
+        "cipher": "235,17",
+        "source": 36506
+      }
+    },
+    {
+      "image": "18930725",
+      "failure": {
+        "position": 2,
+        "cipher": "238,8",
+        "source": 36860
+      }
+    },
+    {
+      "image": "18931116",
+      "failure": {
+        "position": 0,
+        "cipher": "335,56",
+        "source": 46650
+      }
+    },
+    {
+      "image": "18931228",
+      "failure": {
+        "position": 0,
+        "cipher": "40,11",
+        "source": 17105
+      }
+    }
+  ],
+  "physical": [
+    {
+      "position": "0",
+      "cipher": "387,44",
+      "source": "51838",
+      "word": "Zoophage",
+      "page": "301",
+      "bytes": "24972",
+      "sha256": "048fea81689121795f662ffc8eb37f7670fb8b20cb6a8b658bb434ed322f8bf7"
+    },
+    {
+      "position": "1",
+      "cipher": "23,1",
+      "source": "15374",
+      "word": "Barder",
+      "page": "29",
+      "bytes": "75040",
+      "sha256": "c4ba2c38e38424d2b0ff3c6e25f74ea0b7032b697ac3f184a68faa775f8dfc7e"
+    },
+    {
+      "position": "3",
+      "cipher": "338,15",
+      "source": "46846",
+      "word": "Scélérate",
+      "page": "267",
+      "bytes": "81595",
+      "sha256": "037123351c891698b1aa6bcd0822ecd95b559f14da220ceb76c6b8c6b27598a5"
+    },
+    {
+      "position": "7",
+      "cipher": "338,15",
+      "source": "46762",
+      "word": "Sauf-conduit",
+      "page": "266",
+      "bytes": "80561",
+      "sha256": "52bdc393a07ffde4a59ae9654071505c8139f21734d6b3ca39cbda73e2763948"
+    },
+    {
+      "position": "10",
+      "cipher": "68,44",
+      "source": "19728",
+      "word": "Condamner",
+      "page": "65",
+      "bytes": "80630",
+      "sha256": "58caa98eb6e507a55cb1e33518e116da5e31ffac027156d597a796f532929527"
+    },
+    {
+      "position": "11",
+      "cipher": "3,30",
+      "source": "13193",
+      "word": "Alarme",
+      "page": "10",
+      "bytes": "66248",
+      "sha256": "ff7f536dfe03d8da5f0477e61db766d4065086c8b4976ab07a8c17f29b31d62b"
+    },
+    {
+      "position": "13",
+      "cipher": "271,16",
+      "source": "39937",
+      "word": "Pendue",
+      "page": "218",
+      "bytes": "82957",
+      "sha256": "98a9557e971fd75c7a190aa5a2df7570429017febf729ab12918a7bd91b36e05"
+    }
+  ],
+  "source_sha256": "5e07850636468da26379bc3e56e657846e724f27bd3ac100bfe1e0ae77541cbd",
+  "rss_kib": 17264,
+  "limits": "Scalar reencoding and seven documentary entries only. Does not certify semantics, full register or a shared schedule."
+}

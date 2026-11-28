@@ -202,8 +202,10 @@ def paging_main():
                 rows=[{"image":f"page-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))} for i,g in enumerate(groups)]
                 solver=EnumeratedUV(scope,rows,points,bound=3,miss=1,physical=True,shared=True)
                 expected=global_oracle(groups,points,3,1)
-                whole,done=solver.batch(solver.initial(),guard,100000)
-                assert done
+                whole=solver.initial()
+                while True:
+                    whole,done=solver.batch(whole,guard,100000)
+                    if done:break
                 cp=solver.initial()
                 for step in range(100000):
                     cp,done=solver.batch(cp,guard,1)
@@ -211,6 +213,12 @@ def paging_main():
                     intermediate+=solver.validate(cp)["pending"] is not None
                     if done:break
                 assert done and cp==whole
+                forged=deepcopy(unseal(cp))
+                first=forged["cert_pages"][0][0]
+                first[1]="span" if first[1]!="span" else "geometry"
+                try:solver.validate(seal(forged),guard)
+                except ValueError:pass
+                else:raise AssertionError("re-sealed false incremental certificate accepted")
                 actual={}
                 for i,w in solver.result(cp)["accepted"]:
                     page=None;found=set()
@@ -293,11 +301,21 @@ def anchor_guard_main():
                 except ValueError:pass
                 else:raise AssertionError("re-sealed paged factor prefix accepted")
                 found_pending=True
+                cert_resumed=False
                 while not done:
                     cp,done=cold.batch(cp,guard,1)
+                    progress=unseal(cp)
+                    if progress["status"]=="certifying" and progress["cert_cursor"]==1 and not cert_resumed:
+                        cold=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
+                                          factor_store=Blocks(Path(directory),max_bytes=1024))
+                        cold.validate(cp,guard)
+                        cert_resumed=True
+                assert cert_resumed and unseal(cp)["cert_pages"]
                 accepted_body=unseal(cp)["accepted"]
                 assert accepted_body and all("messages_refs" in w and "messages" not in w for i,w in accepted_body)
-                public=cold.result(cp)
+                cold_terminal=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
+                                            factor_store=Blocks(Path(directory),max_bytes=1024))
+                public=cold_terminal.result(cp)
                 assert public["accepted"] and all(w["messages"] for i,w in public["accepted"])
                 break
             if done:break

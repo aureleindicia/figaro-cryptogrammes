@@ -238,13 +238,17 @@ class EnumeratedUV(ResumableUV):
     """All compatible coefficient pairs, one witness per pair, not all keys.
     Separate identity/codec; first-witness legacy checkpoints stay untouched.
     """
-    def __init__(self,*args,physical=False,shared=False,**kwargs):
+    def __init__(self,*args,physical=False,shared=False,factor_store=None,**kwargs):
         super().__init__(*args,**kwargs)
         if type(physical) is not bool:raise ValueError("physical mode")
         if type(shared) is not bool or shared and not physical:raise ValueError("shared mode")
+        if factor_store is not None and not all(callable(getattr(factor_store,k,None)) for k in ("put","get")):
+            raise ValueError("factor store must provide immutable put/get")
         self.physical=physical
         self.shared=shared
-        self.identity=digest(encode([self.identity,"all_pairs_v4",physical,shared]))
+        self.factor_store=factor_store
+        store_config=None if factor_store is None else {"type":type(factor_store).__name__,"max_bytes":getattr(factor_store,"max_bytes",None)}
+        self.identity=digest(encode([self.identity,"all_pairs_v5",physical,shared,store_config]))
     def physical_alternatives(self,u,v,guard):
         w=super().physical_alternatives(u,v,guard)
         if w is None or not self.shared:return w
@@ -317,29 +321,58 @@ class EnumeratedUV(ResumableUV):
     def _factor_identity(self,u,v):
         return digest(encode([self.identity,"factor_page_v1",u,v]))
 
+    def _factor_index_keys(self,p):
+        return p["keys"] if self.factor_store is not None else sorted(p["index"],key=int)
+
+    def _factor_points(self,p,key,guard):
+        if self.factor_store is None:return p["index"].get(key,[])
+        desc=p["index_refs"].get(key)
+        if desc is None:return []
+        guard()
+        if not isinstance(desc,list) or len(desc)!=2 or not isinstance(desc[0],str) or type(desc[1]) is not int:
+            raise ValueError("factor bucket descriptor")
+        points=self.factor_store.get(desc[0])
+        if not isinstance(points,list) or len(points)!=desc[1]:raise ValueError("factor bucket count")
+        return points
+
     def _validate_factor_state(self,u,v,p,guard):
         if not isinstance(p,dict) or p.get("identity") not in (None,self._factor_identity(u,v)):
             raise ValueError("foreign factor cursor")
         row=p.get("row");group=p.get("group");anchor=p.get("anchor")
-        index=p.get("index");seen=p.get("seen");current=p.get("current")
+        index=p.get("index");index_refs=p.get("index_refs");keys=p.get("keys")
+        seen=p.get("seen");current=p.get("current")
         if type(row) is not int or not 0<=row<=len(self.rows):raise ValueError("factor row cursor")
         if type(group) is not int or not 0<=group<len(self.groups):raise ValueError("factor group cursor")
         if type(anchor) is not int or anchor<0:raise ValueError("factor anchor cursor")
-        if not isinstance(index,dict) or not isinstance(seen,list):raise ValueError("factor index state")
-        keys=sorted(index,key=int)
+        if not isinstance(seen,list):raise ValueError("factor index state")
+        if self.factor_store is None:
+            if not isinstance(index,dict):raise ValueError("factor index state")
+            keys=sorted(index,key=int)
+        else:
+            if index is not None or not isinstance(index_refs,dict) or not isinstance(keys,list):
+                raise ValueError("paged factor index state")
+            if row<len(self.rows):
+                if keys:raise ValueError("premature factor key index")
+            elif keys!=sorted(index_refs,key=int):raise ValueError("factor key index mismatch")
+            if sum(d[1] for d in index_refs.values() if isinstance(d,list) and len(d)==2 and type(d[1]) is int)!=row:
+                raise ValueError("factor bucket prefix cardinality")
+            for key,desc in index_refs.items():
+                if not isinstance(key,str) or not key.lstrip("-").isdigit() or not isinstance(desc,list) or len(desc)!=2 or not isinstance(desc[0],str) or type(desc[1]) is not int or desc[1]<1:
+                    raise ValueError("factor bucket descriptor")
         if anchor>len(keys)*(self.miss+1) or len(seen)>anchor:
             raise ValueError("factor anchor coverage")
-        coords=[]
-        for key,points in index.items():
-            guard()
-            if not isinstance(key,str) or not key.lstrip("-").isdigit() or not isinstance(points,list):
-                raise ValueError("factor projection bucket")
-            for point in points:
-                if not isinstance(point,list) or len(point)!=2 or tuple(point) not in self.rows:
-                    raise ValueError("factor coordinate")
-                if str(u*point[0]+v*point[1])!=key:raise ValueError("factor projection mismatch")
-                coords.append(tuple(point))
-        if len(coords)!=row or len(set(coords))!=row:raise ValueError("factor prefix cardinality")
+        if self.factor_store is None:
+            coords=[]
+            for key,points in index.items():
+                guard()
+                if not isinstance(key,str) or not key.lstrip("-").isdigit() or not isinstance(points,list):
+                    raise ValueError("factor projection bucket")
+                for point in points:
+                    if not isinstance(point,list) or len(point)!=2 or tuple(point) not in self.rows:
+                        raise ValueError("factor coordinate")
+                    if str(u*point[0]+v*point[1])!=key:raise ValueError("factor projection mismatch")
+                    coords.append(tuple(point))
+            if len(coords)!=row or len(set(coords))!=row:raise ValueError("factor prefix cardinality")
         if any(type(c) is not int for c in seen) or len(set(seen))!=len(seen):
             raise ValueError("factor anchor set")
         if current is not None:
@@ -353,7 +386,7 @@ class EnumeratedUV(ResumableUV):
             for j,item in enumerate(fibers):
                 if not isinstance(item,list) or len(item)!=2 or item[0]!=self.groups[group][j]:
                     raise ValueError("factor in-flight code order")
-                if item[1]!=index.get(str(item[0]-current["C"]),[]):
+                if item[1]!=self._factor_points(p,str(item[0]-current["C"]),guard):
                     raise ValueError("factor in-flight fiber mismatch")
         alternatives=p.get("alternatives")
         if not isinstance(alternatives,list):raise ValueError("factor alternatives")
@@ -483,7 +516,9 @@ class EnumeratedUV(ResumableUV):
         pair. The state is untrusted until independently certified.
         """
         if type(units) is not int or units<1:raise ValueError("units")
-        p=deepcopy(state) if state is not None else dict(row=0,index={},group=0,
+        p=deepcopy(state) if state is not None else dict(row=0,
+            index={} if self.factor_store is None else None,
+            index_refs={} if self.factor_store is not None else None,keys=[],group=0,
             anchor=0,seen=[],current=None,messages=[],alternatives=[])
         identity=self._factor_identity(u,v)
         if p.get("identity") not in (None,identity):raise ValueError("foreign factor cursor")
@@ -492,12 +527,21 @@ class EnumeratedUV(ResumableUV):
             guard()
             if p["row"]<len(self.rows):
                 q,r=self.rows[p["row"]];p["row"]+=1
-                p["index"].setdefault(str(u*q+v*r),[]).append([q,r])
+                projection=str(u*q+v*r)
+                if self.factor_store is None:
+                    p["index"].setdefault(projection,[]).append([q,r])
+                else:
+                    old=p["index_refs"].get(projection)
+                    points=[] if old is None else self.factor_store.get(old[0])
+                    points.append([q,r])
+                    p["index_refs"][projection]=[self.factor_store.put(points),len(points)]
+                if p["row"]==len(self.rows) and self.factor_store is not None:
+                    p["keys"]=sorted(p["index_refs"],key=int)
                 continue
             if p["group"]==len(self.groups):break
-            g=self.groups[p["group"]];keys=sorted(p["index"],key=int)
+            g=self.groups[p["group"]];keys=self._factor_index_keys(p)
             if p["current"] is not None:
-                a=p["current"];x=g[len(a["fibers"])];pts=p["index"].get(str(x-a["C"]),[])
+                a=p["current"];x=g[len(a["fibers"])];pts=self._factor_points(p,str(x-a["C"]),guard)
                 a["fibers"].append([x,pts]);a["missing"]+=not pts
                 if a["missing"]>self.miss:p["current"]=None
                 elif len(a["fibers"])==len(g):

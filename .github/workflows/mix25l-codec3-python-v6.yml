@@ -3,7 +3,7 @@ on:
   push:
     branches: [mix25l-v6-integrated-20261128]
     paths:
-      - "dechiffrements/preuves/mix25l-codec3-python-v6/**"
+      - "dechiffrements/preuves/mix25l-codec3-python-v6/*.py"
       - ".github/workflows/mix25l-codec3-python-v6.yml"
   workflow_dispatch:
 permissions:

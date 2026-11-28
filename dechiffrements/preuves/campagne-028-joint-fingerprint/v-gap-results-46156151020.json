@@ -1,0 +1,306 @@
+{
+  "combined_distinct": 45,
+  "filled_by_secondary_only": [
+    13,
+    20,
+    26,
+    27,
+    35,
+    42,
+    44,
+    47,
+    50
+  ],
+  "gaps_between_successive_headers_closed_by_same_ad": [
+    {
+      "closed_immediately": true,
+      "left": {
+        "group": "baso",
+        "id": "18960818-V",
+        "rank": 12
+      },
+      "missing_rank_count": 1,
+      "missing_ranks": [
+        13
+      ],
+      "right": {
+        "group": "bavo",
+        "id": "18960819-V",
+        "rank": 14
+      },
+      "secondary_in_left_ad": [
+        13
+      ]
+    },
+    {
+      "closed_immediately": true,
+      "left": {
+        "group": "beda",
+        "id": "18960825-V",
+        "rank": 19
+      },
+      "missing_rank_count": 1,
+      "missing_ranks": [
+        20
+      ],
+      "right": {
+        "group": "bega",
+        "id": "18960826-V",
+        "rank": 21
+      },
+      "secondary_in_left_ad": [
+        20
+      ]
+    },
+    {
+      "closed_immediately": true,
+      "left": {
+        "group": "bema",
+        "id": "18960901-V",
+        "rank": 25
+      },
+      "missing_rank_count": 2,
+      "missing_ranks": [
+        26,
+        27
+      ],
+      "right": {
+        "group": "bera",
+        "id": "18960903-V",
+        "rank": 28
+      },
+      "secondary_in_left_ad": [
+        26,
+        27
+      ]
+    },
+    {
+      "closed_immediately": true,
+      "left": {
+        "group": "bibu",
+        "id": "18960909-V",
+        "rank": 34
+      },
+      "missing_rank_count": 1,
+      "missing_ranks": [
+        35
+      ],
+      "right": {
+        "group": "bidu",
+        "id": "18960910-V",
+        "rank": 36
+      },
+      "secondary_in_left_ad": [
+        35
+      ]
+    },
+    {
+      "closed_immediately": true,
+      "left": {
+        "group": "bilu",
+        "id": "18960915-V",
+        "rank": 41
+      },
+      "missing_rank_count": 1,
+      "missing_ranks": [
+        42
+      ],
+      "right": {
+        "group": "binu",
+        "id": "18960916-V",
+        "rank": 43
+      },
+      "secondary_in_left_ad": [
+        42,
+        48
+      ]
+    }
+  ],
+  "gaps_between_successive_headers_not_closed": [
+    {
+      "closed_immediately": false,
+      "left": {
+        "group": "bera",
+        "id": "18960903-V",
+        "rank": 28
+      },
+      "missing_rank_count": 1,
+      "missing_ranks": [
+        29
+      ],
+      "right": {
+        "group": "beta",
+        "id": "18960904-V",
+        "rank": 30
+      },
+      "secondary_in_left_ad": []
+    },
+    {
+      "closed_immediately": false,
+      "left": {
+        "group": "bifu",
+        "id": "18960911-V",
+        "rank": 37
+      },
+      "missing_rank_count": 3,
+      "missing_ranks": [
+        38,
+        39,
+        40
+      ],
+      "right": {
+        "group": "bilu",
+        "id": "18960915-V",
+        "rank": 41
+      },
+      "secondary_in_left_ad": [
+        47,
+        50
+      ]
+    },
+    {
+      "closed_immediately": false,
+      "left": {
+        "group": "binu",
+        "id": "18960917-V",
+        "rank": 43
+      },
+      "missing_rank_count": 4,
+      "missing_ranks": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "right": {
+        "group": "bivu",
+        "id": "18960920-V",
+        "rank": 48
+      },
+      "secondary_in_left_ad": [
+        44
+      ]
+    },
+    {
+      "closed_immediately": false,
+      "left": {
+        "group": "bivu",
+        "id": "18960920-V",
+        "rank": 48
+      },
+      "missing_rank_count": 2,
+      "missing_ranks": [
+        49,
+        50
+      ],
+      "right": {
+        "group": "Bobi",
+        "id": "18960922-V",
+        "rank": 51
+      },
+      "secondary_in_left_ad": []
+    },
+    {
+      "closed_immediately": false,
+      "left": {
+        "group": "Boci",
+        "id": "18960923-V",
+        "rank": 52
+      },
+      "missing_rank_count": 1,
+      "missing_ranks": [
+        53
+      ],
+      "right": {
+        "group": "Bofi",
+        "id": "18960926-V",
+        "rank": 54
+      },
+      "secondary_in_left_ad": []
+    },
+    {
+      "closed_immediately": false,
+      "left": {
+        "group": "Bofi",
+        "id": "18960926-V",
+        "rank": 54
+      },
+      "missing_rank_count": 1,
+      "missing_ranks": [
+        55
+      ],
+      "right": {
+        "group": "Boji",
+        "id": "18960927-V",
+        "rank": 56
+      },
+      "secondary_in_left_ad": []
+    }
+  ],
+  "limits": "All observations used existing V annotations; filling gaps in header numbers is not a plaintext decipherment. Secondary groups may be citations, planned events, future indexes or ordinary codes. BODI not checked against the inaccessible historical image.",
+  "missing_after_combination": [
+    29,
+    38,
+    39,
+    40,
+    45,
+    46,
+    49,
+    53,
+    55
+  ],
+  "missing_primary": [
+    13,
+    20,
+    26,
+    27,
+    29,
+    35,
+    38,
+    39,
+    40,
+    42,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    53,
+    55
+  ],
+  "pre_registered_external_prediction": {
+    "code": "BODI",
+    "date": "18960925",
+    "expected_ordinal": 53,
+    "expected_role": "primary B code if same series; currently unverified"
+  },
+  "primary_distinct": 36,
+  "primary_mentions": 37,
+  "range": [
+    3,
+    56
+  ],
+  "rss_kib": 17316,
+  "secondary_also_primary": [
+    30,
+    48
+  ],
+  "secondary_distinct": 11,
+  "secondary_lower_than_its_primary": 0,
+  "secondary_mentions": 11,
+  "secondary_that_becomes_primary": [
+    {
+      "primary_first": "18960904-V",
+      "rank": 30,
+      "secondary_first": "18960904-V"
+    },
+    {
+      "primary_first": "18960920-V",
+      "rank": 48,
+      "secondary_first": "18960915-V"
+    }
+  ],
+  "sha256": "3466f9ad3e50ccf51780aee34e8e576bd776e72cb0e384be519b7c14e64d83b8",
+  "source": "v-corps-source-20261128.tsv"
+}

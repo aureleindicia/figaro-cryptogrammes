@@ -1,0 +1,14 @@
+name: Anbie phrase key exact suffix and ordinal constraints
+on:
+  push:
+    branches: [figaro-anbie-phrase-key-20261128]
+    paths:
+      - '.github/workflows/figaro-anbie-phrase.yml'
+      - 'dechiffrements/preuves/campagne-029-anbie-phrase/phrase_key.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-029-anbie-phrase/phrase_key.py

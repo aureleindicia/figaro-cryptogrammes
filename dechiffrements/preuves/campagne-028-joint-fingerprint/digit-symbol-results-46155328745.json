@@ -1,0 +1,75 @@
+{
+  "1879": {
+    "all_ten_digits": true,
+    "distinct_codes": 79,
+    "five_digit_position_alphabet_sizes": [
+      7,
+      10,
+      10,
+      4,
+      10
+    ],
+    "five_digit_position_alphabets": [
+      "1234567",
+      "0123456789",
+      "0123456789",
+      "0123",
+      "0123456789"
+    ],
+    "five_significant_digit_tokens": 84,
+    "observed_alphabet_size": 10,
+    "positions_excluding_fixed_nine_symbol_digit_map": [
+      1,
+      2,
+      4
+    ],
+    "significant_digit_alphabet": "0123456789",
+    "tokens": 95,
+    "uniform_nine_source_digit_mapping_excluded": true
+  },
+  "1886": {
+    "all_ten_digits": true,
+    "distinct_codes": 168,
+    "five_digit_position_alphabet_sizes": [
+      7,
+      10,
+      10,
+      5,
+      10
+    ],
+    "five_digit_position_alphabets": [
+      "1234567",
+      "0123456789",
+      "0123456789",
+      "01234",
+      "0123456789"
+    ],
+    "five_significant_digit_tokens": 169,
+    "observed_alphabet_size": 10,
+    "positions_excluding_fixed_nine_symbol_digit_map": [
+      1,
+      2,
+      4
+    ],
+    "significant_digit_alphabet": "0123456789",
+    "tokens": 221,
+    "uniform_nine_source_digit_mapping_excluded": true
+  },
+  "both": {
+    "fixed_global_nine_source_digit_map_excluded": true,
+    "significant_digit_alphabet": "0123456789",
+    "tokens": 316
+  },
+  "limits": "A single position-independent deterministic mapping of Brachet source digits 1..9 can emit at most 9 symbols. Per-position maps are separately tested only on 5-significant-digit codes. Models involving additions, state changes, multiple output digits per input, renumbering, borrowing, or distinct source editions are not excluded. No plaintext.",
+  "rss_kib": 17340,
+  "source_files": {
+    "5225-444-transcriptions.tsv": {
+      "bytes": 2572,
+      "sha256": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a"
+    },
+    "77-90-transcriptions.tsv": {
+      "bytes": 6300,
+      "sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68"
+    }
+  }
+}

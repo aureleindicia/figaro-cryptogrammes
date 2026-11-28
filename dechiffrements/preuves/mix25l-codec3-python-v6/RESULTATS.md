@@ -256,3 +256,16 @@ Les fixtures de suppression partent de cinq codes distincts ; les réassociation
 Sortie : MIX25j 1260 cas ; MIX25k 140 ; MIX25l coefficientiel 72, translations/fibres 96, associations partagées 72 (1587 solutions), pagination JSON 34 (6874 solutions, 23022 checkpoints intermédiaires, 30 reprises à froid), contrôles miss+1 et falsifications PASS. Temps utilisateur 34,87 s, système 0,20 s, mur 37,06 s, RSS maximale 25 772 Kio, sortie 0.
 
 Limites : environnement historique de preuve v6 utilise encore des shims de scope synthétiques (611/67/78 octets), et non les modules actifs complets ; validation du scope de production à effectuer séparément sans VTA réelle. La liste acceptée, les descripteurs de pages et certaines validations restent non bornés par une taille de bloc. La certification intermédiaire doit vérifier la couverture mathématique avant promotion terminale, y compris les préfixes re-scellés. Aucun test Python Android, aucun merge main, aucun nouveau déchiffrement confirmé. PAUSE conservée ; le capteur ponctuel Termux n'a pas répondu dans un délai de trois secondes.
+
+
+## Certification intermédiaire et contrôle du scope de production
+
+- Commit exact testé : `279ece6d44ad19e5579c8509d96342dad0635d36`.
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46136211205 ; job `140951983698` success.
+- Moteur blob `0a9cc78bed5d39e8e5b99e14f70b8299537d5e9c`, SHA256 `604636142b2e6af44226d68069a002a5d91d402b4fed8ae871ddc4e4e7a425a9`, 67 773 octets.
+- Tests blob `6c7160abccdeee84b2e2b1f4e2944af96965c979`, SHA256 `411c686d109c5420138603ae762f23b2b3e9a04b4f505646995cff5ea626b854`, 35 981 octets.
+- Scope, moteur B, et dépendances de production importés depuis le workspace ; contrôles synthétiques ID, aliases VTA/Valentin, copie du clair/cipher PASS. Aucune donnée VTA réelle.
+- Rejets de certificats actifs et pages terminées re-scellés, y compris reprise froide ; bloc de certificat corrompu rejeté malgré cache chaud ; compteur d'oracles par paire <=3 dans le contrôle de certification unitaire.
+- MIX25j 1260, MIX25k 140, MIX25l 72/96/72/34 (1587 et 6874 solutions, 23022 checkpoints, 30 reprises froides). CPU utilisateur 36,53 s, système 0,21 s, mur 37,61 s, RSS 26 248 Kio, sortie 0.
+
+Le module de stockage distant comportait 6350 octets, le local 6351 (saut de ligne final, contenu des 131 lignes identique). La différence d'empreinte doit être réconciliée avant l'intégration exacte. Les anciennes archives et checkpoints restent intacts ; l'identité dépendante des sources change volontairement entre versions, ce n'est pas une migration automatique. Le banc reste synthétique ; aucune nouvelle lecture historique confirmée.

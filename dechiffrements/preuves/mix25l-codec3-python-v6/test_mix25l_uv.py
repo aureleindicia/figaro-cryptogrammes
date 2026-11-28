@@ -545,6 +545,41 @@ def anchor_guard_main():
             try:new_prefix().factor_page(2,3,forged,guard,units=1)
             except ValueError:pass
             else:raise AssertionError("re-sealed foreign coordinate prefix accepted")
+    # A projection collision larger than the block cap and a translation
+    # whose fiber descriptors cannot fit in one block must both resume.
+    for geometry,codes,first_units in (
+            ([(3*q,-2*q) for q in range(160)]+[(0,1),(0,2),(0,3)],
+             [100,103,106,109],81),
+            ([(q,0) for q in range(40)],list(range(100,180,2)),51)):
+        with TemporaryDirectory() as directory:
+            long_rows=[row(codes,0)]
+            def new_vector():
+                return EnumeratedUV(scope,long_rows,geometry,bound=3,miss=0,physical=True,
+                                    factor_store=Blocks(Path(directory),max_bytes=512))
+            vector=new_vector()
+            state,w,done=vector.factor_page(2,3,None,guard,units=first_units)
+            assert not done and w is None
+            if len(codes)==40:
+                assert state["current"]["fibers_ref"][1]==10
+            cold_vector=new_vector()
+            cold_vector._validate_factor_state(2,3,state,guard)
+            frozen=deepcopy(state)
+            try:cold_vector.factor_page(2,3,state,lambda:(_ for _ in ()).throw(RuntimeError("vector guard")),units=1)
+            except RuntimeError:pass
+            else:raise AssertionError("vector guard not honored")
+            assert state==frozen
+            final,w,done=cold_vector.factor_page(2,3,state,guard,units=10000)
+            assert done and final is None and w is not None
+            expected=cold_vector.oracle_physical(2,3,guard)
+            assert cold_vector._materialize_factor_witness(w,guard)==expected
+            assert max(p.stat().st_size for p in Path(directory).glob("*.json"))<=512
+            if len(codes)==4:
+                assert max(len(pts) for m in expected["messages"][0] for _,pts in m["fibers"])>=160
+            else:
+                stored=cold_vector.factor_store.get(w["messages_refs"][0][0])
+                assert stored["fibers_ref"][1]==40 and "fibers" not in stored
+            page,branches,finished=cold_vector.shared_page(w,None,guard,units=1)
+            assert branches and finished
     # A single warm solver may check each certificate row at generation,
     # active-prefix validation, and page flush, but never repeatedly replay
     # every completed pair on every subsequent batch.

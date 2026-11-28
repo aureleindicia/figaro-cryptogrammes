@@ -7,6 +7,7 @@ from math import gcd
 from copy import deepcopy
 from bisect import bisect_left, bisect_right
 from heapq import merge
+from collections import OrderedDict
 from chatgpt_mix25k_numeric import candidate_scales
 from chatgpt_mix25h_radix import checked_codes
 from chatgpt_mix25d_store import seal, unseal, digest, encode
@@ -266,6 +267,7 @@ class EnumeratedUV(ResumableUV):
         self._verified_factor_prefix=None
         self._verified_factor_index=None
         self._verified_projection_pages={}
+        self._verified_bucket_nodes=OrderedDict()
         self._verified_cert_prefix=None
         self._verified_shared_radix=None
         self._verified_shared_history=None
@@ -385,6 +387,57 @@ class EnumeratedUV(ResumableUV):
             index-=desc[3]
         raise ValueError("projection key cursor")
 
+    def _vector_node(self,ref,guard):
+        """Read a bounded content-addressed persistent vector node."""
+        if (not isinstance(ref,list) or len(ref)!=2 or not isinstance(ref[0],str) or
+                len(ref[0])!=64 or type(ref[1]) is not int or ref[1]<1):
+            raise ValueError("invalid vector reference")
+        guard();node=self.factor_store.get(ref[0]);n=ref[1]
+        if n==1:
+            if not isinstance(node,list) or len(node)!=1:raise ValueError("vector leaf shape")
+            return node
+        if not isinstance(node,dict) or set(node)!={"left","right"}:
+            raise ValueError("vector branch shape")
+        left,right=node["left"],node["right"]
+        for child in (left,right):
+            if (not isinstance(child,list) or len(child)!=2 or not isinstance(child[0],str) or
+                    len(child[0])!=64 or type(child[1]) is not int or child[1]<1):
+                raise ValueError("vector child shape")
+        split=1<<((n-1).bit_length()-1)
+        if left[1]!=split or right[1]!=n-split:
+            raise ValueError("vector branch cardinality")
+        return node
+
+    def _vector_append(self,ref,item,guard):
+        """Append one item by copying only the logarithmic right frontier."""
+        guard();leaf=[self.factor_store.put([item]),1]
+        def join(left,right):
+            guard();return [self.factor_store.put(dict(left=left,right=right)),left[1]+right[1]]
+        def append(root):
+            node=self._vector_node(root,guard);n=root[1]
+            if n&(n-1)==0:return join(root,leaf)
+            return join(node["left"],append(node["right"]))
+        return leaf if ref is None else append(ref)
+
+    def _vector_items(self,ref,guard):
+        if ref is None:return
+        node=self._vector_node(ref,guard)
+        if ref[1]==1:
+            yield node[0]
+        else:
+            yield from self._vector_items(node["left"],guard)
+            yield from self._vector_items(node["right"],guard)
+
+    def _load_factor_translation(self,h,guard):
+        guard();item=self.factor_store.get(h)
+        if not isinstance(item,dict) or "fibers_ref" not in item:
+            raise ValueError("translation vector descriptor")
+        ref=item["fibers_ref"]
+        if ref is None:raise ValueError("empty translation vector")
+        out=dict(item);out.pop("fibers_ref")
+        out["fibers"]=list(self._vector_items(ref,guard))
+        return out
+
     def _projection_put(self,p,key,point,guard):
         pages=p["index_pages"];value=int(key)
         if pages:
@@ -398,10 +451,10 @@ class EnumeratedUV(ResumableUV):
             if int(rows[mid][0])<value:lo=mid+1
             else:hi=mid
         if lo<len(rows) and rows[lo][0]==key:
-            points=self.factor_store.get(rows[lo][1]);points.append(point)
-            rows[lo]=[key,self.factor_store.put(points),len(points)]
+            ref=self._vector_append([rows[lo][1],rows[lo][2]],point,guard)
+            rows[lo]=[key,*ref]
         else:
-            rows.insert(lo,[key,self.factor_store.put([point]),1]);p["index_count"]+=1
+            rows.insert(lo,[key,*self._vector_append(None,point,guard)]);p["index_count"]+=1
         def descriptor(part):
             return [part[0][0],part[-1][0],self.factor_store.put(part),len(part),sum(r[2] for r in part)]
         if len(rows)>self.factor_page_entries:
@@ -419,9 +472,7 @@ class EnumeratedUV(ResumableUV):
         guard()
         if not isinstance(desc,list) or len(desc)!=2 or not isinstance(desc[0],str) or type(desc[1]) is not int:
             raise ValueError("factor bucket descriptor")
-        points=self.factor_store.get(desc[0])
-        if not isinstance(points,list) or len(points)!=desc[1]:raise ValueError("factor bucket count")
-        return points
+        return list(self._vector_items(desc,guard))
 
     def _materialize_factor_witness(self,w,guard):
         if not isinstance(w,dict):raise ValueError("physical factor witness")
@@ -436,8 +487,7 @@ class EnumeratedUV(ResumableUV):
             if not isinstance(group_refs,list):raise ValueError("factor translation page index")
             alternatives=[]
             for h in group_refs:
-                guard();item=self.factor_store.get(h)
-                if not isinstance(item,dict):raise ValueError("factor translation block")
+                item=self._load_factor_translation(h,guard)
                 fibers=item.get("fibers")
                 if not isinstance(fibers,list):raise ValueError("factor fiber block")
                 expanded=[]
@@ -445,8 +495,7 @@ class EnumeratedUV(ResumableUV):
                     if desc is None:points=[]
                     else:
                         if not isinstance(desc,list) or len(desc)!=2:raise ValueError("factor fiber descriptor")
-                        points=self.factor_store.get(desc[0])
-                        if not isinstance(points,list) or len(points)!=desc[1]:raise ValueError("factor fiber block count")
+                        points=list(self._vector_items(desc,guard))
                     expanded.append([code,points])
                 item=dict(item,fibers=expanded)
                 alternatives.append(item)
@@ -506,6 +555,15 @@ class EnumeratedUV(ResumableUV):
         # actual buckets. Each stored point must be in the exact prefix,
         # project to its bucket, and occur once. Given disjoint canonical keys
         # and the independently checked cardinality, this proves full coverage.
+        def check_point(key,point):
+            guard()
+            if not isinstance(point,list) or len(point)!=2 or any(type(x) is not int for x in point):
+                raise ValueError("factor coordinate")
+            t=tuple(point);ordinal=bisect_left(self.rows,t)
+            if ordinal>=row or self.rows[ordinal]!=t:
+                raise ValueError("factor coordinate prefix/order")
+            if str(u*point[0]+v*point[1])!=key:raise ValueError("factor projection mismatch")
+            return ordinal
         def check_bucket(key,points,count):
             if (not isinstance(key,str) or not key.lstrip("-").isdigit() or
                     str(int(key))!=key or not isinstance(points,list) or
@@ -513,15 +571,29 @@ class EnumeratedUV(ResumableUV):
                 raise ValueError("factor projection bucket")
             last=-1
             for point in points:
-                guard()
-                if not isinstance(point,list) or len(point)!=2 or any(type(x) is not int for x in point):
-                    raise ValueError("factor coordinate")
-                t=tuple(point);ordinal=bisect_left(self.rows,t)
-                if ordinal>=row or self.rows[ordinal]!=t or ordinal<=last:
-                    raise ValueError("factor coordinate prefix/order")
-                if str(u*point[0]+v*point[1])!=key:raise ValueError("factor projection mismatch")
+                ordinal=check_point(key,point)
+                if ordinal<=last:raise ValueError("factor coordinate prefix/order")
                 last=ordinal
             return last
+        def check_vector(key,ref):
+            # Immutable subtrees can be verified incrementally along the right
+            # frontier. The bounded LRU is not a trusted persisted certificate.
+            cache_key=(factor_identity,key,tuple(ref))
+            cached=self._verified_bucket_nodes.get(cache_key)
+            if cached is not None:
+                self._verified_bucket_nodes.move_to_end(cache_key)
+                if cached[1]>=row:raise ValueError("factor subtree outside coordinate prefix")
+                return cached
+            node=self._vector_node(ref,guard)
+            if ref[1]==1:
+                ordinal=check_point(key,node[0]);bounds=(ordinal,ordinal)
+            else:
+                lo=check_vector(key,node["left"]);hi=check_vector(key,node["right"])
+                if lo[1]>=hi[0]:raise ValueError("factor subtree coordinate overlap/order")
+                bounds=(lo[0],hi[1])
+            self._verified_bucket_nodes[cache_key]=bounds
+            if len(self._verified_bucket_nodes)>4096:self._verified_bucket_nodes.popitem(last=False)
+            return bounds
         if self.factor_store is None:
             count=0
             for key,points in index.items():
@@ -540,8 +612,7 @@ class EnumeratedUV(ResumableUV):
                 if maximum is None:
                     maximum=-1
                     for key,h,count in self._projection_rows(p,i,guard):
-                        guard();points=self.factor_store.get(h)
-                        maximum=max(maximum,check_bucket(key,points,count))
+                        guard();maximum=max(maximum,check_vector(key,[h,count])[1])
                 if maximum>=row:raise ValueError("factor page outside coordinate prefix")
                 verified[page_key]=maximum
             self._verified_projection_pages=verified
@@ -560,6 +631,7 @@ class EnumeratedUV(ResumableUV):
             expected_seen.add(self.groups[group][j]-int(self._factor_key_at(p,i,guard)))
         if expected_seen!=set(seen):raise ValueError("factor anchor prefix does not match cursor")
         if current is not None:
+            if not isinstance(current,dict):raise ValueError("factor in-flight translation")
             if anchor==0:raise ValueError("factor in-flight translation without anchor")
             i,j=divmod(anchor-1,self.miss+1)
             expected_c=self.groups[group][j]-int(self._factor_key_at(p,i,guard))
@@ -568,7 +640,11 @@ class EnumeratedUV(ResumableUV):
         if current is not None:
             if not isinstance(current,dict) or type(current.get("C")) is not int:
                 raise ValueError("factor in-flight translation")
-            fibers=current.get("fibers");missing=current.get("missing")
+            if self.factor_store is None:fibers=current.get("fibers")
+            else:
+                if "fibers_ref" not in current:raise ValueError("missing in-flight vector reference")
+                fibers=list(self._vector_items(current["fibers_ref"],guard))
+            missing=current.get("missing")
             if not isinstance(fibers,list) or not 0<=len(fibers)<=len(self.groups[group]):
                 raise ValueError("factor in-flight fibers")
             if type(missing) is not int or missing!=sum(
@@ -693,9 +769,7 @@ class EnumeratedUV(ResumableUV):
                 raise ValueError("foreign factor page store")
             refs=w["messages_refs"]
             def load_alt(g,i):
-                guard();item=self.factor_store.get(refs[g][i])
-                if not isinstance(item,dict):raise ValueError("translation page block")
-                return item
+                return self._load_factor_translation(refs[g][i],guard)
         else:
             messages=w.get("messages")
             if not isinstance(messages,list) or len(messages)!=len(self.groups):raise ValueError("association messages")
@@ -737,16 +811,14 @@ class EnumeratedUV(ResumableUV):
             fibers=item["fibers"]
             missing=[x for x,desc in fibers if not desc]
             present=[x for x,desc in fibers if desc]
-            extra=None if option==0 else present[option-1]
             if option>len(present) or (option and not item["optional_omissions"]):
                 raise ValueError("association omission radix")
+            extra=None if option==0 else present[option-1]
             return item,sorted(missing+([] if extra is None else [extra]))
         def points_for(desc):
             if "messages_refs" not in w:return desc
             if desc is None:return []
-            points=self.factor_store.get(desc[0])
-            if not isinstance(points,list) or len(points)!=desc[1]:raise ValueError("fiber page block count")
-            return points
+            return list(self._vector_items(desc,guard))
         def one(ordinal):
             guard();n=ordinal;indices=[]
             for prefix in reversed(prefixes):
@@ -824,14 +896,19 @@ class EnumeratedUV(ResumableUV):
             if p["group"]==len(self.groups):break
             g=self.groups[p["group"]];key_count=self._factor_index_keys(p)
             if p["current"] is not None:
-                a=p["current"];x=g[len(a["fibers"])];key=str(x-a["C"])
+                a=p["current"]
+                if self.factor_store is None:processed=len(a["fibers"])
+                else:processed=0 if a["fibers_ref"] is None else a["fibers_ref"][1]
+                x=g[processed];key=str(x-a["C"])
                 if self.factor_store is None:
                     pts=self._factor_points(p,key,guard);fiber=pts;missing=not pts
+                    a["fibers"].append([x,fiber])
                 else:
                     fiber=self._factor_ref_for_key(p,key,guard);missing=fiber is None
-                a["fibers"].append([x,fiber]);a["missing"]+=missing
+                    a["fibers_ref"]=self._vector_append(a["fibers_ref"],[x,fiber],guard)
+                a["missing"]+=missing
                 if a["missing"]>self.miss:p["current"]=None
-                elif len(a["fibers"])==len(g):
+                elif processed+1==len(g):
                     a["optional_omissions"]=self.miss-a.pop("missing")
                     if self.factor_store is None:p["alternatives"].append(a)
                     else:p["alternatives_refs"].append(self.factor_store.put(a))
@@ -851,7 +928,8 @@ class EnumeratedUV(ResumableUV):
             projection=self._factor_key_at(p,i,guard)
             c=g[j]-int(projection)
             if c not in p["seen"]:
-                p["seen"].append(c);p["current"]=dict(C=c,fibers=[],missing=0)
+                p["seen"].append(c)
+                p["current"]=dict(C=c,fibers=[],missing=0) if self.factor_store is None else dict(C=c,fibers_ref=None,missing=0)
         if p["group"]==len(self.groups):
             if self.factor_store is None:
                 return None,dict(U=u,V=v,messages=p["messages"]),True

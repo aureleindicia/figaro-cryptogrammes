@@ -1,0 +1,438 @@
+{
+  "all_b_occurrences": 48,
+  "consecutive_head_drops": [],
+  "consecutive_head_repeats": [
+    {
+      "from": {
+        "group": "binu",
+        "image": "18960916-V",
+        "rank": 43,
+        "secondary_groups": [],
+        "secondary_ranks": []
+      },
+      "to": {
+        "group": "binu",
+        "image": "18960917-V",
+        "rank": 43,
+        "secondary_groups": [
+          "bipu"
+        ],
+        "secondary_ranks": [
+          44
+        ]
+      }
+    }
+  ],
+  "head_monotonic_non_decreasing": true,
+  "headed_ads": 37,
+  "heads": [
+    {
+      "group": "bafo",
+      "image": "18960807-V",
+      "rank": 3,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bago",
+      "image": "18960808-V",
+      "rank": 4,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bajo",
+      "image": "18960809-V",
+      "rank": 5,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bako",
+      "image": "18960811-V",
+      "rank": 6,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "balo",
+      "image": "18960812-V",
+      "rank": 7,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bamo",
+      "image": "18960813-V",
+      "rank": 8,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bano",
+      "image": "18960814-V",
+      "rank": 9,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bapo",
+      "image": "18960815-V",
+      "rank": 10,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "baro",
+      "image": "18960816-V",
+      "rank": 11,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "baso",
+      "image": "18960818-V",
+      "rank": 12,
+      "secondary_groups": [
+        "bato"
+      ],
+      "secondary_ranks": [
+        13
+      ]
+    },
+    {
+      "group": "bavo",
+      "image": "18960819-V",
+      "rank": 14,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "baxo",
+      "image": "18960820-V",
+      "rank": 15,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bazo",
+      "image": "18960821-V",
+      "rank": 16,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "beba",
+      "image": "18960822-V",
+      "rank": 17,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "beca",
+      "image": "18960823-V",
+      "rank": 18,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "beda",
+      "image": "18960825-V",
+      "rank": 19,
+      "secondary_groups": [
+        "befa"
+      ],
+      "secondary_ranks": [
+        20
+      ]
+    },
+    {
+      "group": "bega",
+      "image": "18960826-V",
+      "rank": 21,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "beja",
+      "image": "18960827-V",
+      "rank": 22,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "beka",
+      "image": "18960828-V",
+      "rank": 23,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bela",
+      "image": "18960829-V",
+      "rank": 24,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bema",
+      "image": "18960901-V",
+      "rank": 25,
+      "secondary_groups": [
+        "bena",
+        "bepa"
+      ],
+      "secondary_ranks": [
+        26,
+        27
+      ]
+    },
+    {
+      "group": "bera",
+      "image": "18960903-V",
+      "rank": 28,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "beta",
+      "image": "18960904-V",
+      "rank": 30,
+      "secondary_groups": [
+        "beta"
+      ],
+      "secondary_ranks": [
+        30
+      ]
+    },
+    {
+      "group": "beva",
+      "image": "18960905-V",
+      "rank": 31,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bexa",
+      "image": "18960906-V",
+      "rank": 32,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "beza",
+      "image": "18960908-V",
+      "rank": 33,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bibu",
+      "image": "18960909-V",
+      "rank": 34,
+      "secondary_groups": [
+        "bicu"
+      ],
+      "secondary_ranks": [
+        35
+      ]
+    },
+    {
+      "group": "bidu",
+      "image": "18960910-V",
+      "rank": 36,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "bifu",
+      "image": "18960911-V",
+      "rank": 37,
+      "secondary_groups": [
+        "bitu",
+        "bizu"
+      ],
+      "secondary_ranks": [
+        47,
+        50
+      ]
+    },
+    {
+      "group": "bilu",
+      "image": "18960915-V",
+      "rank": 41,
+      "secondary_groups": [
+        "bivu",
+        "bimu"
+      ],
+      "secondary_ranks": [
+        48,
+        42
+      ]
+    },
+    {
+      "group": "binu",
+      "image": "18960916-V",
+      "rank": 43,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "binu",
+      "image": "18960917-V",
+      "rank": 43,
+      "secondary_groups": [
+        "bipu"
+      ],
+      "secondary_ranks": [
+        44
+      ]
+    },
+    {
+      "group": "bivu",
+      "image": "18960920-V",
+      "rank": 48,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "Bobi",
+      "image": "18960922-V",
+      "rank": 51,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "Boci",
+      "image": "18960923-V",
+      "rank": 52,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "Bofi",
+      "image": "18960926-V",
+      "rank": 54,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    },
+    {
+      "group": "Boji",
+      "image": "18960927-V",
+      "rank": 56,
+      "secondary_groups": [],
+      "secondary_ranks": []
+    }
+  ],
+  "limits": "All head labels and positions come from the already-transcribed V series; not an out-of-sample proof that B means message sequence number. Lower secondary values could be ordinary codebook references; absence of external BODI facsimile prevents confirmation.",
+  "pre_registered_external_prediction": {
+    "cipher": "BODI",
+    "date": "18960925",
+    "expected_head_rank": 53,
+    "expected_position": "first B group"
+  },
+  "rss_kib": 17436,
+  "secondary": [
+    {
+      "group": "bato",
+      "head": 12,
+      "image": "18960818-V",
+      "position": 1,
+      "rank": 13
+    },
+    {
+      "group": "befa",
+      "head": 19,
+      "image": "18960825-V",
+      "position": 1,
+      "rank": 20
+    },
+    {
+      "group": "bena",
+      "head": 25,
+      "image": "18960901-V",
+      "position": 1,
+      "rank": 26
+    },
+    {
+      "group": "bepa",
+      "head": 25,
+      "image": "18960901-V",
+      "position": 2,
+      "rank": 27
+    },
+    {
+      "group": "beta",
+      "head": 30,
+      "image": "18960904-V",
+      "position": 1,
+      "rank": 30
+    },
+    {
+      "group": "bicu",
+      "head": 34,
+      "image": "18960909-V",
+      "position": 1,
+      "rank": 35
+    },
+    {
+      "group": "bitu",
+      "head": 37,
+      "image": "18960911-V",
+      "position": 1,
+      "rank": 47
+    },
+    {
+      "group": "bizu",
+      "head": 37,
+      "image": "18960911-V",
+      "position": 2,
+      "rank": 50
+    },
+    {
+      "group": "bivu",
+      "head": 41,
+      "image": "18960915-V",
+      "position": 1,
+      "rank": 48
+    },
+    {
+      "group": "bimu",
+      "head": 41,
+      "image": "18960915-V",
+      "position": 2,
+      "rank": 42
+    },
+    {
+      "group": "bipu",
+      "head": 43,
+      "image": "18960917-V",
+      "position": 1,
+      "rank": 44
+    }
+  ],
+  "secondary_below_head": [],
+  "secondary_occurrences": 11,
+  "sha256": "3466f9ad3e50ccf51780aee34e8e576bd776e72cb0e384be519b7c14e64d83b8",
+  "source": "v-corps-source-20261128.tsv",
+  "unobserved_head_ranks_3_56": [
+    13,
+    20,
+    26,
+    27,
+    29,
+    35,
+    38,
+    39,
+    40,
+    42,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    53,
+    55
+  ]
+}

@@ -1,0 +1,757 @@
+{
+  "source_non_resolus": 1253,
+  "catalogue": 477,
+  "catalogue_status": {
+    "confirme": 295,
+    "partiel": 146,
+    "hypothese": 36
+  },
+  "original": 776,
+  "reserve_total": 13,
+  "reserve_dans_776": 7,
+  "reserve_ids": [
+    "1882/18820402.jpg",
+    "1882/18820406.jpg",
+    "1882/18820407-G.jpg",
+    "1882/18820413.jpg",
+    "1882/18820418.jpg",
+    "1886/18860906-Jane.jpg",
+    "1886/18860908-Jane.jpg"
+  ],
+  "active": 769,
+  "historique_etude": {
+    "criblage_familial_seulement": 17,
+    "automatique_seulement": 316,
+    "controle_visuel_cible": 18,
+    "attaque_serieuse": 425
+  },
+  "actif_etude": {
+    "criblage_familial_seulement": 17,
+    "automatique_seulement": 316,
+    "controle_visuel_cible": 18,
+    "attaque_serieuse": 418
+  },
+  "actif_priorite": {
+    "P3_non_etabli": 349,
+    "P2_a_verifier": 38,
+    "P4_difficile_differe": 374,
+    "P1_quasi_resolu": 8
+  },
+  "actif_sans_examen_manuel": 333,
+  "actif_ocr_only": 0,
+  "actif_test_auto": 741,
+  "annees": {
+    "1875": {
+      "total": 15,
+      "actif": 15,
+      "etude": {
+        "criblage_familial_seulement": 2,
+        "automatique_seulement": 12,
+        "controle_visuel_cible": 1
+      }
+    },
+    "1876": {
+      "total": 27,
+      "actif": 27,
+      "etude": {
+        "automatique_seulement": 22,
+        "attaque_serieuse": 4,
+        "controle_visuel_cible": 1
+      }
+    },
+    "1877": {
+      "total": 11,
+      "actif": 11,
+      "etude": {
+        "automatique_seulement": 8,
+        "controle_visuel_cible": 2,
+        "attaque_serieuse": 1
+      }
+    },
+    "1878": {
+      "total": 23,
+      "actif": 23,
+      "etude": {
+        "automatique_seulement": 11,
+        "attaque_serieuse": 11,
+        "controle_visuel_cible": 1
+      }
+    },
+    "1879": {
+      "total": 47,
+      "actif": 47,
+      "etude": {
+        "controle_visuel_cible": 4,
+        "automatique_seulement": 23,
+        "attaque_serieuse": 13,
+        "criblage_familial_seulement": 7
+      }
+    },
+    "1880": {
+      "total": 7,
+      "actif": 7,
+      "etude": {
+        "attaque_serieuse": 2,
+        "automatique_seulement": 5
+      }
+    },
+    "1881": {
+      "total": 26,
+      "actif": 26,
+      "etude": {
+        "attaque_serieuse": 22,
+        "automatique_seulement": 4
+      }
+    },
+    "1882": {
+      "total": 20,
+      "actif": 15,
+      "etude": {
+        "automatique_seulement": 7,
+        "attaque_serieuse": 7,
+        "controle_visuel_cible": 1
+      }
+    },
+    "1883": {
+      "total": 23,
+      "actif": 23,
+      "etude": {
+        "attaque_serieuse": 8,
+        "automatique_seulement": 13,
+        "controle_visuel_cible": 2
+      }
+    },
+    "1884": {
+      "total": 18,
+      "actif": 18,
+      "etude": {
+        "attaque_serieuse": 6,
+        "automatique_seulement": 10,
+        "criblage_familial_seulement": 1,
+        "controle_visuel_cible": 1
+      }
+    },
+    "1885": {
+      "total": 11,
+      "actif": 11,
+      "etude": {
+        "automatique_seulement": 4,
+        "attaque_serieuse": 6,
+        "criblage_familial_seulement": 1
+      }
+    },
+    "1886": {
+      "total": 38,
+      "actif": 36,
+      "etude": {
+        "automatique_seulement": 8,
+        "attaque_serieuse": 27,
+        "controle_visuel_cible": 1
+      }
+    },
+    "1887": {
+      "total": 49,
+      "actif": 49,
+      "etude": {
+        "attaque_serieuse": 35,
+        "automatique_seulement": 14
+      }
+    },
+    "1888": {
+      "total": 86,
+      "actif": 86,
+      "etude": {
+        "attaque_serieuse": 75,
+        "automatique_seulement": 8,
+        "criblage_familial_seulement": 3
+      }
+    },
+    "1889": {
+      "total": 101,
+      "actif": 101,
+      "etude": {
+        "attaque_serieuse": 80,
+        "automatique_seulement": 19,
+        "criblage_familial_seulement": 2
+      }
+    },
+    "1890": {
+      "total": 44,
+      "actif": 44,
+      "etude": {
+        "attaque_serieuse": 28,
+        "automatique_seulement": 16
+      }
+    },
+    "1891": {
+      "total": 18,
+      "actif": 18,
+      "etude": {
+        "automatique_seulement": 13,
+        "attaque_serieuse": 4,
+        "controle_visuel_cible": 1
+      }
+    },
+    "1892": {
+      "total": 21,
+      "actif": 21,
+      "etude": {
+        "attaque_serieuse": 16,
+        "automatique_seulement": 5
+      }
+    },
+    "1893": {
+      "total": 71,
+      "actif": 71,
+      "etude": {
+        "attaque_serieuse": 43,
+        "automatique_seulement": 28
+      }
+    },
+    "1894": {
+      "total": 8,
+      "actif": 8,
+      "etude": {
+        "automatique_seulement": 5,
+        "controle_visuel_cible": 1,
+        "attaque_serieuse": 2
+      }
+    },
+    "1895": {
+      "total": 9,
+      "actif": 9,
+      "etude": {
+        "automatique_seulement": 8,
+        "controle_visuel_cible": 1
+      }
+    },
+    "1896": {
+      "total": 50,
+      "actif": 50,
+      "etude": {
+        "automatique_seulement": 21,
+        "criblage_familial_seulement": 1,
+        "attaque_serieuse": 28
+      }
+    },
+    "1897": {
+      "total": 9,
+      "actif": 9,
+      "etude": {
+        "automatique_seulement": 9
+      }
+    },
+    "1898": {
+      "total": 16,
+      "actif": 16,
+      "etude": {
+        "automatique_seulement": 16
+      }
+    },
+    "1899": {
+      "total": 22,
+      "actif": 22,
+      "etude": {
+        "automatique_seulement": 22
+      }
+    },
+    "1900": {
+      "total": 6,
+      "actif": 6,
+      "etude": {
+        "automatique_seulement": 5,
+        "controle_visuel_cible": 1
+      }
+    }
+  },
+  "familles": {
+    "VTA/Valentin (quarantaine)": 3,
+    "SALAM": 1,
+    "Série 17": 15,
+    "77/90/5225/444": 30,
+    "J.N.22": 26,
+    "I.N.22": 26,
+    "ArH": 2,
+    "52": 7,
+    "MIG/BMA": 143,
+    "B4/M9": 69,
+    "Groupes quatre chiffres": 7,
+    "Série nº1": 49,
+    "livre 1892–1893": 49,
+    "P/C 1896": 16,
+    "V. 1896": 9
+  },
+  "fichiers_source": 580,
+  "json_parsed": 195,
+  "parse_errors": [],
+  "manual_tables": [
+    {
+      "source": "Figaro/07_Decouvertes/preuves/5225-444-transcriptions.tsv",
+      "rows": 9,
+      "matched": 9
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/77-90-transcriptions.tsv",
+      "rows": 23,
+      "matched": 22
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/bma-transcriptions.tsv",
+      "rows": 24,
+      "matched": 24
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/groupes-quatre-chiffres.tsv",
+      "rows": 7,
+      "matched": 7
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/livre-1892-1893.tsv",
+      "rows": 49,
+      "matched": 49
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/mig-1887-transcriptions.tsv",
+      "rows": 32,
+      "matched": 32
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/mig-1888-transcriptions.tsv",
+      "rows": 37,
+      "matched": 36
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/mig-1889-transcriptions.tsv",
+      "rows": 54,
+      "matched": 51
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/numeriques-1887-1888.tsv",
+      "rows": 13,
+      "matched": 13
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/p-c-1896.tsv",
+      "rows": 21,
+      "matched": 21
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/serie17.tsv",
+      "rows": 15,
+      "matched": 15
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/v-calendrier.tsv",
+      "rows": 54,
+      "matched": 54
+    },
+    {
+      "source": "Figaro/07_Decouvertes/preuves/v-corps.tsv",
+      "rows": 55,
+      "matched": 55
+    },
+    {
+      "source": "experiments/chatgpt_jn22_20261128.tsv",
+      "rows": 25,
+      "matched": 25
+    },
+    {
+      "source": "experiments/chatgpt_jn22_20261128_extension.tsv",
+      "rows": 1,
+      "matched": 1
+    },
+    {
+      "source": "experiments/codex_52_transcriptions.tsv",
+      "rows": 9,
+      "matched": 7
+    },
+    {
+      "source": "experiments/codex_m1_moc_temoins.tsv",
+      "rows": 6,
+      "matched": 6
+    },
+    {
+      "source": "experiments/codex_m1_transcriptions.tsv",
+      "rows": 69,
+      "matched": 69
+    }
+  ],
+  "unmatched": [
+    "18861223-90",
+    "18881210-MIG",
+    "18890428-MIG",
+    "18890623a-MIG",
+    "18890625-MIG",
+    "1886/18860603-52.jpg",
+    "1886/18860624-52.jpg"
+  ],
+  "rapid": [
+    {
+      "image": "1876/18760206-bonjour.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1876/18760213-bonjour.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1876/18760706-2S.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1876/18761007-2S.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1876/18761114-DEFG.jpg",
+      "niveau_etude": "controle_visuel_cible",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1877/18771108-R.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1878/18780608-GPM.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1880/18801211.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1881/18810609-8.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P1_quasi_resolu",
+      "motif": "42-1881 : anglais presque complet ; 2 écarts résiduels sous variantes locales, revue visuelle.",
+      "source_priorite": "reports/codex-review-1881-1886.md:16"
+    },
+    {
+      "image": "1881/18810729-TELLY.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P1_quasi_resolu",
+      "motif": "Transposition 67/67, message suivi ; permutation éditoriale C/E. Revue indépendante favorable.",
+      "source_priorite": "reports/codex-review-1881-1886.md:8"
+    },
+    {
+      "image": "1881/18810731-LB48.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P1_quasi_resolu",
+      "motif": "Atbash 41/41 ; adresse Saint-Valéry-en-Caux, patronyme réservé. Revue indépendante favorable.",
+      "source_priorite": "reports/codex-review-1881-1886.md:9"
+    },
+    {
+      "image": "1881/18810820-7.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1881/18810924-7.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1882/18821111-CH.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P1_quasi_resolu",
+      "motif": "ECAD : SERAI ICI JOURNEE DU DIX SEPT, 24/24 ; revue indépendante favorable.",
+      "source_priorite": "reports/codex-review-1881-1886.md:7"
+    },
+    {
+      "image": "1884/18840331-CH.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P1_quasi_resolu",
+      "motif": "Tandem imprimé doublé ; CEAD donne JENDI PRIEZ POUR MOI après retrait ; réserve matérielle.",
+      "source_priorite": "reports/codex-review-1881-1886.md:14"
+    },
+    {
+      "image": "1884/18840730-CH.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P2_a_verifier",
+      "motif": "Fragment CE QUE J AI FAIT sous CEAD ; suite ouverte.",
+      "source_priorite": "reports/chatgpt-campagne-023.md:25"
+    },
+    {
+      "image": "1884/18840805-CH.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P2_a_verifier",
+      "motif": "CEAD : JE PARS, suite non lisible.",
+      "source_priorite": "reports/chatgpt-campagne-023.md:25"
+    },
+    {
+      "image": "1884/18840806-ArH.jpg",
+      "niveau_etude": "controle_visuel_cible",
+      "priorite": "P2_a_verifier",
+      "motif": "Système simple ou table déjà publié(e) dans les métadonnées Müller : tester le transfert sur le corps, pas seulement la signature.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1885/18851020-22.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Système simple ou table déjà publié(e) dans les métadonnées Müller : tester le transfert sur le corps, pas seulement la signature.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1886/18860415-ArH.jpg",
+      "niveau_etude": "controle_visuel_cible",
+      "priorite": "P2_a_verifier",
+      "motif": "Système simple ou table déjà publié(e) dans les métadonnées Müller : tester le transfert sur le corps, pas seulement la signature.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1886/18860629-CH.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P1_quasi_resolu",
+      "motif": "CEAD : TACHEZ EVITER SANS REFUSEZ / LE HUIT ; revue indépendante favorable.",
+      "source_priorite": "reports/codex-review-1881-1886.md:10"
+    },
+    {
+      "image": "1888/18880803-930.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1889/18891211-LILI.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1890/18900130-F21.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1890/18900619-GEO.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1890/18900701-VE3.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1890/18900709-Po.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1890/18901004-MH.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P1_quasi_resolu",
+      "motif": "9A, LETRE TROP TARD … DONEZ RENDEZ VOUS ; début et rendez-vous lisibles, résidus.",
+      "source_priorite": "reports/chatgpt-campagne-023.md:47"
+    },
+    {
+      "image": "1890/18901018-222.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1890/18901101-222.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1890/18901104.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1891/18911030-COCO.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P1_quasi_resolu",
+      "motif": "César +10 sans W, RETABLI… BRONCHITE GRAVE… SOIGNE VITE… MERE CHERIE ; résidus conservés.",
+      "source_priorite": "reports/chatgpt-campagne-023.md:47"
+    },
+    {
+      "image": "1892/18920908-43.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1893/18930610-Mimi.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P2_a_verifier",
+      "motif": "Clé 10 César +9, plusieurs fragments lisibles ; segmentation/abréviations à confirmer.",
+      "source_priorite": "reports/chatgpt-campagne-023.md:47"
+    },
+    {
+      "image": "1894/18940101-W2.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1895/18950307-MEC.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1896/18960918-23.jpg",
+      "niveau_etude": "attaque_serieuse",
+      "priorite": "P2_a_verifier",
+      "motif": "Une lettre sur deux donne RAIME UNIQUEMENT ; autre canal non expliqué.",
+      "source_priorite": "reports/chatgpt-campagne-023.md:41"
+    },
+    {
+      "image": "1896/18961119-Irma.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1899/18990701-P.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1899/18990802-SB26.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1899/18991014-P.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1899/18991024-DM.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1900/19000218-13.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1900/19000404-13.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1900/19000609-13.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    },
+    {
+      "image": "1900/19001002-ABM.jpg",
+      "niveau_etude": "automatique_seulement",
+      "priorite": "P2_a_verifier",
+      "motif": "Clair partiel publié : crib externe possible, sans preuve de solution rapide.",
+      "source_priorite": "Figaro/Audit/donnees/annonces.jsonl"
+    }
+  ],
+  "archive_sha256": "764fc6a90aadc61d93fb479383fce07c375c50c76e441b334545a9fad668dc75",
+  "seconds": 25.622123085,
+  "limitations": "Inventaire exhaustif du périmètre, pas historique exhaustif de travaux non archivés. Catégories selon preuves positives. Une mention, OCR brut, SHA seul et métadonnées ne sont pas un test. Transcriptions de familles = attaque familiale documentée, pas nécessairement attaque individuelle de chaque encart. P1/P2 = pistes documentées, pas probabilités. Aucun calcul de cryptanalyse ni modification de catalogue.",
+  "actif_mode": {
+    "aucun_examen_individuel_documente": 333,
+    "revue_visuelle_seule": 18,
+    "attaque_individuelle_documentee": 137,
+    "attaque_familiale_transcrite": 281
+  },
+  "historique_mode": {
+    "aucun_examen_individuel_documente": 333,
+    "revue_visuelle_seule": 18,
+    "attaque_individuelle_documentee": 144,
+    "attaque_familiale_transcrite": 281
+  },
+  "actif_criblage_familial": 708,
+  "actif_sans_test_cle": 17,
+  "actif_sans_examen_et_sans_test_cle": [
+    "1875/18750103-J.jpg",
+    "1875/18750328.jpg",
+    "1879/18790225.jpg",
+    "1879/18790413c.jpg",
+    "1879/18790415.jpg",
+    "1879/18790512-XZ.jpg",
+    "1879/18790718-333.jpg",
+    "1879/18790816-DX.jpg",
+    "1879/18791005-LRG.jpg",
+    "1884/18840425.jpg",
+    "1885/18850716-KSV.jpg",
+    "1888/18881127-516.jpg",
+    "1888/18881219-516.jpg",
+    "1888/18881226-516.jpg",
+    "1889/18890120-516.jpg",
+    "1889/18890212-615.jpg",
+    "1896/18960625-Jaj.jpg"
+  ],
+  "unmatched_sources_already_resolved": [
+    "1886/18860603-52.jpg",
+    "1886/18860624-52.jpg",
+    "1886/18861223-90.jpg",
+    "1888/18881210-MIG.jpg",
+    "1889/18890428-MIG.jpg",
+    "1889/18890623a-MIG.jpg",
+    "1889/18890625-MIG.jpg"
+  ]
+}

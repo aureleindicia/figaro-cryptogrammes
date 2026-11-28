@@ -1,0 +1,210 @@
+{
+  "scope": "published historical evidence only",
+  "files": [
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/REVUE-EXACT-ORDINAL-46153594565.md",
+      "bytes": 3378,
+      "sha256": "819a55e62f1ec7c71bc455206c30afa6bdb1ab64db8b7b17c22ceffc16432df0"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/REVUE-GLOBALE-46153065763.md",
+      "bytes": 3800,
+      "sha256": "a7b27fd090fdbb463ad71e43c0a1b06603f8bfeb4456bc386baa61bdfea7e344"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/REVUE-JOINT-CANDIDATES-20261128.md",
+      "bytes": 2855,
+      "sha256": "155e2800402272d30fbfc73e23ddf0bfd3d48049e7f70dde0cdf7a71d7220118"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/joint-ordinal-results-46153594565.json",
+      "bytes": 2757,
+      "sha256": "4020a1cdaca8466a9e17ea3bd544f4a24d7d8fcc508eae719987b32d35b27956"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/joint-results-46153065763.json",
+      "bytes": 1518,
+      "sha256": "a4e6d02d277ecc24dc47068fb4934cb631d2fb05c3b677d398b95b83d5b462f5"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/joint_ordinal_certificates.py",
+      "bytes": 3755,
+      "sha256": "a3a943a1a644d0f021ae23367b5711f68aab39cd43666771ade515eed0c94fd1"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/joint_reserved_filter.py",
+      "bytes": 3430,
+      "sha256": "d651124e55085383b8434d617b1015623a69d75a61f41dc871bf2734b8cc07c1"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/ordinal-results-46150425709.json",
+      "bytes": 224515,
+      "sha256": "4dcf86157197e9d69ecb231bd43d0e255c30b40781a14b426f4efb0d9270f90c"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-027-y7-anbie-audit/ordinal_classes.py",
+      "bytes": 6430,
+      "sha256": "46baf0fb4930648e53970ad6a9cd427cd1a5da1fdb34a75b5f261066c40b139e"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/MECANISMES-KERCKHOFFS-SITTLER-20261128.md",
+      "bytes": 5068,
+      "sha256": "b114129a4a51d2c251d48a501c29dc44408b6367408a06918c93ccfa58c981b5"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/REVUE-13720-CROSSDATE-20261128.md",
+      "bytes": 4296,
+      "sha256": "54ef8ecc3cd829b3774fbaed48ab03c98e57f2098c5897786e7997337c5d38bb"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/REVUE-DIGITS-BRACHET-20261128.md",
+      "bytes": 3722,
+      "sha256": "5a3d7e190c328de31dfadcf950de9320f8993f7052d7cbefce95545e9020d99f"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/REVUE-PHYSIQUE.md",
+      "bytes": 5726,
+      "sha256": "319c6110c0c0ac473b267074079fdfd94a9915c573260fab1b9a91b3ff8040da"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/REVUE-SEPT-TEMOINS-69536-5521-20261128.md",
+      "bytes": 5041,
+      "sha256": "e461253e8a7426e101e8f300053a0f97b97142a3812d81c151609134cb24ed41"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/REVUE-V-PREFIXES-1896-20261128.md",
+      "bytes": 4680,
+      "sha256": "9fe892c65762d766407d541db037141dd516dd928134ff77f0c5e4fa8bb3502f"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/bodi-document-result.json",
+      "bytes": 466,
+      "sha256": "11e739dcf72b6541d887a201a90f0d0e2780b100e5df21ddd0036c24894eb771"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/brachet-diplomatic-windows.tsv",
+      "bytes": 1251,
+      "sha256": "bbb04860109e755b1422d32d45aab97b525075083957611fc814bed4c914d159"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/brunswik_grammar.py",
+      "bytes": 3891,
+      "sha256": "6a0d86146120424785918b42689a0930825a270e6033cf9b536969035f14202c"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/digit-gate-results-46153335071.json",
+      "bytes": 6226,
+      "sha256": "6c2f2ef4abdc5ae51bbe51525d51af4c9e42b408964b23fea939c3bf38b1518b"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/digit_alphabet_gate.py",
+      "bytes": 3557,
+      "sha256": "091aef849741c9eca5047d25f97cdca823ca95b75081c55cb3a0fd358e65a401"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/external-witness-results-46149740781.json",
+      "bytes": 6961,
+      "sha256": "0feee718779c834deb0b33e19b4a2382efbbeec271190e1530fe001a69e86749"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/external_witness.py",
+      "bytes": 2696,
+      "sha256": "5ea624cc460a6a22afab295bb65c1739d4a5468f8775a14a7742ae6cdfd10573"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/grammar-results-46149859664.json",
+      "bytes": 38451,
+      "sha256": "aba679549067ca259af0a8304cf527fffa5312491ba9a98e8bc23c367e105b39"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/latent-measures-run-46148637079.txt",
+      "bytes": 314,
+      "sha256": "f1bd111a3035d807eaed3824b8ed40ab57a880e13e8f271367e90ad29dfe79bb"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/latent-results-run-46148637079.json",
+      "bytes": 243913,
+      "sha256": "798bbac95e06f7114362a2c06e34521b9a1f86804f272098ae3bf35381bdfc2f"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/latent_reblock.py",
+      "bytes": 8458,
+      "sha256": "33fe54ff09da592e140416a4b5b16c1d4b25d165c4fddf7e055ee95444436580"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/ordinal_thinning.py",
+      "bytes": 7547,
+      "sha256": "0119c94ff64cdc9a23d09d5abe9f7bfa319cfea02b4a3b91e17533fe714bc20f"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/physical-measures-run-46148204803.txt",
+      "bytes": 314,
+      "sha256": "0d665ac81efe9a8841c24011137ef52794363c3a9309a0f12f52c1aa82ef1660"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/physical-results-run-46148204803.json",
+      "bytes": 22802,
+      "sha256": "51d46c1b15fc014647ded3f3a09f5cb583d98b7d19c3966004a5f73f7410e1a7"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/physical_ranks.py",
+      "bytes": 5275,
+      "sha256": "21253741e8255a7a735b18307562b626a88e8e2eed7156a7f73846c851cc22c9"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/preregister-rank-neighbors.md",
+      "bytes": 995,
+      "sha256": "3468b23319126aada19010799844d3a142d8dd1cff09d907be3ecd02e1667976"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/prescreen-measures-run-46148801994.txt",
+      "bytes": 314,
+      "sha256": "c9713c71fc3023857f0b9f3ff57a83f407fc2c94706737bc1291c80e2773bb0a"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/prescreen-results-run-46148801994.json",
+      "bytes": 12705,
+      "sha256": "7d56f9ed080118da3cf3eca2aee7f297e9518d53572aaca8c0546c2f149d3f9b"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/source-profiles.json",
+      "bytes": 3202,
+      "sha256": "911315252d273f7150353a336e9d43f5fd3d60a1031c2da44ef60fdee86dd6c0"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/source_prescreen.py",
+      "bytes": 3844,
+      "sha256": "e8ea775936b041b1a6ca1f1708da9edecaa4557061e93e81525d67b5500af5fd"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/thinning-results-46149927870.json",
+      "bytes": 16188,
+      "sha256": "c73e456cdd17d37dcefcc88aa57be4c1085a0fd57bc46e5356145ac1b502b9a0"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/v-cycle-results-46153872494.json",
+      "bytes": 2971,
+      "sha256": "2eae491bd62b608ee5651a755876220d83b17cc5d883460359fd46b0103fa02f"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/v_weekday_cycle.py",
+      "bytes": 3083,
+      "sha256": "932027d2237f560744ce95de4507ec4b9f59566c747895e076fd0efabe6f3420"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/width-results-46150058359.json",
+      "bytes": 22260,
+      "sha256": "01b35e2498b70fc006df36c80b2c201b07989d4ff2b1a4bb5b1b8cb27dee8051"
+    },
+    {
+      "path": "dechiffrements/preuves/campagne-028-joint-fingerprint/width_capacity.py",
+      "bytes": 3899,
+      "sha256": "db84f51addd8ee3f27f2e9333f0d25706d3007cbe6917376cfb03a9826f27c53"
+    },
+    {
+      "path": "dechiffrements/preuves/m1-moc-1889/REVUE-MOC-CALENDRIER-20261128.md",
+      "bytes": 4542,
+      "sha256": "89015f6e36743b483da6ea12b70c4904d95941ca348dc947dc752931097c273c"
+    }
+  ]
+}

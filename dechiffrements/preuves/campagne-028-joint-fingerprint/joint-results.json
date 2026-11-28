@@ -1,0 +1,1054 @@
+{
+  "1879_1886": {
+    "train": [
+      "18790703-5225",
+      "18790710-5225",
+      "18790717-5225",
+      "18790724-5225",
+      "18790731-5225",
+      "18790904-444",
+      "18790911-444",
+      "18790916-444",
+      "18790918-444"
+    ],
+    "held": [
+      "18860713-90",
+      "18860717-90",
+      "18860718-90",
+      "18860719-90",
+      "18860721-90",
+      "18860727-90",
+      "18860731-90",
+      "18860804-90",
+      "18860808-90",
+      "18860814-77",
+      "18860815-77",
+      "18860828-77",
+      "18860901-77",
+      "18860903-77",
+      "18860907-77",
+      "18860910-77",
+      "18860917-77",
+      "18861019-90",
+      "18861024-90",
+      "18861101-90",
+      "18861104-90",
+      "18861223-90",
+      "18861231-90"
+    ],
+    "bits_per_code": {
+      "uniform": 14.859922972861758,
+      "independent": 14.661617961922188,
+      "joint": 16.97182096368329,
+      "transition": 16.955113489559004
+    },
+    "predictions": [
+      {
+        "id": "18860713-90",
+        "previous": [
+          10,
+          26
+        ],
+        "prediction": [
+          196,
+          9
+        ],
+        "actual": [
+          247,
+          9
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860717-90",
+        "previous": [
+          382,
+          6
+        ],
+        "prediction": [
+          609,
+          11
+        ],
+        "actual": [
+          365,
+          26
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860717-90",
+        "previous": [
+          149,
+          23
+        ],
+        "prediction": [
+          297,
+          5
+        ],
+        "actual": [
+          267,
+          22
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860718-90",
+        "previous": [
+          21,
+          33
+        ],
+        "prediction": [
+          705,
+          24
+        ],
+        "actual": [
+          415,
+          27
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860719-90",
+        "previous": [
+          115,
+          1
+        ],
+        "prediction": [
+          636,
+          7
+        ],
+        "actual": [
+          508,
+          31
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860719-90",
+        "previous": [
+          382,
+          6
+        ],
+        "prediction": [
+          609,
+          11
+        ],
+        "actual": [
+          290,
+          13
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860719-90",
+        "previous": [
+          137,
+          20
+        ],
+        "prediction": [
+          115,
+          1
+        ],
+        "actual": [
+          672,
+          29
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860721-90",
+        "previous": [
+          695,
+          36
+        ],
+        "prediction": [
+          540,
+          30
+        ],
+        "actual": [
+          30,
+          19
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860727-90",
+        "previous": [
+          491,
+          26
+        ],
+        "prediction": [
+          701,
+          30
+        ],
+        "actual": [
+          539,
+          26
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860727-90",
+        "previous": [
+          137,
+          20
+        ],
+        "prediction": [
+          115,
+          1
+        ],
+        "actual": [
+          427,
+          31
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860727-90",
+        "previous": [
+          76,
+          2
+        ],
+        "prediction": [
+          272,
+          14
+        ],
+        "actual": [
+          10,
+          25
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860731-90",
+        "previous": [
+          695,
+          36
+        ],
+        "prediction": [
+          540,
+          30
+        ],
+        "actual": [
+          381,
+          1
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860804-90",
+        "previous": [
+          55,
+          21
+        ],
+        "prediction": [
+          410,
+          5
+        ],
+        "actual": [
+          506,
+          22
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860804-90",
+        "previous": [
+          137,
+          20
+        ],
+        "prediction": [
+          115,
+          1
+        ],
+        "actual": [
+          623,
+          23
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860808-90",
+        "previous": [
+          505,
+          6
+        ],
+        "prediction": [
+          616,
+          16
+        ],
+        "actual": [
+          55,
+          22
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860815-77",
+        "previous": [
+          137,
+          20
+        ],
+        "prediction": [
+          115,
+          1
+        ],
+        "actual": [
+          556,
+          13
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860815-77",
+        "previous": [
+          21,
+          33
+        ],
+        "prediction": [
+          705,
+          24
+        ],
+        "actual": [
+          488,
+          6
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860828-77",
+        "previous": [
+          491,
+          26
+        ],
+        "prediction": [
+          701,
+          30
+        ],
+        "actual": [
+          432,
+          16
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860828-77",
+        "previous": [
+          634,
+          21
+        ],
+        "prediction": [
+          67,
+          11
+        ],
+        "actual": [
+          571,
+          42
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860828-77",
+        "previous": [
+          137,
+          20
+        ],
+        "prediction": [
+          115,
+          1
+        ],
+        "actual": [
+          701,
+          19
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860901-77",
+        "previous": [
+          137,
+          20
+        ],
+        "prediction": [
+          115,
+          1
+        ],
+        "actual": [
+          158,
+          3
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860901-77",
+        "previous": [
+          10,
+          26
+        ],
+        "prediction": [
+          196,
+          9
+        ],
+        "actual": [
+          69,
+          34
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860907-77",
+        "previous": [
+          55,
+          21
+        ],
+        "prediction": [
+          410,
+          5
+        ],
+        "actual": [
+          410,
+          5
+        ],
+        "support": 1,
+        "match": true
+      },
+      {
+        "id": "18860907-77",
+        "previous": [
+          410,
+          5
+        ],
+        "prediction": [
+          228,
+          5
+        ],
+        "actual": [
+          228,
+          5
+        ],
+        "support": 1,
+        "match": true
+      },
+      {
+        "id": "18860907-77",
+        "previous": [
+          228,
+          5
+        ],
+        "prediction": [
+          648,
+          14
+        ],
+        "actual": [
+          51,
+          17
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18860917-77",
+        "previous": [
+          10,
+          26
+        ],
+        "prediction": [
+          196,
+          9
+        ],
+        "actual": [
+          30,
+          10
+        ],
+        "support": 1,
+        "match": false
+      }
+    ]
+  },
+  "no1": {
+    "train": [
+      "18921127",
+      "18921129",
+      "18921130",
+      "18921202",
+      "18921203",
+      "18921207",
+      "18921210",
+      "18921213",
+      "18921215",
+      "18921216",
+      "18921218",
+      "18921230",
+      "18930106",
+      "18930107",
+      "18930110",
+      "18930112",
+      "18930122",
+      "18930127",
+      "18930212",
+      "18930213",
+      "18930217",
+      "18930219",
+      "18930226",
+      "18930305",
+      "18930306",
+      "18930308",
+      "18930320",
+      "18930401",
+      "18930413",
+      "18930425",
+      "18930504",
+      "18930507",
+      "18930514",
+      "18930520",
+      "18930522",
+      "18930528",
+      "18930601"
+    ],
+    "held": [
+      "18930604",
+      "18930611",
+      "18930616",
+      "18930622",
+      "18930625",
+      "18930706",
+      "18930709",
+      "18930716",
+      "18930721",
+      "18930725",
+      "18931116",
+      "18931228"
+    ],
+    "bits_per_code": {
+      "uniform": 14.541762134870238,
+      "independent": 14.194983498130734,
+      "joint": 16.66075394013505,
+      "transition": 16.793514409269807
+    },
+    "predictions": [
+      {
+        "id": "18930604",
+        "previous": [
+          10,
+          51
+        ],
+        "prediction": [
+          360,
+          16
+        ],
+        "actual": [
+          30,
+          7
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930611",
+        "previous": [
+          2,
+          28
+        ],
+        "prediction": [
+          12,
+          26
+        ],
+        "actual": [
+          247,
+          33
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930611",
+        "previous": [
+          31,
+          13
+        ],
+        "prediction": [
+          251,
+          9
+        ],
+        "actual": [
+          101,
+          14
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930616",
+        "previous": [
+          194,
+          3
+        ],
+        "prediction": [
+          2,
+          28
+        ],
+        "actual": [
+          28,
+          11
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930616",
+        "previous": [
+          28,
+          11
+        ],
+        "prediction": [
+          202,
+          50
+        ],
+        "actual": [
+          238,
+          16
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930616",
+        "previous": [
+          270,
+          16
+        ],
+        "prediction": [
+          28,
+          11
+        ],
+        "actual": [
+          63,
+          25
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930616",
+        "previous": [
+          63,
+          25
+        ],
+        "prediction": [
+          15,
+          4
+        ],
+        "actual": [
+          141,
+          7
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930616",
+        "previous": [
+          33,
+          2
+        ],
+        "prediction": [
+          12,
+          26
+        ],
+        "actual": [
+          111,
+          6
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930622",
+        "previous": [
+          194,
+          3
+        ],
+        "prediction": [
+          2,
+          28
+        ],
+        "actual": [
+          222,
+          1
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930622",
+        "previous": [
+          222,
+          1
+        ],
+        "prediction": [
+          10,
+          50
+        ],
+        "actual": [
+          208,
+          44
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930622",
+        "previous": [
+          208,
+          44
+        ],
+        "prediction": [
+          174,
+          12
+        ],
+        "actual": [
+          307,
+          28
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930622",
+        "previous": [
+          219,
+          11
+        ],
+        "prediction": [
+          228,
+          5
+        ],
+        "actual": [
+          23,
+          11
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930706",
+        "previous": [
+          391,
+          25
+        ],
+        "prediction": [
+          74,
+          21
+        ],
+        "actual": [
+          28,
+          11
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930706",
+        "previous": [
+          28,
+          11
+        ],
+        "prediction": [
+          202,
+          50
+        ],
+        "actual": [
+          388,
+          8
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930706",
+        "previous": [
+          388,
+          8
+        ],
+        "prediction": [
+          4,
+          7
+        ],
+        "actual": [
+          291,
+          17
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930706",
+        "previous": [
+          291,
+          17
+        ],
+        "prediction": [
+          391,
+          23
+        ],
+        "actual": [
+          131,
+          53
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930709",
+        "previous": [
+          28,
+          11
+        ],
+        "prediction": [
+          202,
+          50
+        ],
+        "actual": [
+          228,
+          5
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930709",
+        "previous": [
+          228,
+          5
+        ],
+        "prediction": [
+          53,
+          6
+        ],
+        "actual": [
+          388,
+          8
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930709",
+        "previous": [
+          388,
+          8
+        ],
+        "prediction": [
+          4,
+          7
+        ],
+        "actual": [
+          117,
+          22
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930716",
+        "previous": [
+          316,
+          32
+        ],
+        "prediction": [
+          312,
+          29
+        ],
+        "actual": [
+          251,
+          7
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930716",
+        "previous": [
+          251,
+          7
+        ],
+        "prediction": [
+          265,
+          4
+        ],
+        "actual": [
+          194,
+          3
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930716",
+        "previous": [
+          194,
+          3
+        ],
+        "prediction": [
+          2,
+          28
+        ],
+        "actual": [
+          227,
+          1
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930716",
+        "previous": [
+          194,
+          3
+        ],
+        "prediction": [
+          2,
+          28
+        ],
+        "actual": [
+          263,
+          28
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930716",
+        "previous": [
+          263,
+          28
+        ],
+        "prediction": [
+          377,
+          17
+        ],
+        "actual": [
+          6,
+          23
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930721",
+        "previous": [
+          14,
+          34
+        ],
+        "prediction": [
+          33,
+          2
+        ],
+        "actual": [
+          68,
+          19
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930725",
+        "previous": [
+          238,
+          8
+        ],
+        "prediction": [
+          103,
+          15
+        ],
+        "actual": [
+          211,
+          36
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18930725",
+        "previous": [
+          186,
+          56
+        ],
+        "prediction": [
+          148,
+          21
+        ],
+        "actual": [
+          391,
+          25
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18931116",
+        "previous": [
+          197,
+          49
+        ],
+        "prediction": [
+          6,
+          10
+        ],
+        "actual": [
+          262,
+          22
+        ],
+        "support": 1,
+        "match": false
+      },
+      {
+        "id": "18931228",
+        "previous": [
+          74,
+          21
+        ],
+        "prediction": [
+          291,
+          17
+        ],
+        "actual": [
+          271,
+          12
+        ],
+        "support": 1,
+        "match": false
+      }
+    ]
+  },
+  "calendar": {
+    "1879-07-03": "Thursday",
+    "1879-07-05": "Saturday",
+    "1879-07-07": "Monday",
+    "1879-07-24": "Thursday",
+    "1879-07-26": "Saturday",
+    "1879-09-22": "Monday"
+  }
+}

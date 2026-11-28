@@ -1,0 +1,11 @@
+name: Conditional lexical constraints
+on:
+  push:
+    branches: [figaro-joint-fingerprint-20261128]
+    paths: ['dechiffrements/preuves/campagne-028-joint-fingerprint/lexical_csp.py','.github/workflows/figaro-lexical-csp.yml']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/lexical_csp.py

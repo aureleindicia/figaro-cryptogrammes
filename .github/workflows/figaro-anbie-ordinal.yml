@@ -1,0 +1,15 @@
+name: Anbie ordinal class constraints
+on:
+  push:
+    branches: [figaro-anbie-ordinal-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-027-y7-anbie-audit/ordinal_classes.py'
+      - '.github/workflows/figaro-anbie-ordinal.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-027-y7-anbie-audit/ordinal_classes.py

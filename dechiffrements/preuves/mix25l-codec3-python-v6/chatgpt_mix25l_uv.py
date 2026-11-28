@@ -802,23 +802,31 @@ class EnumeratedUV(ResumableUV):
                              store_identity=self.identity),True
         return p,None,False
 
+    def _accepted_witness(self,accepted,i):
+        lo,hi=0,len(accepted)
+        while lo<hi:
+            mid=(lo+hi)//2
+            if accepted[mid][0]<i:lo=mid+1
+            else:hi=mid
+        return accepted[lo][1] if lo<len(accepted) and accepted[lo][0]==i else None
+
     def _certify_pair(self,i,accepted,guard):
         """Independent anchor-free check for one coefficient pair."""
         u,v=self.pair(i)
+        stored=self._accepted_witness(accepted,i)
         if gcd(abs(u),abs(v)) not in self.scales:
-            if i in accepted:raise ValueError("filtered pair has a stored witness")
+            if stored is not None:raise ValueError("filtered pair has a stored witness")
             witness=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
             if witness is not None:raise ValueError("divisibility filter rejected an independent witness")
             return [i,"divisibility",None]
         if abs(u)*self.P+abs(v)*self.R<self.minspan:
-            if i in accepted:raise ValueError("filtered pair has a stored witness")
+            if stored is not None:raise ValueError("filtered pair has a stored witness")
             witness=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
             if witness is not None:raise ValueError("span filter rejected an independent witness")
             return [i,"span",None]
         witness=self.oracle_physical(u,v,guard) if self.physical else self.oracle_fit(u,v,guard)
         if witness is not None and self.physical and self.shared and not self.oracle_shared_exists(witness,guard):
             witness=None
-        stored=accepted.get(i)
         if stored is not None and self.physical:stored=self._materialize_factor_witness(stored,guard)
         if witness is not None and self.physical and self.shared:
             witness["association"]="shared_retained_code"
@@ -912,13 +920,13 @@ class EnumeratedUV(ResumableUV):
                 not isinstance(s.get("cert_active"),list) or s["cert_active"] or
                 not isinstance(s.get("cert_pages"),list)):
             raise ValueError("incomplete terminal certificate cursor")
-        accepted_map={i:w for i,w in accepted};counts=dict(divisibility=0,span=0,geometry=0)
+        counts=dict(divisibility=0,span=0,geometry=0)
         covered=0
         for i,row in enumerate(self._read_certification_entries(s,guard)):
             guard()
             if not isinstance(row,list) or len(row)!=3 or type(row[0]) is not int or row[0]!=i:
                 raise ValueError("terminal certificate sequence")
-            expected_row=self._certify_pair(i,accepted_map,guard)
+            expected_row=self._certify_pair(i,accepted,guard)
             if row!=expected_row:raise ValueError("terminal certificate mathematical mismatch")
             if row[1] in counts:counts[row[1]]+=1
             covered+=1
@@ -1017,7 +1025,7 @@ class EnumeratedUV(ResumableUV):
         if type(units) is not int or units<1:raise ValueError("units")
         guard();s=deepcopy(self.validate(cp,guard))
         if s["status"]=="certifying":
-            accepted={i:w for i,w in s["accepted"]}
+            accepted=s["accepted"]
             for _ in range(units):
                 if s["cert_cursor"]>=s["cursor"]:break
                 guard();row=self._certify_pair(s["cert_cursor"],accepted,guard)

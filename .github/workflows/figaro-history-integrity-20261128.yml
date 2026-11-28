@@ -1,0 +1,35 @@
+name: Figaro historical publication integrity 20261128
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-history-integrity-20261128.yml'
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hash published original scripts, reports and data
+        run: |
+          python - <<'PY'
+          import pathlib,hashlib,json
+          roots=[
+            pathlib.Path("dechiffrements/preuves/campagne-028-joint-fingerprint"),
+            pathlib.Path("dechiffrements/preuves/campagne-027-y7-anbie-audit"),
+            pathlib.Path("dechiffrements/preuves/m1-moc-1889"),
+          ]
+          paths=sorted(p for r in roots for p in r.rglob("*") if p.is_file())
+          assert len(paths)>=28,len(paths)
+          rows=[{"path":str(p),"bytes":p.stat().st_size,"sha256":hashlib.sha256(p.read_bytes()).hexdigest()} for p in paths]
+          target=pathlib.Path("published-figaro-20261128-manifest.json")
+          target.write_text(json.dumps({"scope":"published historical evidence only","files":rows},indent=2,ensure_ascii=False)+"\n")
+          print("HASHED",len(rows),"FILES",sum(x["bytes"] for x in rows),"BYTES")
+          print(target.read_text())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: figaro-published-historical-sha256
+          path: published-figaro-20261128-manifest.json
+          if-no-files-found: error

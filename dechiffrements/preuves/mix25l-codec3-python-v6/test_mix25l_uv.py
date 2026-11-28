@@ -308,6 +308,12 @@ def anchor_guard_main():
         else:raise AssertionError("shared paged factor resume failed")
         shared_result=shared_store.result(shared_cp)
         assert shared_result["accepted"] and all(w["association"]=="shared_retained_code" for i,w in shared_result["accepted"])
+        stored_w=unseal(shared_cp)["accepted"][0][1]
+        block=stored_w["messages_refs"][0][0]
+        shared_store.factor_store.path(block).write_bytes(b"[]")
+        try:shared_store.result(shared_cp)
+        except ValueError:pass
+        else:raise AssertionError("certified factor cache hid translation block corruption")
     # Directly enumerate every valid offset and verify one of the first
     # miss+1 distinct codes must be retained.
     for miss in (0,1):

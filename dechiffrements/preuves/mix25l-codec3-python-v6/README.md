@@ -7,3 +7,5 @@ The v6 candidate carries the current MIX25l solver and tests plus the finite-dom
 Run: `python -B run_tests.py`.
 
 **Not yet established:** persistent external certification across cold processes; paged persistence of projection indexes, fibers, translations and global association products; full gateway c/d/e/f/i validation; Android shared-storage or battery-sensor guarantees; historical-key claims. Tests use synthetic toy fixtures and a test-only `StrictScope` shim. No catalogue or confirmed-decryption count is changed.
+
+Validation workflow is defined in `.github/workflows/mix25l-codec3-python-v6.yml`.

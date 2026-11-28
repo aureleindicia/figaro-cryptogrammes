@@ -1,0 +1,325 @@
+{
+  "additional_untested_prediction": {
+    "BOGI": 55
+  },
+  "bytes": 12965,
+  "checked_distinct_ranks": 45,
+  "checked_rank_occurrences": 48,
+  "limits": "The transcribed ordinal labels are not external independently attested plain text. BODI and BOGI are predictions without their original fascimiles; no codebook publication or semantic word is identified.",
+  "mismatches": [],
+  "neighbours": {
+    "bobi": 51,
+    "boci": 52,
+    "bodi": 53,
+    "bofi": 54,
+    "bogi": 55,
+    "boji": 56
+  },
+  "observed_rank_max": 56,
+  "observed_rank_min": 3,
+  "pre_registered_prediction": {
+    "BODI": 53
+  },
+  "previously_printed_controls": [
+    {
+      "computed_rank": 3,
+      "image": "18960807-V",
+      "token": "bafo",
+      "transcribed_rank": 3
+    },
+    {
+      "computed_rank": 4,
+      "image": "18960808-V",
+      "token": "bago",
+      "transcribed_rank": 4
+    },
+    {
+      "computed_rank": 5,
+      "image": "18960809-V",
+      "token": "bajo",
+      "transcribed_rank": 5
+    },
+    {
+      "computed_rank": 6,
+      "image": "18960811-V",
+      "token": "bako",
+      "transcribed_rank": 6
+    },
+    {
+      "computed_rank": 7,
+      "image": "18960812-V",
+      "token": "balo",
+      "transcribed_rank": 7
+    },
+    {
+      "computed_rank": 8,
+      "image": "18960813-V",
+      "token": "bamo",
+      "transcribed_rank": 8
+    },
+    {
+      "computed_rank": 9,
+      "image": "18960814-V",
+      "token": "bano",
+      "transcribed_rank": 9
+    },
+    {
+      "computed_rank": 10,
+      "image": "18960815-V",
+      "token": "bapo",
+      "transcribed_rank": 10
+    },
+    {
+      "computed_rank": 11,
+      "image": "18960816-V",
+      "token": "baro",
+      "transcribed_rank": 11
+    },
+    {
+      "computed_rank": 12,
+      "image": "18960818-V",
+      "token": "baso",
+      "transcribed_rank": 12
+    },
+    {
+      "computed_rank": 13,
+      "image": "18960818-V",
+      "token": "bato",
+      "transcribed_rank": 13
+    },
+    {
+      "computed_rank": 14,
+      "image": "18960819-V",
+      "token": "bavo",
+      "transcribed_rank": 14
+    },
+    {
+      "computed_rank": 15,
+      "image": "18960820-V",
+      "token": "baxo",
+      "transcribed_rank": 15
+    },
+    {
+      "computed_rank": 16,
+      "image": "18960821-V",
+      "token": "bazo",
+      "transcribed_rank": 16
+    },
+    {
+      "computed_rank": 17,
+      "image": "18960822-V",
+      "token": "beba",
+      "transcribed_rank": 17
+    },
+    {
+      "computed_rank": 18,
+      "image": "18960823-V",
+      "token": "beca",
+      "transcribed_rank": 18
+    },
+    {
+      "computed_rank": 19,
+      "image": "18960825-V",
+      "token": "beda",
+      "transcribed_rank": 19
+    },
+    {
+      "computed_rank": 20,
+      "image": "18960825-V",
+      "token": "befa",
+      "transcribed_rank": 20
+    },
+    {
+      "computed_rank": 21,
+      "image": "18960826-V",
+      "token": "bega",
+      "transcribed_rank": 21
+    },
+    {
+      "computed_rank": 22,
+      "image": "18960827-V",
+      "token": "beja",
+      "transcribed_rank": 22
+    },
+    {
+      "computed_rank": 23,
+      "image": "18960828-V",
+      "token": "beka",
+      "transcribed_rank": 23
+    },
+    {
+      "computed_rank": 24,
+      "image": "18960829-V",
+      "token": "bela",
+      "transcribed_rank": 24
+    },
+    {
+      "computed_rank": 25,
+      "image": "18960901-V",
+      "token": "bema",
+      "transcribed_rank": 25
+    },
+    {
+      "computed_rank": 26,
+      "image": "18960901-V",
+      "token": "bena",
+      "transcribed_rank": 26
+    },
+    {
+      "computed_rank": 27,
+      "image": "18960901-V",
+      "token": "bepa",
+      "transcribed_rank": 27
+    },
+    {
+      "computed_rank": 28,
+      "image": "18960903-V",
+      "token": "bera",
+      "transcribed_rank": 28
+    },
+    {
+      "computed_rank": 30,
+      "image": "18960904-V",
+      "token": "beta",
+      "transcribed_rank": 30
+    },
+    {
+      "computed_rank": 30,
+      "image": "18960904-V",
+      "token": "beta",
+      "transcribed_rank": 30
+    },
+    {
+      "computed_rank": 31,
+      "image": "18960905-V",
+      "token": "beva",
+      "transcribed_rank": 31
+    },
+    {
+      "computed_rank": 32,
+      "image": "18960906-V",
+      "token": "bexa",
+      "transcribed_rank": 32
+    },
+    {
+      "computed_rank": 33,
+      "image": "18960908-V",
+      "token": "beza",
+      "transcribed_rank": 33
+    },
+    {
+      "computed_rank": 34,
+      "image": "18960909-V",
+      "token": "bibu",
+      "transcribed_rank": 34
+    },
+    {
+      "computed_rank": 35,
+      "image": "18960909-V",
+      "token": "bicu",
+      "transcribed_rank": 35
+    },
+    {
+      "computed_rank": 36,
+      "image": "18960910-V",
+      "token": "bidu",
+      "transcribed_rank": 36
+    },
+    {
+      "computed_rank": 37,
+      "image": "18960911-V",
+      "token": "bifu",
+      "transcribed_rank": 37
+    },
+    {
+      "computed_rank": 47,
+      "image": "18960911-V",
+      "token": "bitu",
+      "transcribed_rank": 47
+    },
+    {
+      "computed_rank": 50,
+      "image": "18960911-V",
+      "token": "bizu",
+      "transcribed_rank": 50
+    },
+    {
+      "computed_rank": 41,
+      "image": "18960915-V",
+      "token": "bilu",
+      "transcribed_rank": 41
+    },
+    {
+      "computed_rank": 48,
+      "image": "18960915-V",
+      "token": "bivu",
+      "transcribed_rank": 48
+    },
+    {
+      "computed_rank": 42,
+      "image": "18960915-V",
+      "token": "bimu",
+      "transcribed_rank": 42
+    },
+    {
+      "computed_rank": 43,
+      "image": "18960916-V",
+      "token": "binu",
+      "transcribed_rank": 43
+    },
+    {
+      "computed_rank": 43,
+      "image": "18960917-V",
+      "token": "binu",
+      "transcribed_rank": 43
+    },
+    {
+      "computed_rank": 44,
+      "image": "18960917-V",
+      "token": "bipu",
+      "transcribed_rank": 44
+    },
+    {
+      "computed_rank": 48,
+      "image": "18960920-V",
+      "token": "bivu",
+      "transcribed_rank": 48
+    },
+    {
+      "computed_rank": 51,
+      "image": "18960922-V",
+      "token": "Bobi",
+      "transcribed_rank": 51
+    },
+    {
+      "computed_rank": 52,
+      "image": "18960923-V",
+      "token": "Boci",
+      "transcribed_rank": 52
+    },
+    {
+      "computed_rank": 54,
+      "image": "18960926-V",
+      "token": "Bofi",
+      "transcribed_rank": 54
+    },
+    {
+      "computed_rank": 56,
+      "image": "18960927-V",
+      "token": "Boji",
+      "transcribed_rank": 56
+    }
+  ],
+  "rows": 55,
+  "rss_kib": 17188,
+  "rule": {
+    "alphabet_size": 68,
+    "consonants": "bcdfgjklmnprstvxz",
+    "ending_levels": "oaui",
+    "first_character": "B",
+    "formula": "n=17*index(second vowel A,E,I,O)+index(third consonant in BCDFGJKLMNPRSTVXZ)",
+    "vowel_levels": "aeio"
+  },
+  "sha256": "3466f9ad3e50ccf51780aee34e8e576bd776e72cb0e384be519b7c14e64d83b8",
+  "source": "v-corps-source-20261128.tsv"
+}

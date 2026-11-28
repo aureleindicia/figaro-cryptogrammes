@@ -1,0 +1,20 @@
+name: Y7 and Anbie independent facsimile audit
+on:
+  push:
+    branches: [figaro-y7-anbie-review-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-027-y7-anbie-audit/**'
+      - '.github/workflows/figaro-y7-anbie-audit.yml'
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Verify frozen Y7 key, corpus controls and produce Anbie zoom
+        working-directory: dechiffrements/preuves/campagne-027-y7-anbie-audit
+        run: /usr/bin/time -v python -B audit.py

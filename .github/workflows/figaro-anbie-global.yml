@@ -1,0 +1,14 @@
+name: Anbie global reserved-class compatibility 20261128
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/figaro-anbie-global.yml'
+jobs:
+  global:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-027-y7-anbie-audit/joint_reserved_filter.py

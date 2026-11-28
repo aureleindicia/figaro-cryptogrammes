@@ -1,0 +1,3722 @@
+{
+  "source": "BnF Europeana Newspapers, complete extracted 1882 year",
+  "coverage": [
+    {
+      "date": "18820101",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278066m",
+      "pages": 4,
+      "sha256": "0cd8bb9b9a5fc13c00c82dd328dbdeac5f1f38f073553e09d41cc668405fb578"
+    },
+    {
+      "date": "18820102",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780670",
+      "pages": 4,
+      "sha256": "41936b74896bb2eb3ba428779b103ef1c4cb1a0819e5e010ac2a8e0f1afae2d5"
+    },
+    {
+      "date": "18820103",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278068c",
+      "pages": 4,
+      "sha256": "e6442bcd8a5e36ad57aa1ec709ced9d5161c8d23e45fee31500c1ff8016acdd4"
+    },
+    {
+      "date": "18820104",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278069r",
+      "pages": 8,
+      "sha256": "b611063b9c6caad1bcba6d5709fee4b5141e6f48eac76000346704a7e9b1eff6"
+    },
+    {
+      "date": "18820105",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278070p",
+      "pages": 4,
+      "sha256": "f0df9d2b3e640ad765bf70f958810bc8637d839ad9b50a432cc90c4193749f7e"
+    },
+    {
+      "date": "18820106",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780712",
+      "pages": 4,
+      "sha256": "a75335a8849e33f831c571523756cc82a281c7384a53135ec081c277f9d5cda9"
+    },
+    {
+      "date": "18820107",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278072f",
+      "pages": 4,
+      "sha256": "381512cdbe2c3dc83d3ed0943c0edc90d79e7744ae97494cbc5e592cb2eba0fd"
+    },
+    {
+      "date": "18820108",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278073t",
+      "pages": 4,
+      "sha256": "84929dfd2c7a8cc0289aafb962cbfe66784263d021311c3b0d043697da07c093"
+    },
+    {
+      "date": "18820109",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780746",
+      "pages": 4,
+      "sha256": "136b2953069ee8e9a3da85777d78452418d3ccf8b7074d3b711a393cc8a4223d"
+    },
+    {
+      "date": "18820110",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278075k",
+      "pages": 4,
+      "sha256": "69659cec8d1b602515e415de885c080aa699468483b970af253625b9639dd3d2"
+    },
+    {
+      "date": "18820111",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278076z",
+      "pages": 8,
+      "sha256": "2a7bbfa971fcdf20daa2057d8fd557d4914029c0e9ce3c36a6fbd4bbe900d7bd"
+    },
+    {
+      "date": "18820112",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278077b",
+      "pages": 4,
+      "sha256": "e9e200382814c99c79cad86c4103addb96573dba32c3352e29024d046dcfd460"
+    },
+    {
+      "date": "18820113",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278078q",
+      "pages": 4,
+      "sha256": "d01be2c10a109a70204fda3c2c7ff0ec080c00b4f590db4772bc17cc1f7aa28d"
+    },
+    {
+      "date": "18820114",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780793",
+      "pages": 4,
+      "sha256": "2c5b8c9fdf783431ca359598b323356bc84ac6f0102a961fde2252f9be9e36b2"
+    },
+    {
+      "date": "18820115",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780801",
+      "pages": 4,
+      "sha256": "009ca2f55b1f8bf708d72fb508f7cdb4e4a035189e5d9310cbcb3d2f12181d94"
+    },
+    {
+      "date": "18820116",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278081d",
+      "pages": 4,
+      "sha256": "5fd4c8ea329b36bac59d63d6fd9d09d28ddfd5ea58368854f703eb50727cf81a"
+    },
+    {
+      "date": "18820117",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278082s",
+      "pages": 4,
+      "sha256": "a26004274c3e8ab7958e75376e7ef6785ee1384310c98e2e7ccd4f59ed54875b"
+    },
+    {
+      "date": "18820118",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780835",
+      "pages": 8,
+      "sha256": "7106eaf43411289b5d72931bca072b9470834efb03933d6f8151a59f2c5c947b"
+    },
+    {
+      "date": "18820119",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278084j",
+      "pages": 4,
+      "sha256": "37a38fa8448c98e1e79b4810aacb3405f45d803202112bf5eb796e49660a8b3d"
+    },
+    {
+      "date": "18820120",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278085x",
+      "pages": 4,
+      "sha256": "137f99c0f275e39dad5ec19da5e180315cde953c19c41b0f619f3f45a0911cef"
+    },
+    {
+      "date": "18820121",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780869",
+      "pages": 4,
+      "sha256": "0038c97fb6b6664d1f9718bac59251315a4210476e242e12bfa91903be32ceeb"
+    },
+    {
+      "date": "18820122",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278087p",
+      "pages": 4,
+      "sha256": "c6da89c50e246f84b5f54a72dd1fed0b0c9ccae86f693a187b75bc26aa2e9c61"
+    },
+    {
+      "date": "18820123",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780882",
+      "pages": 4,
+      "sha256": "d8b20f4e78f48c66e43e5f0d684d2fcaf21a4f507b04648ece1392acfe04a194"
+    },
+    {
+      "date": "18820124",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278089f",
+      "pages": 4,
+      "sha256": "6e8bff93ea1263587fc6259ebc9227fc89a3a4cd97b5823aee5793be0219fa65"
+    },
+    {
+      "date": "18820125",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278090c",
+      "pages": 8,
+      "sha256": "abf1f2aab9ea3dcf131797e2229c8fb1d696e7d7ac7a3cbdbdbcf4fdcadd184c"
+    },
+    {
+      "date": "18820126",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278091r",
+      "pages": 4,
+      "sha256": "df2fd8067dc76e2e9730e626ea5866ac3deb8ba89c4d131d69a9b82ae159cc10"
+    },
+    {
+      "date": "18820127",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780924",
+      "pages": 4,
+      "sha256": "1e5b6450f78afeb834fbb6e67c399167b7377593441c12b091f0ee25a512f59d"
+    },
+    {
+      "date": "18820128",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278093h",
+      "pages": 4,
+      "sha256": "affa3df5b1062dea189eab7723abee145220a548a3abfcfb686c40a7cc45d07b"
+    },
+    {
+      "date": "18820129",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278094w",
+      "pages": 4,
+      "sha256": "cf9ce02195d88cda02adf4bf2b40a138a327327ef32d705beeeffd0c4c6e26fd"
+    },
+    {
+      "date": "18820130",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780958",
+      "pages": 4,
+      "sha256": "80686e83c05e7b59b4682fa743192f0d8564a33f23b19cc07f6b93319ba4d475"
+    },
+    {
+      "date": "18820131",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278096n",
+      "pages": 4,
+      "sha256": "546b97ef20c66065f71e775d75c5f631fd5918353fecc2c611d4738b676947c5"
+    },
+    {
+      "date": "18820201",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780971",
+      "pages": 8,
+      "sha256": "c284c274c7df29a4e76327a8f811e0c57f432021834792eeeaea66e76d6c4bc3"
+    },
+    {
+      "date": "18820202",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278098d",
+      "pages": 4,
+      "sha256": "896324c09b4056c700d1a0076bb6751debc5cd8eb854fe8fd0920cac80b4e34a"
+    },
+    {
+      "date": "18820203",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278099s",
+      "pages": 4,
+      "sha256": "f4d8859ff9d367732bc72f287f7a7483654594c7baadb40fee5468fdbf858da1"
+    },
+    {
+      "date": "18820204",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278100k",
+      "pages": 4,
+      "sha256": "1d4e78d7cfe32bf93c204b24c70ffdbc04011aae8c8fa3d20463c71d30f8bfb7"
+    },
+    {
+      "date": "18820205",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278101z",
+      "pages": 4,
+      "sha256": "6e170783cbf53566c493f53a1954ae878598ffb5a5ac86e74837a3675d8376c1"
+    },
+    {
+      "date": "18820206",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278102b",
+      "pages": 4,
+      "sha256": "d6f3caaf9494b346a41cf3f4c85e0e54a6d40c41ca72784301c01a4b62c0fa73"
+    },
+    {
+      "date": "18820207",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278103q",
+      "pages": 4,
+      "sha256": "9c7c5f8cd996db75e4acc86ff489c2e78c32135bae3c8538d592b0e9ff01d85e"
+    },
+    {
+      "date": "18820208",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781043",
+      "pages": 8,
+      "sha256": "fd6467f834832387d04ccd2b6f585ac771aeca5914470282a5b3e547dabb7888"
+    },
+    {
+      "date": "18820209",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278105g",
+      "pages": 4,
+      "sha256": "4da1d7ea45fbef6e772a69226856e6c3121cedfa2482471712c2fcb537a897e1"
+    },
+    {
+      "date": "18820210",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278106v",
+      "pages": 4,
+      "sha256": "13be484fa39591aaf168128f0e21a3210e59d1fb458bbe8065440ef6ee85f7bb"
+    },
+    {
+      "date": "18820211",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781077",
+      "pages": 4,
+      "sha256": "d1c73cc51c9dd17384dab2f15dba282cf8fb50e3b52c8e95fe56c9bcae159a31"
+    },
+    {
+      "date": "18820212",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278108m",
+      "pages": 4,
+      "sha256": "cd67ed3e7f061ecfb28e54371fc537d5e76fb3d7264085a79f75414b6c97cb00"
+    },
+    {
+      "date": "18820213",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781090",
+      "pages": 4,
+      "sha256": "5b08048d8c9fb5bab58b26fd9448c5fe738569fa50d1c119b4c127c64651120a"
+    },
+    {
+      "date": "18820214",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278110x",
+      "pages": 4,
+      "sha256": "5a2d8e8827f63dbd1d2283873bf928882e43f65e3bbc1ca72bfb0ee491fed87e"
+    },
+    {
+      "date": "18820215",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781119",
+      "pages": 8,
+      "sha256": "5c7caa72c4a0e345c84e495381f449a41248baf6b60a9d484b5d66311148d2d5"
+    },
+    {
+      "date": "18820216",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278112p",
+      "pages": 4,
+      "sha256": "3e1abbbfccd24eb15681cb74a61a383c70ee359322aba99726295ab4afe03873"
+    },
+    {
+      "date": "18820217",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781132",
+      "pages": 4,
+      "sha256": "fffa16481bd4f52a7c06cf7dce3463293bed3b813d1a37909b84322e0eb2eb11"
+    },
+    {
+      "date": "18820218",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278114f",
+      "pages": 4,
+      "sha256": "b7c725d25f58f33b32775c8d23070764730fa18cbb21b3c3758983e6e658f9d2"
+    },
+    {
+      "date": "18820219",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278115t",
+      "pages": 4,
+      "sha256": "d7394fec6faa6cb55e610c7805fc741fc4771e499b178a92b2cd7c0dba8ca831"
+    },
+    {
+      "date": "18820220",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781166",
+      "pages": 4,
+      "sha256": "a529211bd97b1b5d8a5e5da2c175c24c1eb834a690e6cbf5c5f725f140cba5bf"
+    },
+    {
+      "date": "18820221",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278117k",
+      "pages": 4,
+      "sha256": "b28c900ef0a28fb6ff9b9f2169d1673225f03f9bd5176c257a3a2561f033b787"
+    },
+    {
+      "date": "18820222",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278118z",
+      "pages": 8,
+      "sha256": "29d7fce5824a25e17f6adf1c38cadf0edb9b3489533197d990a4c2c4fa7ee6df"
+    },
+    {
+      "date": "18820223",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278119b",
+      "pages": 4,
+      "sha256": "8d230488bdd6e9c78b547e336e0473de5bb4dcdbf6bdfd4f45ea611465276bfe"
+    },
+    {
+      "date": "18820224",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781208",
+      "pages": 4,
+      "sha256": "7d9e4d5d223390d03e0cb2a81bbbaa6861131234922a2913a667730dbb2abf65"
+    },
+    {
+      "date": "18820225",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278121n",
+      "pages": 4,
+      "sha256": "5c40c04bff12c9c374bbecc9253bd2db32965f3062d81402395f659c997c4b4f"
+    },
+    {
+      "date": "18820226",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781221",
+      "pages": 4,
+      "sha256": "57f5e2a5c92123f05a1d50eae90a8c83007b604f9132f7fd303f0a694010bb3e"
+    },
+    {
+      "date": "18820227",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278123d",
+      "pages": 4,
+      "sha256": "3e6f08aeab0b02d042c1441fc75173ba07c9ca8997bd302fbcfdf93c38b655cb"
+    },
+    {
+      "date": "18820228",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278124s",
+      "pages": 4,
+      "sha256": "dd4fb292cf21e3a616c0407d0377f00240553b55a703e2282d90d4cb2caf75ed"
+    },
+    {
+      "date": "18820301",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781255",
+      "pages": 8,
+      "sha256": "ebcecc4fa05963b80a5a98d91be0a9c188532566389a9e9d9c0cf4bc83940511"
+    },
+    {
+      "date": "18820302",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278126j",
+      "pages": 4,
+      "sha256": "a583eda3113532eef55dc695b8eb2497d1123ba44394c90b47cc02b2a6421eec"
+    },
+    {
+      "date": "18820303",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278127x",
+      "pages": 4,
+      "sha256": "7c8fe2d6ac617aeb8a79b599f029334e5930d4a6ffeb09d22748520d8cf65653"
+    },
+    {
+      "date": "18820304",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781289",
+      "pages": 4,
+      "sha256": "d984fe6b651154ab7fb7a112c94d19ba109713489f7cb43389cd32d4b91181af"
+    },
+    {
+      "date": "18820305",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278129p",
+      "pages": 4,
+      "sha256": "438d006ce8115f729cdb135e21091c75bc2b2fde3addca0eb962f9adb6a953cd"
+    },
+    {
+      "date": "18820306",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278130m",
+      "pages": 4,
+      "sha256": "ba974096ecea8b1ec6eced60e33fd79bede346e5c90133f63124dbf77c4317a1"
+    },
+    {
+      "date": "18820307",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781310",
+      "pages": 4,
+      "sha256": "42917bf4228e70152912ad5a9279a7b1693cd5b86f4b3caedaa366c0a026b613"
+    },
+    {
+      "date": "18820308",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278132c",
+      "pages": 8,
+      "sha256": "3d90afcf06fb9b7f4cfdb2065d470606949b7b333a255814ecca2d1c481e3fc1"
+    },
+    {
+      "date": "18820309",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278133r",
+      "pages": 4,
+      "sha256": "14ab0dffa17b772d7ca3cfe5c841360d1663b61e9dd2690dd1999381d0e203ce"
+    },
+    {
+      "date": "18820310",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781344",
+      "pages": 4,
+      "sha256": "eb3c11895778605346abd69e0732384cae0535475dd8257b377b16396d8ae00e"
+    },
+    {
+      "date": "18820311",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278135h",
+      "pages": 4,
+      "sha256": "f56df37a03746512b98bc92dd1042b0e56585dd374ceeb520450b40e34b1f734"
+    },
+    {
+      "date": "18820312",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278136w",
+      "pages": 4,
+      "sha256": "7a1688b9ff879c7fa10779490d833616cb3f305043fa4c53126524ba946c2830"
+    },
+    {
+      "date": "18820313",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781378",
+      "pages": 4,
+      "sha256": "0fb5a8e9433dacda1660a6ce34b511b01940f39e12c745a2ea7e4604ed4ccd3c"
+    },
+    {
+      "date": "18820314",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278138n",
+      "pages": 4,
+      "sha256": "3577c7412f4d94f76edc9221c9379ddda583ebf7d50e75b52089cb9bcc028b04"
+    },
+    {
+      "date": "18820315",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781391",
+      "pages": 8,
+      "sha256": "1798b5fbc65266dbcd434eeff313e5b24f3cf84426c2771e8d2eebac18f07050"
+    },
+    {
+      "date": "18820316",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278140z",
+      "pages": 4,
+      "sha256": "43c290f9e82afeee46fbeda5b8e0975f319fdb54de28a75cffaf7c20d6e782d4"
+    },
+    {
+      "date": "18820317",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278141b",
+      "pages": 4,
+      "sha256": "56dc286f452d4adf5e803f3e337a518cd257702aa70751d33c4baf0c9af80a51"
+    },
+    {
+      "date": "18820318",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278142q",
+      "pages": 4,
+      "sha256": "8bb32578175a58d4400f4ef07a43a3e6481e053cc9e054ffd527a2c6d3f3c141"
+    },
+    {
+      "date": "18820319",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781433",
+      "pages": 4,
+      "sha256": "7329ac55021c897f9adf3576bad3a4c7f127e3019c2c100819bae4aa663177a8"
+    },
+    {
+      "date": "18820320",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278144g",
+      "pages": 4,
+      "sha256": "c586d1aca3f0271aeeaf3fdada675518cd7b908dacd751b84d15957c965c02d8"
+    },
+    {
+      "date": "18820321",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278145v",
+      "pages": 4,
+      "sha256": "c838516a6e319159c520a5b09a4df1f1a43a55e41373646296deed6adc3870ca"
+    },
+    {
+      "date": "18820322",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781467",
+      "pages": 8,
+      "sha256": "85a505e0264abeed387a7f3098f604aa68e444169f815159bc4697497390001e"
+    },
+    {
+      "date": "18820323",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278147m",
+      "pages": 4,
+      "sha256": "3bd325c609ec475b169c012ebbeb4635c32a608f9c938ab249c437de234f8f69"
+    },
+    {
+      "date": "18820324",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781480",
+      "pages": 4,
+      "sha256": "35d708d7e76cecbc98d80340dbb2b2046d7df217ab94d0c92bea050dd3b83c97"
+    },
+    {
+      "date": "18820325",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278149c",
+      "pages": 4,
+      "sha256": "d20cfcc0e02bf9c17a8e4347431e43b073f3675e74bbe484692466f37a761da6"
+    },
+    {
+      "date": "18820326",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781509",
+      "pages": 4,
+      "sha256": "853db04c0cfa03c60559ba8675f76fad2a890f4265b8cf31d264843778d049d1"
+    },
+    {
+      "date": "18820327",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278151p",
+      "pages": 4,
+      "sha256": "b93d48de0327e50b57e474ad1e7cd888e9a0152385b5eb629c8b4c0881722011"
+    },
+    {
+      "date": "18820328",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781522",
+      "pages": 4,
+      "sha256": "6c537b221ac13a39abd51a498d39d9d1b920a772e0568c9a8affed5f70d8a450"
+    },
+    {
+      "date": "18820329",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278153f",
+      "pages": 8,
+      "sha256": "f9637ca9253c6320183398b179968dbe2058ed88735db34584d4be0be06a6a53"
+    },
+    {
+      "date": "18820330",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278154t",
+      "pages": 4,
+      "sha256": "acf09f1b617d9d142a92e3590ca20943da98540842fc5d44adc3cce0f20e14ce"
+    },
+    {
+      "date": "18820331",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781556",
+      "pages": 4,
+      "sha256": "39bbd99e2a449b26e8aeff9d404447aaca26b3e56bbcc432390fde2d7975e634"
+    },
+    {
+      "date": "18820401",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278156k",
+      "pages": 4,
+      "sha256": "8d5d112490256162f8a762e6a0100165b156ebf2e76fb14f49422f139acbab00"
+    },
+    {
+      "date": "18820402",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+      "pages": 4,
+      "sha256": "7559663d674c523eb2c02285c32cd1cf9a7c7e2afb32604966c2f9ecf9fb2cbf"
+    },
+    {
+      "date": "18820403",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278158b",
+      "pages": 4,
+      "sha256": "1b6ed9767d359186820776bde0ec0bf467b39988ea21d25ac6b920fb1c2bfbf2"
+    },
+    {
+      "date": "18820404",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278159q",
+      "pages": 4,
+      "sha256": "6ad7796574d0718d4c10f9d97c0059c9cdaf0fc5243c46597a37477c8e1ae51b"
+    },
+    {
+      "date": "18820405",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278160n",
+      "pages": 8,
+      "sha256": "a1cc323af99727a9967acd51df4a136e9b33436a6f08eeea58aa632a6c2f3a09"
+    },
+    {
+      "date": "18820406",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781611",
+      "pages": 4,
+      "sha256": "4e9d4f495f0dd838f3749de0778ef77e8e82db7a8897a95f61e35f9d2ed3229b"
+    },
+    {
+      "date": "18820407",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+      "pages": 4,
+      "sha256": "d590a1dc15f1e714609295ebe33585e2284c035d4ad61338a50e3c182aefbefe"
+    },
+    {
+      "date": "18820408",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278163s",
+      "pages": 4,
+      "sha256": "5bec9dbfa211685447c324e7c494e9fb5450b6080cc89377e16973cb93d8610f"
+    },
+    {
+      "date": "18820409",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781645",
+      "pages": 4,
+      "sha256": "cc56d0974b141816131d53a3739140f69fa2c02131a8c7828999e76f86dd9fd4"
+    },
+    {
+      "date": "18820410",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278165j",
+      "pages": 4,
+      "sha256": "491c64da3ba868cab1e7cdabf38b303ba99a8b1d408d2a24179c2196a81e8438"
+    },
+    {
+      "date": "18820411",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278166x",
+      "pages": 4,
+      "sha256": "8b8a169f5f3690ae968674369585978aabf11a8db6fc6be418c91d52eb4de4ce"
+    },
+    {
+      "date": "18820412",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781679",
+      "pages": 4,
+      "sha256": "f423ca43d8dc566133e286fa72b16d7bf561c385f4d4a07babdfab68ebd29b9b"
+    },
+    {
+      "date": "18820413",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278168p",
+      "pages": 4,
+      "sha256": "1b0cec6f328830d3afc198e4356977a98447e327d69745d40d1e04bdf98a287f"
+    },
+    {
+      "date": "18820414",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781692",
+      "pages": 4,
+      "sha256": "494048d8336ea9d1377d9e36eefa472bf2d5c2feff875af7fe5336482cf61f5a"
+    },
+    {
+      "date": "18820415",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781700",
+      "pages": 4,
+      "sha256": "1e97e5d93286483b4d64a03e92b77b758335c72cc4f7e0c54ec3a5312338c75d"
+    },
+    {
+      "date": "18820416",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278171c",
+      "pages": 4,
+      "sha256": "5ccaa1ed28fad332a8dda718932f8d6ea42998292dbb6bc586f15e68cfeb1744"
+    },
+    {
+      "date": "18820417",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278172r",
+      "pages": 4,
+      "sha256": "505f34dd8784679890a91013b94f1e1aebe6de925866f1f6bf46bd3db608d8a9"
+    },
+    {
+      "date": "18820418",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781734",
+      "pages": 4,
+      "sha256": "078006435deeabfa171f91dddca6036ccad17fa7790bbc65f682cec2c223bf61"
+    },
+    {
+      "date": "18820419",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278174h",
+      "pages": 8,
+      "sha256": "f8eff234ea80ea8d9c5869b346b741e92213d53a5c7be507e091f4a049c5e7e5"
+    },
+    {
+      "date": "18820420",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278175w",
+      "pages": 4,
+      "sha256": "3fc2fd9dd9f8778ef2ce4aa86afb1d19ccfec96ecaf4fcc919e0b125dbd63f4f"
+    },
+    {
+      "date": "18820421",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781768",
+      "pages": 4,
+      "sha256": "a4b5bdaf3475bd957bc93f68df8a5b39f9edc3abf84ff14b389985885b1cf146"
+    },
+    {
+      "date": "18820422",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278177n",
+      "pages": 4,
+      "sha256": "96638c0135b204be0e363a40e6694c7ae9e2cb9a32d701f6f84254c3a7268dfa"
+    },
+    {
+      "date": "18820423",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781781",
+      "pages": 4,
+      "sha256": "e905d9e279a677862b1676dc3fe6ec00368f1a5671923b579ddff63e6b2c0ef4"
+    },
+    {
+      "date": "18820424",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278179d",
+      "pages": 4,
+      "sha256": "eee3537e98a3182b6aa1d026dfb73c92cd797fc5783dfa79debd97aaacc551ce"
+    },
+    {
+      "date": "18820425",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278180b",
+      "pages": 4,
+      "sha256": "95402b546090dd336b17f6bd95b9ebfe548da660c3bd1571028461b41a8dea34"
+    },
+    {
+      "date": "18820426",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278181q",
+      "pages": 8,
+      "sha256": "e4bd0b2716bdcb485672f4ee62296ca9ec1c5fc8d2d547e5bc5affd56e9ec8aa"
+    },
+    {
+      "date": "18820427",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781823",
+      "pages": 4,
+      "sha256": "f3324778a6fbc228676474bf11f27efe26119ca4e3db381f098d677cc1f228f0"
+    },
+    {
+      "date": "18820428",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278183g",
+      "pages": 4,
+      "sha256": "6e7b8861938273c33a73f19acc6c3e4f99d72557990e1903f6c7e8ad54d3e3b9"
+    },
+    {
+      "date": "18820429",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278184v",
+      "pages": 4,
+      "sha256": "351b9ec030a3b2cadafff6516b87dbac8e46811a1c9278fc7ac2dcd0d896aee6"
+    },
+    {
+      "date": "18820430",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781857",
+      "pages": 4,
+      "sha256": "365928f1998acab56c2ceeb04411aab9990b8397a017fc822ced5cde2c5a7c12"
+    },
+    {
+      "date": "18820501",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278186m",
+      "pages": 4,
+      "sha256": "8f4a93d3a4515e92bb2c6d97a9f4ddf13c3fd460e91673392980aa44a858b3f5"
+    },
+    {
+      "date": "18820502",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781870",
+      "pages": 4,
+      "sha256": "934999389c13476f00b6d8fb18fc85b7d99c1551236c5d791ee773e6108d68c1"
+    },
+    {
+      "date": "18820503",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278188c",
+      "pages": 8,
+      "sha256": "320e61cd8666c15c872a60938a22dc754a73ba4a2d114b23f8373a2cea9e364a"
+    },
+    {
+      "date": "18820504",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278189r",
+      "pages": 4,
+      "sha256": "8fd9322929d7e820e921f129a5bb56a388cc60702aae910d773f63fc0096856b"
+    },
+    {
+      "date": "18820505",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278190p",
+      "pages": 4,
+      "sha256": "0ef5b855b6250bf2fa5f4cde2278ebf4cce7347a84c6354e3838e0eada3d1385"
+    },
+    {
+      "date": "18820506",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781912",
+      "pages": 4,
+      "sha256": "d2d72281079688ea6d7d4cfc20677bdb6607e32e9665a6c61336b824b0aa7661"
+    },
+    {
+      "date": "18820507",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278192f",
+      "pages": 4,
+      "sha256": "e91439bcc5da291e1e8df54c4c92a3b911a71ff4251ed1c0597020660f32226a"
+    },
+    {
+      "date": "18820508",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278193t",
+      "pages": 4,
+      "sha256": "6af5631bc1705757b46780da2a6c5797a3c411313414cad7234eb699743624a8"
+    },
+    {
+      "date": "18820509",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781946",
+      "pages": 4,
+      "sha256": "bf7af2ad017f55d88ea902617955f10ca15c9625ddc6289c1fb9dc80f062e174"
+    },
+    {
+      "date": "18820510",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278195k",
+      "pages": 8,
+      "sha256": "c87fe299522dc5a398cd4c1d77c32882ea82ba5becb41099d8ca40b8ab813dfc"
+    },
+    {
+      "date": "18820511",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278196z",
+      "pages": 4,
+      "sha256": "0a59161203ba2faacdc47008b679d63f429aaa7243a9c8e4aa774da1bb9c9120"
+    },
+    {
+      "date": "18820512",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278197b",
+      "pages": 4,
+      "sha256": "fc468c07521deee5fda36e065257b5866f3f8bfd99534dcc12a6d8fa14d0a376"
+    },
+    {
+      "date": "18820513",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278198q",
+      "pages": 4,
+      "sha256": "0535b7e41538ee39806261c77c381846df8ae20af365c32d2c1f882999023d57"
+    },
+    {
+      "date": "18820514",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781993",
+      "pages": 4,
+      "sha256": "b7bf8c96f573449505aa38c33b8681ac2c2418ac9ab3ec2becec10bd0d4236bf"
+    },
+    {
+      "date": "18820515",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278200w",
+      "pages": 4,
+      "sha256": "ced7da78c10f9c8503538680db7d064eefc94627d3830f9bab3a6997ea911b9d"
+    },
+    {
+      "date": "18820516",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782018",
+      "pages": 4,
+      "sha256": "b9c88755e1f92382feed65fc7cef2e65e233ac90f979c771e81a4d99ccaf54f4"
+    },
+    {
+      "date": "18820517",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278202n",
+      "pages": 8,
+      "sha256": "136ea84726b5ea4f850f22c1f4cc312471bdd7a1186c01db2a0e52e1cbc34347"
+    },
+    {
+      "date": "18820518",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278204d",
+      "pages": 4,
+      "sha256": "b3353342fc85c88529dc4093e02e2d3cf3f9ead74df5e5b39fdb2fb0d25e92c0"
+    },
+    {
+      "date": "18820519",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278205s",
+      "pages": 4,
+      "sha256": "c3ef64dc8d1d43875dbec7b10c3150aa7dcf77449a4a637790393e8fa6e1fe48"
+    },
+    {
+      "date": "18820520",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782065",
+      "pages": 4,
+      "sha256": "bd0de927ba6d5823ab22eee8a5a985c8cd86247ceec09c398feea5b1aee56e1c"
+    },
+    {
+      "date": "18820521",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278207j",
+      "pages": 4,
+      "sha256": "d7be4bfa2620e576241ab4df2e09878639e4d0be1965f9f03e299c17dc939f96"
+    },
+    {
+      "date": "18820522",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278208x",
+      "pages": 4,
+      "sha256": "9fe10a688605e1e68f50787ddff9b93d33519db1e5b9acd205571385c31fcce4"
+    },
+    {
+      "date": "18820523",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782099",
+      "pages": 4,
+      "sha256": "4e8f67c4274bec5719f88b06f84b6445047c8c2bd90a29a970149cecbc612c0d"
+    },
+    {
+      "date": "18820524",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782107",
+      "pages": 8,
+      "sha256": "656ba3b07ea9920bab4350a75a8464548a078dd088a6bbf7758c1e01d8a48843"
+    },
+    {
+      "date": "18820525",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278211m",
+      "pages": 4,
+      "sha256": "3ff8eadc42d5d23b84c8ade5f18774f47ceb97ce94d72f92cd3cca6465dd6c7f"
+    },
+    {
+      "date": "18820526",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782120",
+      "pages": 4,
+      "sha256": "c4faf972a6e17f8d1c2c47802c83fa8a95390283df09a2fc875390d7f1269cd1"
+    },
+    {
+      "date": "18820527",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278213c",
+      "pages": 4,
+      "sha256": "4f960284560ec08848de6388cc3fff184d1d67294bd42275fe4ea4f5b08fcfab"
+    },
+    {
+      "date": "18820528",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278214r",
+      "pages": 4,
+      "sha256": "d5bbbf8ce594761703fbc64fac40bb929a033cc5e21feeb4fee20fd7c59df773"
+    },
+    {
+      "date": "18820529",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782154",
+      "pages": 4,
+      "sha256": "4d15df424170b0dac023f6be159560b3a32a0a296b6145712481cda6553086a5"
+    },
+    {
+      "date": "18820530",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278216h",
+      "pages": 4,
+      "sha256": "5da72482e67888b1884097bfc98628cd266632ab050937825e7cb28c707a74dc"
+    },
+    {
+      "date": "18820531",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278217w",
+      "pages": 8,
+      "sha256": "3b68628eeee1a64bda88aa5f21a9889b3af809b644a4ba8e2929937982ac563c"
+    },
+    {
+      "date": "18820601",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782188",
+      "pages": 4,
+      "sha256": "dd5d380f8563cbf955f1980ad4f8b3bcae5ab47f4ebe2b663cf26a35e1d070b8"
+    },
+    {
+      "date": "18820602",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278219n",
+      "pages": 4,
+      "sha256": "3833fcc462244817b1ac3ba9d116fb5ad81f2e6d8af20abfd6900baeb6510091"
+    },
+    {
+      "date": "18820603",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278220k",
+      "pages": 4,
+      "sha256": "203493427ca5d009cfb034f14be548f2215d17a1264e59a239b2ae5f91517a71"
+    },
+    {
+      "date": "18820604",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278221z",
+      "pages": 4,
+      "sha256": "4aa7124d05272affacc9228ac741aa7cadab7c26aeeefa9cae736201ef2cd74c"
+    },
+    {
+      "date": "18820605",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278222b",
+      "pages": 4,
+      "sha256": "9b20d78bc18c786c40993186f8ba9ce6367bc1a051d08f157231d901f7a3f16b"
+    },
+    {
+      "date": "18820606",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782243",
+      "pages": 4,
+      "sha256": "5b63d6e7ab5dcf719fea8081112d0ff7e28e0b7c23ecfc0c9d52bf9cbde66d04"
+    },
+    {
+      "date": "18820607",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278225g",
+      "pages": 8,
+      "sha256": "5af85478a33e52068109712dbabea3230adec6b90be145eeb89d32383441eaa0"
+    },
+    {
+      "date": "18820608",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278226v",
+      "pages": 4,
+      "sha256": "4a60586cca7f0e56665d24703695bec54f5f582ec5f64de0113c32f8adfbac22"
+    },
+    {
+      "date": "18820609",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782277",
+      "pages": 4,
+      "sha256": "4f153f0800d7ee55d75a2068b7c47339e94f1bfd83b2f51f03b713d13b0d441a"
+    },
+    {
+      "date": "18820610",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278228m",
+      "pages": 4,
+      "sha256": "7ec7567c16731f062110db8ff755543e78b4f8a934e09318c52562ae41030bd7"
+    },
+    {
+      "date": "18820611",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782290",
+      "pages": 4,
+      "sha256": "5a4b6cca653fe40aad5f1a4033dfea16558fded3e4b5c13208a617ebcff113d6"
+    },
+    {
+      "date": "18820612",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278230x",
+      "pages": 4,
+      "sha256": "581c286fffd95aab5231afb84d7dc40e1bc7629749277d81760ec44c657bfe2e"
+    },
+    {
+      "date": "18820613",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782319",
+      "pages": 4,
+      "sha256": "6c306f379da117311f3ab3e67bb5335f1258a077877bd16bbaf9162e400b5b4f"
+    },
+    {
+      "date": "18820614",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278232p",
+      "pages": 8,
+      "sha256": "1e148734f57afbe5dbfedd291783529a9cc97a4b64853dcd92d833243278c26a"
+    },
+    {
+      "date": "18820615",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782332",
+      "pages": 4,
+      "sha256": "359bcdbc160bdf6afa5a113cf98553a5ed123ba5032238aa20c3d931c35a8bca"
+    },
+    {
+      "date": "18820616",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278234f",
+      "pages": 4,
+      "sha256": "bb21f9ce1fd2dfebd04926de46228e9103b9528712db4997df24626631522035"
+    },
+    {
+      "date": "18820617",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278235t",
+      "pages": 4,
+      "sha256": "09a409e8fd5a7c06c42c44f6a072f9fa9847c9cd2bd25d0493304cec1a8222f5"
+    },
+    {
+      "date": "18820618",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782366",
+      "pages": 4,
+      "sha256": "72e6f4f431e91d8ed9ae2cf21ff05cad2e41632424382ecfcd022cd7c53e258d"
+    },
+    {
+      "date": "18820619",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278237k",
+      "pages": 4,
+      "sha256": "90462981b9b2b541731a5b8bbc47c9e34045d4c71df311dd89c0cb25eb18eab8"
+    },
+    {
+      "date": "18820620",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278238z",
+      "pages": 4,
+      "sha256": "0f6c8e77d5bfc3b56c0d7a03f25a8c581b5e42a524e53602cf665d1041586857"
+    },
+    {
+      "date": "18820621",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278239b",
+      "pages": 8,
+      "sha256": "b603575104f85165a73263debfd34a8194dfd0166694e9d63b549231bb2b1dbc"
+    },
+    {
+      "date": "18820622",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782408",
+      "pages": 4,
+      "sha256": "f20ce52db9bdde6edec959c29577fe7db0ac2e3eccbc34423e0ff10d29324fc9"
+    },
+    {
+      "date": "18820623",
+      "source": "",
+      "pages": 4,
+      "sha256": "8ee4431252ed3a8ca8f491c271fd17afac7f493b553a2f00a4aa5495bdf9b2e1"
+    },
+    {
+      "date": "18820624",
+      "source": "",
+      "pages": 4,
+      "sha256": "2a5c3cb1ed13e81b95089277446a565f4a266ab3481845582841f964332e7c1d"
+    },
+    {
+      "date": "18820625",
+      "source": "",
+      "pages": 4,
+      "sha256": "123e3d6350bc876a852e3bc8c023d7b0ef2e2fd936bcf82826b6e1b7fb2658ca"
+    },
+    {
+      "date": "18820626",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278244s",
+      "pages": 4,
+      "sha256": "c95f724d26824092f4c64e2d9ae2bdb6f078c4dcf3aca8473640480de2df8eb0"
+    },
+    {
+      "date": "18820627",
+      "source": "",
+      "pages": 4,
+      "sha256": "56e3c33bec60368eec88ff06020c2de1e96fd0944d2ffc9d88a00ebdb5b71692"
+    },
+    {
+      "date": "18820628",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278246j",
+      "pages": 8,
+      "sha256": "f2f46f22b4a07afa73357358a6351c92efe4e8aa6646b330982633c2305243bb"
+    },
+    {
+      "date": "18820629",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278247x",
+      "pages": 4,
+      "sha256": "64e8b3db59d6048f1335df2abdf9a5f51110eded5ff9ed55d068bd39709e0c71"
+    },
+    {
+      "date": "18820630",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782489",
+      "pages": 4,
+      "sha256": "691c64068e04e67567460ca35beb86e55a8a40830e6914be13005b31fa0d6939"
+    },
+    {
+      "date": "18820701",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278249p",
+      "pages": 4,
+      "sha256": "cc05e942846a4133ac1170c1b7dfa9372c29ecede35c5381f31836c90cdb39f3"
+    },
+    {
+      "date": "18820702",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278250m",
+      "pages": 4,
+      "sha256": "9f2be3c1c936aad8d4c1ac900cc8a632b5cec29b52e673395e0f20b630b3eae9"
+    },
+    {
+      "date": "18820703",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782510",
+      "pages": 4,
+      "sha256": "ecc39c4957607da33363d99f04a43fcd8ccc5dfa21e527ad834ad6a9f79b75bc"
+    },
+    {
+      "date": "18820704",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278252c",
+      "pages": 4,
+      "sha256": "846d5d501c484a0bb59b854f038817e32fcd76742f04ad052bb00bd0b57b514b"
+    },
+    {
+      "date": "18820705",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278253r",
+      "pages": 8,
+      "sha256": "5f1431340df1298404a540ffef94b2d7e3648b9ebc2cd1e371dc86b7b0b34130"
+    },
+    {
+      "date": "18820706",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782544",
+      "pages": 4,
+      "sha256": "047c414cc998664092620655b25f7b33595e0d61bca13741bcc11226c49892f4"
+    },
+    {
+      "date": "18820707",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278255h",
+      "pages": 4,
+      "sha256": "2e26007711025e3e51d9c649fee4e4ef7920fc6a5dd9389421264ed4673c4306"
+    },
+    {
+      "date": "18820708",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278256w",
+      "pages": 4,
+      "sha256": "9b85d8a9ea6a533fa31c2f159edc936a394340d9d28381be784a8b117656f322"
+    },
+    {
+      "date": "18820709",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782578",
+      "pages": 4,
+      "sha256": "d055202ffd205d2df01c0c96e388d12a0094aa90492e33cac3080f3733412de8"
+    },
+    {
+      "date": "18820710",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278258n",
+      "pages": 4,
+      "sha256": "aa614f61970f3f0ea1dde2f9cda92c1fac6d840d2daaddad3f380bf0c9316954"
+    },
+    {
+      "date": "18820711",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782591",
+      "pages": 4,
+      "sha256": "37e1234fe4b9fdb57a6a51bdfee9be0f85a298e52a2c7bfb6553dd4dad99d3c5"
+    },
+    {
+      "date": "18820712",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278260z",
+      "pages": 8,
+      "sha256": "5dded42dbe97fac0394e73bfa74ed29c36558d112de8ac8d5f3247f2f2a771aa"
+    },
+    {
+      "date": "18820713",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278261b",
+      "pages": 4,
+      "sha256": "26d5838136e20eca621e8303cfc6c9b974ffc217381456c70560af4913be004a"
+    },
+    {
+      "date": "18820714",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278262q",
+      "pages": 4,
+      "sha256": "ff5c5e652938a9889f55f3e196102b4829422745365b637cdd106d4c9bb52387"
+    },
+    {
+      "date": "18820715",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782633",
+      "pages": 4,
+      "sha256": "6dae6eab75d6e9b25601d856e978f6c5c220827e09c832b7c1395ed9f8a6b70a"
+    },
+    {
+      "date": "18820716",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278264g",
+      "pages": 4,
+      "sha256": "4d5f43f59e1b370db34b36fe05dcbc30d196d18e8132f44f53b2513eafeb55f1"
+    },
+    {
+      "date": "18820717",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278265v",
+      "pages": 4,
+      "sha256": "98a9b1581c2aa91c19a6c8244e291958e52c0ebaac3e65c6175fb01f581af349"
+    },
+    {
+      "date": "18820718",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782667",
+      "pages": 4,
+      "sha256": "6875be3928e58cc3fa55d1c7f4ea43b8718c9ebcf60943022b44c8d4b01ac088"
+    },
+    {
+      "date": "18820719",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278267m",
+      "pages": 8,
+      "sha256": "b8f9257859830149c12c82a9896c782965e2e32493569f8aa081bcabf99ff43f"
+    },
+    {
+      "date": "18820720",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782680",
+      "pages": 4,
+      "sha256": "261c03fefc4069479ab6dd44abb8364bbe7aa3cddd1c736ab6896ee17850902e"
+    },
+    {
+      "date": "18820721",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278269c",
+      "pages": 4,
+      "sha256": "dceec3c4ec46443bbfd8107ad7b1e30b5a5ae43de4305c639e755d96762c1ec7"
+    },
+    {
+      "date": "18820722",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782709",
+      "pages": 4,
+      "sha256": "de1533477d155feb4cc33426edc2aa274d86854030869fadacb99e23951b1b69"
+    },
+    {
+      "date": "18820723",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278271p",
+      "pages": 4,
+      "sha256": "7201c6ffed151f930b76a8c8f6a5cf568a8a10450354c1de674657818225fb73"
+    },
+    {
+      "date": "18820724",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782722",
+      "pages": 4,
+      "sha256": "edf75f23b2cb37ad6af265769bc08262acf0cddf31616ab6014369cb3c8a1fc7"
+    },
+    {
+      "date": "18820725",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278273f",
+      "pages": 4,
+      "sha256": "073852eaee975096ebbea5edb65d041544810b41c1cd42d5cafa4309cdccd6ad"
+    },
+    {
+      "date": "18820726",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278274t",
+      "pages": 8,
+      "sha256": "9a7cd497422737e770a3ed226cf8e7a71f9986a09a01f4f580294deb9a3a03fc"
+    },
+    {
+      "date": "18820727",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782756",
+      "pages": 4,
+      "sha256": "071466141035e0cab2556aebb4fd9e4104d4a833ee4aa55c37f6a263c6ebcfd9"
+    },
+    {
+      "date": "18820728",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278276k",
+      "pages": 4,
+      "sha256": "e6a50f9ff6bcb219959bb7c21dc6d555463f9f497afcc1ca5f8fd987f6261404"
+    },
+    {
+      "date": "18820729",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278277z",
+      "pages": 4,
+      "sha256": "e054414a88855a62971ba21de1b36b87067f2e87ffc21951e6afd24f6f0c6d43"
+    },
+    {
+      "date": "18820730",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278278b",
+      "pages": 4,
+      "sha256": "ba15c60c7bbb14099946b59aa6f0761b7808af816147a4268d51431452bdb5bb"
+    },
+    {
+      "date": "18820731",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278279q",
+      "pages": 4,
+      "sha256": "04cfe15731bd7dbd9885ea8685d6ed8119dd7844a3265c19c3ad719069167490"
+    },
+    {
+      "date": "18820801",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278280n",
+      "pages": 4,
+      "sha256": "85ce810415ca81e78da0c9cb6be69fead175ace5c30b09af8b055d577ae0fe74"
+    },
+    {
+      "date": "18820802",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782811",
+      "pages": 8,
+      "sha256": "9b26392ed7eeb3b831426266ae3ea0b01fcbec202af4f04a487d477f24865a8e"
+    },
+    {
+      "date": "18820803",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278282d",
+      "pages": 4,
+      "sha256": "4cd946d564fbd169fad5850d2e6e7f56e6a90612248188a72569902b254dc568"
+    },
+    {
+      "date": "18820804",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278283s",
+      "pages": 4,
+      "sha256": "552300e12b0ea401f1576a9c5e34bd3b56c98ada8b365e6b09e5184816944c60"
+    },
+    {
+      "date": "18820805",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782845",
+      "pages": 4,
+      "sha256": "0048e7363c1976e827d99487299c36ac9730316b76cf6ec4643e728886c47486"
+    },
+    {
+      "date": "18820806",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278285j",
+      "pages": 4,
+      "sha256": "bf4678ef0a4da3a89ff767db2708bba0f3c32ad83ac669c79907a46e5a90dfa7"
+    },
+    {
+      "date": "18820807",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278286x",
+      "pages": 4,
+      "sha256": "f043bf0d3e108b130e21a2da3cbaca6ad249f83772205027500b4ffe75b691b0"
+    },
+    {
+      "date": "18820808",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782879",
+      "pages": 4,
+      "sha256": "219cc7113ef2494dae482eba344e60ffd3b928e89807d36af834704a7f521124"
+    },
+    {
+      "date": "18820809",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278288p",
+      "pages": 8,
+      "sha256": "225500488f07c0e90906d76b1b45d51532944dcc6c90eeab43b5433526375ac7"
+    },
+    {
+      "date": "18820810",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782892",
+      "pages": 4,
+      "sha256": "19203dfff9e9308e342f73b032327faeaa9e589cb39d99184bcad60aa5c177dd"
+    },
+    {
+      "date": "18820811",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782900",
+      "pages": 4,
+      "sha256": "768f29c2c29b86a248538bb0ee983e81bfe2cdb87da1ad2250a79d6f1e785a8f"
+    },
+    {
+      "date": "18820812",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278291c",
+      "pages": 4,
+      "sha256": "bac9f205e6827b18d55b08238a0ed45bebc2202e88f401e298d253f7b619a385"
+    },
+    {
+      "date": "18820813",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278292r",
+      "pages": 4,
+      "sha256": "ced1655df65c2279b35ec8394614ff8395a9af7072f97256180ca8cf3e0dae5c"
+    },
+    {
+      "date": "18820814",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782934",
+      "pages": 4,
+      "sha256": "03efecde8de6114aa6de0770afa6931e56b6b473e19f5f1d3b6f01c839e53e6b"
+    },
+    {
+      "date": "18820815",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278294h",
+      "pages": 4,
+      "sha256": "932f3873809e6417a270073afe5e693e1260fb8263471e0d5df99eaac2506c2b"
+    },
+    {
+      "date": "18820816",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278295w",
+      "pages": 8,
+      "sha256": "997da8459fb9835793b5f31ad4d79bed02a6e8f1af0fd7af913612a17e712c70"
+    },
+    {
+      "date": "18820817",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782968",
+      "pages": 4,
+      "sha256": "747bbaca58009d87dc650160e86d6fffd6e2aee21a50e1e21bc1c8d8658c1019"
+    },
+    {
+      "date": "18820818",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278297n",
+      "pages": 4,
+      "sha256": "38f5fbfb03ca23697c0adab7947a1235da9c6e7d1c1fe48b5ef82b1e20a3375f"
+    },
+    {
+      "date": "18820819",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782981",
+      "pages": 4,
+      "sha256": "21d4a069179f30b0fc46667f70cc403dcc35fd63398eb03bfd3e65ddab8e924f"
+    },
+    {
+      "date": "18820820",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278299d",
+      "pages": 4,
+      "sha256": "6debffac3bb26ac21ec085ceebabc695189c14b9d0b8cf78855d3c62d4655ed1"
+    },
+    {
+      "date": "18820821",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783006",
+      "pages": 4,
+      "sha256": "a776cebba7ca576f36650b919fbf1bd032823aced5a58bf69551777471b0c682"
+    },
+    {
+      "date": "18820822",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278301k",
+      "pages": 4,
+      "sha256": "c18594079f6e7684387f2d5e1f64ade0d63b4aafb90c2e0b4714630286fc7d4f"
+    },
+    {
+      "date": "18820823",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278302z",
+      "pages": 8,
+      "sha256": "c89098a471682eff1d0d465b7ebb0f03e7f9f7d058c4276a41fe30535a2edd55"
+    },
+    {
+      "date": "18820824",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278303b",
+      "pages": 4,
+      "sha256": "00cd238774a216e10ef3f75f1f50b87bcd601e1b4b0182230da9b1cae835d8fe"
+    },
+    {
+      "date": "18820825",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278304q",
+      "pages": 4,
+      "sha256": "0cd324f44333c0c92f7dc2b187e9374f9cb36e3ec61765837dc0b400a5fbbd28"
+    },
+    {
+      "date": "18820826",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783053",
+      "pages": 4,
+      "sha256": "90e4b35fc4001e597391c6d058d399d4d555203fb2bcb34d0212a41d78ee6f13"
+    },
+    {
+      "date": "18820827",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278306g",
+      "pages": 4,
+      "sha256": "28525ffa52e6c38e8d00f72025bf369a405e19ab43d3199ffe5b6030720fe197"
+    },
+    {
+      "date": "18820828",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278307v",
+      "pages": 4,
+      "sha256": "bbed7f4754475d3bfd19fe394200fa5327cc970094216bc8f6f659b906ab525b"
+    },
+    {
+      "date": "18820829",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783087",
+      "pages": 4,
+      "sha256": "c3233dbb2a6c8f94224c333f2823abd3e226c189c44d504e99a07fb55f9952bb"
+    },
+    {
+      "date": "18820830",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278309m",
+      "pages": 8,
+      "sha256": "fd4e65b759965aef369780eb6c9f343b802c0350f77c3a1fab604bc121624c03"
+    },
+    {
+      "date": "18820831",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278310j",
+      "pages": 4,
+      "sha256": "64b1143092896cb61b30acc64d09aa027ce0c92c2a58122cd4cc9084de2d9f8b"
+    },
+    {
+      "date": "18820901",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278311x",
+      "pages": 4,
+      "sha256": "3bb5059919b521c65a5354226a050a4c1c966c5283e46443460ea1386ac3094f"
+    },
+    {
+      "date": "18820902",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783129",
+      "pages": 4,
+      "sha256": "04d0897a7fa1307bcaefc1a230bdbb93bc4a0f1c75b186482f2bfa348c58a628"
+    },
+    {
+      "date": "18820903",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278313p",
+      "pages": 4,
+      "sha256": "89ca728206f64af172585a2a2e4cbd143631de93e3ce692c8509a6b64d6d16e8"
+    },
+    {
+      "date": "18820904",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783142",
+      "pages": 4,
+      "sha256": "cfe332af8831b64ea8751ec4fdc979d8b566f30d4da3ce5cf665c5df97c2257f"
+    },
+    {
+      "date": "18820905",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278315f",
+      "pages": 4,
+      "sha256": "96c8fce5e5f521cf39445a7edaef92ad9539063167660be7d16e8de50d692fcc"
+    },
+    {
+      "date": "18820906",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278316t",
+      "pages": 8,
+      "sha256": "d299c2eae445edcc07a3a21d431b632be2904093ec191dc1050623ee585620c2"
+    },
+    {
+      "date": "18820907",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783176",
+      "pages": 4,
+      "sha256": "c0ec4eb67c5bbbd5b4b8638ff3e552dc715a5eadf87af52f54847e1f41ef3fe4"
+    },
+    {
+      "date": "18820908",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278318k",
+      "pages": 4,
+      "sha256": "b3127371b2daabad2ae9db5564f2174cc25be38a04feae4730ca3e9d4008686d"
+    },
+    {
+      "date": "18820909",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278319z",
+      "pages": 4,
+      "sha256": "63842dee904998a99c4d525b29aba523975e3e0150a7e6ed71ef8a07e07b1148"
+    },
+    {
+      "date": "18820910",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278320w",
+      "pages": 4,
+      "sha256": "59c4bdf863fc76590ff75d8afce6ead0e70b39744c0157a51cb3cffa0f25a2e3"
+    },
+    {
+      "date": "18820911",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783218",
+      "pages": 4,
+      "sha256": "4e0dba512d0ac4924bff6b77e5e050634ae5a66fce0dce028164ff25a258ebc7"
+    },
+    {
+      "date": "18820912",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278322n",
+      "pages": 4,
+      "sha256": "1f379756c4d73ff7c3b97d01edd22bb51ee17e707907fe736740458d65a1e441"
+    },
+    {
+      "date": "18820913",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783231",
+      "pages": 8,
+      "sha256": "396d2e9aff968802a34f097cfdde4adad5baa8dd8d5d636b8737be598e68bf3e"
+    },
+    {
+      "date": "18820914",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278324d",
+      "pages": 4,
+      "sha256": "3d4349c26553c2aa99fd88188e71acd44159e22922e9ae89810c106bc5eb963f"
+    },
+    {
+      "date": "18820915",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278325s",
+      "pages": 4,
+      "sha256": "33263ed8bd01f2b7ca415a930f26accae8947c99e079b57c90fd589894965b01"
+    },
+    {
+      "date": "18820916",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783265",
+      "pages": 4,
+      "sha256": "7ac88ef1f6b4f8892c99894b7659e0f24f634b4ed04f114f885147ef10fb3c1d"
+    },
+    {
+      "date": "18820917",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278327j",
+      "pages": 4,
+      "sha256": "5e04d3e85fc9b8005fd253a0c7c9c9afe7af87d71aac04783cddd073c37364cf"
+    },
+    {
+      "date": "18820918",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278328x",
+      "pages": 4,
+      "sha256": "a0ad94b085767b7a6403db519339707a4239375ba98ac25427081af7377bcca5"
+    },
+    {
+      "date": "18820919",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783299",
+      "pages": 4,
+      "sha256": "c054360022ab2880bc2dd904a81710b1c20c860952dd4e912bfa92d2e088107a"
+    },
+    {
+      "date": "18820920",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783307",
+      "pages": 4,
+      "sha256": "456b8713b45c97899bccfd1e37161a441a5b7ca91df0107ec770a25ccd6bbc8a"
+    },
+    {
+      "date": "18820921",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278331m",
+      "pages": 4,
+      "sha256": "fa21eb94d04be0b1f59d8708a3c02ce8e01875b37d7a251e473b88c1a1a2d2a8"
+    },
+    {
+      "date": "18820922",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783320",
+      "pages": 4,
+      "sha256": "4af33b752114c2ec5537c0dacdcc51a3e4913be4571f7a20a507c1930bf7eb60"
+    },
+    {
+      "date": "18820923",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278333c",
+      "pages": 4,
+      "sha256": "7afa446db075b70831a04e5a0c37e808c8d4d6e40447a5bd30d42f6672dcdd56"
+    },
+    {
+      "date": "18820924",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278334r",
+      "pages": 4,
+      "sha256": "d5db526220f61a80dec9ee3ba50796e428677c639e06fb19ee1354f47b374c18"
+    },
+    {
+      "date": "18820925",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783354",
+      "pages": 4,
+      "sha256": "f76b219be4e7c9a6a054c74dde7c56c9e0429f2a29235db1b0207990dabad5d4"
+    },
+    {
+      "date": "18820926",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278336h",
+      "pages": 4,
+      "sha256": "7cdcb5a369d07daf8fcff23ad76de4731b60fad8d752c2f94c00594ecd0d1f40"
+    },
+    {
+      "date": "18820927",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278337w",
+      "pages": 8,
+      "sha256": "ca71da393f4527ac169e783ce36458b07e16519d0efd6ef1026712df61a12982"
+    },
+    {
+      "date": "18820928",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783388",
+      "pages": 4,
+      "sha256": "3347d88f917ed3b47a210408eddb00aa9d1af457731aa215236d63dfddfe6f52"
+    },
+    {
+      "date": "18820929",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278339n",
+      "pages": 4,
+      "sha256": "87069e9bd77ed62359c6c00db1b67cb53d68a005820fb8c51cea585e3ff1bf90"
+    },
+    {
+      "date": "18820930",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278340k",
+      "pages": 4,
+      "sha256": "ee013669a0d9544e57198817451834462c60734459d64bd6bec95dbe53c38458"
+    },
+    {
+      "date": "18821001",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278341z",
+      "pages": 4,
+      "sha256": "d6c15fc07c2468fba39b4682c9b0bc1617c778597dd50bbc34f0e008e0384d74"
+    },
+    {
+      "date": "18821002",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278342b",
+      "pages": 4,
+      "sha256": "e11d46ff9d1c30ee6e18b72e59f82f6e90a50d7e7597df9f7bdeb3396bdee67f"
+    },
+    {
+      "date": "18821003",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278343q",
+      "pages": 4,
+      "sha256": "a4f736e887d27d937d7a89f67e03ddd77cea36cbaaea1a1d0cfb3ecc98f2b091"
+    },
+    {
+      "date": "18821004",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783443",
+      "pages": 8,
+      "sha256": "69046b906bfadf1ed4bd3d06e2f7fef12404baa1753163ba95ad01f41e368306"
+    },
+    {
+      "date": "18821005",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278345g",
+      "pages": 4,
+      "sha256": "55da5f676fad803c71dbe91d6c130d984cc433ec3415022cc931019ffa9ef387"
+    },
+    {
+      "date": "18821006",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278346v",
+      "pages": 4,
+      "sha256": "670110107f5d7d212dacfa9e41135e4358600cc963a9b08b684493c9ffe7ba97"
+    },
+    {
+      "date": "18821007",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783477",
+      "pages": 4,
+      "sha256": "648b9f116656d3783cda031c53f723783918b5f50150df26c371312e6b8edd8b"
+    },
+    {
+      "date": "18821008",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278348m",
+      "pages": 4,
+      "sha256": "44505176bb2cac820257c5103f6050688307fc17ce088e8163033fa14037b646"
+    },
+    {
+      "date": "18821009",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783490",
+      "pages": 4,
+      "sha256": "1eae51c725ede2856b6aaebe4535cac2463caa09e706d47edb3036263e4d65f6"
+    },
+    {
+      "date": "18821010",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278350x",
+      "pages": 4,
+      "sha256": "95b3c3fe3472854031d6baf795e5c580b349eed21f442de606a126dc914b6582"
+    },
+    {
+      "date": "18821011",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783519",
+      "pages": 8,
+      "sha256": "64cad2c31b0bf3d09c3f5a9dff4681d034551deaf3cb4981962d1244507fe255"
+    },
+    {
+      "date": "18821012",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278352p",
+      "pages": 4,
+      "sha256": "ddf6101019c0a42f714eca0b1206d67598c95c2e9ef33a5c7865820baffd194b"
+    },
+    {
+      "date": "18821013",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783532",
+      "pages": 4,
+      "sha256": "ed4c1f574885cd0a90e5206b1cc153f246e35db735c4234acbf1afc262ee27e8"
+    },
+    {
+      "date": "18821014",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278354f",
+      "pages": 4,
+      "sha256": "e1afb5a2a982cc3ad8dfd75247af3d8120991db748954a051f46a343b68f2d72"
+    },
+    {
+      "date": "18821015",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278355t",
+      "pages": 4,
+      "sha256": "4bf47f8635b8388a8e05d4acad6ef764cea5b5d556854795d6da89ad327e5c29"
+    },
+    {
+      "date": "18821016",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783566",
+      "pages": 4,
+      "sha256": "5e64e39942745763caa0512822c1638b154b1f9f01d834149748372047f3b7d1"
+    },
+    {
+      "date": "18821017",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278357k",
+      "pages": 4,
+      "sha256": "ad10f76f25d132533ea4ab8e24106d3e478ef8f6a55aa91c32f51facc136d4c3"
+    },
+    {
+      "date": "18821018",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278358z",
+      "pages": 8,
+      "sha256": "d13c0e93b21d49f706308a2e27ab301eb5306dd3eff80283f529a8f14d9b7b14"
+    },
+    {
+      "date": "18821019",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278359b",
+      "pages": 4,
+      "sha256": "8961d87bc316673975bb1e9c95cff2d280b02dfb0b114104538468f719a1ca9f"
+    },
+    {
+      "date": "18821020",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783608",
+      "pages": 4,
+      "sha256": "de8705c74deb8734a6b9d7c5c948c13340bc530feb402e8cc1b1ec79cbb1239b"
+    },
+    {
+      "date": "18821021",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278361n",
+      "pages": 4,
+      "sha256": "a742aced516fa852a08bb1a03885e44c3c21a79d6a593ab8ecc7013874a35872"
+    },
+    {
+      "date": "18821022",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783621",
+      "pages": 4,
+      "sha256": "8e581b6200fa4a940be0fac059c5e11d8abc6fd51561fedeb7da4e8dbeaf66dc"
+    },
+    {
+      "date": "18821023",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278363d",
+      "pages": 4,
+      "sha256": "7cfdc3bfb2e0c64ae8436db130fe8610001f4152703fb49ba0796fba660c905d"
+    },
+    {
+      "date": "18821024",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278364s",
+      "pages": 4,
+      "sha256": "23b6ad3fe7142e941cecb6e590676cc5eb687dbbc914abad4e637c37a64d7bc1"
+    },
+    {
+      "date": "18821025",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783655",
+      "pages": 8,
+      "sha256": "4c9c16669c2bb850173abf085dc06885a532a024feafa7c958661b186bda5b92"
+    },
+    {
+      "date": "18821026",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278366j",
+      "pages": 4,
+      "sha256": "db6cc499b47fb79a36184956ce9762b10448952a4140ce8d236de466f4931a51"
+    },
+    {
+      "date": "18821027",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278367x",
+      "pages": 4,
+      "sha256": "fdffc23a4017910d96865565bfe4177c7e497ed9716037167d5d212eb93b93ee"
+    },
+    {
+      "date": "18821028",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783689",
+      "pages": 4,
+      "sha256": "c8e9c4803d7a860eefe3a8b487625642d91b227a34d9de90e18752f46dd8f558"
+    },
+    {
+      "date": "18821029",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278369p",
+      "pages": 4,
+      "sha256": "2e5a40394085b7485117fb9ffab58f109fe58e2323b08a0516592fe4641bb1c4"
+    },
+    {
+      "date": "18821030",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278370m",
+      "pages": 4,
+      "sha256": "4ac19d006b2d2944a7a23c9317d189bba55183752cdda21570a6e154e43fb564"
+    },
+    {
+      "date": "18821031",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783710",
+      "pages": 4,
+      "sha256": "ab023344467f7b4e5ac0343f4870297bd9df2958981f0c13db17f6e3ffd63ff1"
+    },
+    {
+      "date": "18821101",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278372c",
+      "pages": 8,
+      "sha256": "812b7e4cbab4b70853dcd15de5b9a46f2f0de9e6c19a5bf75b48a8c92992fe85"
+    },
+    {
+      "date": "18821102",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278373r",
+      "pages": 4,
+      "sha256": "b05469331cc16fae0f95fbee34820a3d335f379d04ee1f8757720652adbbbba6"
+    },
+    {
+      "date": "18821103",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783744",
+      "pages": 4,
+      "sha256": "9428af2e5c944694b81658ca5275c519159b4f4ed83f53eb24b61a990cb6be31"
+    },
+    {
+      "date": "18821104",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278375h",
+      "pages": 4,
+      "sha256": "32f1da17bf585b8e3d34e04926d06a1279602adb3719fa00086ce8f85ab78602"
+    },
+    {
+      "date": "18821105",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278376w",
+      "pages": 4,
+      "sha256": "1c5088c19f277e7aeef5a7280a65a5719883059f51a23162b0190c5def11b1d1"
+    },
+    {
+      "date": "18821106",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783778",
+      "pages": 4,
+      "sha256": "cd7031eb864fe6b11ddf8851d9ac21ebbf6a53e4a62d700b0a13975c086a55bd"
+    },
+    {
+      "date": "18821107",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278378n",
+      "pages": 4,
+      "sha256": "fc6944dd577abf7bd635340c5edeee02a0d15c3ba974cfe74c31f0605c4dd17c"
+    },
+    {
+      "date": "18821108",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783791",
+      "pages": 8,
+      "sha256": "c72c371a2a66a6df8db62a3efef0ffd9503baf1597f18654f3c9bce2155577c1"
+    },
+    {
+      "date": "18821109",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278380z",
+      "pages": 4,
+      "sha256": "b0169c522537b557f3ab9a9f0f864ae5228fefecb639e89f28b62eabc542da78"
+    },
+    {
+      "date": "18821110",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278381b",
+      "pages": 4,
+      "sha256": "29d7f949233e42a7b2d28380937b67d9c720c450d88e87e3a713434b3b39b95c"
+    },
+    {
+      "date": "18821111",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278382q",
+      "pages": 4,
+      "sha256": "38489a7140a7b933bcf490343f87199681be23955ed6182d4ab4f2e03ca669ec"
+    },
+    {
+      "date": "18821112",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783833",
+      "pages": 4,
+      "sha256": "6c2ce2f3245ccb11de82ba0f6ae8921e451f96d160eb4579d2e149e64dd3776b"
+    },
+    {
+      "date": "18821113",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278384g",
+      "pages": 4,
+      "sha256": "84ac2f91317538fa9ac36a4b10122942ced2325c61f36f4d8468e9809eb580f7"
+    },
+    {
+      "date": "18821114",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278385v",
+      "pages": 4,
+      "sha256": "be6556902fe0e470de74fab6c6f2a20591653cef6a61bc121a3380246f1da5f5"
+    },
+    {
+      "date": "18821115",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783867",
+      "pages": 8,
+      "sha256": "b9fbe33e0e404626dd8bfee1ba6fe5ac498bdae9daa923b51826fc6d56bdf32f"
+    },
+    {
+      "date": "18821116",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278387m",
+      "pages": 4,
+      "sha256": "4ee50ba86f4c84b26a3e8fca3a27eaca4e070f5e6cc0347a0bca91ac6c46179f"
+    },
+    {
+      "date": "18821117",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783880",
+      "pages": 4,
+      "sha256": "1a930706bf4a6ceec131fde9ae9c1ab3b8c56d6883ea42adb0ed651cc1bd1a93"
+    },
+    {
+      "date": "18821118",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278389c",
+      "pages": 4,
+      "sha256": "f231533b6a219d88659b81a559aea3046806178dc65c047adc1113ed5a143b79"
+    },
+    {
+      "date": "18821119",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783909",
+      "pages": 4,
+      "sha256": "fff4160421d946cf07bf089a8c8fab86e81e5d71aae6c815c220ca79d31c8995"
+    },
+    {
+      "date": "18821120",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278391p",
+      "pages": 4,
+      "sha256": "97c228fdf7309ba5d2a3fea62bbac42598164067e9f6294854539352240983a6"
+    },
+    {
+      "date": "18821121",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783922",
+      "pages": 4,
+      "sha256": "9515fc68cb27e5b4b3f5d3c3cf62d0d0d8fab8eaa818a80229d07b9e604d7484"
+    },
+    {
+      "date": "18821122",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278393f",
+      "pages": 8,
+      "sha256": "d68c82fa42bb08982b883f652e842d8db9666b5648a1937d11d55c27da96249e"
+    },
+    {
+      "date": "18821123",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278394t",
+      "pages": 4,
+      "sha256": "f3fa8db6371d0c021a7ca9885dfd94cc7640f6c7b045a7c75d77fec341af695e"
+    },
+    {
+      "date": "18821124",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783956",
+      "pages": 4,
+      "sha256": "49f92cb5fe4545858a6fc601ae964a41d0e4160975cec8511d9f1541a2cae6c6"
+    },
+    {
+      "date": "18821125",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278396k",
+      "pages": 4,
+      "sha256": "ee4cb4af74d4132affc3b29ab72f61689a4f4a01314b61decac5c9d5cf3217c4"
+    },
+    {
+      "date": "18821126",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278397z",
+      "pages": 4,
+      "sha256": "2625bdd5cca41fd8ac05c3360cb157d5b7ef88e871a52086c095a3a9d1c609e2"
+    },
+    {
+      "date": "18821127",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278399q",
+      "pages": 4,
+      "sha256": "6636befd8f86b99c80acc14851fdcf62ece30173b303bd5d2d187fecc255533c"
+    },
+    {
+      "date": "18821128",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278400h",
+      "pages": 4,
+      "sha256": "686f31c31efca2bed840ccea3e34c06f240744e7725da8510aa74b3cf36cd5b3"
+    },
+    {
+      "date": "18821129",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278401w",
+      "pages": 8,
+      "sha256": "cc30ed886d7243fa5e386773535f3f86235bc8ff3dd7b3d0ec71aeb5e2cf20b2"
+    },
+    {
+      "date": "18821130",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784028",
+      "pages": 4,
+      "sha256": "372ba0fbfe0e9cfd99a4d56875fbb42dde8a40a9dffb0c86d353c1dac7d7d35a"
+    },
+    {
+      "date": "18821201",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278403n",
+      "pages": 4,
+      "sha256": "5ea757041533d8a7f20e60326779b0b54432dfbea098f0ec0a1510e59eaa4012"
+    },
+    {
+      "date": "18821202",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784041",
+      "pages": 4,
+      "sha256": "741cd526579b6b35ab712f7159178aa25061fe5adfcc1624f55d4b8513e56cb8"
+    },
+    {
+      "date": "18821203",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278405d",
+      "pages": 4,
+      "sha256": "91214b6663cbbe1ee5475a10eb1b74d665256e6720ddd00224ec909154b082e5"
+    },
+    {
+      "date": "18821204",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278406s",
+      "pages": 4,
+      "sha256": "23ba5c65be101cd553562930e27602bf4ea854c0e380c0b06027961b246fd7fe"
+    },
+    {
+      "date": "18821205",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784075",
+      "pages": 4,
+      "sha256": "28978d48cec64429de36a5bca5c4ca2f73e13c6e566d38fb2d39e9af5ae08e83"
+    },
+    {
+      "date": "18821206",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278408j",
+      "pages": 8,
+      "sha256": "b6d45be9db2e592e7513bc97fb977ca9eda362870b6b4e40a68c22a779edf295"
+    },
+    {
+      "date": "18821207",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278409x",
+      "pages": 4,
+      "sha256": "b8c31ba51eac34233ab727869c8bf8d6e85146afd295369df0aad97cb38eb0fd"
+    },
+    {
+      "date": "18821208",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278410v",
+      "pages": 4,
+      "sha256": "4cbf252be7c80be4c4a4773f489cda422a85708784be1d653f8d0b00c3d3e70b"
+    },
+    {
+      "date": "18821209",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784117",
+      "pages": 4,
+      "sha256": "2d0355d6eabc59f2727abee5a57e5bb083723b463e3459efd7a2b7890922e514"
+    },
+    {
+      "date": "18821210",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278412m",
+      "pages": 4,
+      "sha256": "13d61b47cbbd36608eca941de26ace52cd4948fc04516eeb0554f7cefb039ed0"
+    },
+    {
+      "date": "18821211",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784130",
+      "pages": 4,
+      "sha256": "80dcc815f21625016ffced83489395305f5ebdfdd5a77d71b01be9d075544a62"
+    },
+    {
+      "date": "18821212",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278414c",
+      "pages": 4,
+      "sha256": "68593bb9a380aac2a08d5f2f8af0cb7cd08c5125492093ff7afad60ff49e79b8"
+    },
+    {
+      "date": "18821213",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278415r",
+      "pages": 8,
+      "sha256": "10c5f2dabd65a25cb61fea4a02fbde427896472d9f5c2602f6c7a3570c536c23"
+    },
+    {
+      "date": "18821214",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784164",
+      "pages": 4,
+      "sha256": "73acc03bcd2df9dd855d0a80710df9c1d3fb65ab6b79741cc28c64f86737f580"
+    },
+    {
+      "date": "18821215",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278417h",
+      "pages": 4,
+      "sha256": "950cc60c9d7711c125138fb9f4b41662980dc447f53d1ea89dc7eb232a859f92"
+    },
+    {
+      "date": "18821216",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278418w",
+      "pages": 4,
+      "sha256": "021d893f0f3c457744f3a51312cb84f9c797b0de35294abe7f1c5b0480169a37"
+    },
+    {
+      "date": "18821217",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784198",
+      "pages": 4,
+      "sha256": "e07007bdd4c2ea68736f2cc9709a114f09755bb3be8fa72fd202a3250e91e841"
+    },
+    {
+      "date": "18821218",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784206",
+      "pages": 4,
+      "sha256": "e1cb873d8ea2ab81229a3d3e38fcd9fde9facc937c30d339146e50117e052918"
+    },
+    {
+      "date": "18821219",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278421k",
+      "pages": 4,
+      "sha256": "81f2ff63d19cebe0c54f4c324f34885598ee78c11b09e9eb75e4f8b5f8a1eb91"
+    },
+    {
+      "date": "18821220",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278422z",
+      "pages": 8,
+      "sha256": "3be0df054ed5b8800da4ecbdab052ba3cd17e18a385af1a947cebb0adff8fd1b"
+    },
+    {
+      "date": "18821221",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278423b",
+      "pages": 4,
+      "sha256": "55c38a66b577f409927b5d8eedb0ce34789ef1a4b67cfb4afea2e6591f690501"
+    },
+    {
+      "date": "18821222",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278424q",
+      "pages": 4,
+      "sha256": "753c4355aec3bdd0e44d34724a5691df318d0f09247fb24cc03a6a1e53080d8b"
+    },
+    {
+      "date": "18821223",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784253",
+      "pages": 4,
+      "sha256": "2301b8285d481bb98a65027fa495b60d963e745bc1862710a61b1ad38af852f8"
+    },
+    {
+      "date": "18821224",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278426g",
+      "pages": 4,
+      "sha256": "f4633b5c53a7687bef9ad2e218646127d7393df8503211c041278f38420a017a"
+    },
+    {
+      "date": "18821225",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278427v",
+      "pages": 4,
+      "sha256": "ee602c2d1978b54466bfc398b5f9727f71d1f376ef00dc6c64369ae0144ffde7"
+    },
+    {
+      "date": "18821226",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784287",
+      "pages": 4,
+      "sha256": "4bb84187a2262f45bf6c86a739d478ae64b0abba7f2c6597714534f74b0f4d3f"
+    },
+    {
+      "date": "18821227",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278429m",
+      "pages": 8,
+      "sha256": "1310d681f7ecfa4f00090323ba5a52ec6b2ff5ffd09a6e3d854421e40d4d4058"
+    },
+    {
+      "date": "18821228",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278430j",
+      "pages": 4,
+      "sha256": "d21b068d2bc1abbf38aca8534e579e3b61d1d807446c28b2b9111818b66822f2"
+    },
+    {
+      "date": "18821229",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278431x",
+      "pages": 4,
+      "sha256": "aaaff551959173c1151d735e896365ef0a7f4a8188a5bb2991f099edb2f34ab2"
+    },
+    {
+      "date": "18821230",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784329",
+      "pages": 4,
+      "sha256": "985ff7ba15d74ba9f275bda795f4a8c3c5df1a30502b5f2325aa857067541e79"
+    },
+    {
+      "date": "18821231",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278433p",
+      "pages": 4,
+      "sha256": "a752b0ac7593efe29ab9c70884e826ed8274513f93182dfd5942410009e97479"
+    }
+  ],
+  "category_counts": {
+    "jn22_numbers": 72,
+    "anbie_fuzzy": 36,
+    "anbie_anchor": 10,
+    "anbie_context": 2,
+    "jn22_signature": 1
+  },
+  "positive_controls": {
+    "18820402": [
+      {
+        "date": "18820402",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+        "page": 3,
+        "context": "R., 200 FR. ENSEMBLE 4,2C0 FR. V '' ROBERT MLLTON. .. - I ■ -, *—I :— ; - FAITS PARIS - AVIS UTILES TETUE CORRESPONDAN03 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE, DIRIGEE P R MME LA VICOM- JTESSEDE RENNEVILLB, 3, RUE DU I-7BRE, PARIS.\n5",
+        "tags": [
+          [
+            "anbie_anchor",
+            " TEONB"
+          ],
+          [
+            "anbie_anchor",
+            "IABMENAB"
+          ],
+          [
+            "anbie_anchor",
+            "INLINLNT"
+          ],
+          [
+            "anbie_anchor",
+            "GNELNE"
+          ],
+          [
+            "anbie_anchor",
+            "CEMAOCE"
+          ],
+          [
+            "anbie_anchor",
+            "NEGNOCT"
+          ],
+          [
+            "anbie_context",
+            " TEONB,IABMENAB,INLINLNT,GNELNE,CEMAOCE,NEGNOCT"
+          ],
+          [
+            "anbie_fuzzy",
+            " ANBIE"
+          ]
+        ]
+      }
+    ],
+    "18820407": [
+      {
+        "date": "18820407",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+        "page": 4,
+        "context": "AOI PLUS. RECU. POURQUOI PAS PLUS SOUVENT? PARA VOYAGE.ATTACHEM' INFINI TOUJOURS, TOUJOURS, &\n2 22 3 A 223 23 23 .2 'AT MNOEV EINBNE INLIE TLBI ENAOIT NBSOC. ANBIE. BRIN D'HUILE. — PARTI P* 6 JOURS, REVIENS MERCREDI, 2 N 7,125216,1(1. 2'N 7. 12 4861, OI 8N 7,53TI5DII 7'NO7.9N5J. ARR",
+        "tags": [
+          [
+            "anbie_anchor",
+            "MNOEV"
+          ],
+          [
+            "anbie_anchor",
+            "EINBNE"
+          ],
+          [
+            "anbie_anchor",
+            "ENAOIT"
+          ],
+          [
+            "anbie_anchor",
+            "NBSOC"
+          ],
+          [
+            "anbie_context",
+            "MNOEV,EINBNE,ENAOIT,NBSOC"
+          ],
+          [
+            "anbie_fuzzy",
+            " ANBIE"
+          ]
+        ]
+      }
+    ],
+    "18820209": [
+      {
+        "date": "18820209",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278105g",
+        "page": 4,
+        "context": "E DE VINCENNES, LES OBSEQUES DE MME L.-E. LAUSSEL, NEE CH. NICOLAS. IETITB CORRE^I-ONDANCB 3. N. 22. PAS DE -VOY. EN A. 75. 100. 50. 13. 90.-40. ARRIVEES ET DEPARTS DES TRANSATLANTIQUES VILLE-DE-SAINT-NAZAIRE, VENANT DE SANTANDER ET SAMT-NAZAIRC, EST ARRIVE A SAI",
+        "tags": [
+          [
+            "jn22_numbers",
+            "75. 100. 50. 13. 90.-40"
+          ]
+        ]
+      }
+    ],
+    "18820427": [
+      {
+        "date": "18820427",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781823",
+        "page": 3,
+        "context": " L'EGLISE DE LA MADELEINE.\nE ;\n''YIETITB CORRESPONDAN03 STE-LLE DECIDE TOUT FAIRE POUR TOI, REPONDRE PAR LETTRE BOETIE.\nJ. N.22.— DES N'AV. PAS VUE. 100. 50. 75. 90. 40.13. ST-LUC. 11. LIS. FIG.MERC.NESAIS COM.VOIR SOEUR A QUI NE SUIS PAS PRES. VEND.MAT.ENVOY. MOI ORDON.\nD. PQ. CETELOIG' SI",
+        "tags": [
+          [
+            "jn22_signature",
+            "100 50 75 90 40 13"
+          ],
+          [
+            "jn22_numbers",
+            "100. 50. 75. 90. 40.13"
+          ]
+        ]
+      }
+    ],
+    "18820708": [
+      {
+        "date": "18820708",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278256w",
+        "page": 4,
+        "context": "UTE, V. REV. UN MOT, UN SIGNE, JE V. EN SUPP., QUI M. DISE Q. Y. AV. LU CECI. B. 3. N. 22. VOE DE BON. N'AI P. VUE REG. 100.13. 75. 90. Z G NUFH. LKGF FZQFYKEF. FZQM JN. I. FKQ Y. BEBE.,— RECU LETTRE. SOIS TRANQUILLE..VU COUSINE. B77C485 V8T7 T93 58173C7",
+        "tags": [
+          [
+            "jn22_numbers",
+            "100.13. 75. 90"
+          ]
+        ]
+      }
+    ],
+    "18821114": [
+      {
+        "date": "18821114",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278385v",
+        "page": 4,
+        "context": "'ACCEPTER Y GERAI. AZ 13. . . . LEA: SERAI COL., JEUDI M ATIN L. CHARLES. — CONDITIONS ACCEPTEES PARTIELLEMENT. 3 N 22. 100. 13. 75. 90. 40. OFFRANTE D'UN 1. P. Q. P.\nDEPLACEMENTS M. H. DE SILANS, A ROSY (AIN). LE VICOMTE DE FONTANGES, A SENLIS. LE COMTE LOUI",
+        "tags": [
+          [
+            "jn22_numbers",
+            "100. 13. 75. 90. 40"
+          ]
+        ]
+      }
+    ]
+  },
+  "hits": [
+    {
+      "date": "18820104",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278069r",
+      "page": 7,
+      "context": "COURS COURS\n-. 30 •I/. . II5 :1 27 :.SO . 25\n. 10\n30 . U0. -.3 .\nDO\n15\n.5\nIOO. 05 . 10 .\n45 00\nC0 .. AU...\n35\n.4 . • 2O\n40\n25\n: 50\nOP\n.1 25\n15\n10\nO/O...\n3 3 3 4 G 0/0\nCPT\n0/0 AMORTISSATILECPT EN 75 ANS L'Q. 0/0AMORT.NONV. CPT EMISSION 1881 LIQ 1/2 0/",
+      "tags": [
+        [
+          "jn22_numbers",
+          "40\n25\n: 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820104",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278069r",
+      "page": 7,
+      "context": "12 50 502 50\n1590 2700 6150\n3500\n99 11/16 99 11/16 81 .. 80 .. 362 .. 468 75 J0 5; 8 30 7/16 31 . 51! 50 532 50 122 1/4 90 50 90 75.. 27G 25 104 50 103 50 87 50 86 1/2. 87 . 78 7«.. 394 . 92 60 92 50 4?5 ■ 14 60 14 70... 80 50 77 . 73 50 90 .. 88 3/4\n",
+      "tags": [
+        [
+          "jn22_numbers",
+          "90 50 90 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820105",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278070p",
+      "page": 4,
+      "context": "322 .. 509 .. 593 75\n512 505\n1590 2850 6175\n99 9/16 99 10/16 .81 .. S57 '.R 470 .-. 2'J 5; 8 30 .... ,31 ..\nLOT L'2 \" 0 50 90 75... 27TT50 105 .. 103 50 87 50 86 1/-4. • 87 1/2 394'!;\" .92 75 N GO\nF PIANOS. ET ORGUES DETOUS FACTEURS Q £ MOIS DE ^ES",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 90 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820106",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780712",
+      "page": 4,
+      "context": "..\n80 ..\n357 ..\n351 .I\n470 ..\n465 ...\n29 5/8\n, 20 ....\n30 .....\n'\n31\n31 ...\n512 50\n532 50\n5S5 ..\n1-22 L'2\n• ' • *\n90 AO\n90 25\n90 75:.\n89 9FL..\n276 50\n. 277 .\n10» ..\n104 12\n103 50\n,,, . ,\n87 50\n87 70\n86 1/4.\n88 ....\n87 1/2\n87 . ...\n79\n«8 *•\n394 .\n395\n9",
+      "tags": [
+        [
+          "jn22_numbers",
+          "90 25\n90 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820106",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780712",
+      "page": 4,
+      "context": ". ...\n79\n«8 *•\n394 .\n395\n92 75\n92 50\n92 60\n>'•\n435 ..\n430 .\n14 65\n14 45\n14 70...\n. \" •\n80 ..\n100 ...\n18 ..\n78 ..\n13 ..\n'13 25\n90 ..•\n89 1/2\n|' 88 3/4\n'1 H.\nMAISON ARRISTIQUBS\nPIANQSSORGUES\nVENDUS A, PARIS, 25 FR. PAR MOIS PAYABLES EN 36 MOIS —PRIX,",
+      "tags": [
+        [
+          "jn22_numbers",
+          "13 25\n90"
+        ]
+      ]
+    },
+    {
+      "date": "18820113",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278078q",
+      "page": 4,
+      "context": " .. 8U0 . B'82 M 610 7IIO . . 760 .. 580 .. 1770 .. 1775 .. 1317 50 «325 .. 2480 .. 4280 .. 1325 .. 1320 ..\nTE M K ■\n.3 75 25\n50\n'. 50 .3 . • . • .U ■:5 .3 W\nV\nBOURSE DA I2 JANNER\n25\n50\n10\n,'50\n'. 50 U .. % H . 2 00 A &0\nOUEST AIRRAICNIEN JANVIER-J",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75 25\n50"
+        ]
+      ]
+    },
+    {
+      "date": "18820115",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780801",
+      "page": 3,
+      "context": "URS DU GROUPE DE L'UNION GENERALE. 3 0/0 : 84 20, 25. 22. — 5 0/0 *. 114 80, 75. — ITALIEN : 87 15, 87, 87 05. — TURC : 13 40, 25, 35. — EGYPTIENNE : 353 12, 352 50. — BANQUE OTTOMANE : 802, 805, 795, 793. — RIO : 717, 705, 706. — EXT. : 28 11/16, 3",
+      "tags": [
+        [
+          "jn22_numbers",
+          "13 40, 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820115",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780801",
+      "page": 4,
+      "context": " ... 27 7/8 29 .. .. 500 .. 5;O .. 123 . . SI 50 87 40 .. 270 . 101 .. '87 ' 1 85 3/4.. 88 . ;7 7/8.. 091 50 SU -.5 407 50 13 50 13 25... '8 .. 7 2 .. G7 50 89 ...\n600 .. 700 .. 1A> .. 740 . 2000 .\n1150 .. U/'L ■ • S:O .. AIO .. 200 ■ 171 25 12T'5 .. 372",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 13 50 13 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820119",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278084j",
+      "page": 3,
+      "context": "TITE, FORMIDABLE,. TOUT -EST IMMEDIATEMENT AB^ SORBE. 3 0/0 : 83 70, 67. — 5 0/0 : 114 50, 55, 45,50. — LTALIEN ; : .86 75,40, 50. —TURC : 13 10, 12, 10. — EGVP'IEUNE : 343, 314. — BANQUE OTTO MANE : 792, 796, 785. — EXT. 28, 27 13/16, 27 25/32. — S",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75,40, 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820120",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278085x",
+      "page": 4,
+      "context": "00 . 150 . . 615 ..\n338 75 502 50 800 .. 150 ... 620 ..\n54O II 400 .. 285 17 50 285 . 520 ..\n510 II 400 285 . 17 50 287 50\n75 . 100 ..\n70.I'\n220 75 510 500 300 ..\n450 513 512\n500 . 552 50 3G0 .. SI 50\nCANON FIHUCIER & IHIISML UB PARIS SOCIETE ANONYME.",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n75 . 100"
+        ]
+      ]
+    },
+    {
+      "date": "18820124",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278089f",
+      "page": 4,
+      "context": " 438 .. 420 .. 425 . • 400 .. 140 .. 505 .. 235 .. 507 50 516 . 390 .. 387'.. 513 505 .. 520 .. 87 50 360 .. 500 .. 102 50 90 .. 40 .. 325 .. 340 .. 355 •. 425 .. 500 .. 368 .. 375 ■ ■ 369 75 ,377 .. ■200 .. 370 .. 370-.. 305 .. 370 • 600 • • 372 • 37",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 90 .. 40"
+        ]
+      ]
+    },
+    {
+      "date": "18820201",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2780971",
+      "page": 7,
+      "context": "221/2\n.. 25 .. 45\n20\n15 .. 25 .. 00 .. 00 .. 35 .. 25 .. 10 .. 30 .. 40 .. M .. 10 ..\n5 .\nLU ?I 10 . IO :\n100 50.. G0.. 40 . 50 . 75 . 30 . 60 .\n30 . 10 . AO.R 105. 15 .\nFONDS D'ETAT 0/0 FRANCAIS <\n3 SU/UAMORT- EN 75 ANS 4 O/O 4. 1/2 0/0 •• ~ 0/0\nOBI.U",
+      "tags": [
+        [
+          "jn22_numbers",
+          "40 . 50 . 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820209",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278105g",
+      "page": 4,
+      "context": "E DE VINCENNES, LES OBSEQUES DE MME L.-E. LAUSSEL, NEE CH. NICOLAS. IETITB CORRE^I-ONDANCB 3. N. 22. PAS DE -VOY. EN A. 75. 100. 50. 13. 90.-40. ARRIVEES ET DEPARTS DES TRANSATLANTIQUES VILLE-DE-SAINT-NAZAIRE, VENANT DE SANTANDER ET SAMT-NAZAIRC, EST ARRIVE A SAI",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75. 100. 50. 13. 90.-40"
+        ]
+      ]
+    },
+    {
+      "date": "18820209",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278105g",
+      "page": 4,
+      "context": "RO CLASSE, V 1 » DUPONT, PREND PEN SIONNAIRES. CONSULTATIONS^BIHAUSSMANN,PARIS.\nM M» FEAU DE CHANGE Y, (RECHERC.;GARTOI»ANCIE). CI\nMEDIUM SOMNAMBULE ORRESP. RUE JOUBERT, 5.\nM MC S T -GEORGOS, AVEN, P.L.CARTESET MAIN,15,R.BONDY.\n0\nVBNIB3 ST LOOAI",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANCIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820215",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781119",
+      "page": 7,
+      "context": "DU 14 FEVRIER\nPRECECL. PREMIER: DERNIER CLOTURE COURS COURS\n2 5 ..\n3 .\n5 LI 50 2 'IL\n1 1.0\n1 .\n5 .\n2 50\n3 .. D ..\n.1 ..\n75\n25\n50\n50\n50\nOBLIGATIONS AU COMPTANT ■ FONCIERES 4 0/0 1853 — 3 0/0 1853 — 4 070 1803 COMMUNALES 3 0/0 — 3 0/01/5» — 4 0/0 1875 .FON",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n25\n50\n50\n50"
+        ]
+      ]
+    },
+    {
+      "date": "18820219",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278115t",
+      "page": 4,
+      "context": "HAVREPARISLYON\n215 .. 3G5 .. 513 25 50S ; 298 75 280 .. 205 .. 447 .. 5I0 507 50 512 50 . !TI 25 490 . 5G0 I. 380 .. 81 50\n100 ... 25 5/8 20 7/10 89 3/8 72 7/8 77 3/4 89 L'/4 U 5F. 328 12 57 . 50 .. 702 50 : SA 1/2 800 I 5 45 .. 660--II 255 600 . 12: 50",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n100 ... 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820226",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781221",
+      "page": 4,
+      "context": " 142). REV. BRUT 20,955 LR. — MISE.A,PRIX 250,000 FR. ■ •S'ADR. A M °JLAMY , : -NOT., RUE ROYALE-ST-HONORE, 10.\nG DE NN ANRIE-TE -A-PARIS, R. DO CHABROL, 67, VUE I LLVL R.LALAYETTC, SERVANT-DE CHANTIER DE BOIS. — CONT.; 834\">18. — A ADJ OR , S» ",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANRIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820226",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781221",
+      "page": 4,
+      "context": ". 281 25 500 .. 368 75 65 .. ■ 522 50\n220 .. 385 .. AIO..'.' 3U0 . 309 IL 447 50 R>I 5 11 513 75 T6 25 490 .. 560 . 378 75\n100 . 25 .. 25 15/16\n87 1/4 11 10 321 37 54,50 46 .. 091 25\n552 50\n600 .. 113 75\n620 .. 513 75 572 50 192 50 I95 11 85 5225'. 11 325 4",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n100 . 25 .. 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820307",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781310",
+      "page": 4,
+      "context": "MMS\n2 ..\n5 30 IL A0\n2 I>0 6 25 50 11 % 10 . 10 .. 2 50 1!0 35 3 75 15 25 ..\n2 50\n.1 25 .35 . ■!« ..\n2 50 12 50 12 50 *0 25 100. 50 .1 %\n5 ..\n071/2. III/2\n10 171/.' 2 50 10\n: 10\nI 25 5 5 I\n' FONDS D'ETAT 3 0/0 FRANCAIS CPT TERME 3 0/0 AMORTISSABLE CPT",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25 100. 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820307",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781310",
+      "page": 4,
+      "context": " 340 350 425 587 370 363 375 384 <210 379 373 370 370 600 373. 374 372 215 380 260 383 355 1150 377 373 372 250 360 360\n50\n75\n25\n372 50 365 I: 353 ! '.\n498 455 274 282 339 323 310 317 258 323 320 517 277 575\n«10 ..\n510 ..\n550 ..\n550 ..\n512 ..\n512 .",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n75\n25"
+        ]
+      ]
+    },
+    {
+      "date": "18820308",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278132c",
+      "page": 7,
+      "context": ".\n500. .\n5OO':.\n565 ..\n565 ■\n370 ..\n370 ..\n85 ..\n88 . .\n101 3/4 20 27 15/32 80 3/8 73 1/2 77 3/4 8!) .. U 75 32!) 37 57 50 40 75 740 . FW 1/2 800 .. 557 50 660 \" 265 610 ... 150 87 575 .. 470 .. 657 50\n540 .. 575 ,. 605 ..\n197 50.\n197 50\n195 R.\n• .",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 40 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820320",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278144g",
+      "page": 4,
+      "context": "A-JOSEPH JOURDIER, LIEUTONANT AU I0« REGIMENT DE DRAGONS, OFFLCIOR D'ORDONNANCE DE -M. LE GENERAL DE GALLIFFET, ET MLLE ANNIE-MARION BELL; M. CHARLES-FELIX-LEON MERY, ARTISTE PEINTRE/ET MLLE JEANNE-MARIE-VICTOIRE DE THIERRY ; ■M. ALFRED-JULIEN C",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820328",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781522",
+      "page": 3,
+      "context": "NEBALE GAZEUSE NATUEKLUS.\nAPPROUVEE PAR L'ACADOMIO „ DE MEDECINE.\nAUTORISES PAR TBTAT\nVEUXT.\n' 13 L'EATT D\nL'E ATJ DB T ABIE DU P BINCB DB G ALLES. V DAN3 TOUS LES RESTAURANTE * V ET CHEA TOUS LES MARCHANDS D'EAUX MINERALES»\nCOURSES A ENGHIEN L",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ABIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820402",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+      "page": 3,
+      "context": "R., 200 FR. ENSEMBLE 4,2C0 FR. V '' ROBERT MLLTON. .. - I ■ -, *—I :— ; - FAITS PARIS - AVIS UTILES TETUE CORRESPONDAN03 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE, DIRIGEE P R MME LA VICOM- JTESSEDE RENNEVILLB, 3, RUE DU I-7BRE, PARIS.\n5",
+      "tags": [
+        [
+          "anbie_anchor",
+          " TEONB"
+        ],
+        [
+          "anbie_anchor",
+          "IABMENAB"
+        ],
+        [
+          "anbie_anchor",
+          "INLINLNT"
+        ],
+        [
+          "anbie_anchor",
+          "GNELNE"
+        ],
+        [
+          "anbie_anchor",
+          "CEMAOCE"
+        ],
+        [
+          "anbie_anchor",
+          "NEGNOCT"
+        ],
+        [
+          "anbie_context",
+          " TEONB,IABMENAB,INLINLNT,GNELNE,CEMAOCE,NEGNOCT"
+        ],
+        [
+          "anbie_fuzzy",
+          " ANBIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820404",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278159q",
+      "page": 4,
+      "context": " 50\n225 .. 95 .. AO .. 575 .. MOU .. 325 .. IOI *; 498.75. 5U5. .. 320 .. 545 .. 720 .. 150 .. 610 .. 490 '! 485 -. 261 25 13 50 27S '25 490 .. 315 .. 50 .: 522 00\n231 50\n511 25 305 .. 2.0 .. 455 . - 518 507 50 505 .'■! 550 . '\n86\n26 7/16 27 7/8\n80",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25 13 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820405",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278160n",
+      "page": 7,
+      "context": " • •«\n498 75\n498 75\n400 ..\n320 ..\n535 .\n& I 5..\n800 ..\n7J5 ..\n150 ..\n150 ..\n610 ..\n020 ..\n48V .\n490 '!\n4C0 I\n470 ..\n201 25\n13 50\n2/8 75\n28125\n400 .. •\n• • • •\n3V5 ..* !\nOLO .»\n50 . •\n• • •.\n522 OA\n4»\nBANQUE PARISIENNE FONDEE EN 187I 12, RUE LE PELE",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25\n13 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820406",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781611",
+      "page": 4,
+      "context": "6I5 ..\n218 75 95 .. 30 .. 575 .. .325 .. MA .. 500 *! 4I'8 75 499 .. 320 515 .. 71)5 .. 150 .. 620 .. 490 ' ! 470 : 201 25 13 50 281 25 4U0 JU .. 50 . 522 50\n230 ... 502 50 515 302 50 285 288 50 455 510 517 C0 B'J7 50 509 BO5 • 370 . . 83 \"\n26 31/3",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25 13 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820407",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+      "page": 4,
+      "context": "AOI PLUS. RECU. POURQUOI PAS PLUS SOUVENT? PARA VOYAGE.ATTACHEM' INFINI TOUJOURS, TOUJOURS, &\n2 22 3 A 223 23 23 .2 'AT MNOEV EINBNE INLIE TLBI ENAOIT NBSOC. ANBIE. BRIN D'HUILE. — PARTI P* 6 JOURS, REVIENS MERCREDI, 2 N 7,125216,1(1. 2'N 7. 12 4861, OI 8N 7,53TI5DII 7'NO7.9N5J. ARR",
+      "tags": [
+        [
+          "anbie_anchor",
+          "MNOEV"
+        ],
+        [
+          "anbie_anchor",
+          "EINBNE"
+        ],
+        [
+          "anbie_anchor",
+          "ENAOIT"
+        ],
+        [
+          "anbie_anchor",
+          "NBSOC"
+        ],
+        [
+          "anbie_context",
+          "MNOEV,EINBNE,ENAOIT,NBSOC"
+        ],
+        [
+          "anbie_fuzzy",
+          " ANBIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820410",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278165j",
+      "page": 3,
+      "context": "MARDI SOIR. JE VOUS SERAIS TRES OBLIGE D'OUVRIR A MA RECLA MATION LES COLONNES DU FIGARO. VEUILLEZ AGREER, ETC. P.-J. B ARBIE R , NOUS AVONS FETE, DANS LA NUIT DE SAMEDI A DIMANCHE, AUX VARIETES, LA PREMIERE 100\" RE PRESENTATION DE LILI. UN SOUP",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ARBIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820411",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278166x",
+      "page": 4,
+      "context": " 625 ..\n2620 .. 2627 50 1210 .. 136 .. 1150 ..\n1510 ..\n81 10 8I 421/2 84 25 , 50. .\n111 20 1*18 3C NE 45 510 512 50 533 75 90 50. 90 55\n770 . 773 25 1300 .. 1310 .. .. 2130 . 1302 50 1310 .. 810 .. 1795.'! 1800 . C05 .. 655 ;. 146 .. 532 50 020 . •I98 ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75 90 50. 90"
+        ]
+      ]
+    },
+    {
+      "date": "18820427",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781823",
+      "page": 3,
+      "context": " L'EGLISE DE LA MADELEINE.\nE ;\n''YIETITB CORRESPONDAN03 STE-LLE DECIDE TOUT FAIRE POUR TOI, REPONDRE PAR LETTRE BOETIE.\nJ. N.22.— DES N'AV. PAS VUE. 100. 50. 75. 90. 40.13. ST-LUC. 11. LIS. FIG.MERC.NESAIS COM.VOIR SOEUR A QUI NE SUIS PAS PRES. VEND.MAT.ENVOY. MOI ORDON.\nD. PQ. CETELOIG' SI",
+      "tags": [
+        [
+          "jn22_signature",
+          "100 50 75 90 40 13"
+        ],
+        [
+          "jn22_numbers",
+          "100. 50. 75. 90. 40.13"
+        ]
+      ]
+    },
+    {
+      "date": "18820428",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278183g",
+      "page": 4,
+      "context": " L 50 50\n. 50 I I.; • « * I ' 1 50 \".50 1 50. . 25\n• P I 50\n50\n2 ..\n.. 25\n12 50\n. 5D\n,. 50\n. 50 1 I 50\n1 .. 2 50\n■ 50 1 75 . 25\n,. 50 .A • .\n.2 ,.\nV\nOBLIGATIONS AU COMPTANT FONCIERES 40/01S53 — 30/0 1853 ~ 4 0/01383 COMMUNALES 3 0/0 - — 3 0/0 L/5« — 4 C",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75 . 25\n,. 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820430",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2781857",
+      "page": 4,
+      "context": " .. OO\n5 .. LI M I\n.1 2:, I 0 O UN. EU\n& I I>G\n.3 75 5 . 10 .\nIO .. 12 15 .. 3 .. 10 .. HT .. '.I IO ~S M\n.05\nB0\nSIO\n.1 25\n13 75\n30 ..\n• • ••\n• - •\n5.\n10 ;.\n..\nTO..\n•» -\n15 :•\n....\nV •'\n.7 IO\n.5\nFONDS D'ETAT. 3 0/0 FRANCAIS, . CPT TERME 3 0/OAMORTI",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25\n13 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820504",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278189r",
+      "page": 3,
+      "context": "7 ..\n117.\"\n117 ..\n117\n117 50\nIL7 45\n: 174'.' 1/2\n510 ..\n510 ..\n510 ..\n515 ..\n512 .\n512 -■ 5: 0 ..\nBIO .\n530 .\n90 30\n90' 25\n90 25..\n90 50 ..\n90 45\n90 40\n770 ..\n770 ..\n700 .\n770 .\n1310 ..\n'205 ..\n1305\n1312 50\n130 5 .\n1310 ..\nIL 15 ..\n:I20 .\n1130\n1I35 .\n2125 ..\n2I2",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25\n90 25..\n90 50 ..\n90"
+        ]
+      ]
+    },
+    {
+      "date": "18820521",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278207j",
+      "page": 4,
+      "context": "E DU 20 MAI\n.T .. .7 50\n1 . .. 50\n2 50 2 50\n50 .1 ..\n10 . .2 50\n1 .\n2 50.\n50\n.3 50 3 '. Y 75 • • » • A'.'.\n50\n1 50\n50\n1 50\n25\n. 75 ,I 50\n.225\n! 50\nOBLIGATIONS AV. COMPTANT G FONCIERES 40/01S53 K — 3 0/0 1853 _ 4 0/0 18TI3 COMMUNALES 3 0/0 ■ ■ — I 0/0",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n25\n. 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820529",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782154",
+      "page": 4,
+      "context": " RUE DE RIVOLI, 64; 4° M° TAUDEAU DE MARSAC, NOTAIRE A PARIS, PLACE DAU- PHINE, 23 ; ET, POUR VISITER, SUR LES LIEUX ET A BIE- VRES, CHEZ LE JARDINIER, RUE DE PARIS, 22.\nETUDE DE M» A LLAIN , AVOUE A PARIS, RUE DES BONS-ENFANTS, 21 VENTE AU PALA",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "A BIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820530",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278216h",
+      "page": 4,
+      "context": "6 3A.•\n116 50 .\n.1\n513 ..\n513 ..\n.513 ..\n.. 50\n518 .\n.518 ...\n518 ..\n50\n532\n532 50\n532 50\n.\n90 50..\n„ 90 S0\n90 40\n90 55\n90 25..\n90 40\n.. ..\n50\n1 50\n753 75\n750 ..\n755 .\nI ••\n750 .;\n1300 ..\n1295 \" '\n1290\n3 ■\"\n■; 50\n<295 ..\n1290 ..\n1290 ..\n2125 .\n2120 :\n21",
+      "tags": [
+        [
+          "jn22_numbers",
+          "90 25..\n90 40"
+        ]
+      ]
+    },
+    {
+      "date": "18820531",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278217w",
+      "page": 8,
+      "context": "'5\n5 .2 50 .5\n3 75 .2 50 .2 TO\n10\n» .\n.2 50 ■ 1 25 10 .\n10 . 10 .\n1 . 2 50 5 1 25 !0 5 • - 5 • 5 5 ■ 1 25\n.2 50\n18 75\n2 50\n13 75 20 ..\n10 •\n10\n— D'ORLEANS. - — DE L'OUEST.\nFONDS D'ETAT 3 0/0 FRANCAIS— CPI TERNIE 3 0/C AMORTISSABLE CPT EN 75 ANS— TO",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n13 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820602",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278219n",
+      "page": 4,
+      "context": "::\nUTJ 10\nLIE\n116 ....\n116 05 •\n116 05\n513 ..\n5I5 ..\n515 .\n512 ..\n515 ..\n515\n529 ...\n532 .\n533 •\n90 20\nY° 45\n90 60..\n80 25\n90 50..\n90 45\n750 -\n750 ..\n751 25\nL 0\n• • • *'\n...\n1282 50\n!28B ..\n1285 .\n1 SU\n1285 ..\n1280 •.\n10L\n2100\n2110 .\n2100 .\n2105 ..\n2105",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25\n90 50..\n90"
+        ]
+      ]
+    },
+    {
+      "date": "18820603",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278220k",
+      "page": 4,
+      "context": "470 .. 289 .. 285 25 340 50 325 • 319 75 326'.. 276 ■ • 331 25\n278 50 530 ..\nBU 2 JUIN\nJ'REEED. CLOTURE\nDERNIER EOOIA\n4 50 . 25\n75\n9/32 1/16\n2 50\n3 .. 5 I. 5 I.\n. 02 4 38 . 50 . 50\n2 50\n2 50 5 .\n1 25\n5 .\n• 75 25\n7 50\n1 7/8\n242 50 360 .. 515 .. 523 ..",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 . 25\n75"
+        ]
+      ]
+    },
+    {
+      "date": "18820607",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278225g",
+      "page": 2,
+      "context": "• • BONNOFONS . MME J. C • • UNO LECTRICE POUR LES ECOLES LES PLU PAUVRES .... MME VEUVE T UN PRETRE DE BONNE-NOUVELLE, ANCIE ELEVE DES FRERES LE COMTE EUGENE DE MERCY-ARGENTEAU MME VEUVE PRESSON. PAPAPAN, AU NOM DE GEORGES PIERRE COURNOT - ■ MM",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANCIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820607",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278225g",
+      "page": 8,
+      "context": " 35 4 06 64 75 56 50 811 87 86 1/2 800 550 ..\n430 .. 49J /5 503 .. 320 .. 503 75 750 .. 115 .. 630 . 355 . 350 . 250 .. 13 50 25S 75 400 .. 3S<! ... 15 522 50\n245\n524 .. 306 50 285 ... 295 ,. 460 .. 520 .. 523 . . '16 50 502 .. 560 .. 375 .. 87 ..\n",
+      "tags": [
+        [
+          "jn22_numbers",
+          "13 50 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820614",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278232p",
+      "page": 2,
+      "context": "0 5 15 5 20 10 15 5 5 100 100 60 20 100 50 50 500 50 1 000 7 5 20 20 5 50 ID\n10\n50 50 100 20 20 20 30 10 20 50 20 10 20 100 50 25 10 20 20 50\nUN AMERICAIN CATHOLIQUE VINCENT A. GAUME, A GUESPRE LE VICOMTE ET LA VICOMTESSE I< ENIARU! DQ ROUGE.' ... ;",
+      "tags": [
+        [
+          "jn22_numbers",
+          "100 50 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820618",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782366",
+      "page": 4,
+      "context": "29 .. 33 I 75 540 277 .. 570 ..\nA O I O CG TA ES CS W I «\nDO 17 JUIU\nPRECED., DERNIFTT K\n3/4\n5 .. 2 !.\n5/32 1/16\n.13 II 25 .. 75 . 50 .8 75\n2 50\n4 75\n15 .. 35 IO 50\n3 .. 2 50\n7 50 >5 1. 5 625\n6 25\nH. 5 . 'I\nOBLIGATIONS (SUITE) C« FR.-ALGERLONNE S 0/0 EA",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25 .. 75 . 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820620",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278238z",
+      "page": 4,
+      "context": "U>\nBOURSE DU 19 JUIN\n1 25\nL .. ] R EA. . 75\nI 95\n1 . 5 .. 2 50\n3 50 1 50\n2 .. 1 .. . 50\n. 50\n.. 50 2 OO 2 I 50 I 1 50 2 40\n25\n50\n50\n1 50 2 —\n50\n3 -\n1 50 I 1 50 . 50\n.2 ..\nOBLIGATIONS IL « COMPTANT FONCIERES 40/0 IS — 30/018 — 4 0/0 LII COMMUNALES 3 0/",
+      "tags": [
+        [
+          "jn22_numbers",
+          "40\n25\n50\n50"
+        ]
+      ]
+    },
+    {
+      "date": "18820621",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278239b",
+      "page": 1,
+      "context": "A REPUBLIQUE VISITEUR NE 'CROIRAIT PAS UN MOT DES RECLAMATIONS DE M. GREVY, A QUI SA BARBE ACTUELLE FAIT UN VIGAGE TOUT ANBE QUE CELUI DU POR TRAIT OFFICIEL. -LE MEDECIN DIRAIT : « IL CROIT QU'IL EST PRESIDENT DE LA REPUBLI QUE; QUE MME GREVY E",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANBE"
+        ]
+      ]
+    },
+    {
+      "date": "18820627",
+      "source": "",
+      "page": 3,
+      "context": " 3. ELENA A REMPORTE LE PRIX DE LA VILLE D NIMES ; AVOINE, 2 ; Y. NUNCIO, 3. . LA COURSE AU TROT MONTE A ETE POUR LADY» ANNIE; GIOCONDA, 2 ; GEORGETTE,. 3. LEGATION AGAGNE LE MILITARY ; HERETIQUE, 2. LA COURSE DE HAIES A ETE REMPORTEE PAR L'EXOT",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820628",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278246j",
+      "page": 8,
+      "context": "2 515 . 16 25 505 .. 5O5 •. 375 .. 87 ..\n100 1/4 26 19/3; 27 3/4 15 I '4 99 3/8 75 1/10 71! 1/S 88 1/4 11 40 275 5/S 5D 25 50 50 75E .. 86 1/2 800 .. 550 .. 530 ..\n505 .. 310 .. 515 .. 125 .. 565 .. 490 6U2 50 550 .. . BOTTIN DE PARIS. ;■ 1 CANAL DFI ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25 50 50 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820708",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278256w",
+      "page": 4,
+      "context": "UTE, V. REV. UN MOT, UN SIGNE, JE V. EN SUPP., QUI M. DISE Q. Y. AV. LU CECI. B. 3. N. 22. VOE DE BON. N'AI P. VUE REG. 100.13. 75. 90. Z G NUFH. LKGF FZQFYKEF. FZQM JN. I. FKQ Y. BEBE.,— RECU LETTRE. SOIS TRANQUILLE..VU COUSINE. B77C485 V8T7 T93 58173C7",
+      "tags": [
+        [
+          "jn22_numbers",
+          "100.13. 75. 90"
+        ]
+      ]
+    },
+    {
+      "date": "18820708",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278256w",
+      "page": 4,
+      "context": " DELIVRES PAR M® BARBERON , M C DU ROUSSET , NOTAIRE , 48, RUE JACOB , ET M« DELIAIT !, 41, RUE JACOB . A L'AMIABLE D011A1BIE DE SAITLABOT A DIVES - SUR - MER , ENTRE HOULGATE ET CAHOURG . FETU CHATEAU ET 110 LIECT . D HERBAGES . — S' AD . A PAR",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "A1BIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820713",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278261b",
+      "page": 4,
+      "context": ".. 504 . 52S 75 87 40 . 87 30 .\nD W »\nBOURSE DU I2 JUILLET )\nDERNIER COURS\n1 25\n. 25 3\n1 75 4 •. 2\n25\n6 • 4 ■ 1 • 1 ■\n} 50\n75\n. 25\n4 2 50\n1 50\n2 75 5 . 1 25\n50\n3 50 S .. 50\n50\nSO\nOBLIGATIONS AU COMPTANT G FONCIERES 50/0 1853 30/0 1853\n— 4 0/01863 COM",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n75\n. 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820716",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278264g",
+      "page": 4,
+      "context": "0 .. 15\n7 I,0\n.5 7 50 5 ..\n10 5\n15 • ^ 75 45 GO .5 2 50 .2 FO\n: \\ .«T\nI 25 &\n2 50 'I 25\n10.. 125 \". 150 30 3 .. 00 • .7 50\n13 75\n10\n: -50\n12 50 2 50\n— ' DU NORD .. ;. » — D'ORLEAOS. . >. — DE L'OUEST. :\n10\n20\n50\n-FONDS D'ETAT 3 0/0 FRANCAIS- ■ ■ • ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n13 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820717",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278265v",
+      "page": 3,
+      "context": "92 193 194 195 196\nPEINTURE CAUSSMANN » — BENTABOT — DESTIGNY — GUGLIEMO — LA VIIJETTE — CASA MAY OR STATUETTE KESSEL — AUBIE PEINTURE COURTINE — CLIOLLET. — RCGIREAU... — REGIREAU — CAILLARD. — DCVILLAIRE SEVRES PRESIDENT REPUBLIQUE PEINTURE LA",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "AUBIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820718",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782667",
+      "page": 4,
+      "context": "DN 16 MIEL\nPRECED. CLOTURE.\nPREMIER, DORNISR COURS COURS\n. 25 M E 921/2\n. 25 .. EE 27J/2 2 .. .2 .. 75 .. 65\nS 22 50 22 50 13 75 10 7 50 10 .\n10 \"S 10 10 . 12 50 7 50 180 155 20 15 5 12 S>0\nI 25 1S\n5 . 10 . 5 . I40 12250 20 S® „ ,*.» T. 10 :2 50 .5",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 13 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820720",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782680",
+      "page": 4,
+      "context": "2. S 'AD. A M C HAKLY-PE HHA.I]D , NUT, 15 ,R.DESS T «-PERES. ETUDE DE M\" M OUILLEKAWNE , AVOUE A PARIS, 46, RUE SAIUTE-ANRIE VEHTE, LE 5 AOUT 1882, AU PALAIS DE JUSTICE, A PARIS, A 2 HEURES, DE : UIIC<A\\T SISE A PARIS, RUE DE L'EVAN- MALSUIL GI",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANRIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820720",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782680",
+      "page": 4,
+      "context": "RT DE BORDEAUX .(QUAI) LE ISS DE CHUQUE MOIS, PRENANT MARCHANDISES ET PASSAGERS POUR PORTO-RICO, HAVANE, ANTILLES, COLO NBIE ET MEXIQUE, SANTANDER, LA COROGNE, VIGO, CADIX, CARTLIAGENE, VALENCE, BARCELONE. EN CORRESPONDANCE A LA; COROGNE AVEC L",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "NBIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820722",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782709",
+      "page": 2,
+      "context": " TE MOINS, ET ENSUITE LE VIEUX PETIT HOMME NE JOUISSAIT PAS PRECISEMENT DE LA SYM PATHIE DE SES CONCITOYENS. C'ETAIT UN ANCIE'N PAYSAN, QUI PASSAIT POUR AVOIR FAIT L'USURE ET POUR LA FAIRE ENCORE. PROPRIETAIRE DE DEUX MAISONS A NOYON, ET D'UNE A",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANCIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820723",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278271p",
+      "page": 4,
+      "context": "68 • ■ 366 25 369 IAO 342 50 352 ..\n385 .. 355 50 510 1! 280 75 284 50 340 . . 330 .. 309 50 320 . . A2O 320 .. 520 S8I 75\n25 50 !\n15 ..\n'7 50\n2 50 2 50\n6/32\n• 17 7 50 ■ ^ 75 7 50\n1 25\n2 50\nOBLIGATIONS (SUITE) C°FR.-ALGERIENNES 0/0 BAUX ICOMP.GEN.)",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n25 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820730",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278278b",
+      "page": 1,
+      "context": "S A LEUR TOUR DE SE DEVOUER AU SERVICE DE LA PATRIE. ...■■. S** CAPITAINE RETRAITE POUR BLESSURES RECUES \" 4 LA GUERRE,-ANCIE» £RUTION,PERE DE ERUTION.\nVOICI PLUS DE DEUX MOIS, NOUS ECRIT UN DE NOO ABONNES, QU'UN AVIS AFFICHE A LA GARE DE L'OUES",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANCIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820730",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278278b",
+      "page": 4,
+      "context": "\n15 ..\n.2 50\n2 50\n225 .. 365 •. 520 .. 510 . 300 .. 270 .. 285 452 .. 515 512 J50 515 . ' 16 25 480 .. 547 50 372 50 87 50\n100 .. 25 9/10 27 3/16 15 1/4. 99 3/8 73 3/8 80 5/8 88*1/4. 11 17 2O? 50 55 75 50 25 716 25 86 1/2 800 .. 550 .. 527. 50\n502 50 3",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n100 .. 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820730",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278278b",
+      "page": 4,
+      "context": "50 515 . ' 16 25 480 .. 547 50 372 50 87 50\n100 .. 25 9/10 27 3/16 15 1/4. 99 3/8 73 3/8 80 5/8 88*1/4. 11 17 2O? 50 55 75 50 25 716 25 86 1/2 800 .. 550 .. 527. 50\n502 50 310 .\". 485 . 141 ZI 565 . 490 606 7/8 500 .. 505 .. 537 50. 590 .. 490 ..\nS",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75 50 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820803",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278282d",
+      "page": 4,
+      "context": "EMIER COURS\nDERNIER COURS\n2 50 2 50 1 1 25 2 . 1\n1 . 1 . : IO I 1 25 1 50\n75 2 50 2\n1 •.\n175 1 50\nI 50 ' 50 1 50 7 50 1 50 . 75 . 50\n. 25 . 50 2 1 . 7 50 2 ! 50\nI . . . 50\nOBLIGATIONS AU COMPTANT FONOIERES 40/01853 — 30/0 1853 •• 4 0/01803 COMMUNALES 3 0/0\n3 0/0",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 . 75 . 50\n. 25 . 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820811",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782900",
+      "page": 4,
+      "context": " 2 .. I\nI 7 50\n1 .. 2 .\n3 .. ! 50 I 50 1 *' 2 50 1 ■\n50 4 50 3 ■\n3 50 I 50 . 25\n2 .. I\n50\n2 50\n1 ..\n. 25 1 2 50\n1 .\n1 3 75\n. 25\n. 50 1\n1 50 ' 50 2 2 50 * • • » .. 25 . 50\n!\nOBLIGATIONS AU COMPTANT FONOIERES *0/01853 « 30/0 1853 -■ 40/01863 COMMUNALES S",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n. 25\n. 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820814",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782934",
+      "page": 4,
+      "context": "LE PRIX DE FORITENAY A ETE GAGNE DE QUATRE LONGUEURS PAR FORLORA FEGALITE), A M. MACEVOY (ROWELL);, BELLIQUEUX, 2. LADY-ANNIE (EGALITE), A H. ANDREWS, (LE PROPRIETAIRE), A GAGNE D'UNE LONGUEUR ET DEMIE LE PRIX DE NOGENT, BATTANT MADEMOISELLE- CO",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820819",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2782981",
+      "page": 3,
+      "context": "NS DE MA TROP LONGUE LETTRE, MAIS DES EXPLICATIONS DE CETTE NATURE DEMANDENT A ETRE PRE CISEES. BIEN VOTRE DEVOUE. E. D ANBE. DEMAIN DIMANCHE, AU THEATRE ROBERT-HOU- DIN, MATINEE A DEUX HEURES UN QUART. JULES PREVSA.\nSPORT\nDEAUVILLE, T8 AOUT. J",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANBE"
+        ]
+      ]
+    },
+    {
+      "date": "18820822",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278301k",
+      "page": 4,
+      "context": "A\nDO 2{ AOUT\nPRECEJ. CLOTURE\nDENIER F I COTUA\n■2 50\n2YLLI\n12 7 50 . 75 4 37\n3 25 I 25\n.5 .\n12 50 5 . 25 2 50\n•2 50\n10\n3 75\n50\n25\n20\n5EHER. D'EGYPTE E ROUMANIE.\n' OBLIGATIONS . (SUIIT) F>FR.-ALGERIENNE 3 0/0 EAUX ICOMP.GEN.)30/0 GAZ'DE BORDEAUX B 0/",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n50\n25"
+        ]
+      ]
+    },
+    {
+      "date": "18820827",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278306g",
+      "page": 4,
+      "context": " 1 COURS I COURS\n4 .. 2 25\n2 50 2 . 50\n50\n1 ■ 1 75\n2 ...\n2 . 25\n1 .. II 25 50 1 . 4 : . 50\n3 .. 2\n.7 50\n6 50\n50\n25\n50\n1 75\n25\n50\n50\nOBLIGATIONS AU COMPTANT G, FONCIERES 40/0 1853 2\n— SO/0,1853\n. 4 0/0 1863 COMMUNALES 3 0/0 — 3 0/0 1/5» . — ■ 40/01875 ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n25\n50\n50"
+        ]
+      ]
+    },
+    {
+      "date": "18820829",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783087",
+      "page": 4,
+      "context": "75\n1507 50\n512 50\n512 50\n512 50\nU20\n«15 .\nLLIO\n, 560\nI5I TO\n560\n557 50\n500\n600. .\n030 .\n630 ...\n630\n5C« .\n.500 .\n500 .\n^13 75\n50 > 50\n500 .\n500 625 .\n320 .\n620 ..\n017 50\nG:O\n025\n102U\n1020\n1022 50\nTU 25\n712 50\n712 50\n730\n73O\n735 ..\n027 ;>O\n626 25\nM ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "13 75\n50"
+        ]
+      ]
+    },
+    {
+      "date": "18820901",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278311x",
+      "page": 4,
+      "context": " 35. PARDESSUS DE 60. . PARDESSUS DE 90 CH. DEV. TOILE DE 7. CHEMISES DE 12 . . CH. FLANELLE DE 15. GILETS CHASSE DE 12\n13 75 25 # 39 » 2 90 4 75 6 75 5 75\nLE JOURNAL GENERAL D'AFFICHES DU 24 AOUT 1882, N° 236, PUBLIE LE REGLEMENT DU 2IF JUILLET 18",
+      "tags": [
+        [
+          "jn22_numbers",
+          "13 75 25"
+        ]
+      ]
+    },
+    {
+      "date": "18820905",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278315f",
+      "page": 4,
+      "context": ". KO 535 LO05 . 850 .. 1555 782 50 435 .. 465 . 925 ..\n•3 S\nBOURSE DA 4 7BRC\nCLOTURE\n50 5 3 25\n1 50 5\n3 .. . 25 I 3 !\"! 25 . 50 . 50 75\n7 50 50\n6 . 4 ..\nI ..\n. 50 2 .\n4 ■2 50\n1 50\n2 .\n1 . 50\n8 50 5 . ! 50\n50\n50\n2 50 * • • 2 50 5.50 I \".\nOBLIGATIONS AU COM",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25 . 50 . 50 75"
+        ]
+      ]
+    },
+    {
+      "date": "18820905",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278315f",
+      "page": 4,
+      "context": ".. 495 „. 535 .. 540 . 450 ..\n22S 235 98 420 500U\n75\n430 473 R 500 300 190 725 75 610 226 33J 335 U 253 210 250 3^0 522\n25\n75\n50\n235 ■-\n515 ■ • 300 . 2.'0 . 285 450 EIU ■ *515 • 517 480 ! ^ 570 .. 87 50\n99 1/2 26 7/16\n76 ....\n12 35 307 50 62... 54 ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25\n75\n50"
+        ]
+      ]
+    },
+    {
+      "date": "18820908",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278318k",
+      "page": 4,
+      "context": "UDY, 2. LE PRIX DU DEPARTEMENT A ETE REMPORTE PAR VULCAIN; L'AVENIR, 2; CAID, 3. LE PRIX DE LA PELOUSE A ETE POUR LADY- ANNIE ; PASSE-PARTOUT, 2. LE PRIX DE LA VILLE A ETE POUR AVOINE; POMPON, 2. NOUVELLES LE FAMEUX ETALON BLAIR-ATHOL VIENT DE M",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820912",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278322n",
+      "page": 4,
+      "context": ".\n7S0\n777 50\n437 50\n438 75\n437 50\n4(I0 .\n465 ..\n450 .\n920 ..\n*JS0 ..\n030 . .\n•• 50\n1 25\n■ 75\nI . 1 50 1 .. I ;;\n25\n3 7B\n50 . 25\n75\n5 . 1 '23\n3 7! 1 . 2'. 1 50 2 50 1 . 1 ' 2 75 • • • • • • • • 1 .\n1 . 25\n. 25\n. 50 I \\\nI .\n75 2 50 2 .\nOBLIGATIONS AU C",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 . 25\n75"
+        ]
+      ]
+    },
+    {
+      "date": "18820913",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783231",
+      "page": 6,
+      "context": ", 1 ; SAINT-HUBERT, 2. DEUXIEME COURSE (AU TROT ATTELE). — SAINT- HUBERT, 1. TROISIEME COURSE (AU TROT ATTELE^. — LADY- ANNIE, 1. QUATRIEME COURSE (AU TROT ATTELE). — PAR SUITE D'UNE RECLAMATION, CE PRIX A ETE RESERVE. PRIX DES DAMES. — SAINT-HU",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820915",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278325s",
+      "page": 2,
+      "context": "MBRE!... , — ENFIN !... SOUPIRA LE VIEUX MEDECIN D'UN AIR TRIOMPHANT. A PARTIR DE CE MOMENT, LE CALME REVINT DANS CETTE ANIE BRISEE, LA PENSEE REPRIT PEU A PEU SON COURS DANS CE CERVEAU MEURTRI. LA MERE VOULAIT VIVRE, PUISQUE DANIEL VIVAIT!.. I",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820917",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278327j",
+      "page": 4,
+      "context": "37 10\nS TE TA\nBOURSE DU 16 7LRE\nPRECED. «LUTURE\nPREMIER DERNIER COURS COURS\n2 50 10\n.1 50\n.2 50\n1 50\n. 50 ■ 25 1 D0\n5 .\n75\n75\n25 50 10 3 2 . 25\n2 50\n2B\nOBLIGATIONS AU COMPTANT G FONOLERES #0/01853 ° - 30/0 1853 •. • 40/01863 COMMUDALESSO/O...\nV.\n1 25\n",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n75\n25 50"
+        ]
+      ]
+    },
+    {
+      "date": "18820921",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278331m",
+      "page": 4,
+      "context": " I853 ° — S0/01853 » I 010 1883 COMMUNALES S 0/0 ■ ■ — 3 0/01/5»\nFONCIERES\n2 50\n1 50 1 25 1 I. 3 ..\n1 . 1 25\n. 25 .50 2 50\n25\n40/01875 30/01877 COMMUNALES A 0/01879 FONCIERES 30/01879\nB A BYPOTBEO\" DO FRANOE ALGERIENNE 4 0/0 - 50/0 SEINE 1857,40/0.",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n25\n40"
+        ]
+      ]
+    },
+    {
+      "date": "18820922",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783320",
+      "page": 3,
+      "context": " 2 ; PAQUERETTE, 3. NON PLACEE-: LA GOULETTE. LE VAINQUEUR A ETE RECLAME PAR SON PROPRIETAIRE POUI 1,466 FR. 60 C. LADY-ANNIE (4/5), A M. SILVA (E. ANDREW» A GAGNE AU PETIT GALOP LE PRIX DE VAUT CRAN', WOADBINE, 2; BARDE, 3. NON PLACE: ALONZO. L",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820922",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783320",
+      "page": 3,
+      "context": "5), A M. SILVA (E. ANDREW» A GAGNE AU PETIT GALOP LE PRIX DE VAUT CRAN', WOADBINE, 2; BARDE, 3. NON PLACE: ALONZO. LADY-ANNIE A ETE RECLAMEE PAR SON PRO PRIETAIRE POUR 11,111 FR. 11 E. LE PRIX DE DOMONT A ETE POUR LADY- VESTA (4/1 ), A JACKSON (",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18820924",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278334r",
+      "page": 3,
+      "context": "ERZEGOVINA, 2, A UNE DEMI-LON GUEUR; TANT-MIEUX, 3, A DEUX LONGUEURS. NON PLACES : ONYX, CAMERISTE, GOLDEN- PENNY, LADY-ANNIE, MINERVE II;.. COURCOLET, ROUBLE ET PISTOLET, DEROBES ; HIGLINESS II, LION, BARONNIE ET SORTILEGE, TOMBES. 1\nTATTERSALL",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821001",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278341z",
+      "page": 4,
+      "context": "ONGUEUR 2*00. LARGEUR 1*05. LONGUEUR 2 M 15. LARGEUR 1*75. LONGUEUR 2*45. LARGEUR 2*05. LONGUEUR 2*60. LARGEUR 8*15.\n10.50 13.75 15.50 .. 19.75\n/I A .. HAH 4« MAN TAYURES TOUTES NUANCES, OOULOURS TTOUVERZUROS FRAICHES ET VIVES, TEINT GARANTI. CES C",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 13.75"
+        ]
+      ]
+    },
+    {
+      "date": "18821007",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783477",
+      "page": 3,
+      "context": "L- WILLIAMS. (20/1), A SIR ARTHUR (SUMMERS); KITTY, 2 ; FIELD-GLASS, 3. NON PLACES: ONYX, FRANC-GASCON, ANNIBAL ET LADY-ANNIE.\nIIILUI I LI I LI N N N M H I I M. A GRANDS MAGASINS\nFAUBOURG ST-DENIS & RUE DE PARADIS\nLUNDI PROCHAIN 9 OCTOBRE EXPOSI",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821019",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278359b",
+      "page": 4,
+      "context": "'I ..\n1 •\n4 .\n, .\n10\n2 %\n». •\nBOURSE DO >8 OCTOBRE\nPRECED. CLOTURA\nPREMIER COURS\nDERNIER COURS\n. 75\n.'50 3\n2 .\n26 1 ! 2 50 25 . 75\nI. .. 2T !I 50\n1 . 50 1 25\n1 25 1 TO I 50\n1 'O\n5Q\nOBLIGATIONS AU COMPTANT FONOIEROS T0/01853 — 30/01853 « 40/01863 COMM",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 25 . 75"
+        ]
+      ]
+    },
+    {
+      "date": "18821020",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783608",
+      "page": 4,
+      "context": "S ANCIEN.\nSSO POUR 2,000 MANCHONS RENARD RUSSE DE 7. 2 75 MANCH.CASTORDEL5 6 90 MANCH. CASTOR DE 50 19 » M ON SKUNKS DO 40 13 75 ROT. FOUR, VENTRE DO GRIS EXTRA DE 200. 95 » ROTONDES DE 400 180 » VISITES DE 500 220 » MANTEAUX DE 1200 575 » VETEMENT",
+      "tags": [
+        [
+          "jn22_numbers",
+          "40 13 75"
+        ]
+      ]
+    },
+    {
+      "date": "18821022",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783621",
+      "page": 3,
+      "context": ", 2; REMOULADE, 3. NON PLACES : VOLTAIRE, CADET, PAPILLON, CAL -LIOPE, LION, LILI, GRANIT,\" GOBLET, GOLDEN- PENNY, LADY-ANNIE, NEPTUNE . ET MAGNA NIME II. • MINERVE II (4/5), A M. F. SMITH (CAUL- THORN), A GAGNE AU PETIT GALOP LE PRIX JASON; JOB",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821026",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278366j",
+      "page": 4,
+      "context": "URSE DU 25 FLCLOLIRC CLOTURE\nPREMIER COURS\nDERNIER COURS\n30 75\n80 55\nS0-9*1/2\nS0 (PI/:\n81 .'J\n80 -S0\n81 ,0\nSI 0ILII\n•10 25\n100 50\n116 40\nIIS .\n;I« J0 .\nL -!CU.L/'2\n&I.-4\n505 .\n50(5 =0\n505\n.. M ..\n524\n88 75.\nS8 95 ..\n88 70..\n755\n*45 .\nLIOS ..\n119;. .",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25\n100 50"
+        ]
+      ]
+    },
+    {
+      "date": "18821105",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278376w",
+      "page": 4,
+      "context": " 401\n508 *\n•>CU EO8 ..\n505 •\n50A\n108 .\nI09 ••\nH8 .\n518 -\n518 •\n86 .\n88 =0\n87 •\n:IO -.\nCLIO\n353 ■\n485\nI03\n.... •\n104\n103 75\n100 50\n# _\n41 50\n*45 50\n45 50\n319 . 3?D .\n«21\nS2I - ■\n3.26 .\n3*^...\n340 >\n3,0 .\n333 -\n435 . •\n43O .\n435 ■\n5S7 50\n585 ..\n525 - ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n100 50"
+        ]
+      ]
+    },
+    {
+      "date": "18821106",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783778",
+      "page": 3,
+      "context": " POUR CASTEAU, NINI ET DEFIANCE ONT FAIT DEAD HEAT POUR LA SECONDE PLACE. GAGNE DE DEUX LONGUEURS.\nCOURSES A ALGER LADY ANNIE A GAGNE LA COURSE AU TROT ATTELE ; ZEPHIR, 2. SECOND PRIX 'DES TRIBUNES. — INCA, A M. F. SMITH, 1 ; RIVOLI, 2. §G PRIX ",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821114",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278385v",
+      "page": 4,
+      "context": "'ACCEPTER Y GERAI. AZ 13. . . . LEA: SERAI COL., JEUDI M ATIN L. CHARLES. — CONDITIONS ACCEPTEES PARTIELLEMENT. 3 N 22. 100. 13. 75. 90. 40. OFFRANTE D'UN 1. P. Q. P.\nDEPLACEMENTS M. H. DE SILANS, A ROSY (AIN). LE VICOMTE DE FONTANGES, A SENLIS. LE COMTE LOUI",
+      "tags": [
+        [
+          "jn22_numbers",
+          "100. 13. 75. 90. 40"
+        ]
+      ]
+    },
+    {
+      "date": "18821114",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278385v",
+      "page": 4,
+      "context": "PASDELOUP, AU CIRQUE D'HIVER. •\nA\nG\nVENTES ET LOCATIONS LOUER, JOLI APPARTEMONT MEUBLE, 2 CHAMBRES ACOUCH.,4,R.CHAIGRIN,ANGIE AV.BOIS-DE-BOULOGNE D. CHOIX D'APPARTEMENTS PARTICULIERS MEUBLES OU NON, A LOUER. P.MORAND, R. BASSE-DU-REMPART, 72.\nP\n",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANGIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821115",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2783867",
+      "page": 8,
+      "context": "95 480 376 25 545 2565 2562 50 1300 135 1060 020 511 25 1555 1135 1510 750 ■ 430 .! ^ 890 ..\n«\n2 2 50\n2 1 3 3 2 25 1 £0\n50\n50\n75 25 1 50\n2 2 50 1 I 1 1 50\n1 75 2 50 50\n25 I 25\n2 50\n25\n50\n1 1 50\nBOURSE <IU I\\ NOVEMBRE\nOBLIGATIONS AU COMPTANT G I FONCIE",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n50\n75 25"
+        ]
+      ]
+    },
+    {
+      "date": "18821116",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278387m",
+      "page": 3,
+      "context": " QUI EST,ARRIVE PREMIER; LE'NIL, 2; REBOUND, 3. NON PLACES: MECENE,. POVERINA, BOUM, ELCNITA, MOQUEUR, MISS-ALLEN, LADY-ANNIE, N.-DE NEROLI, VOLTAIRE, LA LOMBRIERE, VOI SINS, ARISTOTE ET BEDLAM -BESS. LE VAINQUEUR A ETE RECLAME PAR SON PRO« PRIE",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821126",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278397z",
+      "page": 3,
+      "context": "», 18 .50 ET\nJAQUETTE-LOUVRE DRAP UNI, COL VELOURS PPLIOOA EN CACHEMIRE, DOUBLEE RULLOUO VENTRE DE GRIS, . F . • • •\n15 50 13 75 69. V\nAVIS. — NOUS FAISONS DE TRES- GRANDS PREPARATIFS POUR FEXPOSITION. DES JOUETS ET OBJETS POUR, ETRENNES QUI AURA L",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 13 75"
+        ]
+      ]
+    },
+    {
+      "date": "18821126",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278397z",
+      "page": 4,
+      "context": "9\n278 . .\n276 50\nJS°. «0\nM-.J\nJ 0 -*'--'\nRI\nI® ! ES W J CQ - T\nBU 25 IVOVCLUBRC\nPRECED. DERNIER CLOTURE COURS\n1 ..\n50\n3 75\n50\n25\n2 25 .. 50\n2 50 3\n3:2\n7 50\n.5 .\nR> .8 7;. 15 ■\n2 50 20 ! 10\nOBLIGATIONS (SMLE) C« FR-ALGERLEONE 3 0/0 EAUX(COMP.GEN.)3 ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n50\n25"
+        ]
+      ]
+    },
+    {
+      "date": "18821127",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278399q",
+      "page": 4,
+      "context": " F J 10OGUERIBONS.-E*/I<ERS/£NA- F | TUNKAQUINET TIMBRE DE L'ETAT. [ FC'UMQUZFI-AF.BESPEYBES, 78, F' ST-DEUI «.J\nFONTAB.ABIE {FRONTIERE D'ESPAGNE) PRES BIARRITZ, BAYONNE, PAU ET BORDEAUX SAISON D'IILVEI- OT SAISON D'ETE CLIMAT EXCEPTIONNEL, TOU",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ABIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821128",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278400h",
+      "page": 4,
+      "context": "4 .\n323 75\n322\n530\n276 50\n278 50\n279\n560 ..\n557 50\n557 50\nS S DA 27 NOVEMBRE « I :\nJPRECED. CLOTURE\nDERNIER I COURS -\n3 75\n25\n50\n40 6 25 5 . 10\n50\n2*50 '.6 25 2 50\n1 25\n13 75 IO\nOBLIGATIONS (SUITE) C* FR .-ALGERIENNE 3 0/0 BANX(COMP.GEN.)3 0/0 GAZ AE BORDEAUX 5 0/0 C* PARIS \" C DU GAZ 5 0/0 GA",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n25\n50\n40"
+        ],
+        [
+          "jn22_numbers",
+          "25\n13 75"
+        ]
+      ]
+    },
+    {
+      "date": "18821203",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278405d",
+      "page": 3,
+      "context": ".\n«95 ..\nA O CO CO A\n■§8 : BOURSE DU «\n2 DECEMBRE J S«RE\n2 50\n50\n25\n1 I5\n50\n.1 . .2 50 .1 75\n.. 75 'L 60\n25\n1 25\n10 . . 25\n. 50\n75\nOBLIGATIONS AU COMPTANT G ; FONOIERES 4 0/0 1853 Y- — '3 0/0 1853 - 4 0/0 1863 COMMUNALES 3 0/0 - 3 0/01/5» - 4 0/0 187",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25\n. 50\n75"
+        ]
+      ]
+    },
+    {
+      "date": "18821203",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278405d",
+      "page": 4,
+      "context": "20° ANNEE). I (1 LIL ON DESIRE REPREND, PART 1 DE 50,000 F AVEC EMPLOI. ECRIRE R. S, AU FIGARO.\nCAPITAUX\nAGIMAII\nFONTAB.ABIE (FRONTIERE D'ESPAGNE) PRES BIARRITZ, BAYONNE, PAU ET BORDEAUX SAISON D'HIVER ET SAISON «L'ETE CLIMAT EXCEPTIONNEL, TOUJ",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ABIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821205",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784075",
+      "page": 3,
+      "context": "2\n433\n514\n512\n514\n2 50\nB E HYPOTHEO W DE FRANCE\n407 50\n407 50\n405 ■\n530\n528 75\n528 :O\nO\nALGIFCENNE 4 0/0\n136\n138\n138\n89 75\n90 ..\n90\n50/0\n515\n517 .\n515\n. 89 AO\n89 90\n89 90\n5 50\nSEINE 1857; 4 0/0 VILLE DE PARIS 1855-60.\n237\n240\n242 50\n2 75\n501 75\n502 ,\n502",
+      "tags": [
+        [
+          "jn22_numbers",
+          "75\n90 ..\n90\n50"
+        ]
+      ]
+    },
+    {
+      "date": "18821208",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278410v",
+      "page": 4,
+      "context": "\n510 ..\n511 ..\n510 •\n510 ..-\n50SK.\n519\n517\n518 .\n85 75\n86 50\n86 ..\n\"GI ..\n365 ...\n365 ■\n494 .\n102 50\n102 75\n10-2 75\n101 50\n100 75\n100 75\n48 .\n47 50\n48 ..\nO20 . ■\n321 50\n322\n325 .\n321 25\n321 25\n310\n3'IO :\n340 ..\n437 50\n440 ..\n440 ;.\n5K0 .\n5S0, . ■\n5S0\n.\"61\n",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50\n100 75\n100 75"
+        ]
+      ]
+    },
+    {
+      "date": "18821209",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784117",
+      "page": 4,
+      "context": " COMTE DE RILLY, AU CHATEAU DE BEAUMONT.\nLE VICOMTE D'AURE, CHANCELIER DEL'AMBASSADE DE FRANCE, A JANVILLE. LA COMTESSE^ANNIE FILIPPANI RANCONI, A NAPLES. LA MARQUISE D'ESPEUILLES, LE COMTE DE CALLAC, M. PAUL DE CHARNACE, MME CHARLES BLANC, LA C",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821210",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278412m",
+      "page": 4,
+      "context": "\nDU 9 DECEMBRE\nJPRECED. CLOTURE\nDERNIER COURS\n. 50 1 1 2 50 .! 25\n50\n5 ..\n2 :\n7 50\n4 ..\n1 50\n25\n3 .3 50 .9 50 '2 25 I - 25 75\n50\nOBLIGATIONS AU COMPTANT G,FONOIERES 4 0/0 1853 SL 3 0/0 1853 4 0/0 1863\nLCOMMUNALES30/0 3 0/0 40/0\n1/5» 1875\n(PONDERES ",
+      "tags": [
+        [
+          "jn22_numbers",
+          "25 75\n50"
+        ]
+      ]
+    },
+    {
+      "date": "18821211",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784130",
+      "page": 4,
+      "context": "E DORE .LAM- FTC PEA MAJOLIQUE, REFLECTEUR 35 C. VALANT 4P FR. £.%J F°POUR 25 IR. I° JOURNAL ILLUSTRE DES JOUETS\nFOKTAB.ABIE3 (FRONTIERE D'ESPAGNE) PRES BIARRITZ, BAYONFJE, PAU ET BORDEAUI MAISON D' BLVEI - ET SAISON D ' ETE CLIMAT EXCEPTIONNEL",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ABIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821215",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278417h",
+      "page": 4,
+      "context": "PT ITALIEN 5 8/0. CPT TERME\nACTIONS CB . DE FER DE L ' EST\n2 50\n.& . 8 75 6 I5 2 50 8 75 3 75 '2 50\n.2 50 5 2 50\n7 50 7 50 40 40\n25\n— DA HIDI » — DA NORD • » — D' ORLEANS . * — DE L ' OUEST\nCPT TERME CPT TERME CPT TERME . . CPT TERME CPT ^ . . TERME •",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 40 40\n25"
+        ]
+      ]
+    },
+    {
+      "date": "18821220",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278422z",
+      "page": 7,
+      "context": "E FORME UNE LIVRAISON IN-4 0 COLOMBIER/CONTENANT- 64 COLONNES DE TEXTE . ' 1 . ' PRIX DU NUMERO : 60 CENTIMES —\n20 ME C ANNIE. — I883>\nCONDITIONS DE L'ABONNEMENT:\nA UNE SEULE REVUE\nAUX DEUX REVUES\nP ARIS . . ... . . D EPARTEMENTS . E TRANGER - '",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    },
+    {
+      "date": "18821220",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278422z",
+      "page": 8,
+      "context": "-;R ■-►■■ T\n22\n■R\n-O-\n$\nTF\n~DT E\n| S BSTIRSE DU !9 DECEMBRE CLOTURE\nPRCCCIL, PREMIER DERNIER\n40 36 :O 271/2\n40 221 II\nI 50 40 25\n10 8 75 !> ? 50\n12 50\n2 50 2 ; 0 2 50 12 50 IO 10 I? :0 B 2 50 7 50 (O 5 2 50\n8 75 5 1 2»\nS S 50 £0 20 15 25 A 50 . & 2",
+      "tags": [
+        [
+          "jn22_numbers",
+          "50 40 25"
+        ]
+      ]
+    },
+    {
+      "date": "18821226",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2784287",
+      "page": 4,
+      "context": " AN PORTEUR, SUR PRE SENTATION DE COUPONS A. DETACHER DU TITRE\nBANQUE DE CREDIT FRANCAIS @ \"(LA SECURITE VIMIIGLI&L, IV ANNIE) QO, [LA# DE LT BUQIM, PARIS I OPAUTLOTTS.BOFFIU.NEIIET K RISQUES LIMITES.ENTOI GRATIS D'UNE BROCH, EQUC&TIT^^\n»';.\".V°",
+      "tags": [
+        [
+          "anbie_fuzzy",
+          "ANNIE"
+        ]
+      ]
+    }
+  ],
+  "predictions": {
+    "CHOU": {
+      "VOUS": "CNLT",
+      "VITE": "CBIE",
+      "VIENS": "CBEOT",
+      "VIE": "CBE",
+      "VOIR": "CNBN",
+      "AVRIL": "ACNBN",
+      "VIVRE": "CBCNE",
+      "VRAI": "CNAB",
+      "EXCUSE": "EHILTE",
+      "EXACT": "EHAII",
+      "DEUX": "CELH",
+      "DIX": "CBH",
+      "PRIX": "GNBH",
+      "HEUREUX": "TELNELH",
+      "ADIEUX": "ACBELH",
+      "SIX": "TBH"
+    },
+    "BIJOU": {
+      "VOUS": "BNLT",
+      "VITE": "BBIE",
+      "VIENS": "BBEOT",
+      "VIE": "BBE",
+      "VOIR": "BNBN",
+      "AVRIL": "ABNBN",
+      "VIVRE": "BBBNE",
+      "VRAI": "BNAB",
+      "EXCUSE": "EJILTE",
+      "EXACT": "EJAII",
+      "DEUX": "CELJ",
+      "DIX": "CBJ",
+      "PRIX": "GNBJ",
+      "HEUREUX": "TELNELJ",
+      "ADIEUX": "ACBELJ",
+      "SIX": "TBJ"
+    }
+  },
+  "seconds": 90.734053271,
+  "limits": "OCR-only discovery, contexts not diplomatic text; no new decryption without image. Exact/fuzzy signature hits may be ordinary names or OCR errors. Source page index from JSON list."
+}

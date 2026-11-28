@@ -1,0 +1,15 @@
+{
+  "id": "aurlegourdon/figaro-ocr1882-witnesses-private",
+  "title": "Figaro OCR 1882 witnesses private",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "aurlegourdon/figaro-bnf-ocr1882-private"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

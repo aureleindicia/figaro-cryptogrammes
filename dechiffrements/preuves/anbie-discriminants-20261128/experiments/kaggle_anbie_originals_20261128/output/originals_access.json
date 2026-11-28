@@ -1,0 +1,18 @@
+[
+  {
+    "date": "18820402",
+    "ark": "bpt6k278157z",
+    "page": 3,
+    "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k278157z/f3/full/3000,/0/native.jpg",
+    "error": "<HTTPError 403: 'Forbidden'>",
+    "http_status": 403
+  },
+  {
+    "date": "18820407",
+    "ark": "bpt6k278162d",
+    "page": 4,
+    "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k278162d/f4/full/3000,/0/native.jpg",
+    "error": "<HTTPError 403: 'Forbidden'>",
+    "http_status": 403
+  }
+]

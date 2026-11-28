@@ -1,0 +1,1746 @@
+{
+  "issues": 365,
+  "novels": 50,
+  "training_sha256": "12a719d53c4f8ebd2453d08d0437c80df87983781f43fd986f5d73da80704895",
+  "word_types": 68937,
+  "training_tokens": 4129082,
+  "total_windows": 7,
+  "top": [
+    {
+      "date": "18820402",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+      "page": 3,
+      "model": "BIJOU",
+      "score": 93.343332,
+      "matched": 12,
+      "miss": 0,
+      "cipher": [
+        "EI",
+        "IE",
+        "TENAB",
+        "EBCENE",
+        "IE",
+        "GNELNE",
+        "IE",
+        "OAB",
+        "GAT",
+        "NO",
+        "TNL",
+        "MACAME"
+      ],
+      "top_plain": [
+        [
+          [
+            "ET",
+            101445
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "SERAI",
+            485
+          ]
+        ],
+        [
+          [
+            "FIDELE",
+            211
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "PLEURE",
+            194
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "NAI",
+            1624
+          ]
+        ],
+        [
+          [
+            "PAS",
+            37715
+          ]
+        ],
+        [
+          [
+            "ON",
+            12830
+          ],
+          [
+            "LY",
+            166
+          ]
+        ],
+        [
+          [
+            "SOU",
+            85
+          ],
+          [
+            "HOU",
+            4
+          ]
+        ],
+        [
+          [
+            "MADAME",
+            7503
+          ]
+        ]
+      ],
+      "context": " -, *—I :— ; - FAITS PARIS - AVIS UTILES TETUE CORRESPONDAN03 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE",
+      "offset": 19004,
+      "rank": 1
+    },
+    {
+      "date": "18820402",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+      "page": 3,
+      "model": "CHOU",
+      "score": 93.343332,
+      "matched": 12,
+      "miss": 0,
+      "cipher": [
+        "EI",
+        "IE",
+        "TENAB",
+        "EBCENE",
+        "IE",
+        "GNELNE",
+        "IE",
+        "OAB",
+        "GAT",
+        "NO",
+        "TNL",
+        "MACAME"
+      ],
+      "top_plain": [
+        [
+          [
+            "ET",
+            101445
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "SERAI",
+            485
+          ]
+        ],
+        [
+          [
+            "FIDELE",
+            211
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "PLEURE",
+            194
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "NAI",
+            1624
+          ]
+        ],
+        [
+          [
+            "PAS",
+            37715
+          ]
+        ],
+        [
+          [
+            "ON",
+            12830
+          ],
+          [
+            "LY",
+            166
+          ]
+        ],
+        [
+          [
+            "SOU",
+            85
+          ],
+          [
+            "HOU",
+            4
+          ]
+        ],
+        [
+          [
+            "MADAME",
+            7503
+          ]
+        ]
+      ],
+      "context": " -, *—I :— ; - FAITS PARIS - AVIS UTILES TETUE CORRESPONDAN03 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE",
+      "offset": 19004,
+      "rank": 2
+    },
+    {
+      "date": "18820402",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+      "page": 3,
+      "model": "BIJOU",
+      "score": 45.932509,
+      "matched": 9,
+      "miss": 1,
+      "cipher": [
+        "EO",
+        "CEMAOCE",
+        "NEGNOCT",
+        "MNB",
+        "CE",
+        "TLBIE",
+        "ANBIE",
+        "RENSEIGNEMENTS",
+        "I",
+        "A"
+      ],
+      "top_plain": [
+        [
+          [
+            "EN",
+            43023
+          ],
+          [
+            "EY",
+            1
+          ]
+        ],
+        [
+          [
+            "DEMANDE",
+            1016
+          ]
+        ],
+        [
+          [
+            "REPONDS",
+            181
+          ]
+        ],
+        [
+          [
+            "MOI",
+            10641
+          ]
+        ],
+        [
+          [
+            "DE",
+            178892
+          ]
+        ],
+        [
+          [
+            "SUITE",
+            886
+          ]
+        ],
+        [
+          [
+            "ALICE",
+            94
+          ],
+          [
+            "ALITE",
+            1
+          ]
+        ],
+        [],
+        [
+          [
+            "T",
+            4520
+          ],
+          [
+            "C",
+            37
+          ],
+          [
+            "W",
+            26
+          ],
+          [
+            "J",
+            19
+          ]
+        ],
+        [
+          [
+            "A",
+            93406
+          ]
+        ]
+      ],
+      "context": "3 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE, DIRIGEE P R MME LA VICOM- JTESSEDE RENNEVILLB, 3, RUE DU I-7BRE, ",
+      "offset": 19064,
+      "rank": 3
+    },
+    {
+      "date": "18820402",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+      "page": 3,
+      "model": "CHOU",
+      "score": 45.926867,
+      "matched": 9,
+      "miss": 1,
+      "cipher": [
+        "EO",
+        "CEMAOCE",
+        "NEGNOCT",
+        "MNB",
+        "CE",
+        "TLBIE",
+        "ANBIE",
+        "RENSEIGNEMENTS",
+        "I",
+        "A"
+      ],
+      "top_plain": [
+        [
+          [
+            "EN",
+            43023
+          ],
+          [
+            "EY",
+            1
+          ]
+        ],
+        [
+          [
+            "DEMANDE",
+            1016
+          ]
+        ],
+        [
+          [
+            "REPONDS",
+            181
+          ]
+        ],
+        [
+          [
+            "MOI",
+            10641
+          ]
+        ],
+        [
+          [
+            "DE",
+            178892
+          ],
+          [
+            "VE",
+            4
+          ]
+        ],
+        [
+          [
+            "SUITE",
+            886
+          ]
+        ],
+        [
+          [
+            "ALICE",
+            94
+          ],
+          [
+            "ALITE",
+            1
+          ]
+        ],
+        [],
+        [
+          [
+            "T",
+            4520
+          ],
+          [
+            "C",
+            37
+          ],
+          [
+            "J",
+            19
+          ]
+        ],
+        [
+          [
+            "A",
+            93406
+          ]
+        ]
+      ],
+      "context": "3 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE, DIRIGEE P R MME LA VICOM- JTESSEDE RENNEVILLB, 3, RUE DU I-7BRE, ",
+      "offset": 19064,
+      "rank": 4
+    },
+    {
+      "date": "18820407",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+      "page": 4,
+      "model": "BIJOU",
+      "score": 33.166618,
+      "matched": 6,
+      "miss": 1,
+      "cipher": [
+        "A",
+        "AT",
+        "MNOEV",
+        "EINBNE",
+        "INLIE",
+        "TLBI",
+        "ENAOIT"
+      ],
+      "top_plain": [
+        [
+          [
+            "A",
+            93406
+          ]
+        ],
+        [
+          [
+            "AH",
+            3437
+          ],
+          [
+            "AS",
+            1070
+          ]
+        ],
+        [],
+        [
+          [
+            "ECRIRE",
+            291
+          ],
+          [
+            "ETOILE",
+            156
+          ]
+        ],
+        [
+          [
+            "TOUTE",
+            3695
+          ],
+          [
+            "COUTE",
+            159
+          ],
+          [
+            "JOUTE",
+            3
+          ]
+        ],
+        [
+          [
+            "HUIT",
+            856
+          ],
+          [
+            "SUIT",
+            113
+          ]
+        ],
+        [
+          [
+            "FRANCS",
+            1036
+          ],
+          [
+            "FLANCS",
+            74
+          ]
+        ]
+      ],
+      "context": "ECU. POURQUOI PAS PLUS SOUVENT? PARA VOYAGE.ATTACHEM' INFINI TOUJOURS, TOUJOURS, &\n2 22 3 A 223 23 23 .2 'AT MNOEV EINBNE INLIE TLBI ENAOIT NBSOC. ANBIE. BRIN D'HUILE. — PARTI P* 6 JOURS, REVIENS MERCREDI, 2 N 7,125216,1(1. 2'N 7",
+      "offset": 274,
+      "rank": 5
+    },
+    {
+      "date": "18820407",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+      "page": 4,
+      "model": "CHOU",
+      "score": 33.166618,
+      "matched": 6,
+      "miss": 1,
+      "cipher": [
+        "A",
+        "AT",
+        "MNOEV",
+        "EINBNE",
+        "INLIE",
+        "TLBI",
+        "ENAOIT"
+      ],
+      "top_plain": [
+        [
+          [
+            "A",
+            93406
+          ]
+        ],
+        [
+          [
+            "AH",
+            3437
+          ],
+          [
+            "AS",
+            1070
+          ]
+        ],
+        [],
+        [
+          [
+            "ECRIRE",
+            291
+          ],
+          [
+            "ETOILE",
+            156
+          ]
+        ],
+        [
+          [
+            "TOUTE",
+            3695
+          ],
+          [
+            "COUTE",
+            159
+          ],
+          [
+            "JOUTE",
+            3
+          ]
+        ],
+        [
+          [
+            "HUIT",
+            856
+          ],
+          [
+            "SUIT",
+            113
+          ]
+        ],
+        [
+          [
+            "FRANCS",
+            1036
+          ],
+          [
+            "FLANCS",
+            74
+          ]
+        ]
+      ],
+      "context": "ECU. POURQUOI PAS PLUS SOUVENT? PARA VOYAGE.ATTACHEM' INFINI TOUJOURS, TOUJOURS, &\n2 22 3 A 223 23 23 .2 'AT MNOEV EINBNE INLIE TLBI ENAOIT NBSOC. ANBIE. BRIN D'HUILE. — PARTI P* 6 JOURS, REVIENS MERCREDI, 2 N 7,125216,1(1. 2'N 7",
+      "offset": 274,
+      "rank": 6
+    },
+    {
+      "date": "18820905",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278315f",
+      "page": 4,
+      "model": "BIJOU",
+      "score": 11.41428,
+      "matched": 7,
+      "miss": 1,
+      "cipher": [
+        "J",
+        "I",
+        "O",
+        "IIIIO",
+        "T",
+        "IAII",
+        "ILBI",
+        "JB"
+      ],
+      "top_plain": [
+        [
+          [
+            "X",
+            60
+          ]
+        ],
+        [
+          [
+            "T",
+            4520
+          ],
+          [
+            "C",
+            37
+          ],
+          [
+            "W",
+            26
+          ],
+          [
+            "J",
+            19
+          ]
+        ],
+        [
+          [
+            "Y",
+            7430
+          ],
+          [
+            "N",
+            41
+          ]
+        ],
+        [],
+        [
+          [
+            "S",
+            72
+          ],
+          [
+            "H",
+            14
+          ]
+        ],
+        [
+          [
+            "TACT",
+            36
+          ]
+        ],
+        [
+          [
+            "CUIT",
+            13
+          ]
+        ],
+        [
+          [
+            "XV",
+            15
+          ],
+          [
+            "XI",
+            4
+          ]
+        ]
+      ],
+      "context": " 50 1335 . • 813 75 815 . IESI. 1086 25 «20 -. 'J3(I 25 113*75 512 50 L05 - \"58 75 33U 25 J3I O * II'II'O T505 IAI'I 50 515 >• ILBI . 5'JB . .. 'IHO .. IOO . OIJ 75 505 040 . S20 . LOIO • 711 25 73O «40 .. .-483 \"5 523 75 482 50",
+      "offset": 28904,
+      "rank": 7
+    }
+  ],
+  "best_per_date": {
+    "18820402": {
+      "date": "18820402",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+      "page": 3,
+      "model": "BIJOU",
+      "score": 93.343332,
+      "matched": 12,
+      "miss": 0,
+      "cipher": [
+        "EI",
+        "IE",
+        "TENAB",
+        "EBCENE",
+        "IE",
+        "GNELNE",
+        "IE",
+        "OAB",
+        "GAT",
+        "NO",
+        "TNL",
+        "MACAME"
+      ],
+      "top_plain": [
+        [
+          [
+            "ET",
+            101445
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "SERAI",
+            485
+          ]
+        ],
+        [
+          [
+            "FIDELE",
+            211
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "PLEURE",
+            194
+          ]
+        ],
+        [
+          [
+            "JE",
+            47495
+          ],
+          [
+            "CE",
+            30439
+          ],
+          [
+            "TE",
+            3104
+          ],
+          [
+            "CF",
+            1
+          ]
+        ],
+        [
+          [
+            "NAI",
+            1624
+          ]
+        ],
+        [
+          [
+            "PAS",
+            37715
+          ]
+        ],
+        [
+          [
+            "ON",
+            12830
+          ],
+          [
+            "LY",
+            166
+          ]
+        ],
+        [
+          [
+            "SOU",
+            85
+          ],
+          [
+            "HOU",
+            4
+          ]
+        ],
+        [
+          [
+            "MADAME",
+            7503
+          ]
+        ]
+      ],
+      "context": " -, *—I :— ; - FAITS PARIS - AVIS UTILES TETUE CORRESPONDAN03 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE",
+      "offset": 19004,
+      "rank": 1
+    },
+    "18820407": {
+      "date": "18820407",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+      "page": 4,
+      "model": "BIJOU",
+      "score": 33.166618,
+      "matched": 6,
+      "miss": 1,
+      "cipher": [
+        "A",
+        "AT",
+        "MNOEV",
+        "EINBNE",
+        "INLIE",
+        "TLBI",
+        "ENAOIT"
+      ],
+      "top_plain": [
+        [
+          [
+            "A",
+            93406
+          ]
+        ],
+        [
+          [
+            "AH",
+            3437
+          ],
+          [
+            "AS",
+            1070
+          ]
+        ],
+        [],
+        [
+          [
+            "ECRIRE",
+            291
+          ],
+          [
+            "ETOILE",
+            156
+          ]
+        ],
+        [
+          [
+            "TOUTE",
+            3695
+          ],
+          [
+            "COUTE",
+            159
+          ],
+          [
+            "JOUTE",
+            3
+          ]
+        ],
+        [
+          [
+            "HUIT",
+            856
+          ],
+          [
+            "SUIT",
+            113
+          ]
+        ],
+        [
+          [
+            "FRANCS",
+            1036
+          ],
+          [
+            "FLANCS",
+            74
+          ]
+        ]
+      ],
+      "context": "ECU. POURQUOI PAS PLUS SOUVENT? PARA VOYAGE.ATTACHEM' INFINI TOUJOURS, TOUJOURS, &\n2 22 3 A 223 23 23 .2 'AT MNOEV EINBNE INLIE TLBI ENAOIT NBSOC. ANBIE. BRIN D'HUILE. — PARTI P* 6 JOURS, REVIENS MERCREDI, 2 N 7,125216,1(1. 2'N 7",
+      "offset": 274,
+      "rank": 5
+    },
+    "18820905": {
+      "date": "18820905",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278315f",
+      "page": 4,
+      "model": "BIJOU",
+      "score": 11.41428,
+      "matched": 7,
+      "miss": 1,
+      "cipher": [
+        "J",
+        "I",
+        "O",
+        "IIIIO",
+        "T",
+        "IAII",
+        "ILBI",
+        "JB"
+      ],
+      "top_plain": [
+        [
+          [
+            "X",
+            60
+          ]
+        ],
+        [
+          [
+            "T",
+            4520
+          ],
+          [
+            "C",
+            37
+          ],
+          [
+            "W",
+            26
+          ],
+          [
+            "J",
+            19
+          ]
+        ],
+        [
+          [
+            "Y",
+            7430
+          ],
+          [
+            "N",
+            41
+          ]
+        ],
+        [],
+        [
+          [
+            "S",
+            72
+          ],
+          [
+            "H",
+            14
+          ]
+        ],
+        [
+          [
+            "TACT",
+            36
+          ]
+        ],
+        [
+          [
+            "CUIT",
+            13
+          ]
+        ],
+        [
+          [
+            "XV",
+            15
+          ],
+          [
+            "XI",
+            4
+          ]
+        ]
+      ],
+      "context": " 50 1335 . • 813 75 815 . IESI. 1086 25 «20 -. 'J3(I 25 113*75 512 50 L05 - \"58 75 33U 25 J3I O * II'II'O T505 IAI'I 50 515 >• ILBI . 5'JB . .. 'IHO .. IOO . OIJ 75 505 040 . S20 . LOIO • 711 25 73O «40 .. .-483 \"5 523 75 482 50",
+      "offset": 28904,
+      "rank": 7
+    }
+  },
+  "positive_controls": {
+    "18820402": [
+      {
+        "date": "18820402",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+        "page": 3,
+        "model": "CHOU",
+        "score": 93.343332,
+        "matched": 12,
+        "miss": 0,
+        "cipher": [
+          "EI",
+          "IE",
+          "TENAB",
+          "EBCENE",
+          "IE",
+          "GNELNE",
+          "IE",
+          "OAB",
+          "GAT",
+          "NO",
+          "TNL",
+          "MACAME"
+        ],
+        "top_plain": [
+          [
+            [
+              "ET",
+              101445
+            ]
+          ],
+          [
+            [
+              "JE",
+              47495
+            ],
+            [
+              "CE",
+              30439
+            ],
+            [
+              "TE",
+              3104
+            ],
+            [
+              "CF",
+              1
+            ]
+          ],
+          [
+            [
+              "SERAI",
+              485
+            ]
+          ],
+          [
+            [
+              "FIDELE",
+              211
+            ]
+          ],
+          [
+            [
+              "JE",
+              47495
+            ],
+            [
+              "CE",
+              30439
+            ],
+            [
+              "TE",
+              3104
+            ],
+            [
+              "CF",
+              1
+            ]
+          ],
+          [
+            [
+              "PLEURE",
+              194
+            ]
+          ],
+          [
+            [
+              "JE",
+              47495
+            ],
+            [
+              "CE",
+              30439
+            ],
+            [
+              "TE",
+              3104
+            ],
+            [
+              "CF",
+              1
+            ]
+          ],
+          [
+            [
+              "NAI",
+              1624
+            ]
+          ],
+          [
+            [
+              "PAS",
+              37715
+            ]
+          ],
+          [
+            [
+              "ON",
+              12830
+            ],
+            [
+              "LY",
+              166
+            ]
+          ],
+          [
+            [
+              "SOU",
+              85
+            ],
+            [
+              "HOU",
+              4
+            ]
+          ],
+          [
+            [
+              "MADAME",
+              7503
+            ]
+          ]
+        ],
+        "context": " -, *—I :— ; - FAITS PARIS - AVIS UTILES TETUE CORRESPONDAN03 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE",
+        "offset": 19004,
+        "rank": 2
+      },
+      {
+        "date": "18820402",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+        "page": 3,
+        "model": "CHOU",
+        "score": 45.926867,
+        "matched": 9,
+        "miss": 1,
+        "cipher": [
+          "EO",
+          "CEMAOCE",
+          "NEGNOCT",
+          "MNB",
+          "CE",
+          "TLBIE",
+          "ANBIE",
+          "RENSEIGNEMENTS",
+          "I",
+          "A"
+        ],
+        "top_plain": [
+          [
+            [
+              "EN",
+              43023
+            ],
+            [
+              "EY",
+              1
+            ]
+          ],
+          [
+            [
+              "DEMANDE",
+              1016
+            ]
+          ],
+          [
+            [
+              "REPONDS",
+              181
+            ]
+          ],
+          [
+            [
+              "MOI",
+              10641
+            ]
+          ],
+          [
+            [
+              "DE",
+              178892
+            ],
+            [
+              "VE",
+              4
+            ]
+          ],
+          [
+            [
+              "SUITE",
+              886
+            ]
+          ],
+          [
+            [
+              "ALICE",
+              94
+            ],
+            [
+              "ALITE",
+              1
+            ]
+          ],
+          [],
+          [
+            [
+              "T",
+              4520
+            ],
+            [
+              "C",
+              37
+            ],
+            [
+              "J",
+              19
+            ]
+          ],
+          [
+            [
+              "A",
+              93406
+            ]
+          ]
+        ],
+        "context": "3 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE, DIRIGEE P R MME LA VICOM- JTESSEDE RENNEVILLB, 3, RUE DU I-7BRE, ",
+        "offset": 19064,
+        "rank": 4
+      },
+      {
+        "date": "18820402",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+        "page": 3,
+        "model": "BIJOU",
+        "score": 93.343332,
+        "matched": 12,
+        "miss": 0,
+        "cipher": [
+          "EI",
+          "IE",
+          "TENAB",
+          "EBCENE",
+          "IE",
+          "GNELNE",
+          "IE",
+          "OAB",
+          "GAT",
+          "NO",
+          "TNL",
+          "MACAME"
+        ],
+        "top_plain": [
+          [
+            [
+              "ET",
+              101445
+            ]
+          ],
+          [
+            [
+              "JE",
+              47495
+            ],
+            [
+              "CE",
+              30439
+            ],
+            [
+              "TE",
+              3104
+            ],
+            [
+              "CF",
+              1
+            ]
+          ],
+          [
+            [
+              "SERAI",
+              485
+            ]
+          ],
+          [
+            [
+              "FIDELE",
+              211
+            ]
+          ],
+          [
+            [
+              "JE",
+              47495
+            ],
+            [
+              "CE",
+              30439
+            ],
+            [
+              "TE",
+              3104
+            ],
+            [
+              "CF",
+              1
+            ]
+          ],
+          [
+            [
+              "PLEURE",
+              194
+            ]
+          ],
+          [
+            [
+              "JE",
+              47495
+            ],
+            [
+              "CE",
+              30439
+            ],
+            [
+              "TE",
+              3104
+            ],
+            [
+              "CF",
+              1
+            ]
+          ],
+          [
+            [
+              "NAI",
+              1624
+            ]
+          ],
+          [
+            [
+              "PAS",
+              37715
+            ]
+          ],
+          [
+            [
+              "ON",
+              12830
+            ],
+            [
+              "LY",
+              166
+            ]
+          ],
+          [
+            [
+              "SOU",
+              85
+            ],
+            [
+              "HOU",
+              4
+            ]
+          ],
+          [
+            [
+              "MADAME",
+              7503
+            ]
+          ]
+        ],
+        "context": " -, *—I :— ; - FAITS PARIS - AVIS UTILES TETUE CORRESPONDAN03 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE",
+        "offset": 19004,
+        "rank": 1
+      },
+      {
+        "date": "18820402",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+        "page": 3,
+        "model": "BIJOU",
+        "score": 45.932509,
+        "matched": 9,
+        "miss": 1,
+        "cipher": [
+          "EO",
+          "CEMAOCE",
+          "NEGNOCT",
+          "MNB",
+          "CE",
+          "TLBIE",
+          "ANBIE",
+          "RENSEIGNEMENTS",
+          "I",
+          "A"
+        ],
+        "top_plain": [
+          [
+            [
+              "EN",
+              43023
+            ],
+            [
+              "EY",
+              1
+            ]
+          ],
+          [
+            [
+              "DEMANDE",
+              1016
+            ]
+          ],
+          [
+            [
+              "REPONDS",
+              181
+            ]
+          ],
+          [
+            [
+              "MOI",
+              10641
+            ]
+          ],
+          [
+            [
+              "DE",
+              178892
+            ]
+          ],
+          [
+            [
+              "SUITE",
+              886
+            ]
+          ],
+          [
+            [
+              "ALICE",
+              94
+            ],
+            [
+              "ALITE",
+              1
+            ]
+          ],
+          [],
+          [
+            [
+              "T",
+              4520
+            ],
+            [
+              "C",
+              37
+            ],
+            [
+              "W",
+              26
+            ],
+            [
+              "J",
+              19
+            ]
+          ],
+          [
+            [
+              "A",
+              93406
+            ]
+          ]
+        ],
+        "context": "3 TEONB.'IC IABMENAB INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL MACAME LNACI EO CEMAOCE NEGNOCT MNB CE TLBIE. ANBIE.\nRENSEIGNEMENTS , I A GAZETTE ROSE ILLUSTREE, DIRIGEE P R MME LA VICOM- JTESSEDE RENNEVILLB, 3, RUE DU I-7BRE, ",
+        "offset": 19064,
+        "rank": 3
+      }
+    ],
+    "18820407": [
+      {
+        "date": "18820407",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+        "page": 4,
+        "model": "CHOU",
+        "score": 33.166618,
+        "matched": 6,
+        "miss": 1,
+        "cipher": [
+          "A",
+          "AT",
+          "MNOEV",
+          "EINBNE",
+          "INLIE",
+          "TLBI",
+          "ENAOIT"
+        ],
+        "top_plain": [
+          [
+            [
+              "A",
+              93406
+            ]
+          ],
+          [
+            [
+              "AH",
+              3437
+            ],
+            [
+              "AS",
+              1070
+            ]
+          ],
+          [],
+          [
+            [
+              "ECRIRE",
+              291
+            ],
+            [
+              "ETOILE",
+              156
+            ]
+          ],
+          [
+            [
+              "TOUTE",
+              3695
+            ],
+            [
+              "COUTE",
+              159
+            ],
+            [
+              "JOUTE",
+              3
+            ]
+          ],
+          [
+            [
+              "HUIT",
+              856
+            ],
+            [
+              "SUIT",
+              113
+            ]
+          ],
+          [
+            [
+              "FRANCS",
+              1036
+            ],
+            [
+              "FLANCS",
+              74
+            ]
+          ]
+        ],
+        "context": "ECU. POURQUOI PAS PLUS SOUVENT? PARA VOYAGE.ATTACHEM' INFINI TOUJOURS, TOUJOURS, &\n2 22 3 A 223 23 23 .2 'AT MNOEV EINBNE INLIE TLBI ENAOIT NBSOC. ANBIE. BRIN D'HUILE. — PARTI P* 6 JOURS, REVIENS MERCREDI, 2 N 7,125216,1(1. 2'N 7",
+        "offset": 274,
+        "rank": 6
+      },
+      {
+        "date": "18820407",
+        "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+        "page": 4,
+        "model": "BIJOU",
+        "score": 33.166618,
+        "matched": 6,
+        "miss": 1,
+        "cipher": [
+          "A",
+          "AT",
+          "MNOEV",
+          "EINBNE",
+          "INLIE",
+          "TLBI",
+          "ENAOIT"
+        ],
+        "top_plain": [
+          [
+            [
+              "A",
+              93406
+            ]
+          ],
+          [
+            [
+              "AH",
+              3437
+            ],
+            [
+              "AS",
+              1070
+            ]
+          ],
+          [],
+          [
+            [
+              "ECRIRE",
+              291
+            ],
+            [
+              "ETOILE",
+              156
+            ]
+          ],
+          [
+            [
+              "TOUTE",
+              3695
+            ],
+            [
+              "COUTE",
+              159
+            ],
+            [
+              "JOUTE",
+              3
+            ]
+          ],
+          [
+            [
+              "HUIT",
+              856
+            ],
+            [
+              "SUIT",
+              113
+            ]
+          ],
+          [
+            [
+              "FRANCS",
+              1036
+            ],
+            [
+              "FLANCS",
+              74
+            ]
+          ]
+        ],
+        "context": "ECU. POURQUOI PAS PLUS SOUVENT? PARA VOYAGE.ATTACHEM' INFINI TOUJOURS, TOUJOURS, &\n2 22 3 A 223 23 23 .2 'AT MNOEV EINBNE INLIE TLBI ENAOIT NBSOC. ANBIE. BRIN D'HUILE. — PARTI P* 6 JOURS, REVIENS MERCREDI, 2 N 7,125216,1(1. 2'N 7",
+        "offset": 274,
+        "rank": 5
+      }
+    ]
+  },
+  "seconds": 60.45856675699997,
+  "limits": "Fixed candidate keys; historical literary unigram heuristic. No new proof without facsimile and independent plaintext evidence. Scores not calibrated probabilities; unknown OCR may hide messages."
+}

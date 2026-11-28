@@ -1,0 +1,6 @@
+{
+  "title": "Figaro BnF OCR 1882 private research corpus",
+  "id": "aurlegourdon/figaro-bnf-ocr1882-private",
+  "licenses": [{"name": "other"}],
+  "description": "Public-domain historical newspaper OCR sourced from Bibliothèque nationale de France, Europeana Newspapers. Private research copy for finding witnesses; OCR is not material proof."
+}

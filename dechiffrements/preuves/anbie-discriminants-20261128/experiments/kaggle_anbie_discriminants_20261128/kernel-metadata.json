@@ -1,0 +1,13 @@
+{
+  "id": "aurlegourdon/figaro-anbie-discriminants-20261128-private",
+  "title": "Figaro Anbie discriminants 20261128 private",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -453,8 +453,7 @@ def anchor_guard_main():
         except ValueError:pass
         else:raise AssertionError("cold inline association cursor accepted")
         radix_cp,_,_=shared_store.shared_page(stored_w,None,guard,units=1)
-        forged_radix=unseal(radix_cp);forged_radix["prefixes"][0][-1]+=1
-        forged_radix["total"]*=forged_radix["prefixes"][0][-1]//(forged_radix["prefixes"][0][-1]-1)
+        forged_radix=unseal(radix_cp);forged_radix["prefix_refs"][0][1]+=1
         try:shared_store.shared_page(stored_w,seal(forged_radix),guard,units=1)
         except ValueError:pass
         else:raise AssertionError("re-sealed association radix accepted")

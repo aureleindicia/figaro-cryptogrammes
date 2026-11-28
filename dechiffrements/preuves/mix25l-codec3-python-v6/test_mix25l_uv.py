@@ -253,7 +253,10 @@ def anchor_guard_main():
     factors=join.oracle_physical(2,3,guard)
     assert factors is not None
     factors["association"]="shared_retained_code"
-    pending=unseal(join.initial());pending["pending"]={"factors":factors,"page":None}
+    join_ordinal=join.axis.index(2)*len(join.axis)+join.axis.index(3)
+    pending=unseal(join.initial())
+    pending.update(cursor=join_ordinal,geometry=join_ordinal,
+                   pending={"factors":factors,"page":None})
     join.oracle_physical=lambda *args:(_ for _ in ()).throw(AssertionError("pending factors rebuilt"))
     join.validate(seal(pending),guard)
     # Previously accepted physical candidates are also structurally checked

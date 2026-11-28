@@ -1,0 +1,256 @@
+{
+  "outside": 1151,
+  "filtered": 22,
+  "unmatched": 0,
+  "controls": [
+    {
+      "image": "1879/18790703-5225.jpg",
+      "targets": [
+        "05521",
+        "22805",
+        "41005",
+        "60911",
+        "64814",
+        "69536"
+      ],
+      "coords": [],
+      "parallel": true,
+      "ocr": "5225 Je 65902 01026 ma 19609 une fois 25230 je\nZede 05521 tes 41005 22805 et te 64814 &e\n49611 & moi ; je 69536 54030 te 7061 21733 38206\nde 60911 a 40528. :",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1879/18790724-5225.jpg",
+      "targets": [
+        "60911",
+        "62424",
+        "69536"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": ": 5 Je 03829 53901 69536 62424 24309 60911\n522 o 6293213010 33808 52220 soy. 14433. urg.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1879/18790731-5225.jpg",
+      "targets": [
+        "64814"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": "p225 Hior 18037 26538 ; 64814 vous 24017; suis\nb . obl. 24017 30933 mais mon 13720 n’a pas\n£1501 de 63607 ; 51110 p. 49126 70130.30020 qui se\n53123 dans 02133 g) en 70524 ou p. en 44423\ncoinme v. voud.; 03829 prob. 42802.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1879/18790911-444.jpg",
+      "targets": [
+        "62424"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": "444 Bien 40216 je 49611 a 70830 et a 70830 62424\n24, s*un 44311 pr15414; ai cep. 27623 vos 46923 ;\nusez sans 17319 26017 et prév. 54315; j'01026 ; 51110.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1879/18790918-444.jpg",
+      "targets": [
+        "05521"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": "| Voy. mard. der.; esp.etr. Lyon 40528 22 ; urg.\n444, moi sav. av. qué v.48618; ec.Paris; masliﬁﬁ)\n05521 oos 50622. .",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1886/18860719-90.jpg",
+      "targets": [
+        "64835"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": "0. Le 17 lis 64835, non 64325; 115014 50831 aI). 5\n9 38206 ; p.v.29013 j.v.23023 m.}?720; a 67229 m : 026",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1886/18860721-90.jpg",
+      "targets": [
+        "64835"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": "0. J-reg. 2 let. 1o 19. 28211 dit +i.64835 av.2. 43802 ;\n9 47108 20 23 24 28307 85742.57008 6 1824' surt. 59019.\n§ 60536 qu. 3049. v 9129 1023 ¢ m. 019",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1886/18860731-90.jpg",
+      "targets": [
+        "69536"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": ">90.~ Sauf contr: abs. j. 451338401 méme 34202 ; si v.-\npas 69536 38101 j.4513 anc 69521 et part.s; serai\n12128 ou 34202 suiv. cire; v. 67921 dab. 12128, calc\ntem née p rép-ut; j quit 42731 42802 6-h. 8; ec. ens\nm 17129 p. res 64529v. 12318 ou 34202 si néc.. .",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1886/18860804-90.jpg",
+      "targets": [
+        "5521"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": "90 §i reci let etjrép Lund 8 j renﬁproj sirnouv,j %513\nv 3017 p 5521 v 50622; 13720 62323 m 70119 4V, .",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1886/18860808-90.jpg",
+      "targets": [
+        "64835"
+      ],
+      "coords": [],
+      "parallel": false,
+      "ocr": "90 Av: v. 45804 274042 eny. m. 24608 par occ. 27525\n64835 ; cr: v. 45736 fer. 65026 165257 nouv. 24224 pl\n24209 sem. pr.; j trav 17730 2201 Z%Sn. t us 2518 m\n1224 j 68936 40025 50506 d 5522, 23029 45931 77.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1886/18860907-77.jpg",
+      "targets": [
+        "22805",
+        "41005",
+        "5521"
+      ],
+      "coords": [],
+      "parallel": true,
+      "ocr": "77. 21419 av. p;mi.grof.tl?sgasz 26309 cep, 43425 av.\nécr.un mot. hot.23517 est bi.10414 mais j.tr.17004\nd. 63820 d. 26722 j. 5521 'v.\"41005 22805 m. 5147 1026.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1893/18930217.jpg",
+      "targets": [],
+      "coords": [
+        [
+          28,
+          11
+        ],
+        [
+          74,
+          21
+        ],
+        [
+          391,
+          23
+        ],
+        [
+          391,
+          25
+        ]
+      ],
+      "parallel": false,
+      "ocr": "76,10 189,2 2221 10,50 31,13 251,9 210,16 J' 28,11 v\n202,50 b 154,24 109,17 382,8 ou 126,46 301,71 et\n76,34 v 391,25 M 74,21 est 291,17 du 391,23 pq.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1893/18930706.jpg",
+      "targets": [],
+      "coords": [
+        [
+          28,
+          11
+        ],
+        [
+          388,
+          8
+        ],
+        [
+          391,
+          25
+        ]
+      ],
+      "parallel": false,
+      "ocr": "391,25 v.q.j.v.28,11 en 388,8 291,17 21 131,537 288,1.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1893/18930709.jpg",
+      "targets": [],
+      "coords": [
+        [
+          28,
+          11
+        ],
+        [
+          388,
+          8
+        ]
+      ],
+      "parallel": false,
+      "ocr": "J.v.28,11 228,5 en 388,8 117,22 le 14. 296,40. 148,24.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1893/18930725.jpg",
+      "targets": [],
+      "coords": [
+        [
+          391,
+          25
+        ]
+      ],
+      "parallel": false,
+      "ocr": "———————————————————————————————m TN e o e e ¥ Y\n324.30 serai 68.50 238.8 211.36186.56 q.v. 391.25. Géo.",
+      "systems": [],
+      "known_catalogue": false
+    },
+    {
+      "image": "1893/18931228.jpg",
+      "targets": [],
+      "coords": [
+        [
+          74,
+          21
+        ],
+        [
+          271,
+          12
+        ]
+      ],
+      "parallel": false,
+      "ocr": "40,11 tjs av.,v.de 74,21 et de 271,12 j.v. 130,40 ay.\n$314,20 17,7 et v.293,35 en 178,4 de 123,42 d.v.254+9.",
+      "systems": [],
+      "known_catalogue": false
+    }
+  ],
+  "hits": [
+    {
+      "image": "1894/18940719-M.jpg",
+      "targets": [],
+      "coords": [
+        [
+          74,
+          21
+        ],
+        [
+          271,
+          12
+        ]
+      ],
+      "parallel": false,
+      "ocr": "M 74,21 et m 271,12 sont tjs 33,27 v.Je m 26,26 &\nW v 211,11 et 357,3 & v 269,56: m le 270,39 v 134,62",
+      "systems": [],
+      "known_catalogue": false
+    }
+  ],
+  "limits": "OCR discovery only; negative results do not imply absence. Exact patterns frozen; possible punctuation variants for comma coordinates not diplomatic evidence."
+}

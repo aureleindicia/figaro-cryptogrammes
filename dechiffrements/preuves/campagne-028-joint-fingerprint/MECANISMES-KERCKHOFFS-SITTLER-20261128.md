@@ -1,0 +1,24 @@
+# Campagne 028 — mécanismes contemporains : pagination secrète, permutation et flexion (Kerckhoffs/Sittler)
+
+Revue du 28 novembre 2026. **Sources historiquement attestées, pas identification du répertoire Figaro, pas de nouveau déchiffrement**. 295 confirmations inchangées.
+
+## Sources et frontière chronologique
+
+1. Auguste Kerckhoffs, *La Cryptographie militaire*, 1883, deuxième partie, passage sur les dictionnaires chiffrés : https://www.petitcolas.net/kerckhoffs/la_cryptographie_militaire_ii.htm , section correspondante, lignes 212–220 dans la transcription en ligne. L'auteur décrit Brachet, Sittler, Brunswik et Gallian comme familles de méthodes contemporaines. Sittler utilise des rangs 00–99 sur des pages numérotées conventionnellement; Brunswik peut transformer un groupe par permutation des chiffres puis addition/soustraction d'une valeur de clé. Ce témoignage de 1883 précède bien les annonces du corpus 1886.
+2. Mode d'emploi du *Code télégraphique chiffré* de F.-J. Sittler, reproduit à https://www.didiermuller.ch/crypto/codes/sittler.html . La reproduction indique **27e édition**, qui ne doit pas être identifiée sans preuve à l'édition connue en 1883. Le principe déclaré : pages physiquement ordonnées alphabétiquement mais **numérotées par convention**, lignes 00–99, deux chiffres de page et deux de ligne combinés/permutés; transformations supplémentaires possibles par décalages de chiffres. Le même index peut correspondre à un verbe et un nom ou à plusieurs expressions. Un infinitif codé peut être interprété au présent si aucun temps supplémentaire n'est indiqué. Les pages sont dépourvues de numéro imprimé dans l'exemplaire décrit.
+
+## Discriminants numériques préalables, sans recalibrage
+
+- La forme Sittler **directe** de quatre chiffres, avec seulement permutation de ces quatre chiffres, ne peut émettre les codes à cinq chiffres authentiques tels que 41005, 22805, 69536, 64835. Même une écriture cinq caractères par **zéro initial facultatif uniquement** ne produit pas 69536 : ce dernier dépasse quatre positions décimales. C'est l'exclusion du sous-modèle strict, non du mécanisme historique transformé avec conventions supplémentaires.
+- La convention observée dans le corpus sélectionné est différente selon la période : en 1879, 95/95 occurrences numériques sont écrites sur cinq positions; en 1886, 221 occurrences adoptent la longueur décimale, sans remplissage systématique. Le rapprochement 05521/5521 doit donc être testé sur la valeur numérique sans en déduire une identité lexicale obligatoire. Source de contrôle : `width-results-46150058359.json`, workflow 46150058359.
+- Le modèle hypothétique 3+2 interprète 69536 comme page 695, rang 36 et 64835 comme page 648, rang 35; il exige une autre capacité que les 100 pages du livre Sittler décrit. Une pagination conventionnelle **ne transforme pas** à elle seule une édition de 100 pages en 708 pages distinctes. Si un mécanisme de remappage ou de transposition est proposé, il doit être spécifié de manière réversible et gelé avant les témoins indépendants.
+- Sous le mécanisme historique de flexion Sittler, un lemme lexical AIMER ne doit **pas être écarté uniquement** parce que l'annonce contient `je 1026`, mais cette convention ne valide pas 1026=AIMER. Cela empêche les réfutations grammaticales artificielles et oblige à distinguer mot de dictionnaire et réalisation dans la phrase.
+
+## Protocole reproductible à appliquer à de nouvelles images
+
+1. Présélectionner automatiquement les éditions exactes de codebooks publiées avant l'annonce, selon capacité et disposition physique (pages, colonnes, rangs et groupes autorisés). Ne pas utiliser une édition tardive comme si elle était identique.
+2. Fixer la convention de composition page/rang, la permutation des chiffres et l'éventuel décalage sur le corpus de construction uniquement. Séparer chaque complexité additionnelle : Sittler quatre chiffres direct; Sittler à convention; Brunswik quatre chiffres à permutation/décalage; répertoires cinq chiffres de type Brachet; pages/rangs 3+2; entrées multiples et renvois.
+3. Demander au mécanisme de reproduire **exactement** les groupes imprimés, y compris les zéros 1879, et de prédire une entrée matérielle nouvelle dans un témoin réservé. Certifier la lecture sur fac-similé et rechiffrer avant toute affirmation.
+4. Ne pas utiliser les conjectures 64814=SUPPLIER, 69536=VENIR, 5521=ATTENDRE ou 1026=AIMER comme vérité de calibrage. Les 19 codes communs aux dates sont des répétitions numériques, non des étiquettes lexicales indépendantes.
+
+**Résultat de cette revue** : sous-modèle Sittler direct/permutation simple exclu pour le corpus à cinq chiffres; une classe plus générale de page/rang avec numérotation secrète et transformation des chiffres est historiquement attestée, mais reste très sous-déterminée. Aucune nouvelle clé et aucune prédiction littérale indépendante vérifiée.

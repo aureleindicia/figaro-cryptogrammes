@@ -239,3 +239,20 @@ La liste acceptée demeure intégrée au checkpoint ; sa pagination persistante 
 
 ---
 
+
+
+## Réconciliation adversariale — essai distant du 28 novembre 2026
+
+- Branche d'essai : `mix25l-v6-adversarial-reconcile-20261128`, issue de `92836d056b1571306476a805ef434f0a16a3fa21`. Au contrôle préalable, certification était 79 commits devant main, 0 derrière ; 39 devant integrated, 0 derrière.
+- Commit exact testé : `c82770617b10f4b85ef25f840788494e01426edb`.
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46135995187 ; job `140951305821`, success.
+- Moteur : blob `99a0f72cfd89884688062dd265e6c2e89908e5e6`, SHA-256 `6dc916b4c69e751572125958980c2195fe64f1b3cfb5d4d26ef14e806039d12d`, 64 848 octets.
+- Tests : blob `d22f8c0ef8073760aa48fd1e63fef8031ff1fdf1`, SHA-256 `11fe30ca2a219f0ad521e850c7ce6e9ff6354d218e2bc0d0806fb4a2403cae42`, 32 797 octets.
+
+Conservation des 18 lignes locales de preuve d'index par préfixe et vérification supplémentaire des coordonnées réellement stockées (ordre, projection, appartenance au préfixe, cardinalité et unicité). Les pages immuables déjà vérifiées sont mémorisées par descripteur ; leurs accès effectifs restent contrôlés par le store. Une substitution de coordonnée à cardinalité constante et empreinte de préfixe inchangée est rejetée en mode inline et paginé.
+
+Les fixtures de suppression partent de cinq codes distincts ; les réassociations et segmentations admissibles conservent au moins quatre codes distincts avec miss=1. Les groupes hors domaine sont testés séparément et rejetés comme non pris en charge, non comme impossibilités géométriques.
+
+Sortie : MIX25j 1260 cas ; MIX25k 140 ; MIX25l coefficientiel 72, translations/fibres 96, associations partagées 72 (1587 solutions), pagination JSON 34 (6874 solutions, 23022 checkpoints intermédiaires, 30 reprises à froid), contrôles miss+1 et falsifications PASS. Temps utilisateur 34,87 s, système 0,20 s, mur 37,06 s, RSS maximale 25 772 Kio, sortie 0.
+
+Limites : environnement historique de preuve v6 utilise encore des shims de scope synthétiques (611/67/78 octets), et non les modules actifs complets ; validation du scope de production à effectuer séparément sans VTA réelle. La liste acceptée, les descripteurs de pages et certaines validations restent non bornés par une taille de bloc. La certification intermédiaire doit vérifier la couverture mathématique avant promotion terminale, y compris les préfixes re-scellés. Aucun test Python Android, aucun merge main, aucun nouveau déchiffrement confirmé. PAUSE conservée ; le capteur ponctuel Termux n'a pas répondu dans un délai de trois secondes.

@@ -59,6 +59,14 @@ def main():
                     s=solver.result(cp)
                     solver.oracle_fit=lambda *args:(_ for _ in ()).throw(AssertionError("terminal prefix replayed"))
                     solver.validate(cp)
+                    if s["accepted"]:
+                        forged=unseal(cp)
+                        forged["accepted"][0][1]["messages"][0]["coordinates"][0][0]=float(
+                            forged["accepted"][0][1]["messages"][0]["coordinates"][0][0])
+                        cold=EnumeratedUV(scope,rows,points,bound=3,miss=miss)
+                        try:cold.validate(seal(forged),guard)
+                        except ValueError:pass
+                        else:raise AssertionError("re-sealed non-integral witness accepted")
                     actual={(w["U"],w["V"]) for i,w in s["accepted"]}
                     assert actual==set(expected),(points,groups,miss,actual,expected)
                     for i,w in s["accepted"]:
@@ -278,6 +286,15 @@ def anchor_guard_main():
     # one terminal certification, not every subsequent checkpoint.
     accepted_solver=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True)
     accepted=accepted_solver.oracle_physical(2,3,guard)
+    malformed=deepcopy(accepted);malformed["U"]=2.0
+    try:accepted_solver._validate_physical_factors(2,3,malformed,guard)
+    except ValueError:pass
+    else:raise AssertionError("non-integral physical coefficient accepted")
+    malformed=deepcopy(accepted);malformed["messages"][0][0]["fibers"][0][1][0][0]=float(
+        malformed["messages"][0][0]["fibers"][0][1][0][0])
+    try:accepted_solver._validate_physical_factors(2,3,malformed,guard)
+    except ValueError:pass
+    else:raise AssertionError("non-integral physical coordinate accepted")
     axis=accepted_solver.axis
     ordinal=axis.index(2)*len(axis)+axis.index(3)
     running=unseal(accepted_solver.initial())

@@ -611,9 +611,25 @@ def anchor_guard_main():
         assert max(p.stat().st_size for p in Path(directory).glob("*.json"))<=512
         cp,branches,finished=cold.shared_page(w,None,guard,units=31)
         assert len(branches)==31 and not finished
+        radix_state=unseal(cp)
+        assert "prefix_refs" in radix_state and "prefixes" not in radix_state
+        assert len(radix_state["prefix_refs"])==1 and radix_state["prefix_refs"][0][1]==88
+        assert max(p.stat().st_size for p in Path(directory).glob("*.json"))<=512
+        forged_radix=deepcopy(radix_state)
+        forged_radix["prefix_refs"][0][1]+=1
+        try:new_translations().shared_page(w,seal(forged_radix),guard,units=1)
+        except ValueError:pass
+        else:raise AssertionError("re-sealed association radix reference accepted")
+        # A previous inline-prefix checkpoint is still accepted and migrated
+        # after its full materialized prefix is checked against the vector.
+        legacy_cursor=deepcopy(radix_state)
+        legacy_cursor["prefixes"]=[list(cold._vector_items(root,guard)) for root in radix_state["prefix_refs"]]
+        del legacy_cursor["prefix_refs"]
+        legacy_cursor=seal(legacy_cursor)
         resumed=new_translations()
-        cp,tail,finished=resumed.shared_page(w,cp,guard,units=100)
-        assert finished and len(branches+tail)==88
+        migrated,tail,finished=resumed.shared_page(w,legacy_cursor,guard,units=100)
+        assert finished and "prefix_refs" in unseal(migrated) and "prefixes" not in unseal(migrated)
+        assert len(branches+tail)==88
         assert branches+tail==list(resumed.shared_branches(legacy,guard))
         damaged=deepcopy(w);damaged["messages_refs"][0]["vector"][1]+=1
         try:new_translations()._validate_physical_factors(2,3,damaged,guard)

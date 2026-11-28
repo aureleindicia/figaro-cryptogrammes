@@ -1,0 +1,15 @@
+name: Historical ordinal thinning
+on:
+  push:
+    branches: [figaro-028-independent-witness-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/ordinal_thinning.py'
+      - '.github/workflows/figaro-028-thinning.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/ordinal_thinning.py

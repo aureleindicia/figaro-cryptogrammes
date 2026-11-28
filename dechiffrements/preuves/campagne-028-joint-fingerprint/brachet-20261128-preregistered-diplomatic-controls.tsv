@@ -1,0 +1,22 @@
+# Edition exacte: Brachet 1851 (Garnier), Google Books b6NAAAAAcAAJ; original folios physically inspected on 2026-11-28.
+# Source URLs: https://books.google.fr/books?id=b6NAAAAAcAAJ&pg=PA<page>
+# Code values 43292/43291/43288/43285 and 22259/22258/22255/22252 were preregistered before page 237/77 inspection in PREREGISTER-1886-JUL21-BRACHET-4KEYS-20261128.md.
+# Codes 16558/16557/16554/16551 and 12659/12658/12655/12652 were preregistered before page 39/38/6 inspection in PREREGISTER-1886-JUL31-REPEATED-38101-34202.md.
+# An incomplete stem or uncertain typography is not a full word; record exact printed type.
+key	cipher	printed_number	printed_entry	kind	page	image_bytes	image_sha256
+21543	64835	43292	Punch	noun	237	74564	c33fb172166ee5d563bcf70bb850efce02a9edb4f454a3947069b7f77a7e1f4b
+21544	64835	43291	Punaise	noun	237	74564	c33fb172166ee5d563bcf70bb850efce02a9edb4f454a3947069b7f77a7e1f4b
+21547	64835	43288	Pun-	prefix	237	74564	c33fb172166ee5d563bcf70bb850efce02a9edb4f454a3947069b7f77a7e1f4b
+21550	64835	43285	Pulvérisation	noun	237	74564	c33fb172166ee5d563bcf70bb850efce02a9edb4f454a3947069b7f77a7e1f4b
+21543	43802	22259	Culpabilité	noun	77	71234	732e3962427e8b9495a24bfde2fa3128bdd2965a4ed06daa752f62d8cfbfc2d6
+21544	43802	22258	Culotter	verb_infinitive	77	71234	732e3962427e8b9495a24bfde2fa3128bdd2965a4ed06daa752f62d8cfbfc2d6
+21547	43802	22255	Culot	noun	77	71234	732e3962427e8b9495a24bfde2fa3128bdd2965a4ed06daa752f62d8cfbfc2d6
+21550	43802	22252	Culée	noun	77	71234	732e3962427e8b9495a24bfde2fa3128bdd2965a4ed06daa752f62d8cfbfc2d6
+21543	38101	16558	Boutoir	noun	39	76582	9bdd4622b8f0e987f96db94d4f2604859078d3b472e6024628cba957f0003ffa
+21544	38101	16557	Boutisse	noun	38	80319	70519de6f275e8aec019a52281be9f937e6b6ac9c42476a66589a2e734f8724c
+21547	38101	16554	Boute-selle	noun	38	80319	70519de6f275e8aec019a52281be9f937e6b6ac9c42476a66589a2e734f8724c
+21550	38101	16551	Bouteille	noun	38	80319	70519de6f275e8aec019a52281be9f937e6b6ac9c42476a66589a2e734f8724c
+21543	34202	12659	Adverbial	adjective	6	76357	5e84669fb89c5e04ebe3d403d5ad0e2c96e8b619bfd6ec8ab7da313c45d78e43
+21544	34202	12658	Adverbe	noun	6	76357	5e84669fb89c5e04ebe3d403d5ad0e2c96e8b619bfd6ec8ab7da313c45d78e43
+21547	34202	12655	Adulatique (mer.)?	uncertain_word	6	76357	5e84669fb89c5e04ebe3d403d5ad0e2c96e8b619bfd6ec8ab7da313c45d78e43
+21550	34202	12652	Aduler	verb_infinitive	6	76357	5e84669fb89c5e04ebe3d403d5ad0e2c96e8b619bfd6ec8ab7da313c45d78e43

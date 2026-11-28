@@ -1,0 +1,21 @@
+name: MIX25l codec3 Python certification v3
+on:
+  push:
+    paths:
+      - "dechiffrements/preuves/mix25l-codec3-python-v3/**"
+      - ".github/workflows/mix25l-codec3-python-v3.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite-domain-certification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run independent finite-box, global-join and paging oracles
+        working-directory: dechiffrements/preuves/mix25l-codec3-python-v3
+        run: python -B run_tests.py

@@ -844,6 +844,7 @@ class EnumeratedUV(ResumableUV):
             self._terminal_verifying.discard(key)
 
     def _terminal_certificate_check(self,cp,guard):
+        key=digest(encode(cp))
         s=unseal(cp)
         if s.get("codec")!=3 or s.get("identity")!=self.identity or s.get("status") not in (
                 "exhaustive_in_box","impossible_in_box","truncated"):

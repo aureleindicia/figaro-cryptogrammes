@@ -1,0 +1,138 @@
+{
+  "all_rows_including_other_suffix": 55,
+  "limitations": "Hypothesis formed retrospectively by inspecting source rows; cutoff is a stress test, not blinded independent validation. Only literal first tokens from the V subset; anomalous prefixes are not silently corrected; no relation to plaintext AGO inside V/A16 is inferred.",
+  "material_exceptions": [
+    "18960915-V",
+    "18960930-V",
+    "18961003-V",
+    "18961004-V"
+  ],
+  "model": {
+    "Abo": "Tuesday",
+    "Aco": "Wednesday",
+    "Ado": "Thursday",
+    "Afo": "Friday",
+    "Ago": "Saturday",
+    "Ajo": "Sunday"
+  },
+  "results": {
+    "core_by_prefix": {
+      "Abo": 6,
+      "Aco": 6,
+      "Ado": 8,
+      "Afo": 8,
+      "Ago": 9,
+      "Ajo": 6
+    },
+    "early": {
+      "mismatched_ids": [],
+      "n": 35,
+      "weekday_matches": 35,
+      "weekday_mismatches": 0
+    },
+    "late": {
+      "mismatched_ids": [
+        "18960915-V",
+        "18960930-V",
+        "18961003-V",
+        "18961004-V"
+      ],
+      "n": 8,
+      "weekday_matches": 4,
+      "weekday_mismatches": 4
+    },
+    "overall": {
+      "mismatched_ids": [
+        "18960915-V",
+        "18960930-V",
+        "18961003-V",
+        "18961004-V"
+      ],
+      "n": 43,
+      "weekday_matches": 39,
+      "weekday_mismatches": 4
+    },
+    "transitions": {
+      "cycle_next_or_same_day": 38,
+      "exceptions": [
+        {
+          "delta_mod6": 5,
+          "following": "18960915-V",
+          "prior": "18960913-V",
+          "same_day": false
+        },
+        {
+          "delta_mod6": 3,
+          "following": "18960916-V",
+          "prior": "18960915-V",
+          "same_day": false
+        },
+        {
+          "delta_mod6": 3,
+          "following": "18960930-V",
+          "prior": "18960918-V",
+          "same_day": false
+        },
+        {
+          "delta_mod6": 2,
+          "following": "18961001-V",
+          "prior": "18960930-V",
+          "same_day": false
+        }
+      ],
+      "total": 42
+    },
+    "uncoded": [
+      {
+        "first": "Dribo",
+        "id": "18960804-V"
+      },
+      {
+        "first": "Dazo",
+        "id": "18960805-V"
+      },
+      {
+        "first": "Ako",
+        "id": "18960811b-V"
+      },
+      {
+        "first": "tjo",
+        "id": "18960920-V"
+      },
+      {
+        "first": "Bobi",
+        "id": "18960922-V"
+      },
+      {
+        "first": "Boci",
+        "id": "18960923-V"
+      },
+      {
+        "first": "Bofi",
+        "id": "18960926-V"
+      },
+      {
+        "first": "Boji",
+        "id": "18960927-V"
+      },
+      {
+        "first": "Larpo",
+        "id": "18961008-V"
+      },
+      {
+        "first": "larpo",
+        "id": "18961009-V"
+      },
+      {
+        "first": "Prie",
+        "id": "18961014-V"
+      }
+    ]
+  },
+  "rss_kib": 17992,
+  "source": "v-corps.tsv",
+  "source_bytes": 12965,
+  "source_sha256": "3466f9ad3e50ccf51780aee34e8e576bd776e72cb0e384be519b7c14e64d83b8",
+  "split": "1896-09-15",
+  "v_rows": 54
+}

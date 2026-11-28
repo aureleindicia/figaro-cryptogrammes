@@ -1,0 +1,152 @@
+{
+  "best_per_date": {
+    "18820402": {
+      "candidate_word_counts": [
+        1,
+        1,
+        3,
+        1,
+        1,
+        3,
+        1,
+        3,
+        0,
+        1,
+        1,
+        2
+      ],
+      "candidate_words": [
+        [
+          "TOUJOURS"
+        ],
+        [
+          "ET"
+        ],
+        [
+          "CE",
+          "JE",
+          "TE"
+        ],
+        [
+          "SERAI"
+        ],
+        [
+          "FIDELE"
+        ],
+        [
+          "CE",
+          "JE",
+          "TE"
+        ],
+        [
+          "PLEURE"
+        ],
+        [
+          "CE",
+          "JE",
+          "TE"
+        ],
+        [],
+        [
+          "PAS"
+        ],
+        [
+          "ON"
+        ],
+        [
+          "HOU",
+          "SOU"
+        ]
+      ],
+      "cipher": "INLINLNT EI IE TENAB EBCENE IE GNELNE IE OAB GAT NO TNL",
+      "coverage": 1,
+      "date": "18820402",
+      "encoded_long": 4,
+      "encoded_words": 11,
+      "excerpt_offset": 40,
+      "page": 3,
+      "plain_lexicon_words": 1,
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278157z",
+      "word_offset": 2
+    },
+    "18820407": {
+      "candidate_word_counts": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "candidate_words": [
+        [
+          "AS"
+        ],
+        [],
+        [
+          "ECRIRE",
+          "ETOILE"
+        ],
+        [
+          "JOUTE"
+        ],
+        [
+          "HUIT"
+        ],
+        [
+          "FLANCS",
+          "FRANCS"
+        ],
+        []
+      ],
+      "cipher": "AT MNOEV EINBNE INLIE TLBI ENAOIT NBSOC",
+      "coverage": 0.9696969696969697,
+      "date": "18820407",
+      "encoded_long": 4,
+      "encoded_words": 5,
+      "excerpt_offset": 239,
+      "page": 4,
+      "plain_lexicon_words": 0,
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278162d",
+      "word_offset": 0
+    }
+  },
+  "counts_by_date": {
+    "18820402": 94,
+    "18820407": 6
+  },
+  "eligible_windows": 482,
+  "hits": 100,
+  "known_control_hits": {
+    "18820402": 94,
+    "18820407": 6
+  },
+  "lexicon_sha256": "15a0ab63de23743e3071a25428b9dd715bcfbde9778f8bbeed9eb9417a314aa4",
+  "limits": "Only first 3000 OCR characters after Avis utiles in each of 30 issues; cannot exclude other locations, OCR misreadings, or other phrase-key variants. Threshold uses headwords and regular S, not all inflections. No independent plaintext or material witness until an actual image is checked.",
+  "negative_permutations": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "rss_kib": 63940,
+  "source_bytes": 96623,
+  "source_sha256": "dd17f6547da267a5ea166a2eac781ba9f748c9cc29e9c9b7ce66a8734c4fca64"
+}

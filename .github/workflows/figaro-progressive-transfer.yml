@@ -1,0 +1,13 @@
+name: Verify unique progressive key transfer
+on:
+  push:
+    branches: [figaro-progressive-keys-20261128]
+    paths:
+      - '.github/workflows/figaro-progressive-transfer.yml'
+      - 'dechiffrements/preuves/campagne-030-progressive-keys/verify_transfer.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-030-progressive-keys/verify_transfer.py

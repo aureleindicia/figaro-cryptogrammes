@@ -1,0 +1,234 @@
+{
+  "coverage_count": 5306,
+  "byyear": {
+    "1875": 364,
+    "1876": 360,
+    "1877": 362,
+    "1878": 361,
+    "1879": 364,
+    "1880": 366,
+    "1881": 365,
+    "1882": 365,
+    "1883": 215,
+    "1884": 1,
+    "1885": 227,
+    "1886": 84,
+    "1887": 25,
+    "1888": 3,
+    "1889": 90,
+    "1890": 358,
+    "1891": 101,
+    "1892": 97,
+    "1893": 190,
+    "1894": 278,
+    "1895": 365,
+    "1896": 365
+  },
+  "seconds": 486.548756637,
+  "limits": "OCR discovery only. No absence or witness confirmation from OCR alone.",
+  "hits": [
+    {
+      "date": "18790917",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2772209",
+      "page": 6,
+      "family": "LC15",
+      "context": "sera de retour mercredi soir.\nl. c. 15. — iiiim99smymgli7a3709fimos7mg93ptgm. e. h. ecriv. p. r. meaux, a j. p. irai v. j. et vendredi. r19.s7ig3gr5i5 nfnpr7cn(ic5817bmr5oil3 bg0d7bgrsn5d e. 17. — votre annonce coutera 3",
+      "decoded": [
+        "ggggettbemenhgiqaist?gesbientadone",
+        "bignanfmgm",
+        "z?zdfi?z",
+        "g?mp?igefmsgha",
+        "gnsuignfbzmu"
+      ]
+    },
+    {
+      "date": "18790924",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k277227z",
+      "page": 6,
+      "family": "LC15",
+      "context": "ol. fig. 21 et v. ? toutmort! l. c. 15. smg70?m99mohtgot2mg95370s7mg93pt6m.\ng. y. 7-n'ecr. pas. ne s. p. jet'att. vend., dei a 5 h. pour m.un terme a_t. do deceptions. je v. ecria-p. r: fernand attend toujours. — m. d.\nr",
+      "decoded": [
+        "benis",
+        "ettesconsolentmaisbientadore"
+      ]
+    },
+    {
+      "date": "18791007",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2772400",
+      "page": 3,
+      "family": "LC15",
+      "context": "ars des eaux le 15 en vov. r. l.\nc. 15. gmhd2uiu96momqad70m0g378dmh676m537 « 0s7mg8m5mgd8367093pt6ms37iimdgm096709iny.\nr ,l ,tnuni, dvsnnv, aabv, rsbphilv.vta, icrvo.silosgil.\nrenseignements viennent d'arriver a paris le",
+      "decoded": [
+        "neculjgjtresexquisesnaipuecriremai",
+        "sbienpemenuparistadorebaiggeunestristgzm"
+      ]
+    },
+    {
+      "date": "18800828",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k277571b",
+      "page": 4,
+      "family": "LC15",
+      "context": ", d'indiscret. . mci. t. a t.\nl. c. 15. 96709m 5 i o3p9iu5spmog i5y9mgs37.\nrenseignements\nal'ecolo speciale d'architecture est ouverte, la liste d'inscription ~ des candidats a l'admission pour l'annee 1880-1881, session",
+      "decoded": [
+        "triste",
+        "sadtgjmbdesn",
+        "gmmtenbai"
+      ]
+    },
+    {
+      "date": "18800919",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k277593s",
+      "page": 3,
+      "family": "LC15",
+      "context": "1877. 1880. toujours a toi. , l. c. 15.— 83692dgph637bg83omh693p5sys.\nrenseignements\nie ministre de; la guerre.vienf-de decider que les candidats- ayant obtenu quatre cents points, aux epreuves ecrites du volontariat, ser",
+      "decoded": [
+        "partlundcraignpasecrtadmbmb"
+      ]
+    },
+    {
+      "date": "18801003",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k277607h",
+      "page": 3,
+      "family": "LC15",
+      "context": "ns.-n'ecrivez pas/apres le 6. l.c. 15. ym6h2my3y73pt06mg962dgp8365sy3. renseignements • - . ' le journal « la mode francaise » au moment du changement de baison, nous pen sons otre agreables a. nos lectrices, en leur re",
+      "decoded": [
+        "merclemamiadosrentrlundparmbma"
+      ]
+    },
+    {
+      "date": "18801010",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k277614q",
+      "page": 3,
+      "family": "LC15",
+      "context": "rcmember. c. p. ing. ecrivez.\nl. c.15.— 6m58365ssy32i'o5ioyssgmgp93p9iu.\nrenseignements ( ■cjucces du joue.—c'est le 15 octobre qu'expire $ le delai, fixe par le journal des meres, pour la delivrance do la charmante prim",
+      "decoded": [
+        "remparmbbmalg",
+        "smgsmbbnendtadtgj"
+      ]
+    },
+    {
+      "date": "18801019",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k277623p",
+      "page": 4,
+      "family": "LC15",
+      "context": " on surv. y: prev. de t. y's. l.c.15.mghpl92tgbomy93p4i6mli2{k}99 5 sys. hbn0eignement8 le journal l a science pour tous va entrer dans sa vingt-sixieme annee.c'est un organe illus tre qui met a la portee de tous, les",
+      "decoded": [
+        "encdhtlongsemtadfgrehgl",
+        "cgzs?gnz?e?zop"
+      ]
+    },
+    {
+      "date": "18810424",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2778116",
+      "page": 3,
+      "family": "LC15",
+      "context": "aller l. fall. e- merci p. f. l. c. 15.9 i u o i 4 4h m8 y 7 im o 98 2 d g p pm6t£93pys. g,612,121d7,j7601 2,85371dn8, n780u 1 n 2,75 6h. renseignements\ni a pate des frelats guerit prompfement en- ••|i gelures et erevas",
+      "decoded": [
+        "tadmb",
+        "?l?ui",
+        "?irs?",
+        "pmai?uzp",
+        "zipsj"
+      ]
+    },
+    {
+      "date": "18810816",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2779274",
+      "page": 4,
+      "family": "LC15",
+      "context": "s avoir chez les amis. egoil, l. c. 15. — r i an vm g i tmr v4 w3 tr t i u ik; ao.\ntoe. — tres inq. sil. b. malh. ne p. q. a v. p. t. k2v0 ihzi9m 43£0m 74 79qx. vmb30m7 6487m07. 47.\neensei3nembkt3\necole centrale. — l'eco",
+      "decoded": [
+        "gc?gte",
+        "?egasei",
+        "rfpiesi",
+        "??zb?gaz?eg?oa"
+      ]
+    },
+    {
+      "date": "18810830",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k277942x",
+      "page": 4,
+      "family": "LC15",
+      "context": "tout bien. re ntre le 10 &-p. l. c. 15. — tigik? etmrec2pcivgliwia ; ac9vo. deplacements et' villegiatures le baron do senarmont, a compiegne ; la com tesse xle-luppe, an chateau de la grange; le prince paul-alexandrovit",
+      "decoded": [
+        "?oef??ld?g?nhg?gq",
+        "q?t?s"
+      ]
+    },
+    {
+      "date": "18811009",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2779829",
+      "page": 3,
+      "family": "LC15",
+      "context": "5 d. 20038 et 26010 p. 32270. lc 15. antddint?etmrer9e2eivletize9otr9vt. deplacements mme de kakoschkine, a tenise ; le vicomte-de saporta, mme ysarn de capdeville, a royat. de retour a paris : la comtesse de jacquemo",
+      "decoded": [
+        "?oef?ft?l?g?h?og??tsoft?o"
+      ]
+    },
+    {
+      "date": "18811018",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2779918",
+      "page": 4,
+      "family": "LC15",
+      "context": ". adr . ou rendez-v. & r x 5. lc15. \\v2o714t9b8eiv9otw4pasudc7btnte9vo. renseignements\nla banque franco-egyptienne a 1,200 fr. — le developpement et la, prosperite de cette institution. —■ la hausse certaine de ses a",
+      "decoded": [
+        "?lsi?fotgp?g?tso?fdqbju?igozo?t?s"
+      ]
+    },
+    {
+      "date": "18820702",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k278250m",
+      "page": 4,
+      "family": "LC15",
+      "context": ". veux-tu. tjr. aff. b. b. 8. l.c.15.— 5uad liutdtync8wyremdwytwia6ivste3w3t. j enny demande a henriette son adresse. verdure. ohl bonne surprise,bien heur.de votye lett. renseignements ne demandez qu'a la parf. ninon, ",
+      "decoded": [
+        "hgjouomz?p?mf?eu?mo?gqrg?bo?a?ao"
+      ]
+    },
+    {
+      "date": "18870418",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k280003f",
+      "page": 4,
+      "family": "AVRIL",
+      "context": " depart jeudi seulement toutes amities. avril.— les jours 19. 12. 12. 4. 22. ~ a louer a paris g* choix app ls pviv. meub. boyd, 1', r. castiglione. g 4 choix d'app ts meub;priv.regio,56,b''haussmann\ncite d'antin, 14 chambres ",
+      "numeric_tokens": [
+        "19",
+        "12",
+        "12",
+        "4",
+        "22",
+        "1"
+      ],
+      "known_date": true
+    },
+    {
+      "date": "18901007",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2812710",
+      "page": 4,
+      "family": "AVRIL",
+      "context": " in teressant. ecrivez figaro, t. u. m. avril. 13.-3. 5. 1. 22. de. 16. 3. 4. 12. b4, merc. p r ch. pens. t'est ta gar. foi. esp.lux ml. evil1 serai paris'dimanche; avez lettre poste. vau recu lettres merc i pars 12. c21.\\\\'z s",
+      "numeric_tokens": [
+        "13",
+        "3",
+        "5",
+        "1",
+        "22",
+        "16",
+        "3",
+        "4",
+        "12"
+      ],
+      "known_date": true
+    },
+    {
+      "date": "18911211",
+      "source": "http://gallica.bnf.fr/ark:/12148/bpt6k2817048",
+      "page": 4,
+      "family": "LC15",
+      "context": " r srl ench.,ch.des not.paris,lc 15decem.l891. 8' adr.a m c g. b ertrand ,hot.,chaussee-d'aritin,60. s3 i dqa1v r. oberkampf, 90. g\"- 335 m env. cred. !i! ^elillil fonc. rev. br. 19,215'.m.ap.250,000 fr. a al)j r s ",
+      "decoded": [
+        "uxq??"
+      ]
+    }
+  ]
+}

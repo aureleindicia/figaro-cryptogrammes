@@ -1,0 +1,3749 @@
+{
+  "books": 69,
+  "tokens": 5809503,
+  "source_sha256": "12a719d53c4f8ebd2453d08d0437c80df87983781f43fd986f5d73da80704895",
+  "templates": {
+    "18860730": "j s f d v e j l d c j d",
+    "18870303": "j v p p a v s v e m p c",
+    "18870331": "SOUVENIR j v e u b d a",
+    "18870418": "LES JOURS s l l d v",
+    "18870519": "m p e t a v",
+    "18870805": "SOUVENIR m v n EST p h l d v",
+    "18871212": "m m c JE v c t c d b",
+    "18880127": "m p VOTRE a l d p v c v a",
+    "18880212": "t e j a c j a v d a t",
+    "18880415": "t e m s p a c EN m",
+    "18880828": "t e l p a d f",
+    "18890409": "c a t s ME s p",
+    "18890510": "j t s r DE t",
+    "18890726": "t ES c e i t s i RETOUR p",
+    "18891120": "m c m m c EST t a t",
+    "18901007": "m c e a v DE p c d l",
+    "18910729": "m b A m n d m d m c",
+    "18910805": "r m t p n a t a",
+    "18920410": "t s NE m q j",
+    "18921025": "j c QUE t n m a p",
+    "18930101": "m c e t A t"
+  },
+  "results": {
+    "18860730": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "je suis force de vivre et je lui disais combien je dormis",
+            "score": -42.77920508865538
+          },
+          {
+            "text": "je suis fou de violette et je lui disais combien je dormis",
+            "score": -43.21591146094668
+          },
+          {
+            "text": "je suis force de vivre et je lui donnai cette jeune dame",
+            "score": -43.23226476645244
+          },
+          {
+            "text": "je suis force de vous et je lui disais combien je dormis",
+            "score": -43.24507456168445
+          },
+          {
+            "text": "je suis force de volonte et je lui disais combien je dormis",
+            "score": -43.26451252796134
+          },
+          {
+            "text": "je suis force de vivre et je lui disais combien je desire",
+            "score": -43.56161485876003
+          },
+          {
+            "text": "je suis fachee de voir et je lui disais combien je dormis",
+            "score": -43.58179442083462
+          },
+          {
+            "text": "je suis fou de violette et je lui donnai cette jeune dame",
+            "score": -43.668971138743736
+          },
+          {
+            "text": "je suis fiere de vous et je lui disais combien je dormis",
+            "score": -43.68434502544716
+          },
+          {
+            "text": "je suis fache de veiller et je lui disais combien je dormis",
+            "score": -43.70569937418788
+          },
+          {
+            "text": "je suis fier de vous et je lui disais combien je dormis",
+            "score": -43.867027483465385
+          },
+          {
+            "text": "je suis fache de voir et je lui disais combien je dormis",
+            "score": -43.872911014190706
+          },
+          {
+            "text": "je suis force de vivre et je lui disais cependant je dois",
+            "score": -43.93148025973251
+          },
+          {
+            "text": "je suis fou de violette et je lui disais combien je desire",
+            "score": -43.99832123105133
+          },
+          {
+            "text": "je suis force de vous et je lui disais combien je desire",
+            "score": -44.0274843317891
+          },
+          {
+            "text": "je suis force de volonte et je lui disais combien je desire",
+            "score": -44.04692229806599
+          },
+          {
+            "text": "je suis fache de vous et je lui disais combien je dormis",
+            "score": -44.09379278909392
+          },
+          {
+            "text": "je suis fou de visionnaire et je lui disais combien je dormis",
+            "score": -44.18473792290942
+          },
+          {
+            "text": "je suis force de vie et je lui disais combien je dormis",
+            "score": -44.297492246723664
+          },
+          {
+            "text": "je suis folle de vous et je lui disais combien je dormis",
+            "score": -44.334061402987885
+          }
+        ],
+        "25": [
+          {
+            "text": "je suis force de vivre et je lui disais combien je desire",
+            "score": -43.899041181610094
+          },
+          {
+            "text": "je suis force de vivre et je lui donnai cette jeune dame",
+            "score": -43.9012242928853
+          },
+          {
+            "text": "je suis force de vivre et je lui disais combien je dormis",
+            "score": -44.02201223742733
+          },
+          {
+            "text": "je suis force de vous et je lui disais combien je desire",
+            "score": -44.26725557844578
+          },
+          {
+            "text": "je suis force de vous et je lui donnai cette jeune dame",
+            "score": -44.269438689720985
+          },
+          {
+            "text": "je suis force de vous et je lui disais combien je dormis",
+            "score": -44.390226634263016
+          },
+          {
+            "text": "je suis force de volonte et je lui disais combien je desire",
+            "score": -44.40079831407929
+          },
+          {
+            "text": "je suis fou de violette et je lui disais combien je desire",
+            "score": -44.48540425016177
+          },
+          {
+            "text": "je suis force de volonte et je lui disais combien je dormis",
+            "score": -44.52376936989653
+          },
+          {
+            "text": "je suis force de vivre et je lui disais cependant je dois",
+            "score": -44.57583607949061
+          },
+          {
+            "text": "je suis fou de violette et je lui disais combien je dormis",
+            "score": -44.60837530597901
+          },
+          {
+            "text": "je suis fachee de voir et je lui disais combien je desire",
+            "score": -44.752403950161415
+          },
+          {
+            "text": "je suis fache de voir et je lui disais combien je desire",
+            "score": -44.817645125374575
+          },
+          {
+            "text": "je suis force de vivre et je lui disais combien je desirerais",
+            "score": -44.82372045481143
+          },
+          {
+            "text": "je suis force de vivre et je lui dirai ce jeune drole",
+            "score": -44.83019993773523
+          },
+          {
+            "text": "je suis fachee de voir et je lui disais combien je dormis",
+            "score": -44.875375005978654
+          },
+          {
+            "text": "je suis fier de vous et je lui disais combien je desire",
+            "score": -44.930933910740926
+          },
+          {
+            "text": "je suis fache de voir et je lui disais combien je dormis",
+            "score": -44.940616181191814
+          },
+          {
+            "text": "je suis force de vous et je lui disais cependant je dois",
+            "score": -44.94405047632629
+          },
+          {
+            "text": "je suis fiere de vous et je lui disais combien je desire",
+            "score": -44.9651793401452
+          }
+        ]
+      },
+      "candidates": {
+        "je suis fou de vous et je le dis chaque jour davantage": {
+          "scores": {
+            "8": -54.14045009319661,
+            "25": -52.343486910684874
+          },
+          "attested": 0
+        },
+        "je suis folle de vous et je le dis chaque jour davantage": {
+          "scores": {
+            "8": -53.484476650451064,
+            "25": -51.98755736704998
+          },
+          "attested": 0
+        },
+        "je suis fier de vous et je le dis chaque jour davantage": {
+          "scores": {
+            "8": -53.01744273092856,
+            "25": -51.273071358891336
+          },
+          "attested": 0
+        }
+      }
+    },
+    "18870303": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "je vais prier pour aller voir si vous etes mort pour carthage",
+            "score": -41.372360466933316
+          },
+          {
+            "text": "je vais porter plainte a vous si vous etes mort pour carthage",
+            "score": -41.5670327907598
+          },
+          {
+            "text": "je vais partir pour aller voir si vous etes mort pour carthage",
+            "score": -41.68796809747297
+          },
+          {
+            "text": "je vous parle pas a vous si vous etes mort pour carthage",
+            "score": -42.063837318810876
+          },
+          {
+            "text": "je veux partir pour aller voir si vous etes mort pour carthage",
+            "score": -42.27496603119666
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait moins parfait contentement",
+            "score": -42.47316867545935
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait masque pareil cas",
+            "score": -42.62098563839622
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait moins parfait coquin",
+            "score": -42.62958793498241
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait moins parfait contentement",
+            "score": -42.788776305999
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait masque par consequent",
+            "score": -42.856466299009824
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait masque par coeur",
+            "score": -42.85878068148307
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait masque pareil cas",
+            "score": -42.93659326893587
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait moins parfait coquin",
+            "score": -42.94519556552206
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait moins profonde connaissance",
+            "score": -43.017283209163814
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait mouille pour cela",
+            "score": -43.131080581459194
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait masque par consequent",
+            "score": -43.172073929549484
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait masque pour cela",
+            "score": -43.2275713096458
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait moins profonde connaissance",
+            "score": -43.33289083970347
+          },
+          {
+            "text": "je veux partir pour aller voir son visage etait moins parfait contentement",
+            "score": -43.375774239722695
+          },
+          {
+            "text": "je veux prendre part a vos souvenirs vont en mission pour cadeau",
+            "score": -43.39828550981651
+          }
+        ],
+        "25": [
+          {
+            "text": "je vais prier pour aller voir si vous etes mort pour carthage",
+            "score": -42.736742604505146
+          },
+          {
+            "text": "je vais partir pour aller voir si vous etes mort pour carthage",
+            "score": -42.88010989111037
+          },
+          {
+            "text": "je vous prie pas a vous si vous etes mort pour carthage",
+            "score": -43.092031158893995
+          },
+          {
+            "text": "je vous parle pas a vous si vous etes mort pour carthage",
+            "score": -43.173963225881074
+          },
+          {
+            "text": "je veux partir pour aller voir si vous etes mort pour carthage",
+            "score": -43.26275627073899
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait masque pareil cas",
+            "score": -43.7027534765473
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait masque pour cela",
+            "score": -43.783782564368806
+          },
+          {
+            "text": "je vais prier pour aller voir si vous etiez ma pauvre clemence",
+            "score": -43.78634939139154
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait moins parfait contentement",
+            "score": -43.79644042036161
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait moins profonde connaissance",
+            "score": -43.85719041955275
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait moins parfait coquin",
+            "score": -43.8732380029727
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait masque pour cela",
+            "score": -43.92714985097403
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait moins parfait contentement",
+            "score": -43.93980770696684
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait mouille pour cela",
+            "score": -43.95805476364828
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait moins profonde connaissance",
+            "score": -44.00055770615798
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait moins parfait coquin",
+            "score": -44.016605289577925
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait moins pour comprendre",
+            "score": -44.214809580254766
+          },
+          {
+            "text": "je vais prier pour aller voir son visage etait masque par consequent",
+            "score": -44.25702910625899
+          },
+          {
+            "text": "je vais prier pour aller voir si vous etes mon pauvre cher",
+            "score": -44.38347832386226
+          },
+          {
+            "text": "je vais partir pour aller voir son visage etait masque par consequent",
+            "score": -44.40039639286422
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18870331": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "souvenir je vais envoyer une balle d arquebuse",
+            "score": -39.29702500940498
+          },
+          {
+            "text": "souvenir je vous envoie un bouquet d arbres",
+            "score": -39.49471206433173
+          },
+          {
+            "text": "souvenir je vais envoyer un baiser d amour",
+            "score": -39.56661670377266
+          },
+          {
+            "text": "souvenir je voudrais envoyer une balle d arquebuse",
+            "score": -40.21694694946677
+          },
+          {
+            "text": "souvenir je voudrais etre un blondinet dit ambroise",
+            "score": -40.2900133284072
+          },
+          {
+            "text": "souvenir je voudrais envoyer un baiser d amour",
+            "score": -40.48653864383444
+          },
+          {
+            "text": "souvenir je voudrais etre un blanc d argent",
+            "score": -40.96608922384057
+          },
+          {
+            "text": "souvenir je viens envoye un baiser d amour",
+            "score": -41.02336358166611
+          },
+          {
+            "text": "souvenir je voudrais etre un blanc d autrefois",
+            "score": -41.0855738621821
+          },
+          {
+            "text": "souvenir je voudrais etre un bienfait d arsene",
+            "score": -41.172765421526634
+          },
+          {
+            "text": "souvenir je voudrais etre un bourgeois d anstatt",
+            "score": -41.19957883862704
+          },
+          {
+            "text": "souvenir je veux etre un blondinet dit ambroise",
+            "score": -41.2128407538853
+          },
+          {
+            "text": "souvenir je voudrais etre un bonheur d autrui",
+            "score": -41.37500905653232
+          },
+          {
+            "text": "souvenir je vais envoyer un baiser d adieu",
+            "score": -41.38117765363789
+          },
+          {
+            "text": "souvenir je vous envoyer une balle d arquebuse",
+            "score": -41.738009593801735
+          },
+          {
+            "text": "souvenir je vais envoyer un baiser d amant",
+            "score": -41.87919908129405
+          },
+          {
+            "text": "souvenir je veux etre un blanc d argent",
+            "score": -41.88891664931868
+          },
+          {
+            "text": "souvenir je veux etre un blanc d autrefois",
+            "score": -42.00840128766021
+          },
+          {
+            "text": "souvenir je veux etre un bienfait d arsene",
+            "score": -42.095592847004745
+          },
+          {
+            "text": "souvenir je veux etre un bourgeois d anstatt",
+            "score": -42.12240626410515
+          }
+        ],
+        "25": [
+          {
+            "text": "souvenir je vous envoie un bouquet d arbres",
+            "score": -39.52827616998407
+          },
+          {
+            "text": "souvenir je vais envoyer un baiser d amour",
+            "score": -39.964224709134456
+          },
+          {
+            "text": "souvenir je vais envoyer une balle d arquebuse",
+            "score": -40.88409787210581
+          },
+          {
+            "text": "souvenir je voudrais envoyer un baiser d amour",
+            "score": -41.161646754215816
+          },
+          {
+            "text": "souvenir je voudrais etre un bonheur d autrui",
+            "score": -41.210220816855646
+          },
+          {
+            "text": "souvenir je voudrais etre un blanc d argent",
+            "score": -41.613684489475304
+          },
+          {
+            "text": "souvenir je vais envoyer un baiser d adieu",
+            "score": -41.74042724145791
+          },
+          {
+            "text": "souvenir je veux etre un bonheur d autrui",
+            "score": -41.81089165986226
+          },
+          {
+            "text": "souvenir je voudrais etre un blanc d autrefois",
+            "score": -41.82707391359208
+          },
+          {
+            "text": "souvenir je vais envoyer un baiser d amant",
+            "score": -42.061119573533176
+          },
+          {
+            "text": "souvenir je voudrais envoyer une balle d arquebuse",
+            "score": -42.08151991718718
+          },
+          {
+            "text": "souvenir je voudrais etre un bienfait d arsene",
+            "score": -42.21162731707145
+          },
+          {
+            "text": "souvenir je veux etre un blanc d argent",
+            "score": -42.214355332481915
+          },
+          {
+            "text": "souvenir je vous enverrai une boite d argent",
+            "score": -42.393502881751886
+          },
+          {
+            "text": "souvenir je veux etre un blanc d autrefois",
+            "score": -42.42774475659869
+          },
+          {
+            "text": "souvenir je vais envoyer une balle d argent",
+            "score": -42.516898317700466
+          },
+          {
+            "text": "souvenir je voudrais etre un bourgeois d anstatt",
+            "score": -42.628833360018255
+          },
+          {
+            "text": "souvenir je voudrais etre un blondinet dit ambroise",
+            "score": -42.65249216151344
+          },
+          {
+            "text": "souvenir je vous envoie un bouquet d avant",
+            "score": -42.66208549838839
+          },
+          {
+            "text": "souvenir je vais envoyer une balle d amour",
+            "score": -42.6691870029989
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18870418": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "les jours sous le lit du voyageur",
+            "score": -28.211457306846302
+          },
+          {
+            "text": "les jours sur le lit du voyageur",
+            "score": -28.454277301231148
+          },
+          {
+            "text": "les jours sous le lit de verite",
+            "score": -28.556700854346353
+          },
+          {
+            "text": "les jours sur le lit de verite",
+            "score": -28.7995208487312
+          },
+          {
+            "text": "les jours suivants la liberte de vous",
+            "score": -28.945957601186226
+          },
+          {
+            "text": "les jours sous la lueur de verite",
+            "score": -29.24341434427222
+          },
+          {
+            "text": "les jours sous le lit du vicomte",
+            "score": -29.262409310903063
+          },
+          {
+            "text": "les jours sur le lac de verdure",
+            "score": -29.416137429483104
+          },
+          {
+            "text": "les jours suivants la lueur de verite",
+            "score": -29.493143437527355
+          },
+          {
+            "text": "les jours suivants la lettre de vitalis",
+            "score": -29.503906189025653
+          },
+          {
+            "text": "les jours sur le lit du vicomte",
+            "score": -29.50522930528791
+          },
+          {
+            "text": "les jours sous le lit de velours",
+            "score": -29.551081442375313
+          },
+          {
+            "text": "les jours suivants la lettre de victor",
+            "score": -29.757010959657894
+          },
+          {
+            "text": "les jours sur le lieu de vous",
+            "score": -29.789800805219947
+          },
+          {
+            "text": "les jours sur le lit de velours",
+            "score": -29.79390143676016
+          },
+          {
+            "text": "les jours sous le lit de vapeurs",
+            "score": -30.369306276653948
+          },
+          {
+            "text": "les jours suivants la langue de vipere",
+            "score": -30.43309568462814
+          },
+          {
+            "text": "les jours sur le lit de vapeurs",
+            "score": -30.612126271038793
+          },
+          {
+            "text": "les jours sur la lettre de vitalis",
+            "score": -30.653397926212854
+          },
+          {
+            "text": "les jours sous le long du voyage",
+            "score": -30.676844092048526
+          }
+        ],
+        "25": [
+          {
+            "text": "les jours sur le lit de verite",
+            "score": -28.888928139505378
+          },
+          {
+            "text": "les jours sous le lit de verite",
+            "score": -28.919269764305863
+          },
+          {
+            "text": "les jours sur le lit du voyageur",
+            "score": -29.062161237731054
+          },
+          {
+            "text": "les jours sous le lit du voyageur",
+            "score": -29.09250286253154
+          },
+          {
+            "text": "les jours suivants la liberte de vous",
+            "score": -29.11759055737097
+          },
+          {
+            "text": "les jours sous la lueur de verite",
+            "score": -29.23675102549637
+          },
+          {
+            "text": "les jours sur le lieu de vous",
+            "score": -29.629130090827175
+          },
+          {
+            "text": "les jours suivants la lettre de vitalis",
+            "score": -29.754355650825133
+          },
+          {
+            "text": "les jours suivants la lueur de verite",
+            "score": -29.76488125145575
+          },
+          {
+            "text": "les jours sur le lit de velours",
+            "score": -29.83812060482497
+          },
+          {
+            "text": "les jours sous le lit de velours",
+            "score": -29.868462229625454
+          },
+          {
+            "text": "les jours sur le lit du vicomte",
+            "score": -29.879984507835193
+          },
+          {
+            "text": "les jours sur le lac de verdure",
+            "score": -29.896011002251687
+          },
+          {
+            "text": "les jours sous le lit du vicomte",
+            "score": -29.910326132635678
+          },
+          {
+            "text": "les jours suivants la lettre de victor",
+            "score": -29.937641213132967
+          },
+          {
+            "text": "les jours sur la lisiere du village",
+            "score": -30.160711783338623
+          },
+          {
+            "text": "les jours sur la lisiere de vous",
+            "score": -30.437451074105272
+          },
+          {
+            "text": "les jours suivants la lettre de vous",
+            "score": -30.621010038593294
+          },
+          {
+            "text": "les jours sous la lampe du vestibule",
+            "score": -30.70010206671616
+          },
+          {
+            "text": "les jours suivants la lecture des vers",
+            "score": -30.765948130627997
+          }
+        ]
+      },
+      "candidates": {
+        "les jours sont longs loin de vous": {
+          "scores": {
+            "8": -42.572898890151436,
+            "25": -41.15044854408361
+          },
+          "attested": 0
+        },
+        "les jours sont lents loin de vous": {
+          "scores": {
+            "8": -40.76380588982773,
+            "25": -39.532725922698695
+          },
+          "attested": 0
+        }
+      }
+    },
+    "18870519": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "mais plus elle tardait a venir",
+            "score": -22.15105776978157
+          },
+          {
+            "text": "mon pere et tu as vu",
+            "score": -22.55391880741276
+          },
+          {
+            "text": "ma pauvre enfant tu as vu",
+            "score": -23.470944022272917
+          },
+          {
+            "text": "mon pere est tres aimable veuve",
+            "score": -23.54538540250078
+          },
+          {
+            "text": "mais puisqu elle touche a valroux",
+            "score": -23.664032569904304
+          },
+          {
+            "text": "mon pauvre enfant tu as vu",
+            "score": -23.888604075098783
+          },
+          {
+            "text": "mme plinchard etait tombee avec vous",
+            "score": -24.13473330766494
+          },
+          {
+            "text": "mon pere et tu as voulu",
+            "score": -24.309757501860705
+          },
+          {
+            "text": "mon pere et tu auras vu",
+            "score": -24.329924674754434
+          },
+          {
+            "text": "mais pour en tirer avec vous",
+            "score": -24.602161969791094
+          },
+          {
+            "text": "mais peut etre tout a vous",
+            "score": -24.663318347591787
+          },
+          {
+            "text": "mais peut etre trop a venir",
+            "score": -24.738321446774766
+          },
+          {
+            "text": "mon pere et tu as vole",
+            "score": -24.794316910613087
+          },
+          {
+            "text": "ma pauvre enfant tu auras vu",
+            "score": -24.853444174459987
+          },
+          {
+            "text": "ma pauvre edmee tu as vu",
+            "score": -24.855593635120545
+          },
+          {
+            "text": "mais peut etre trouverez a vous",
+            "score": -24.899283274543677
+          },
+          {
+            "text": "mais pour etre tout a vous",
+            "score": -25.082627745985974
+          },
+          {
+            "text": "ma pauvre enfant tu aurais vu",
+            "score": -25.093004464388287
+          },
+          {
+            "text": "mme plinchard etait tombee a vous",
+            "score": -25.127414276261877
+          },
+          {
+            "text": "mais pour etre touche a valroux",
+            "score": -25.15241394154499
+          }
+        ],
+        "25": [
+          {
+            "text": "mon pere et tu as vu",
+            "score": -22.68841141679744
+          },
+          {
+            "text": "mais plus elle tardait a venir",
+            "score": -23.591001920961798
+          },
+          {
+            "text": "ma pauvre enfant tu as vu",
+            "score": -23.784155287684534
+          },
+          {
+            "text": "mon pere et tu auras vu",
+            "score": -24.078529507074844
+          },
+          {
+            "text": "mon pauvre enfant tu as vu",
+            "score": -24.176738948950653
+          },
+          {
+            "text": "mon pere et tu as voulu",
+            "score": -24.300396410927945
+          },
+          {
+            "text": "mon pere est tres aimable veuve",
+            "score": -24.41653974174674
+          },
+          {
+            "text": "mais puisqu elle touche a valroux",
+            "score": -24.541429266288034
+          },
+          {
+            "text": "mon pere et tu as vole",
+            "score": -24.65240523620604
+          },
+          {
+            "text": "mais pour en tirer avec vous",
+            "score": -24.682538687447348
+          },
+          {
+            "text": "mais peut etre tout a vous",
+            "score": -24.882172585129126
+          },
+          {
+            "text": "mme plinchard etait tombee avec vous",
+            "score": -25.026437125954846
+          },
+          {
+            "text": "ma pauvre enfant tu auras vu",
+            "score": -25.03662838624329
+          },
+          {
+            "text": "mais pour en trouver a vivre",
+            "score": -25.10484949081497
+          },
+          {
+            "text": "mais pour en trouver a volonte",
+            "score": -25.145668183657175
+          },
+          {
+            "text": "mais peut etre trop a venir",
+            "score": -25.223819402814012
+          },
+          {
+            "text": "mon pere et tout a vous",
+            "score": -25.23163585708425
+          },
+          {
+            "text": "mais pour etre tout a vous",
+            "score": -25.246198879229304
+          },
+          {
+            "text": "mon pere et tu as vendu",
+            "score": -25.27959470819108
+          },
+          {
+            "text": "mon pere est tombe a vous",
+            "score": -25.35110141974959
+          }
+        ]
+      },
+      "candidates": {
+        "ma pensee est toute a vous": {
+          "scores": {
+            "8": -38.03180956655774,
+            "25": -35.943150027606315
+          },
+          "attested": 0
+        },
+        "mon passe est tout a vous": {
+          "scores": {
+            "8": -31.434252128492087,
+            "25": -31.47302797321666
+          },
+          "attested": 0
+        }
+      }
+    },
+    "18870805": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "souvenir ma vie n est pas huit lieues de valognes",
+            "score": -49.00782973492112
+          },
+          {
+            "text": "souvenir ma vie n est pas huit lieues de vous",
+            "score": -49.61324096946587
+          },
+          {
+            "text": "souvenir ma volonte n est pas huit lieues de valognes",
+            "score": -49.63273470254579
+          },
+          {
+            "text": "souvenir ma vie n est point habituee la dame voilee",
+            "score": -49.77236980322469
+          },
+          {
+            "text": "souvenir ma vie n est pas habitue louis de vous",
+            "score": -49.9958655232182
+          },
+          {
+            "text": "souvenir ma volonte n est pas huit lieues de vous",
+            "score": -50.23814593709054
+          },
+          {
+            "text": "souvenir ma vie n est point heureuse la dame voilee",
+            "score": -50.32563539575783
+          },
+          {
+            "text": "souvenir ma volonte n est point habituee la dame voilee",
+            "score": -50.397274770849364
+          },
+          {
+            "text": "souvenir ma vie n est pas heureux lui dit victor",
+            "score": -50.47467247133543
+          },
+          {
+            "text": "souvenir ma volonte n est pas habitue louis de vous",
+            "score": -50.62077049084287
+          },
+          {
+            "text": "souvenir ma vie n est pas heureux lui demanda veronique",
+            "score": -50.66490062990654
+          },
+          {
+            "text": "souvenir ma vie n est pas heureux lui dit vivement",
+            "score": -51.084101010263865
+          },
+          {
+            "text": "souvenir ma volonte n est pas heureux lui dit victor",
+            "score": -51.099577438960104
+          },
+          {
+            "text": "souvenir ma vie n est paul harmant le du village",
+            "score": -51.12087690990682
+          },
+          {
+            "text": "souvenir ma vie n est pas hors ligne des voiles",
+            "score": -51.21020704323104
+          },
+          {
+            "text": "souvenir ma volonte n est pas heureux lui demanda veronique",
+            "score": -51.28980559753121
+          },
+          {
+            "text": "souvenir ma vie n est point habituee la derniere voiture",
+            "score": -51.29683840944527
+          },
+          {
+            "text": "souvenir me voir n est pas habitue louis de vous",
+            "score": -51.412479470346895
+          },
+          {
+            "text": "souvenir ma vie n est point habituee la derniere visite",
+            "score": -51.45335271539872
+          },
+          {
+            "text": "souvenir ma vie n est pas heureux lui de voluptes",
+            "score": -51.4586282311262
+          }
+        ],
+        "25": [
+          {
+            "text": "souvenir ma vie n est pas huit lieues de vous",
+            "score": -49.146184951618366
+          },
+          {
+            "text": "souvenir ma vie n est pas huit lieues de valognes",
+            "score": -49.35554240936418
+          },
+          {
+            "text": "souvenir ma vie n est pas habitue louis de vous",
+            "score": -49.48413673009817
+          },
+          {
+            "text": "souvenir ma volonte n est pas huit lieues de vous",
+            "score": -50.137442404307336
+          },
+          {
+            "text": "souvenir ma volonte n est pas huit lieues de valognes",
+            "score": -50.346799862053146
+          },
+          {
+            "text": "souvenir ma vie n est pas heureux lui dit victor",
+            "score": -50.40349685410605
+          },
+          {
+            "text": "souvenir ma vie n est point habituee la dame voilee",
+            "score": -50.44451541504541
+          },
+          {
+            "text": "souvenir ma volonte n est pas habitue louis de vous",
+            "score": -50.47539418278713
+          },
+          {
+            "text": "souvenir ma vie n est pas hors ligne des voiles",
+            "score": -50.61688126645217
+          },
+          {
+            "text": "souvenir ma vie n est pas heureux lui dit vivement",
+            "score": -50.67556117427532
+          },
+          {
+            "text": "souvenir ma vie n est pas huit livres de voyages",
+            "score": -50.87716011043652
+          },
+          {
+            "text": "souvenir ma vie n est pas heureux lui demanda veronique",
+            "score": -50.94131421098529
+          },
+          {
+            "text": "souvenir me voir n est pas habitue louis de vous",
+            "score": -50.96666873389093
+          },
+          {
+            "text": "souvenir ma vie n est pas homme lui dit victor",
+            "score": -51.001900703020965
+          },
+          {
+            "text": "souvenir ma vie n est pas homme la dit vitalis",
+            "score": -51.00804406481387
+          },
+          {
+            "text": "souvenir ma vie n est pas hercule les deux voyageurs",
+            "score": -51.01464384817045
+          },
+          {
+            "text": "souvenir ma vie n est pas habitue lui dit victor",
+            "score": -51.0364772250843
+          },
+          {
+            "text": "souvenir ma vie n est pas hors ligne de vous",
+            "score": -51.21623989657593
+          },
+          {
+            "text": "souvenir ma vie n est pas homme lui dit vivement",
+            "score": -51.27396502319023
+          },
+          {
+            "text": "souvenir ma vie n est pas habitue lui dit vivement",
+            "score": -51.30854154525357
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18871212": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "merci monsieur continuez je vous conterai tout cela de bon",
+            "score": -36.3117712291133
+          },
+          {
+            "text": "merci monsieur continuez je vous conterai tout cela du bonheur",
+            "score": -36.60127581055722
+          },
+          {
+            "text": "mais ma chere je vous conterai tout cela de bon",
+            "score": -36.648394975782125
+          },
+          {
+            "text": "merci monsieur continuez je vous conterai tout cela dit bechameil",
+            "score": -36.70695589108348
+          },
+          {
+            "text": "mais ma chere je vous conterai tout cela du bonheur",
+            "score": -36.93789955722605
+          },
+          {
+            "text": "mais ma chere je vous conterai tout cela dit bechameil",
+            "score": -37.0435796377523
+          },
+          {
+            "text": "mais mon coeur je vous conterai tout cela de bon",
+            "score": -37.268077254201245
+          },
+          {
+            "text": "merci monsieur continuez je vous connais tous ceux des barbares",
+            "score": -37.402642328189806
+          },
+          {
+            "text": "mais mon cher je vous conterai tout cela de bon",
+            "score": -37.448323125349944
+          },
+          {
+            "text": "mais mon coeur je vous conterai tout cela du bonheur",
+            "score": -37.557581835645166
+          },
+          {
+            "text": "mais mon coeur je vous conterai tout cela dit bechameil",
+            "score": -37.66326191617142
+          },
+          {
+            "text": "merci monsieur continuez je vous conterai tout cela derangeait beaucoup",
+            "score": -37.72777272475368
+          },
+          {
+            "text": "mais mon cher je vous conterai tout cela du bonheur",
+            "score": -37.737827706793865
+          },
+          {
+            "text": "mais ma chere je vous connais tous ceux des barbares",
+            "score": -37.739266074858634
+          },
+          {
+            "text": "mais mon cher je vous conterai tout cela dit bechameil",
+            "score": -37.84350778732012
+          },
+          {
+            "text": "merci monsieur continuez je vous conterai tout cela des berceaux",
+            "score": -37.90112984104804
+          },
+          {
+            "text": "mais ma chere je vous conterai tout cela derangeait beaucoup",
+            "score": -38.06439647142251
+          },
+          {
+            "text": "merci monsieur continuez je vous conterai tout cela de beau",
+            "score": -38.08851384335814
+          },
+          {
+            "text": "merci monsieur continuez je vous connais tous ceux de babord",
+            "score": -38.096306649986076
+          },
+          {
+            "text": "mais ma chere je vous conterai tout cela des berceaux",
+            "score": -38.23775358771687
+          }
+        ],
+        "25": [
+          {
+            "text": "mais ma chere je vous conterai tout cela de bon",
+            "score": -38.54598252063499
+          },
+          {
+            "text": "mais ma chere je vous connais tous ceux des barbares",
+            "score": -38.62551185801833
+          },
+          {
+            "text": "mais mon cher je vous conterai tout cela de bon",
+            "score": -38.79565084400966
+          },
+          {
+            "text": "mais mon cher je vous connais tous ceux des barbares",
+            "score": -38.87518018139299
+          },
+          {
+            "text": "mais mon coeur je vous conterai tout cela de bon",
+            "score": -38.919705286420886
+          },
+          {
+            "text": "mais mon coeur je vous connais tous ceux des barbares",
+            "score": -38.99923462380422
+          },
+          {
+            "text": "mais ma chere je vous conterai tout cela du bonheur",
+            "score": -39.21562038440074
+          },
+          {
+            "text": "mais ma chere je vous conterai tout cela dit bechameil",
+            "score": -39.21762799574187
+          },
+          {
+            "text": "merci monsieur continuez je vous conterai tout cela de bon",
+            "score": -39.32682510168438
+          },
+          {
+            "text": "merci monsieur continuez je vous connais tous ceux des barbares",
+            "score": -39.40635443906771
+          },
+          {
+            "text": "mais ma chere je vous connais tous ceux de babord",
+            "score": -39.434683501023386
+          },
+          {
+            "text": "mais mon cher je vous conterai tout cela du bonheur",
+            "score": -39.4652887077754
+          },
+          {
+            "text": "mais mon cher je vous conterai tout cela dit bechameil",
+            "score": -39.467296319116535
+          },
+          {
+            "text": "mais ma chere je vous conterai tout cas de besoin",
+            "score": -39.536921944239616
+          },
+          {
+            "text": "mais mon coeur je vous conterai tout cela du bonheur",
+            "score": -39.58934315018663
+          },
+          {
+            "text": "mais mon coeur je vous conterai tout cela dit bechameil",
+            "score": -39.59135076152776
+          },
+          {
+            "text": "ma mere car je vous connais tous ceux des barbares",
+            "score": -39.65590941588246
+          },
+          {
+            "text": "mais malgre cela je vous connais tous ceux des barbares",
+            "score": -39.65852516991216
+          },
+          {
+            "text": "mais mon cher je vous connais tous ceux de babord",
+            "score": -39.68435182439804
+          },
+          {
+            "text": "mais mon coeur je vous connais tous ceux de babord",
+            "score": -39.80840626680927
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18880127": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca vous autres",
+            "score": -42.16718518200137
+          },
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca vous apprendra",
+            "score": -42.819079707126434
+          },
+          {
+            "text": "mais par votre ancien logis du pauvre vieux corentin voulurent aussi",
+            "score": -42.98063774149849
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pour votre conscience vous aime",
+            "score": -43.0406091781374
+          },
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca vous amuse",
+            "score": -43.12624982687841
+          },
+          {
+            "text": "mais puisque votre altesse lui dis pour voir ce volume abime",
+            "score": -43.14119792101462
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pour votre coeur vous autres",
+            "score": -43.22890261417967
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pourquoi vous cachiez vous aime",
+            "score": -43.27119969681371
+          },
+          {
+            "text": "mais puisque votre altesse lui dit pour voir ce volume abime",
+            "score": -43.41528582178703
+          },
+          {
+            "text": "mais par votre ancien logis du pauvre vieux corentin voulurent arreter",
+            "score": -44.0347608398322
+          },
+          {
+            "text": "mais puisque votre altesse les deux plus vieilles connaissances vous autres",
+            "score": -44.11192955120963
+          },
+          {
+            "text": "mais par votre aveu les deux petits verres ca vous autres",
+            "score": -44.15179321819102
+          },
+          {
+            "text": "mais puisque votre autographe les deux petits verres ca vous autres",
+            "score": -44.29923508429233
+          },
+          {
+            "text": "mais par votre ami lui dit pour voir ce volume abime",
+            "score": -44.332780391572605
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pour votre conscience vous assure",
+            "score": -44.372086264507175
+          },
+          {
+            "text": "mais puisque votre altesse lui demanda pourquoi vous cachiez vous aime",
+            "score": -44.393323529853085
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pour votre compte vous aider",
+            "score": -44.41104658278932
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pourquoi vous cachiez vous assure",
+            "score": -44.602676783183476
+          },
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca va aller",
+            "score": -44.60309234376011
+          },
+          {
+            "text": "mais puisque votre altesse lui dis pour voir ces vieux amis",
+            "score": -44.71397672644293
+          }
+        ],
+        "25": [
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca vous autres",
+            "score": -43.286136702944475
+          },
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca vous apprendra",
+            "score": -44.07487538463971
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pour votre conscience vous aime",
+            "score": -44.21097536851008
+          },
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca vous amuse",
+            "score": -44.42970693832828
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pour votre coeur vous autres",
+            "score": -44.69259693036027
+          },
+          {
+            "text": "mais puisque votre altesse les deux pretres venir chez vos amis",
+            "score": -44.72610901850236
+          },
+          {
+            "text": "mais puisque votre autographe les deux petits verres ca vous autres",
+            "score": -45.186817175082645
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pourquoi vous cachiez vous aime",
+            "score": -45.22227384187292
+          },
+          {
+            "text": "mais puisque votre altesse lui demander pourquoi vous cachiez vous aime",
+            "score": -45.384228126638995
+          },
+          {
+            "text": "mais puisque votre altesse lui dit pour voir ce volume abime",
+            "score": -45.4212325218131
+          },
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca vous aime",
+            "score": -45.432786051070835
+          },
+          {
+            "text": "mais puisque votre altesse lui dis pour voir ce volume abime",
+            "score": -45.49409856786989
+          },
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca va aller",
+            "score": -45.51095560543242
+          },
+          {
+            "text": "mais puisque votre altesse lui dire pour votre conscience vous assure",
+            "score": -45.568807688793505
+          },
+          {
+            "text": "mais puisque votre altesse les deux petits verres ca vingt ans",
+            "score": -45.640065106239966
+          },
+          {
+            "text": "mais puisque votre altesse les deux plus vieilles connaissances vous autres",
+            "score": -45.6761838332483
+          },
+          {
+            "text": "mais par votre ancien logis du pauvre vieux corentin voulurent aussi",
+            "score": -45.6833859927391
+          },
+          {
+            "text": "mais par votre aveu les deux petits verres ca vous autres",
+            "score": -45.73818480764459
+          },
+          {
+            "text": "mais puisque votre altesse les deux petites vaches ca vous autres",
+            "score": -45.76360785980881
+          },
+          {
+            "text": "mais puisque votre ami lui dit pour voir ce volume abime",
+            "score": -45.773890505500795
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18880212": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "tout en jouant au croquet j ai vu descendre a terre",
+            "score": -35.41941471128426
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu dernierement a troyes",
+            "score": -36.387997125763825
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu des agents tues",
+            "score": -36.859130233789884
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d aussi terribles",
+            "score": -37.03324765744337
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu descendre au tombeau",
+            "score": -37.920358696661644
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu decider a tourner",
+            "score": -37.96750489596655
+          },
+          {
+            "text": "tout en jouant au croquet j ai vingt deux ans trahit",
+            "score": -37.98844427873626
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autres travaux",
+            "score": -38.58134759402911
+          },
+          {
+            "text": "tout en jouant au croquet j ai vue descendre a terre",
+            "score": -38.6118379749279
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autres temps",
+            "score": -38.6305597750856
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu decider a tendre",
+            "score": -38.712133942991876
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autres termes",
+            "score": -38.92507795348696
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autrichiens tantot",
+            "score": -38.942198394163356
+          },
+          {
+            "text": "tout en jouant au croquet j ai vingt deux a table",
+            "score": -38.96730717416827
+          },
+          {
+            "text": "tout en jouant au croquet j avais vu des agents tues",
+            "score": -39.042741129582346
+          },
+          {
+            "text": "tout en jouant au croquet j avais voulu discourir avec toi",
+            "score": -39.05730877511808
+          },
+          {
+            "text": "tout en jouant au croquet j ai vingt deux annees tranquilles",
+            "score": -39.40817964193157
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu donner a tous",
+            "score": -39.466779878890584
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autre terme",
+            "score": -39.49524740488893
+          },
+          {
+            "text": "tout en jouant au croquet j attendais votre demande a toi",
+            "score": -39.4987106662908
+          }
+        ],
+        "25": [
+          {
+            "text": "tout en jouant au croquet j ai vu descendre a terre",
+            "score": -37.991390971746135
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d aussi terribles",
+            "score": -39.242874888912965
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu des agents tues",
+            "score": -39.28898269604463
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu dernierement a troyes",
+            "score": -39.594087414269154
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu decider a tourner",
+            "score": -40.10011099312502
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu descendre au tombeau",
+            "score": -40.10117089319952
+          },
+          {
+            "text": "tout en jouant au croquet j ai vingt deux ans trahit",
+            "score": -40.250600912260545
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu decider a tendre",
+            "score": -40.34801692406006
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autres termes",
+            "score": -40.581005096864246
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autres temps",
+            "score": -40.613259594080425
+          },
+          {
+            "text": "tout en jouant au croquet j ai vue descendre a terre",
+            "score": -40.79104563224996
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu dire a tout",
+            "score": -40.932276352809424
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autres travaux",
+            "score": -40.99572355655045
+          },
+          {
+            "text": "tout en jouant au croquet j ai vingt deux a table",
+            "score": -41.14473872499769
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu dire a toi",
+            "score": -41.205688396406366
+          },
+          {
+            "text": "tout en jouant au croquet j avais vu des agents tues",
+            "score": -41.36802990484046
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu dessiner avec toi",
+            "score": -41.37471755952117
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autrichiens tantot",
+            "score": -41.45980497246549
+          },
+          {
+            "text": "tout en jouant au croquet j ai voulu decider a terre",
+            "score": -41.49435755089264
+          },
+          {
+            "text": "tout en jouant au croquet j ai vu d autre terme",
+            "score": -41.515942176520724
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18880415": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "ton ex major se prirent a chanter en mesure",
+            "score": -32.4933462973812
+          },
+          {
+            "text": "tu es ma seule priere a coup en moi",
+            "score": -34.164078036425686
+          },
+          {
+            "text": "tu es ma seule priere a coup en maitresse",
+            "score": -34.29046157821245
+          },
+          {
+            "text": "tu es ma seule presence a couvrechamps en moi",
+            "score": -35.5425988603103
+          },
+          {
+            "text": "tout en mangeant son pain a coup en moi",
+            "score": -35.73083926259832
+          },
+          {
+            "text": "tout en marchant soit pour aller chercher en maugreant",
+            "score": -35.804457629316616
+          },
+          {
+            "text": "tout en mangeant son pain a coup en maitresse",
+            "score": -35.85722280438509
+          },
+          {
+            "text": "tu es ma seule presence a couvrechamps en marche",
+            "score": -35.86117050427157
+          },
+          {
+            "text": "ton ex major se prirent a chanter en moi",
+            "score": -36.05180494126954
+          },
+          {
+            "text": "tu es ma seule priere au comte en moi",
+            "score": -36.22764572948666
+          },
+          {
+            "text": "tout en marchant sa presence a couvrechamps en moi",
+            "score": -36.25662060327013
+          },
+          {
+            "text": "ton ex major se prirent a chanter en marche",
+            "score": -36.37037658523081
+          },
+          {
+            "text": "tout en mangeant son pain a cacheter en moi",
+            "score": -36.45040717017914
+          },
+          {
+            "text": "tu es ma seule priere au comte en marche",
+            "score": -36.54621737344793
+          },
+          {
+            "text": "tout en marchant sa presence a couvrechamps en marche",
+            "score": -36.5751922472314
+          },
+          {
+            "text": "ton ex major se prirent a coup en moi",
+            "score": -36.64436416558141
+          },
+          {
+            "text": "tu es ma seule presence a couvrechamps en mariage",
+            "score": -36.708328903964585
+          },
+          {
+            "text": "tout en mangeant son pain a cacheter en marche",
+            "score": -36.76897881414041
+          },
+          {
+            "text": "ton ex major se prirent a coup en maitresse",
+            "score": -36.77074770736817
+          },
+          {
+            "text": "tu es ma seule presence a couvrechamps en marchant",
+            "score": -36.788206374379975
+          }
+        ],
+        "25": [
+          {
+            "text": "tu es ma seule priere a coup en moi",
+            "score": -35.58446152897064
+          },
+          {
+            "text": "tu es ma seule priere a coup en maitresse",
+            "score": -35.71859553055861
+          },
+          {
+            "text": "tout en mangeant son pain a coup en moi",
+            "score": -36.61251991457875
+          },
+          {
+            "text": "tout en mangeant son pain a coup en maitresse",
+            "score": -36.746653916166714
+          },
+          {
+            "text": "tu es ma seule presence a couvrechamps en moi",
+            "score": -37.002152966450794
+          },
+          {
+            "text": "tu es ma seule presence a couvrechamps en marche",
+            "score": -37.37941962519712
+          },
+          {
+            "text": "tout en marchant sa presence a couvrechamps en moi",
+            "score": -37.39261865745768
+          },
+          {
+            "text": "tout en mangeant son pere a cassee en moi",
+            "score": -37.394998068828926
+          },
+          {
+            "text": "tout en marchant soit pour aller chercher en maugreant",
+            "score": -37.461506918965064
+          },
+          {
+            "text": "tu es ma seule priere au comte en moi",
+            "score": -37.585349771479265
+          },
+          {
+            "text": "tout en mangeant son pain a cacheter en moi",
+            "score": -37.69196705138055
+          },
+          {
+            "text": "tout en marchant sa place au carrosse en moi",
+            "score": -37.74465946817128
+          },
+          {
+            "text": "tout en marchant soit pas arrive cavalier en moi",
+            "score": -37.75577340355993
+          },
+          {
+            "text": "tout en marchant sa presence a couvrechamps en marche",
+            "score": -37.769885316204004
+          },
+          {
+            "text": "tout en mangeant son pere a cassee en marche",
+            "score": -37.772264727575255
+          },
+          {
+            "text": "tout en marchant soit pas a craindre en moi",
+            "score": -37.90289804977866
+          },
+          {
+            "text": "tu es ma seule priere au comte en marche",
+            "score": -37.962616430225594
+          },
+          {
+            "text": "tu es ma seule personne au camp en moi",
+            "score": -38.01058108484858
+          },
+          {
+            "text": "tout en mangeant son pain a cacheter en marche",
+            "score": -38.06923371012688
+          },
+          {
+            "text": "tout en marchant sa place au carrosse en marche",
+            "score": -38.12192612691761
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18880828": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "tu es la plus adorable des femmes",
+            "score": -23.97952398174274
+          },
+          {
+            "text": "tu es le premier acte de folie",
+            "score": -24.27054277544422
+          },
+          {
+            "text": "tu es le plus age des femmes",
+            "score": -24.58939503786425
+          },
+          {
+            "text": "tu es le plus age des fauteuils",
+            "score": -24.783124520256344
+          },
+          {
+            "text": "tu es le premier acte de foi",
+            "score": -25.25845023618121
+          },
+          {
+            "text": "tel etait le premier acte de folie",
+            "score": -25.329750440610667
+          },
+          {
+            "text": "tel etait le plus age des femmes",
+            "score": -25.412507172552363
+          },
+          {
+            "text": "tel etait le plus age des fauteuils",
+            "score": -25.606236654944457
+          },
+          {
+            "text": "tu es le premier acte de fureur",
+            "score": -26.099572367525006
+          },
+          {
+            "text": "telle etait la premiere affaire de famille",
+            "score": -26.128312310873824
+          },
+          {
+            "text": "tu es le premier acte de fuir",
+            "score": -26.148723494088937
+          },
+          {
+            "text": "tel etait le premier acte de foi",
+            "score": -26.317657901347655
+          },
+          {
+            "text": "tu es le premier a demi fermees",
+            "score": -26.36634718177724
+          },
+          {
+            "text": "tu es la pour acheter des fusils",
+            "score": -26.43761368712778
+          },
+          {
+            "text": "tu es le plus age de fer",
+            "score": -26.4393112063087
+          },
+          {
+            "text": "tu es le premier acte de fanatisme",
+            "score": -26.547507775943455
+          },
+          {
+            "text": "tu es le premier acte de faiblesse",
+            "score": -26.614821927595006
+          },
+          {
+            "text": "tel est le plus age des femmes",
+            "score": -26.65430444734385
+          },
+          {
+            "text": "tout en le pressant appel de fanfare",
+            "score": -26.771410956249436
+          },
+          {
+            "text": "tu es la plus agreable de faire",
+            "score": -26.820409802190245
+          }
+        ],
+        "25": [
+          {
+            "text": "tu es le premier acte de folie",
+            "score": -24.537103389117366
+          },
+          {
+            "text": "tu es le premier acte de foi",
+            "score": -25.417518066662787
+          },
+          {
+            "text": "tu es le plus age des femmes",
+            "score": -25.55831128215013
+          },
+          {
+            "text": "tel etait le premier acte de folie",
+            "score": -25.664996821919154
+          },
+          {
+            "text": "tu es la plus adorable des femmes",
+            "score": -25.70849431225403
+          },
+          {
+            "text": "tu es le plus age des fauteuils",
+            "score": -26.028392148148217
+          },
+          {
+            "text": "tu es le premier acte de fuir",
+            "score": -26.41238484352258
+          },
+          {
+            "text": "tu es le premier acte de fureur",
+            "score": -26.414738692569546
+          },
+          {
+            "text": "tel etait le plus age des femmes",
+            "score": -26.457020231556218
+          },
+          {
+            "text": "tel etait le premier acte de foi",
+            "score": -26.545411499464574
+          },
+          {
+            "text": "tu es le plus age de fer",
+            "score": -26.79119126419244
+          },
+          {
+            "text": "telle etait la premiere affaire de famille",
+            "score": -26.83546787919586
+          },
+          {
+            "text": "tu es le premier acte de faiblesse",
+            "score": -26.858376112103084
+          },
+          {
+            "text": "tel etait le plus age des fauteuils",
+            "score": -26.927101097554306
+          },
+          {
+            "text": "telle etait la premiere annee derniere fois",
+            "score": -27.128429992388185
+          },
+          {
+            "text": "tu es le premier a demi fermees",
+            "score": -27.184055759295173
+          },
+          {
+            "text": "tu es la premiere annee derniere fois",
+            "score": -27.290762011785425
+          },
+          {
+            "text": "tu es le premier acte de fanatisme",
+            "score": -27.32980852899355
+          },
+          {
+            "text": "tu es la pour acheter des fusils",
+            "score": -27.414307811073705
+          },
+          {
+            "text": "tu es le premier a demi fermes",
+            "score": -27.536319584529014
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18890409": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "comment as tu su me souviens plus",
+            "score": -30.75721444667022
+          },
+          {
+            "text": "comment a ton souper me souviens plus",
+            "score": -30.773750243300256
+          },
+          {
+            "text": "comment as tu su me sera possible",
+            "score": -30.84932272652612
+          },
+          {
+            "text": "comment a ton souper me sera possible",
+            "score": -30.865858523156156
+          },
+          {
+            "text": "comment as tu su me souviens pas",
+            "score": -31.355094412538065
+          },
+          {
+            "text": "comment as tu sommeil me souviens plus",
+            "score": -31.358865133141073
+          },
+          {
+            "text": "comment a ton souper me souviens pas",
+            "score": -31.371630209168103
+          },
+          {
+            "text": "comment as tu sommeil me sera possible",
+            "score": -31.450973412996973
+          },
+          {
+            "text": "comment as tu su me suis pas",
+            "score": -31.7676520832317
+          },
+          {
+            "text": "comment a ton souper me suis pas",
+            "score": -31.784187879861737
+          },
+          {
+            "text": "comment as tu su me sens pas",
+            "score": -31.942186067060536
+          },
+          {
+            "text": "comment as tu sommeil me souviens pas",
+            "score": -31.95674509900892
+          },
+          {
+            "text": "comment a ton souper me sens pas",
+            "score": -31.958721863690574
+          },
+          {
+            "text": "comment as tu su me suis permis",
+            "score": -31.990466815810358
+          },
+          {
+            "text": "comment a ton souper me suis permis",
+            "score": -32.007002612440395
+          },
+          {
+            "text": "comment as tu su me sentais perdu",
+            "score": -32.16673487786248
+          },
+          {
+            "text": "comment a ton souper me sentais perdu",
+            "score": -32.18327067449252
+          },
+          {
+            "text": "c a toujours su me souviens plus",
+            "score": -32.309089463236745
+          },
+          {
+            "text": "comment as tu sommeil me suis pas",
+            "score": -32.36930276970255
+          },
+          {
+            "text": "comment as tu su me suis presente",
+            "score": -32.395116112823985
+          }
+        ],
+        "25": [
+          {
+            "text": "comment as tu su me sera possible",
+            "score": -31.057007668626934
+          },
+          {
+            "text": "comment as tu su me souviens plus",
+            "score": -31.0986955970541
+          },
+          {
+            "text": "comment as tu su me souviens pas",
+            "score": -31.55990217828828
+          },
+          {
+            "text": "comment as tu su me suis pas",
+            "score": -31.57080669633229
+          },
+          {
+            "text": "comment as tu su me sens pas",
+            "score": -31.752247149223095
+          },
+          {
+            "text": "comment as tu sommeil me sera possible",
+            "score": -31.80275738926687
+          },
+          {
+            "text": "comment as tu sommeil me souviens plus",
+            "score": -31.84444531769403
+          },
+          {
+            "text": "comment as tu su me suis presente",
+            "score": -31.968139162072653
+          },
+          {
+            "text": "comment as tu su me suis permis",
+            "score": -32.02806255404396
+          },
+          {
+            "text": "comment as tu su me semble pas",
+            "score": -32.27400187060717
+          },
+          {
+            "text": "comment as tu su me sentais pas",
+            "score": -32.29145256253806
+          },
+          {
+            "text": "comment as tu sommeil me souviens pas",
+            "score": -32.30565189892822
+          },
+          {
+            "text": "comment as tu sommeil me suis pas",
+            "score": -32.316556416972226
+          },
+          {
+            "text": "comment a ton souper me sera possible",
+            "score": -32.343217025026625
+          },
+          {
+            "text": "comment a ton souper me souviens plus",
+            "score": -32.384904953453784
+          },
+          {
+            "text": "comment as tu su me suis promis",
+            "score": -32.47633166984969
+          },
+          {
+            "text": "comment as tu su me serait possible",
+            "score": -32.4836667278021
+          },
+          {
+            "text": "comment as tu su me semble pourtant",
+            "score": -32.49340221821954
+          },
+          {
+            "text": "comment as tu sommeil me sens pas",
+            "score": -32.49799686986302
+          },
+          {
+            "text": "comment as tu su me sens plus",
+            "score": -32.50573480056966
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18890510": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "je te sais rien de tout",
+            "score": -24.41251466332186
+          },
+          {
+            "text": "je te savais rien de tout",
+            "score": -24.572313300341225
+          },
+          {
+            "text": "jacques tu seras recu de toi",
+            "score": -24.884783555403207
+          },
+          {
+            "text": "je te sais rien de trop",
+            "score": -25.10668895981335
+          },
+          {
+            "text": "je te suis reconnaissant de toi",
+            "score": -25.161957186571367
+          },
+          {
+            "text": "je te savais rien de trop",
+            "score": -25.266487596832715
+          },
+          {
+            "text": "je te somme revant de toi",
+            "score": -25.357691536854674
+          },
+          {
+            "text": "je te suis reconnaissant de tout",
+            "score": -25.65061867432986
+          },
+          {
+            "text": "je te souhaite rien de tout",
+            "score": -25.891951605049655
+          },
+          {
+            "text": "je te sais rien de toi",
+            "score": -25.97114740738597
+          },
+          {
+            "text": "jacques tu seras recu de toulven",
+            "score": -25.983265950685542
+          },
+          {
+            "text": "je te suis redevable de toi",
+            "score": -26.011789926906097
+          },
+          {
+            "text": "je te suis reconnaissant de temps",
+            "score": -26.109341680871808
+          },
+          {
+            "text": "je te savais rien de toi",
+            "score": -26.130946044405334
+          },
+          {
+            "text": "je te suis reconnaissant de tete",
+            "score": -26.347727716582266
+          },
+          {
+            "text": "je te suis reconnaissant de terre",
+            "score": -26.417632220178422
+          },
+          {
+            "text": "je te sais rien de tonino",
+            "score": -26.432046479718494
+          },
+          {
+            "text": "je te suis reconnaissant de tous",
+            "score": -26.433295503772825
+          },
+          {
+            "text": "je te suis redevable de tout",
+            "score": -26.500451414664592
+          },
+          {
+            "text": "je te suis reconnaissant de travail",
+            "score": -26.533937277679875
+          }
+        ],
+        "25": [
+          {
+            "text": "je te sais rien de tout",
+            "score": -24.2663754866737
+          },
+          {
+            "text": "je te savais rien de tout",
+            "score": -24.58049693287723
+          },
+          {
+            "text": "je te sais rien de trop",
+            "score": -25.053479075690166
+          },
+          {
+            "text": "jacques tu seras recu de toi",
+            "score": -25.28124542754389
+          },
+          {
+            "text": "je te savais rien de trop",
+            "score": -25.3676005218937
+          },
+          {
+            "text": "je te souhaite rien de tout",
+            "score": -25.58736205184648
+          },
+          {
+            "text": "je te sais rien de toi",
+            "score": -25.813029411330742
+          },
+          {
+            "text": "je te suis reconnaissant de toi",
+            "score": -25.9779765676699
+          },
+          {
+            "text": "je te suis redevable de toi",
+            "score": -26.049734834362194
+          },
+          {
+            "text": "je te savais rien de toi",
+            "score": -26.12715085753428
+          },
+          {
+            "text": "je te somme revant de toi",
+            "score": -26.155461984893872
+          },
+          {
+            "text": "je te souhaite rien de trop",
+            "score": -26.374465640862947
+          },
+          {
+            "text": "je te sais rien de tonino",
+            "score": -26.38671644957836
+          },
+          {
+            "text": "jacques tu seras recu de toulven",
+            "score": -26.44661062601719
+          },
+          {
+            "text": "je te suis reconnaissant de tout",
+            "score": -26.45653958150791
+          },
+          {
+            "text": "je te suis redevable de tout",
+            "score": -26.52829784820021
+          },
+          {
+            "text": "je tiens sa robe de toile",
+            "score": -26.68242693958555
+          },
+          {
+            "text": "je te savais rien de tonino",
+            "score": -26.700837895781895
+          },
+          {
+            "text": "je te suis reconnaissant de temps",
+            "score": -26.9008383887438
+          },
+          {
+            "text": "je te suis revenu de tout",
+            "score": -26.907899396799973
+          }
+        ]
+      },
+      "candidates": {
+        "je te suis reconnaissant de tout": {
+          "scores": {
+            "8": -25.650618674329863,
+            "25": -26.456539581507915
+          },
+          "attested": 0
+        },
+        "je te suis reconnaissante de tout": {
+          "scores": {
+            "8": -42.09729484092715,
+            "25": -40.487481131987124
+          },
+          "attested": 0
+        }
+      }
+    },
+    "18890726": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "tu es content et il trouvait si insolite retour prochain",
+            "score": -50.669544535309065
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour passager",
+            "score": -50.75932211929796
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour prochain",
+            "score": -51.35096286800608
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour passager",
+            "score": -51.44074045199498
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour pur",
+            "score": -51.48465925387754
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour prochain",
+            "score": -51.494349752065396
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour passager",
+            "score": -51.584127336054294
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour pas",
+            "score": -51.89731745148832
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour preparee",
+            "score": -52.00692188415777
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour pur",
+            "score": -52.16607758657455
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour pres",
+            "score": -52.22469102102719
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour pur",
+            "score": -52.30946447063387
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour pas",
+            "score": -52.578735784185334
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour preparee",
+            "score": -52.68834021685478
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour pas",
+            "score": -52.72212266824465
+          },
+          {
+            "text": "tu es chez elle interroger toutes ses impuissances retour prochain",
+            "score": -52.785244827310635
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour preparee",
+            "score": -52.8317271009141
+          },
+          {
+            "text": "tu es chez elle interroger toutes ses impuissances retour passager",
+            "score": -52.87502241129953
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour pres",
+            "score": -52.906109353724204
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour pres",
+            "score": -53.04949623778352
+          }
+        ],
+        "25": [
+          {
+            "text": "tu es content et il trouvait si insolite retour prochain",
+            "score": -50.86378862835546
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour passager",
+            "score": -50.97454563342691
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour prochain",
+            "score": -51.23769037619858
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour passager",
+            "score": -51.34844738127003
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour prochain",
+            "score": -51.354229011622046
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour pur",
+            "score": -51.40677435435977
+          },
+          {
+            "text": "tu es contente et il trouvait si insolite retour prochain",
+            "score": -51.45044911114622
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour passager",
+            "score": -51.464986016693494
+          },
+          {
+            "text": "tu es contente et il trouvait si insolite retour passager",
+            "score": -51.56120611621767
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour pas",
+            "score": -51.631474280339624
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour pur",
+            "score": -51.78067610220289
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour pur",
+            "score": -51.897214737626356
+          },
+          {
+            "text": "tu es contente et il trouvait si insolite retour pur",
+            "score": -51.99343483715053
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour pas",
+            "score": -52.005376028182745
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour pres",
+            "score": -52.018667628006945
+          },
+          {
+            "text": "tu es content et il trouvait si insolite retour preparee",
+            "score": -52.07217185106962
+          },
+          {
+            "text": "tu es charmante et il trouvait si insolite retour pas",
+            "score": -52.12191466360621
+          },
+          {
+            "text": "tu es contente et il trouvait si insolite retour pas",
+            "score": -52.21813476313039
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour pres",
+            "score": -52.392569375850066
+          },
+          {
+            "text": "tu es chez elle il te sera impitoyablement retour preparee",
+            "score": -52.44607359891274
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18891120": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "ma chere mere mais c est tout au tout",
+            "score": -31.326549325843892
+          },
+          {
+            "text": "mais croyez moi mademoiselle c est tout au tout",
+            "score": -31.937302349577585
+          },
+          {
+            "text": "mais croyez moi monsieur c est tout au tout",
+            "score": -32.104467145973985
+          },
+          {
+            "text": "mais ces mules mais c est tout au tout",
+            "score": -32.16407948972738
+          },
+          {
+            "text": "ma chere mere mais c est tout autre ton",
+            "score": -32.293080933277665
+          },
+          {
+            "text": "ma chere mere mais c est toujours assez tot",
+            "score": -32.322871935589035
+          },
+          {
+            "text": "mon cher monsieur malezeau c est tout au tout",
+            "score": -32.55398294226814
+          },
+          {
+            "text": "mais crois moi maintenant c est tout au tout",
+            "score": -32.68091504986605
+          },
+          {
+            "text": "ma chere mere mais c est toi a toi",
+            "score": -32.78724373888199
+          },
+          {
+            "text": "mais croyez moi mademoiselle c est tout autre ton",
+            "score": -32.90383395701136
+          },
+          {
+            "text": "ma chere mere mais c est toujours assez toi",
+            "score": -32.93614427778505
+          },
+          {
+            "text": "mon coeur me manque c est tout au tout",
+            "score": -32.963949707484005
+          },
+          {
+            "text": "ma chere mere mais c est toujours a toi",
+            "score": -33.06315005549988
+          },
+          {
+            "text": "mais croyez moi monsieur c est tout autre ton",
+            "score": -33.070998753407764
+          },
+          {
+            "text": "mais ces mules mais c est tout autre ton",
+            "score": -33.13061109716115
+          },
+          {
+            "text": "ma chere mere mais c est toujours aussi triste",
+            "score": -33.25901249313671
+          },
+          {
+            "text": "ma chere mere mais c est toujours avec terreur",
+            "score": -33.27135813415363
+          },
+          {
+            "text": "ma chere mere mais c est tout au tragique",
+            "score": -33.28497838470416
+          },
+          {
+            "text": "mais croyez moi mademoiselle c est toi a toi",
+            "score": -33.39799676261568
+          },
+          {
+            "text": "mon cher maitre mais c est tout au tout",
+            "score": -33.45217162890687
+          }
+        ],
+        "25": [
+          {
+            "text": "ma chere mere mais c est tout au tout",
+            "score": -32.26111989717513
+          },
+          {
+            "text": "mon cher monsieur malezeau c est tout au tout",
+            "score": -33.116711235469594
+          },
+          {
+            "text": "mais croyez moi monsieur c est tout au tout",
+            "score": -33.16727900639289
+          },
+          {
+            "text": "ma chere mere mais c est toi a toi",
+            "score": -33.28623791802814
+          },
+          {
+            "text": "ma chere mere mais c est toujours assez tot",
+            "score": -33.32033481866949
+          },
+          {
+            "text": "mais croyez moi mademoiselle c est tout au tout",
+            "score": -33.33659386035113
+          },
+          {
+            "text": "ma chere mere mais c est toujours a toi",
+            "score": -33.4911632962991
+          },
+          {
+            "text": "ma chere mere mais c est tout autre ton",
+            "score": -33.57326419464041
+          },
+          {
+            "text": "mais ces mules mais c est tout au tout",
+            "score": -33.62449890327847
+          },
+          {
+            "text": "ma chere maman maman c est tout au tout",
+            "score": -33.91966924400872
+          },
+          {
+            "text": "ma chere mere mais c est tout au tragique",
+            "score": -33.94686451229971
+          },
+          {
+            "text": "ma chere mere mais c est tout a toi",
+            "score": -33.96322717425851
+          },
+          {
+            "text": "ma chere mere mais c est toujours avec terreur",
+            "score": -34.03398000971887
+          },
+          {
+            "text": "mon cher maitre mais c est tout au tout",
+            "score": -34.06432019044064
+          },
+          {
+            "text": "ma chere mere mais c est toujours assez toi",
+            "score": -34.06444471214739
+          },
+          {
+            "text": "mon cher monsieur malezeau c est toi a toi",
+            "score": -34.141829256322616
+          },
+          {
+            "text": "mais croyez moi monsieur c est toi a toi",
+            "score": -34.19239702724591
+          },
+          {
+            "text": "mon coeur me manque c est tout au tout",
+            "score": -34.27441369012909
+          },
+          {
+            "text": "mon cher monsieur malezeau c est toujours a toi",
+            "score": -34.346754634593566
+          },
+          {
+            "text": "mais croyez moi mademoiselle c est toi a toi",
+            "score": -34.36171188120415
+          }
+        ]
+      },
+      "candidates": {
+        "ma chere m mon coeur est tout a toi": {
+          "scores": {
+            "8": -52.809283426614236,
+            "25": -50.60831860980983
+          },
+          "attested": 0
+        }
+      }
+    },
+    "18901007": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "mais c est a vous de pareils corps de logis",
+            "score": -31.99265154723387
+          },
+          {
+            "text": "mais c est a vous de plus clair de lune",
+            "score": -32.07164962390707
+          },
+          {
+            "text": "mais c est a vous de pareils cris de larmes",
+            "score": -33.317832916788035
+          },
+          {
+            "text": "mais c est a vous de pareils cris des loups",
+            "score": -33.729981323309126
+          },
+          {
+            "text": "mais c est a vous de prononcer ces deux lettres",
+            "score": -33.850553202790685
+          },
+          {
+            "text": "mais c est a vous de puiser comme des loups",
+            "score": -33.993058469894486
+          },
+          {
+            "text": "mais c est a vous de pareils contes de lui",
+            "score": -34.04369101377195
+          },
+          {
+            "text": "mais c est a vous de puiser comme des lievres",
+            "score": -34.1063963764672
+          },
+          {
+            "text": "mais c est a vous de pareils corps de lapierre",
+            "score": -34.11218448754425
+          },
+          {
+            "text": "mais c est a vous de pareils cocos de lui",
+            "score": -34.23290488995303
+          },
+          {
+            "text": "mais c est a vous de pareils corps de larchal",
+            "score": -34.25100732269537
+          },
+          {
+            "text": "mais c est a vous de pareils corps de lacheneur",
+            "score": -34.3857182078392
+          },
+          {
+            "text": "mais c est a vous de puiser comme de lui",
+            "score": -34.434036243588615
+          },
+          {
+            "text": "mais c est a vous de pareils corps de lion",
+            "score": -34.45004542868883
+          },
+          {
+            "text": "mais c est a vous de prononcer ces deux langues",
+            "score": -34.498647895119106
+          },
+          {
+            "text": "mais c est a vous de penser cela de loin",
+            "score": -34.61227514193594
+          },
+          {
+            "text": "mais c est a vous de pareils corps de lucie",
+            "score": -34.77985213416335
+          },
+          {
+            "text": "mais c est a vous de pareils corps du laquais",
+            "score": -34.810880534516606
+          },
+          {
+            "text": "mais c est a vous de pareils cris de laquais",
+            "score": -34.85348279334815
+          },
+          {
+            "text": "mais c est a vous de puiser comme des lames",
+            "score": -34.87551782634782
+          }
+        ],
+        "25": [
+          {
+            "text": "mais c est a vous de pareils corps de logis",
+            "score": -32.12469719266185
+          },
+          {
+            "text": "mais c est a vous de plus clair de lune",
+            "score": -32.30292846999161
+          },
+          {
+            "text": "mais c est a vous de prononcer ces deux lettres",
+            "score": -33.60999162701703
+          },
+          {
+            "text": "mais c est a vous de pareils cris de larmes",
+            "score": -33.651335470459514
+          },
+          {
+            "text": "mais c est a vous de pareils contes de lui",
+            "score": -33.97304553122819
+          },
+          {
+            "text": "mais c est a vous de pareils cris des loups",
+            "score": -34.265203309206534
+          },
+          {
+            "text": "mais c est a vous de prononcer ces deux langues",
+            "score": -34.55871131446419
+          },
+          {
+            "text": "mais c est a vous de pareils corps de lapierre",
+            "score": -34.61737648899749
+          },
+          {
+            "text": "mais c est a vous de pareils corps de lacheneur",
+            "score": -34.72418973535222
+          },
+          {
+            "text": "mais c est a vous de puiser comme des loups",
+            "score": -34.783293528774024
+          },
+          {
+            "text": "mais c est a vous de pareils cocos de lui",
+            "score": -34.83555402072575
+          },
+          {
+            "text": "mais c est a vous de pareils corps de larchal",
+            "score": -34.848671679385056
+          },
+          {
+            "text": "mais c est a vous de pareils chefs de lui",
+            "score": -34.88515667814703
+          },
+          {
+            "text": "mais c est a vous de pareils corps de lion",
+            "score": -34.94297099424747
+          },
+          {
+            "text": "mais c est a vous de prononcer ces deux lignes",
+            "score": -34.98815617774168
+          },
+          {
+            "text": "mais c est a vous de pareils corps de lucie",
+            "score": -35.003060982586135
+          },
+          {
+            "text": "mais c est a vous de pareils cris de laquais",
+            "score": -35.07575967649581
+          },
+          {
+            "text": "mais c est a vous de puiser comme de lui",
+            "score": -35.159218738260805
+          },
+          {
+            "text": "mais c est a vous de pareils chefs de la",
+            "score": -35.56120193643592
+          },
+          {
+            "text": "mais c est a vous de pareils corps de loin",
+            "score": -35.57506875876837
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18910729": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma chambre",
+            "score": -36.676579163534406
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma conscience",
+            "score": -37.563123777853804
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma connaissance",
+            "score": -37.88055439153857
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma colere",
+            "score": -38.209771332879505
+          },
+          {
+            "text": "mme brice a moitie nu depouille mortelle de ma chambre",
+            "score": -38.44193296697661
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma cousine",
+            "score": -38.46424051082141
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma course",
+            "score": -38.54867932745661
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma chaise",
+            "score": -38.5647021217752
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma cellule",
+            "score": -38.61679157438179
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de mon coeur",
+            "score": -38.62635229136779
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma classe",
+            "score": -38.792286072780946
+          },
+          {
+            "text": "mlle battistine a moitie nu depouille mortelle de ma chambre",
+            "score": -38.82910638799329
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma confiance",
+            "score": -38.87443877402898
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma caisse",
+            "score": -38.88199377389975
+          },
+          {
+            "text": "mme blanche a ma nouvelle du malheur de ma chambre",
+            "score": -38.95269283138399
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma curiosite",
+            "score": -38.95301920709125
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma condition",
+            "score": -39.01509077231885
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma conduite",
+            "score": -39.02401805715028
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma credulite",
+            "score": -39.263809208981286
+          },
+          {
+            "text": "mme blanche a mille niaiseries du monde de menues caresses",
+            "score": -39.30165838909586
+          }
+        ],
+        "25": [
+          {
+            "text": "mme blanche a ma nouvelle du malheur de ma chambre",
+            "score": -39.47303775596905
+          },
+          {
+            "text": "mais bientot a ma nouvelle du malheur de ma chambre",
+            "score": -39.5455573866378
+          },
+          {
+            "text": "mme brice a mon nom de madame de meuilles confuse",
+            "score": -39.65475252027138
+          },
+          {
+            "text": "mme blanche a ma nouvelle du malheur de mon coeur",
+            "score": -39.79078119729584
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma chambre",
+            "score": -39.80078454979437
+          },
+          {
+            "text": "mais bientot a ma nouvelle du malheur de mon coeur",
+            "score": -39.8633008279646
+          },
+          {
+            "text": "mlle battistine a mon nom de madame de meuilles confuse",
+            "score": -40.13390877327967
+          },
+          {
+            "text": "mme brice a mon nom de madame de meuilles cachee",
+            "score": -40.23351296388164
+          },
+          {
+            "text": "mme blanche a ma nouvelle du malheur de ma conscience",
+            "score": -40.370780727564785
+          },
+          {
+            "text": "mais bien a mon nom de madame de meuilles confuse",
+            "score": -40.38216536207931
+          },
+          {
+            "text": "mme brice a ma nouvelle du malheur de ma chambre",
+            "score": -40.41026111181557
+          },
+          {
+            "text": "mais bientot a ma nouvelle du malheur de ma conscience",
+            "score": -40.443300358233536
+          },
+          {
+            "text": "monsieur bonnet a moi neveu de madame de meuilles confuse",
+            "score": -40.63447085179108
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de mon coeur",
+            "score": -40.682063531983275
+          },
+          {
+            "text": "ma belle a moitie nu depouille mortelle de ma conscience",
+            "score": -40.6985275213901
+          },
+          {
+            "text": "mlle battistine a mon nom de madame de meuilles cachee",
+            "score": -40.71266921688993
+          },
+          {
+            "text": "mme brice a ma nouvelle du malheur de mon coeur",
+            "score": -40.72800455314236
+          },
+          {
+            "text": "mme brice a moitie nu depouille mortelle de ma chambre",
+            "score": -40.73531854282416
+          },
+          {
+            "text": "mon but a mon nom de madame de meuilles confuse",
+            "score": -40.78210068644076
+          },
+          {
+            "text": "mme blanche a ma nouvelle du malheur de ma connaissance",
+            "score": -40.863531001746225
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18910805": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "repondit mme thiebaut pourrons nous avons tous admiree",
+            "score": -33.67450267977929
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous avait tant aimee",
+            "score": -33.976482751425294
+          },
+          {
+            "text": "repondit mme therese prenaient ni au trouble affreux",
+            "score": -33.99176370463893
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous allons t apprendre",
+            "score": -34.11233213327207
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous aurions tout avantage",
+            "score": -34.217787075114714
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous a t apprendre",
+            "score": -34.4335164843961
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous amuser tes affaires",
+            "score": -34.43746391890433
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous avons trente ans",
+            "score": -34.54997011448421
+          },
+          {
+            "text": "rien ma tante pourquoi n as tu appris",
+            "score": -34.65500197940152
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous amuser tes amis",
+            "score": -34.76143911133828
+          },
+          {
+            "text": "rien ma tante pourquoi nous as tu appris",
+            "score": -34.99032498437469
+          },
+          {
+            "text": "repeta mme therese prenaient ni au trouble affreux",
+            "score": -35.000656187781296
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous a tant aimee",
+            "score": -35.043482986641116
+          },
+          {
+            "text": "repeta mme thiebaut pourrons nous avons tous admiree",
+            "score": -35.10439920353478
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous avons trois ans",
+            "score": -35.10930698013374
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous a t aimer",
+            "score": -35.19169150827524
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous avait tant aime",
+            "score": -35.350029000956475
+          },
+          {
+            "text": "rien ma tante pourquoi n a t apprendre",
+            "score": -35.41215119644024
+          },
+          {
+            "text": "reprit madame talma par nous avec ton amoureux",
+            "score": -35.48751435811592
+          },
+          {
+            "text": "reprit madame talma par nous avec ton amour",
+            "score": -35.5687971292452
+          }
+        ],
+        "25": [
+          {
+            "text": "repondit mme thiebaut pourrons nous avait tant aimee",
+            "score": -34.34842539941722
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous avons tous admiree",
+            "score": -34.4295319366981
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous avons trente ans",
+            "score": -34.437375963458436
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous a t apprendre",
+            "score": -34.51679635479434
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous avons trois ans",
+            "score": -34.83721851364675
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous allons t apprendre",
+            "score": -35.11674004447631
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous a t aimer",
+            "score": -35.12011855567947
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous aurions tout avantage",
+            "score": -35.19862356087116
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous amuser tes affaires",
+            "score": -35.23781385914822
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous a tant aimee",
+            "score": -35.24584455692802
+          },
+          {
+            "text": "rien ma tante pourquoi n as tu appris",
+            "score": -35.28975378885492
+          },
+          {
+            "text": "repeta mme thiebaut pourrons nous avons tous admiree",
+            "score": -35.30861539593275
+          },
+          {
+            "text": "repeta mme thiebaut pourrons nous a t apprendre",
+            "score": -35.395879814028994
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous allons t aime",
+            "score": -35.461040421818126
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous avait tant aime",
+            "score": -35.507706026695054
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous amuser tes amis",
+            "score": -35.534768117659056
+          },
+          {
+            "text": "reprit mme thiebaut pourrons nous avons tous admiree",
+            "score": -35.71572866121345
+          },
+          {
+            "text": "repeta mme thiebaut pourrons nous avons trois ans",
+            "score": -35.7163019728814
+          },
+          {
+            "text": "repondit mme thiebaut pourrons nous a tant aime",
+            "score": -35.74228708637759
+          },
+          {
+            "text": "reprit mme thiebaut pourrons nous a t apprendre",
+            "score": -35.802993079309694
+          }
+        ]
+      },
+      "candidates": {}
+    },
+    "18920410": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "tu sais ne me quitte jamais",
+            "score": -24.79111081834742
+          },
+          {
+            "text": "ta statue ne me quitte jamais",
+            "score": -26.91531846232044
+          },
+          {
+            "text": "tout simplement ne me quitte jamais",
+            "score": -27.405435077754877
+          },
+          {
+            "text": "tu sens ne me quitte jamais",
+            "score": -28.11300128833851
+          },
+          {
+            "text": "tiens solange ne me quitte jamais",
+            "score": -28.135621963940487
+          },
+          {
+            "text": "te sens ne me quitte jamais",
+            "score": -28.15845522261053
+          },
+          {
+            "text": "tenez samson ne me quitte jamais",
+            "score": -28.211134650741528
+          },
+          {
+            "text": "tenez sire ne me quitte jamais",
+            "score": -28.669686304141933
+          },
+          {
+            "text": "ta soeur ne me quitte jamais",
+            "score": -28.75817194163737
+          },
+          {
+            "text": "tiens saniel ne me quitte jamais",
+            "score": -28.839847573498474
+          },
+          {
+            "text": "tres satisfaite ne me quitte jamais",
+            "score": -29.15346866613177
+          },
+          {
+            "text": "tu sortiras ne me quitte jamais",
+            "score": -29.179863046937886
+          },
+          {
+            "text": "tenez savez ne me quitte jamais",
+            "score": -29.262306262180964
+          },
+          {
+            "text": "tu sais ne me quittait jamais",
+            "score": -29.29527171110354
+          },
+          {
+            "text": "tout semblait ne me quitte jamais",
+            "score": -29.539264528875997
+          },
+          {
+            "text": "tous sympathisaient ne me quitte jamais",
+            "score": -29.556221411301916
+          },
+          {
+            "text": "ton squale ne me quitte jamais",
+            "score": -29.584431100948848
+          },
+          {
+            "text": "tu souffres ne me quitte jamais",
+            "score": -29.59705468501349
+          },
+          {
+            "text": "toute souffrance ne me quitte jamais",
+            "score": -29.61417431961764
+          },
+          {
+            "text": "toi seul ne mela quelques jours",
+            "score": -29.688230095049157
+          }
+        ],
+        "25": [
+          {
+            "text": "tu sais ne me quitte jamais",
+            "score": -25.514418795911215
+          },
+          {
+            "text": "tout simplement ne me quitte jamais",
+            "score": -28.2902648651206
+          },
+          {
+            "text": "ta statue ne me quitte jamais",
+            "score": -28.615929732483796
+          },
+          {
+            "text": "ta soeur ne me quitte jamais",
+            "score": -28.85760246748431
+          },
+          {
+            "text": "tiens solange ne me quitte jamais",
+            "score": -29.032749053333358
+          },
+          {
+            "text": "tout semblait ne me quitte jamais",
+            "score": -29.09409492169198
+          },
+          {
+            "text": "tenez samson ne me quitte jamais",
+            "score": -29.094127629172302
+          },
+          {
+            "text": "tu souffres ne me quitte jamais",
+            "score": -29.13540015432316
+          },
+          {
+            "text": "tiens saniel ne me quitte jamais",
+            "score": -29.142620643025378
+          },
+          {
+            "text": "tu sais ne me quittait jamais",
+            "score": -29.159030384022913
+          },
+          {
+            "text": "tu sens ne me quitte jamais",
+            "score": -29.18031609813168
+          },
+          {
+            "text": "tu sortiras ne me quitte jamais",
+            "score": -29.31302667534573
+          },
+          {
+            "text": "te sens ne me quitte jamais",
+            "score": -29.314655452315574
+          },
+          {
+            "text": "trois semaines ne me quitte jamais",
+            "score": -29.64967404488345
+          },
+          {
+            "text": "tu sais ne manquait que jamais",
+            "score": -29.655651260988773
+          },
+          {
+            "text": "tres satisfaite ne me quitte jamais",
+            "score": -29.713610674788864
+          },
+          {
+            "text": "ton souvenir ne me quitte jamais",
+            "score": -29.857536172931123
+          },
+          {
+            "text": "tu sauras ne me quitte jamais",
+            "score": -29.91062639123353
+          },
+          {
+            "text": "tenez sire ne me quitte jamais",
+            "score": -30.027727310993544
+          },
+          {
+            "text": "toi seul ne mela quelques jours",
+            "score": -30.05102205463312
+          }
+        ]
+      },
+      "candidates": {
+        "ton souvenir ne me quitte jamais": {
+          "scores": {
+            "8": -29.732955116827572,
+            "25": -29.857536172931123
+          },
+          "attested": 0
+        },
+        "ton sourire ne me quitte jamais": {
+          "scores": {
+            "8": -36.35669799261453,
+            "25": -35.68437299527753
+          },
+          "attested": 0
+        }
+      }
+    },
+    "18921025": {
+      "attested": [],
+      "attested_total": 0,
+      "beams": {
+        "8": [
+          {
+            "text": "je crois que tu ne m aimez pas",
+            "score": -23.63306170862845
+          },
+          {
+            "text": "je crois que tu ne m aime pas",
+            "score": -23.684464269758564
+          },
+          {
+            "text": "je croyais que tu ne m aimez pas",
+            "score": -24.0793684540023
+          },
+          {
+            "text": "je crois que tu ne m attendais pas",
+            "score": -24.111735862905196
+          },
+          {
+            "text": "je croyais que tu ne m aime pas",
+            "score": -24.130771015132414
+          },
+          {
+            "text": "je crois que tu ne m aimez plus",
+            "score": -24.258510224147056
+          },
+          {
+            "text": "je crois que tu ne m abandonnez pas",
+            "score": -24.55400990955968
+          },
+          {
+            "text": "je croyais que tu ne m attendais pas",
+            "score": -24.558042608279045
+          },
+          {
+            "text": "je crois que tu ne m aime plus",
+            "score": -24.581559392204785
+          },
+          {
+            "text": "je crois que tu ne m appartient pas",
+            "score": -24.61711619372458
+          },
+          {
+            "text": "je crois que tu ne m appartient plus",
+            "score": -24.686685872956534
+          },
+          {
+            "text": "je croyais que tu ne m aimez plus",
+            "score": -24.704816969520905
+          },
+          {
+            "text": "je crois que tu ne m a parle",
+            "score": -24.809094623415355
+          },
+          {
+            "text": "je crois que tu ne m appartiens plus",
+            "score": -24.903344366305838
+          },
+          {
+            "text": "je crois que tu ne m appartiennent pas",
+            "score": -24.923856660073817
+          },
+          {
+            "text": "je crois que tu ne m appartiens pas",
+            "score": -24.936726007811032
+          },
+          {
+            "text": "je croyais que tu ne m abandonnez pas",
+            "score": -25.00031665493353
+          },
+          {
+            "text": "je croyais que tu ne m aime plus",
+            "score": -25.027866137578634
+          },
+          {
+            "text": "je croyais que tu ne m appartient pas",
+            "score": -25.06342293909843
+          },
+          {
+            "text": "je comprends que tu ne m aimez pas",
+            "score": -25.126431723392653
+          }
+        ],
+        "25": [
+          {
+            "text": "je crois que tu ne m aime pas",
+            "score": -23.808371326382844
+          },
+          {
+            "text": "je crois que tu ne m aimez pas",
+            "score": -23.969593831181992
+          },
+          {
+            "text": "je crois que tu ne m attendais pas",
+            "score": -24.385086251875407
+          },
+          {
+            "text": "je croyais que tu ne m aime pas",
+            "score": -24.452683405629553
+          },
+          {
+            "text": "je croyais que tu ne m aimez pas",
+            "score": -24.613905910428702
+          },
+          {
+            "text": "je crois que tu ne m aime plus",
+            "score": -24.826804291584182
+          },
+          {
+            "text": "je crois que tu ne m aimez plus",
+            "score": -24.84973725952813
+          },
+          {
+            "text": "je crois que tu ne m a parle",
+            "score": -24.86038812374742
+          },
+          {
+            "text": "je croyais que tu ne m attendais pas",
+            "score": -25.029398331122117
+          },
+          {
+            "text": "je crois que tu ne m appartient pas",
+            "score": -25.092131260021247
+          },
+          {
+            "text": "je crois que tu ne m avez parle",
+            "score": -25.380742650742427
+          },
+          {
+            "text": "je crois que tu ne m appartient plus",
+            "score": -25.427300341756908
+          },
+          {
+            "text": "je comprends que tu ne m aime pas",
+            "score": -25.458615548448353
+          },
+          {
+            "text": "je croyais que tu ne m aime plus",
+            "score": -25.47111637083089
+          },
+          {
+            "text": "je croyais que tu ne m aimez plus",
+            "score": -25.49404933877484
+          },
+          {
+            "text": "je croyais que tu ne m a parle",
+            "score": -25.50470020299413
+          },
+          {
+            "text": "je crois que tu ne m appartiens pas",
+            "score": -25.548277628614017
+          },
+          {
+            "text": "je crois que tu ne m abandonnez pas",
+            "score": -25.561392725207167
+          },
+          {
+            "text": "je crois que tu ne m avez promis",
+            "score": -25.597099944687223
+          },
+          {
+            "text": "je comprends que tu ne m aimez pas",
+            "score": -25.619838053247502
+          }
+        ]
+      },
+      "candidates": {
+        "je crois que tu ne m aimes plus": {
+          "scores": {
+            "8": -27.15706307530625,
+            "25": -27.86892922891055
+          },
+          "attested": 0
+        },
+        "je crains que tu ne m aimes plus": {
+          "scores": {
+            "8": -29.499545169457015,
+            "25": -30.373804096796206
+          },
+          "attested": 0
+        }
+      }
+    },
+    "18930101": {
+      "attested": [
+        {
+          "text": "madame causaient en tete a tete",
+          "count": 1,
+          "books": 1
+        }
+      ],
+      "attested_total": 1,
+      "beams": {
+        "8": [
+          {
+            "text": "mais c est toi a toi",
+            "score": -21.329129557230996
+          },
+          {
+            "text": "mais c est toujours a toi",
+            "score": -21.605035873848887
+          },
+          {
+            "text": "mais c est tout a toi",
+            "score": -22.1492027284891
+          },
+          {
+            "text": "mais c etait toute a toi",
+            "score": -22.25114442860786
+          },
+          {
+            "text": "mais c est toujours a tempete",
+            "score": -22.266332482177674
+          },
+          {
+            "text": "mais c etait toujours a toi",
+            "score": -22.358922134403834
+          },
+          {
+            "text": "mais c est triste a traverser",
+            "score": -22.632910446711925
+          },
+          {
+            "text": "mais c est toujours a tout",
+            "score": -22.67795961811988
+          },
+          {
+            "text": "mais c est toujours a temps",
+            "score": -22.69264841097488
+          },
+          {
+            "text": "mais c etait tout a toi",
+            "score": -22.86781667081701
+          },
+          {
+            "text": "mais c etait toujours a tempete",
+            "score": -23.020218742732617
+          },
+          {
+            "text": "mais comme elle t a trompee",
+            "score": -23.128429980083247
+          },
+          {
+            "text": "mais c est toujours a tromper",
+            "score": -23.141546006727342
+          },
+          {
+            "text": "mais c etait toujours a tout",
+            "score": -23.43184587867482
+          },
+          {
+            "text": "mais c etait toujours a temps",
+            "score": -23.446534671529825
+          },
+          {
+            "text": "mais comme elle t a trahi",
+            "score": -23.447912349750734
+          },
+          {
+            "text": "mais c est toi a tout",
+            "score": -23.464370180702396
+          },
+          {
+            "text": "mais c est tout a tait",
+            "score": -23.605028500744115
+          },
+          {
+            "text": "mais comme elle t a trompe",
+            "score": -23.646691285481293
+          },
+          {
+            "text": "mais c est toi a tous",
+            "score": -23.803825172989065
+          }
+        ],
+        "25": [
+          {
+            "text": "mais c est toi a toi",
+            "score": -21.447846653239424
+          },
+          {
+            "text": "mais c est toujours a toi",
+            "score": -21.65277203151037
+          },
+          {
+            "text": "mais c est tout a toi",
+            "score": -22.124835909469784
+          },
+          {
+            "text": "mais c etait toujours a toi",
+            "score": -22.423358803520053
+          },
+          {
+            "text": "mais c est toujours a tempete",
+            "score": -22.572888620572716
+          },
+          {
+            "text": "mais c est toujours a tout",
+            "score": -22.715992034675228
+          },
+          {
+            "text": "mais c etait toute a toi",
+            "score": -22.769845637972235
+          },
+          {
+            "text": "mais c est toujours a temps",
+            "score": -22.837765864377147
+          },
+          {
+            "text": "mais c etait tout a toi",
+            "score": -22.86132645110529
+          },
+          {
+            "text": "mais c est toujours a tromper",
+            "score": -22.995328848418893
+          },
+          {
+            "text": "mais c etait toujours a tempete",
+            "score": -23.3434753925824
+          },
+          {
+            "text": "mais c etait toujours a tout",
+            "score": -23.486578806684907
+          },
+          {
+            "text": "mais c est toi a tout",
+            "score": -23.504296217048182
+          },
+          {
+            "text": "mais c etait toujours a temps",
+            "score": -23.60835263638683
+          },
+          {
+            "text": "mais c est triste a traverser",
+            "score": -23.61842289475036
+          },
+          {
+            "text": "mais comme elle t a trompee",
+            "score": -23.672677253066833
+          },
+          {
+            "text": "mais c etait tomber a terre",
+            "score": -23.702907203749973
+          },
+          {
+            "text": "mais c etait toujours a tromper",
+            "score": -23.765915620428576
+          },
+          {
+            "text": "mais comme elle t a trahi",
+            "score": -23.774550898275834
+          },
+          {
+            "text": "mais c est toi a tous",
+            "score": -23.895573571901824
+          }
+        ]
+      },
+      "candidates": {
+        "mon coeur est tout a toi": {
+          "scores": {
+            "8": -30.031286593769877,
+            "25": -29.102859247026046
+          },
+          "attested": 0
+        },
+        "ma confiance est toute a toi": {
+          "scores": {
+            "8": -32.42866629537786,
+            "25": -31.910995910297775
+          },
+          "attested": 0
+        }
+      }
+    }
+  },
+  "seconds": 104.38853873400001,
+  "limits": "Initial expansion is inherently lossy. Literary language scores and matches do not establish authorship or unique plaintext. Long sentences may be missing from beam."
+}

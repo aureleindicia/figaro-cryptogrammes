@@ -1,0 +1,51 @@
+[{"stream_name":"stdout","time":126.468200171,"data":"scan 250 hits 77\n"}
+,{"stream_name":"stdout","time":140.941177473,"data":"scan 500 hits 98\n"}
+,{"stream_name":"stdout","time":155.315290663,"data":"scan 750 hits 136\n"}
+,{"stream_name":"stdout","time":170.802845362,"data":"scan 1000 hits 143\n"}
+,{"stream_name":"stdout","time":185.29745071,"data":"scan 1250 hits 168\n"}
+,{"stream_name":"stdout","time":200.503609579,"data":"scan 1500 hits 208\n"}
+,{"stream_name":"stdout","time":215.806653383,"data":"scan 1750 hits 252\n"}
+,{"stream_name":"stdout","time":230.894261599,"data":"scan 2000 hits 295\n"}
+,{"stream_name":"stdout","time":246.418045098,"data":"scan 2250 hits 321\n"}
+,{"stream_name":"stdout","time":262.180058496,"data":"scan 2500 hits 343\n"}
+,{"stream_name":"stdout","time":277.298011508,"data":"scan 2750 hits 352\n"}
+,{"stream_name":"stdout","time":292.286020729,"data":"scan 3000 hits 354\n"}
+,{"stream_name":"stdout","time":307.717305817,"data":"scan 3250 hits 362\n"}
+,{"stream_name":"stdout","time":322.862959986,"data":"scan 3500 hits 390\n"}
+,{"stream_name":"stdout","time":338.550148669,"data":"scan 3750 hits 404\n"}
+,{"stream_name":"stdout","time":354.006798625,"data":"scan 4000 hits 407\n"}
+,{"stream_name":"stdout","time":369.187655169,"data":"scan 4250 hits 411\n"}
+,{"stream_name":"stdout","time":384.742622841,"data":"scan 4500 hits 418\n"}
+,{"stream_name":"stdout","time":401.067246152,"data":"scan 4750 hits 430\n"}
+,{"stream_name":"stdout","time":417.374390031,"data":"scan 5000 hits 441\n"}
+,{"stream_name":"stdout","time":434.285257605,"data":"scan 5250 hits 506\n"}
+,{"stream_name":"stdout","time":487.722818211,"data":"scan done 5306 506\n"}
+,{"stream_name":"stdout","time":535.714270585,"data":"18860730 [{'text': 'je suis force de vivre et je lui disais combien je dormis', 'score': -42.77920508865538}, {'text': 'je suis fou de violette et je lui disais combien je dormis', 'score': -43.21591146094668}]\n"}
+,{"stream_name":"stdout","time":539.39221589,"data":"18870303 [{'text': 'je vais prier pour aller voir si vous etes mort pour carthage', 'score': -41.372360466933316}, {'text': 'je vais porter plainte a vous si vous etes mort pour carthage', 'score': -41.5670327907598}]\n"}
+,{"stream_name":"stdout","time":542.60791417,"data":"18870331 [{'text': 'souvenir je vais envoyer une balle d arquebuse', 'score': -39.29702500940498}, {'text': 'souvenir je vous envoie un bouquet d arbres', 'score': -39.49471206433173}]\n"}
+,{"stream_name":"stdout","time":545.158808612,"data":"18870418 [{'text': 'les jours sous le lit du voyageur', 'score': -28.211457306846302}, {'text': 'les jours sur le lit du voyageur', 'score': -28.454277301231148}]\n"}
+,{"stream_name":"stdout","time":547.021824532,"data":"18870519 [{'text': 'mais plus elle tardait a venir', 'score': -22.15105776978157}, {'text': 'mon pere et tu as vu', 'score': -22.55391880741276}]\n"}
+,{"stream_name":"stdout","time":550.053011936,"data":"18870805 [{'text': 'souvenir ma vie n est pas huit lieues de valognes', 'score': -49.00782973492112}, {'text': 'souvenir ma vie n est pas huit lieues de vous', 'score': -49.61324096946587}]\n"}
+,{"stream_name":"stdout","time":552.816493334,"data":"18871212 [{'text': 'merci monsieur continuez je vous conterai tout cela de bon', 'score': -36.3117712291133}, {'text': 'merci monsieur continuez je vous conterai tout cela du bonheur', 'score': -36.60127581055722}]\n"}
+,{"stream_name":"stdout","time":556.131537169,"data":"18880127 [{'text': 'mais puisque votre altesse les deux petits verres ca vous autres', 'score': -42.16718518200137}, {'text': 'mais puisque votre altesse les deux petits verres ca vous apprendra', 'score': -42.819079707126434}]\n"}
+,{"stream_name":"stdout","time":559.97439782,"data":"18880212 [{'text': 'tout en jouant au croquet j ai vu descendre a terre', 'score': -35.41941471128426}, {'text': 'tout en jouant au croquet j ai vu dernierement a troyes', 'score': -36.387997125763825}]\n"}
+,{"stream_name":"stdout","time":563.236539564,"data":"18880415 [{'text': 'ton ex major se prirent a chanter en mesure', 'score': -32.4933462973812}, {'text': 'tu es ma seule priere a coup en moi', 'score': -34.164078036425686}]\n"}
+,{"stream_name":"stdout","time":567.126814048,"data":"18880828 [{'text': 'tu es la plus adorable des femmes', 'score': -23.97952398174274}, {'text': 'tu es le premier acte de folie', 'score': -24.27054277544422}]\n"}
+,{"stream_name":"stdout","time":568.525369362,"data":"18890409 [{'text': 'comment as tu su me souviens plus', 'score': -30.75721444667022}, {'text': 'comment a ton souper me souviens plus', 'score': -30.773750243300256}]\n"}
+,{"stream_name":"stdout","time":571.383548634,"data":"18890510 [{'text': 'je te sais rien de tout', 'score': -24.41251466332186}, {'text': 'je te savais rien de tout', 'score': -24.572313300341225}]\n"}
+,{"stream_name":"stdout","time":573.516382565,"data":"18890726 [{'text': 'tu es content et il trouvait si insolite retour prochain', 'score': -50.669544535309065}, {'text': 'tu es content et il trouvait si insolite retour passager', 'score': -50.75932211929796}]\n"}
+,{"stream_name":"stdout","time":575.587819852,"data":"18891120 [{'text': 'ma chere mere mais c est tout au tout', 'score': -31.326549325843892}, {'text': 'mais croyez moi mademoiselle c est tout au tout', 'score': -31.937302349577585}]\n"}
+,{"stream_name":"stdout","time":580.636013511,"data":"18901007 [{'text': 'mais c est a vous de pareils corps de logis', 'score': -31.99265154723387}, {'text': 'mais c est a vous de plus clair de lune', 'score': -32.07164962390707}]\n"}
+,{"stream_name":"stdout","time":585.151106336,"data":"18910729 [{'text': 'ma belle a moitie nu depouille mortelle de ma chambre', 'score': -36.676579163534406}, {'text': 'ma belle a moitie nu depouille mortelle de ma conscience', 'score': -37.563123777853804}]\n"}
+,{"stream_name":"stdout","time":586.818318512,"data":"18910805 [{'text': 'repondit mme thiebaut pourrons nous avons tous admiree', 'score': -33.67450267977929}, {'text': 'repondit mme thiebaut pourrons nous avait tant aimee', 'score': -33.976482751425294}]\n"}
+,{"stream_name":"stdout","time":588.27784306,"data":"18920410 [{'text': 'tu sais ne me quitte jamais', 'score': -24.79111081834742}, {'text': 'ta statue ne me quitte jamais', 'score': -26.91531846232044}]\n"}
+,{"stream_name":"stdout","time":590.145576937,"data":"18921025 [{'text': 'je crois que tu ne m aimez pas', 'score': -23.63306170862845}, {'text': 'je crois que tu ne m aime pas', 'score': -23.684464269758564}]\n"}
+,{"stream_name":"stdout","time":592.119082662,"data":"18930101 [{'text': 'mais c est toi a toi', 'score': -21.329129557230996}, {'text': 'mais c est toujours a toi', 'score': -21.605035873848887}]\n"}
+,{"stream_name":"stdout","time":592.120665671,"data":"language done 69 5809503\n"}
+,{"stream_name":"stderr","time":595.072444908,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":595.072480948,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":595.481497006,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":595.481529877,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":597.950926849,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":599.197395793,"data":"[NbConvertApp] Writing 334728 bytes to __results__.html\n"}
+]

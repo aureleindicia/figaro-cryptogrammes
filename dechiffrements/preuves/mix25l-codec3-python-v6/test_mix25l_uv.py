@@ -26,7 +26,7 @@ def oracle(groups,points,bound,miss):
     return result
 
 def main():
-    archive={"image_ids":[f"1880{i:04d}-VTA.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
+    archive={"image_ids":[f"SYNTHETIC-MIX25L-{i:04d}.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive)
     def row(g,i):return {"image":f"toy-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))}
     guard=lambda:None
@@ -100,7 +100,7 @@ def main():
                     cases+=1
     print("MIX25l independent coefficient oracle and witness membership:",cases,"cases")
 def physical_main():
-    archive={"image_ids":[f"1880{i:04d}-VTA.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
+    archive={"image_ids":[f"SYNTHETIC-MIX25L-{i:04d}.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive)
     count=0
     for points in ([(0,0),(1,0),(0,1),(2,1),(1,2)],[(0,0),(1,1),(2,2),(3,3)],[(0,0),(0,1),(0,2),(0,3)],[(0,0),(3,-2),(1,0),(2,0),(3,0)]):
@@ -173,7 +173,7 @@ def global_oracle(groups,points,bound,miss):
     return result
 
 def global_main():
-    archive={"image_ids":[f"1880{i:04d}-VTA.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
+    archive={"image_ids":[f"SYNTHETIC-MIX25L-{i:04d}.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive)
     count=0;solutions=0;guard=lambda:None
     for points in ([(0,0),(1,0),(0,1),(2,1)],[(0,0),(3,-2),(1,0),(2,0),(0,1)],[(0,0),(1,1),(2,2),(3,3)]):
@@ -211,7 +211,7 @@ def global_main():
 
 def paging_main():
     import json
-    archive={"image_ids":[f"1880{i:04d}-VTA.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
+    archive={"image_ids":[f"SYNTHETIC-MIX25L-{i:04d}.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive)
     guard=lambda:None
     cases=solutions=intermediate=0
@@ -219,7 +219,8 @@ def paging_main():
         for u,v in ((2,3),(-3,2)):
             a=sorted(set(70+u*q+v*r for q,r in points))[:4]
             for b in (a,[x+1 for x in a],a[:-1]+[a[-1]+7],a[:-1],a+[a[-1]],a[::-1]):
-                groups=[a+[a[0]],b]
+                first_group=a[:len(set(b))]+[a[0]]
+                groups=[first_group,b]
                 rows=[{"image":f"page-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))} for i,g in enumerate(groups)]
                 solver=EnumeratedUV(scope,rows,points,bound=3,miss=1,physical=True,shared=True)
                 expected=global_oracle(groups,points,3,1)
@@ -289,7 +290,7 @@ def paging_main():
 
 def anchor_guard_main():
     """Miss+1 theorem, repeated occurrences and global association negatives."""
-    archive={"image_ids":[f"1880{i:04d}-VTA.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
+    archive={"image_ids":[f"SYNTHETIC-MIX25L-{i:04d}.jpg" for i in range(19)],"metadata":[{} for _ in range(19)],"catalogue":[{} for _ in range(19)]}
     scope=StrictScope(archive);guard=lambda:None
     def row(g,i):return {"image":f"anchor-{i}.jpg","cipher":" ".join(map(str,g)),"tokens":list(map(str,g))}
     points=[(0,0),(1,0),(0,1),(3,0),(2,1)]

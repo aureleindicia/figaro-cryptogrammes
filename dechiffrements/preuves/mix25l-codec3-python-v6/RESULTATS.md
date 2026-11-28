@@ -193,3 +193,32 @@ Limite : la liste des témoins acceptés reste elle-même intégrée au checkpoi
 
 ---
 
+
+## Schéma terminal strict et reprises de test isolées — validation distante
+
+- Commit exact testé : `8492084e37bd015ab2d348019f6ed24522fa6360`
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46120382015
+- Job : `140903364938`
+- Conclusion : `success` (28 novembre 2026, 07:16 UTC)
+
+Le validateur terminal exige maintenant des lignes d'acceptation de forme stricte, un curseur de certification entier égal au curseur de recherche, une liste de pages de certificat et une page active vide. Les tests re-scellent des certificats avec témoin accepté absent et curseur flottant ; ils sont rejetés.
+
+Le premier run du durcissement (`2c3187618d0b0dcf82f9c529946a415e8de02c24`, run `46120305030`) a échoué dans le test lui-même : le helper de scellement avait invalidé l'enveloppe du checkpoint réutilisé entre deux mutations de fixture. Le test a été corrigé pour conserver une copie immuable du corps initial, puis chaque falsification est faite sur une copie indépendante. Le moteur n'a pas été modifié entre les deux runs.
+
+Résultats complets du run réussi :
+- MIX25j : 1 260 cas.
+- MIX25k : 140 cas.
+- MIX25l oracle coefficientiel indépendant : 72 cas.
+- Translations/fibres physiques : 96 cas.
+- Associations physiques partagées : 72 cas, 1 587 solutions.
+- Pagination JSON : 12 cas, 1 448 solutions, 6 998 checkpoints intermédiaires.
+- Budget `miss + 1`, codes répétés, association globale négative, faux terminaux re-scellés, corruption de pages de certificat et reprises froides : PASS.
+
+Empreintes du code exact exécuté :
+- `chatgpt_mix25l_uv.py` : `79fb0b7a23a982e23af0126b8919be3feb06a9d598ceb4e375781ccc944132dc`, 61 342 octets.
+- `test_mix25l_uv.py` : `47760aea217c2de66cc1c80f54818bbda88247a62e8fd7e0cc5ee20855b69f35`, 29 177 octets.
+
+Ce run certifie les suites présentes, pas l'intégralité des exigences adversariales et des budgets globaux de la mission.
+
+---
+

@@ -1,0 +1,308 @@
+{
+  "checks": [
+    {
+      "aliases": [
+        20
+      ],
+      "cipher": "EGBBHPZBBBXSADFJELHC3ATFLOA",
+      "decoded": "SUPPVENPPPLHORTYSAVQMOITADO",
+      "image": "1889/18891108-Y7.jpg",
+      "mismatches": [],
+      "previous_literal": "SUPPVENPPPLHORTYSAVQMOITADO",
+      "sha256": "c6e72b11bca7bc56022b215e693ef2f6c9680dfd4edd15712fb16f724177ce4c"
+    },
+    {
+      "aliases": [
+        13,
+        20,
+        27,
+        88
+      ],
+      "cipher": "FDFDTEFELHBFA3PTELGQ3LXUGZL3EFNAYBDATYBDGBDAZBLDFTDLBDPEHAPGLDOFDTELZZTHZAEPPZHQXYTXFPZO3LT",
+      "decoded": "TRTRISTSAVPTOMEISAUFMALJUNAMSTCOMPROIMPRUPRONPARTIRAPRESVOEUARDTRISANNIVNOSEENVFLMILTENDMAI",
+      "image": "1889/18891111-Y7.jpg",
+      "mismatches": [],
+      "previous_literal": "TRTRISTSAVPTOMEISAUFMALJUNAMSTCOMPROIMPRUPRONPARTIRAPRESVOEUARDTRISANNIVNOSEENVFLMILTENDMAI",
+      "sha256": "636c8ea9c9e7e7aaa2ecfd697b828a24ef2351f90fa78615805f134ab3cfb97e"
+    },
+    {
+      "aliases": [
+        23
+      ],
+      "cipher": "LTNDFNAZFFAMPQGDTBXLTZE3UPFLO",
+      "decoded": "AICRTCONTTOBEFURIPLAINSMJETAD",
+      "image": "1889/18891115-Y7.jpg",
+      "mismatches": [],
+      "previous_literal": "AICRTCONTTOBEFURIPLAINSMJETAD",
+      "sha256": "645c0135f99fe978b26f3255c6a1a3599c7068dd7c11be98292ff120716e1e8a"
+    }
+  ],
+  "counts": {
+    "excluded": 22,
+    "old_or_labelled": 458,
+    "unlabelled": 773
+  },
+  "hits": [],
+  "input_sha256": {
+    "annonces.jsonl": "a8cbafcf2f8eae2cc6550e1b0116c88951ddf98900bb7cce96389a6055742bdc",
+    "lectures.jsonl": "291840521a2d2cce124fe53f187c248cf777900a7fd630ee8110343e44b5593e",
+    "ocr.jsonl": "e2fc9c374f6179c9f9fdcacbefc56a0298c9270501ba752b4e2db95517b8ff6e"
+  },
+  "key": {
+    "3": "M",
+    "A": "O",
+    "B": "P",
+    "C": "Q",
+    "D": "R",
+    "E": "S",
+    "F": "T",
+    "G": "U",
+    "H": "V",
+    "I": "X",
+    "J": "Y",
+    "K": "Z",
+    "L": "A",
+    "M": "B",
+    "N": "C",
+    "O": "D",
+    "P": "E",
+    "Q": "F",
+    "R": "G",
+    "S": "H",
+    "T": "I",
+    "U": "J",
+    "V": "K",
+    "X": "L",
+    "Y": "M",
+    "Z": "N"
+  },
+  "limits": "Known readings not blind validation. Common domain excludes W from both OCR screens. No OCR confirmation, no new catalogue record.",
+  "positive_controls": [
+    {
+      "image": "1889/18891108-Y7.jpg",
+      "screen25": [],
+      "screen26": []
+    },
+    {
+      "image": "1889/18891111-Y7.jpg",
+      "screen25": [],
+      "screen26": []
+    },
+    {
+      "image": "1889/18891115-Y7.jpg",
+      "screen25": [],
+      "screen26": []
+    }
+  ],
+  "rotation_scores": {
+    "25": [
+      {
+        "matches": 6,
+        "shift": 0
+      },
+      {
+        "matches": 6,
+        "shift": 1
+      },
+      {
+        "matches": 6,
+        "shift": 2
+      },
+      {
+        "matches": 6,
+        "shift": 3
+      },
+      {
+        "matches": 6,
+        "shift": 4
+      },
+      {
+        "matches": 6,
+        "shift": 5
+      },
+      {
+        "matches": 6,
+        "shift": 6
+      },
+      {
+        "matches": 6,
+        "shift": 7
+      },
+      {
+        "matches": 6,
+        "shift": 8
+      },
+      {
+        "matches": 6,
+        "shift": 9
+      },
+      {
+        "matches": 6,
+        "shift": 10
+      },
+      {
+        "matches": 6,
+        "shift": 11
+      },
+      {
+        "matches": 6,
+        "shift": 12
+      },
+      {
+        "matches": 6,
+        "shift": 13
+      },
+      {
+        "matches": 147,
+        "shift": 14
+      },
+      {
+        "matches": 6,
+        "shift": 15
+      },
+      {
+        "matches": 6,
+        "shift": 16
+      },
+      {
+        "matches": 6,
+        "shift": 17
+      },
+      {
+        "matches": 6,
+        "shift": 18
+      },
+      {
+        "matches": 6,
+        "shift": 19
+      },
+      {
+        "matches": 6,
+        "shift": 20
+      },
+      {
+        "matches": 6,
+        "shift": 21
+      },
+      {
+        "matches": 6,
+        "shift": 22
+      },
+      {
+        "matches": 6,
+        "shift": 23
+      },
+      {
+        "matches": 6,
+        "shift": 24
+      }
+    ],
+    "26": [
+      {
+        "matches": 6,
+        "shift": 0
+      },
+      {
+        "matches": 6,
+        "shift": 1
+      },
+      {
+        "matches": 6,
+        "shift": 2
+      },
+      {
+        "matches": 6,
+        "shift": 3
+      },
+      {
+        "matches": 6,
+        "shift": 4
+      },
+      {
+        "matches": 6,
+        "shift": 5
+      },
+      {
+        "matches": 6,
+        "shift": 6
+      },
+      {
+        "matches": 6,
+        "shift": 7
+      },
+      {
+        "matches": 6,
+        "shift": 8
+      },
+      {
+        "matches": 6,
+        "shift": 9
+      },
+      {
+        "matches": 6,
+        "shift": 10
+      },
+      {
+        "matches": 6,
+        "shift": 11
+      },
+      {
+        "matches": 6,
+        "shift": 12
+      },
+      {
+        "matches": 6,
+        "shift": 13
+      },
+      {
+        "matches": 97,
+        "shift": 14
+      },
+      {
+        "matches": 56,
+        "shift": 15
+      },
+      {
+        "matches": 6,
+        "shift": 16
+      },
+      {
+        "matches": 6,
+        "shift": 17
+      },
+      {
+        "matches": 6,
+        "shift": 18
+      },
+      {
+        "matches": 6,
+        "shift": 19
+      },
+      {
+        "matches": 6,
+        "shift": 20
+      },
+      {
+        "matches": 6,
+        "shift": 21
+      },
+      {
+        "matches": 6,
+        "shift": 22
+      },
+      {
+        "matches": 6,
+        "shift": 23
+      },
+      {
+        "matches": 6,
+        "shift": 24
+      },
+      {
+        "matches": 6,
+        "shift": 25
+      }
+    ]
+  },
+  "rss_kib": 90592
+}

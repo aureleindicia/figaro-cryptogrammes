@@ -1,0 +1,15 @@
+name: Y7 frozen short-field candidate retrieval
+on:
+  push:
+    branches: [figaro-y7-short-transfer-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-027-y7-anbie-audit/short_transfer.py'
+      - '.github/workflows/figaro-y7-short.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-027-y7-anbie-audit/short_transfer.py

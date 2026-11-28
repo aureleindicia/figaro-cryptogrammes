@@ -343,21 +343,22 @@ def anchor_guard_main():
         # A longer basis and coprime non-unit coefficients exercise the
         # content-addressed translation/fiber representation beyond toy 5-point bases.
         long_points=[(q,q*q) for q in range(96)]
-        projections=sorted({7*q+11*r for q,r in long_points})
-        assert len(projections)==96
-        long_codes=[500+x for x in projections[:8]]
-        long_rows=[row(long_codes,0),row(long_codes,1)]
-        long_directory=Path(directory)/"long";long_directory.mkdir()
-        long_store=Blocks(long_directory,max_bytes=1024)
-        long_solver=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
-                                 factor_store=long_store)
-        state,long_w,done=long_solver.factor_page(7,11,None,guard,units=48)
-        assert not done and long_w is None and state["row"]==48 and len(state["index_pages"])>1
-        long_cold=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
-                               factor_store=Blocks(long_directory,max_bytes=1024))
-        long_witness,long_w,done=long_cold.factor_page(7,11,state,guard,units=10000)
-        assert done and long_w is not None
-        assert long_cold._materialize_factor_witness(long_w,guard)==long_cold.oracle_physical(7,11,guard)
+        for sign_no,(long_u,long_v) in enumerate(((7,11),(7,-11),(-7,11),(-7,-11))):
+            projections=sorted({long_u*q+long_v*r for q,r in long_points})
+            assert len(projections)==96
+            long_codes=[200000-projections[0]+x for x in projections[:8]]
+            long_rows=[row(long_codes,0),row(long_codes,1)]
+            long_directory=Path(directory)/f"long-{sign_no}";long_directory.mkdir()
+            long_store=Blocks(long_directory,max_bytes=1024)
+            long_solver=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
+                                     factor_store=long_store)
+            state,long_w,done=long_solver.factor_page(long_u,long_v,None,guard,units=48)
+            assert not done and long_w is None and state["row"]==48 and len(state["index_pages"])>1
+            long_cold=EnumeratedUV(scope,long_rows,long_points,bound=11,miss=0,physical=True,
+                                   factor_store=Blocks(long_directory,max_bytes=1024))
+            long_witness,long_w,done=long_cold.factor_page(long_u,long_v,state,guard,units=10000)
+            assert done and long_w is not None
+            assert long_cold._materialize_factor_witness(long_w,guard)==long_cold.oracle_physical(long_u,long_v,guard)
     # Directly enumerate every valid offset and verify one of the first
     # miss+1 distinct codes must be retained.
     for miss in (0,1):

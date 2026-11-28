@@ -288,6 +288,10 @@ def anchor_guard_main():
                 cold=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True,
                                   factor_store=Blocks(Path(directory),max_bytes=1024))
                 cold.validate(cp,guard)
+                forged=deepcopy(body);forged["pending"]["state"]["row"]+=1
+                try:cold.validate(seal(forged),guard)
+                except ValueError:pass
+                else:raise AssertionError("re-sealed paged factor prefix accepted")
                 found_pending=True
                 while not done:
                     cp,done=cold.batch(cp,guard,1)

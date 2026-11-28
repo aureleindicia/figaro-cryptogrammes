@@ -5,6 +5,7 @@ on:
       - main
     paths:
       - '.github/workflows/figaro-digit-gate.yml'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/digit_alphabet_gate.py'
 jobs:
   gate:
     runs-on: ubuntu-latest

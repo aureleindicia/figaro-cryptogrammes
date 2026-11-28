@@ -455,6 +455,18 @@ class EnumeratedUV(ResumableUV):
         association cursor is pending repeated the entire projection and
         translation search on every batch, defeating factor_page().
         """
+        if isinstance(w,dict) and "messages_refs" in w:
+            refs=w.get("messages_refs")
+            if ((w.get("U"),w.get("V"))!=(u,v) or w.get("store_identity")!=self.identity or
+                    self.factor_store is None or not isinstance(refs,list) or len(refs)!=len(self.groups)):
+                raise ValueError("physical factor page identity")
+            for group_refs in refs:
+                guard()
+                if not isinstance(group_refs,list) or not group_refs or any(
+                        not isinstance(h,str) or len(h)!=64 or any(c not in "0123456789abcdef" for c in h)
+                        for h in group_refs):
+                    raise ValueError("physical factor page references")
+            return True
         w=self._materialize_factor_witness(w,guard)
         if not isinstance(w,dict) or (w.get("U"),w.get("V"))!=(u,v):
             raise ValueError("physical factor identity")
@@ -510,42 +522,85 @@ class EnumeratedUV(ResumableUV):
     def shared_page(self,w,cp,guard,units=1):
         """Enumerate bounded pages of translation/omission combinations.
 
-        A mixed-radix cursor indexes choices, not coordinate products.
-        Returned factors represent every point in each intersected fiber.
-        The seal detects corruption, not malicious re-sealing of a cursor.
+        A mixed-radix cursor indexes local translation/omission choices, not
+        coordinate products. Prefix radices are committed once in the cursor;
+        resumption loads only the selected translation blocks and fibers.
         """
         if type(units) is not int or units<1:raise ValueError("units")
         identity=digest(encode([self.identity,"shared_page_v1",w]))
-        expanded=self._materialize_factor_witness(w,guard)
-        choices=[]
-        for ms in expanded["messages"]:
-            local=[]
-            for m in ms:
-                guard()
-                missing=[x for x,p in m["fibers"] if not p]
-                optional=[None]+([x for x,p in m["fibers"] if p] if m["optional_omissions"] else [])
-                for extra in optional:
-                    guard()
-                    local.append((m,sorted(missing+([] if extra is None else [extra]))))
-            choices.append(local)
-        total=1
-        for local in choices:total*=len(local)
-        s=dict(identity=identity,cursor=0,total=total) if cp is None else unseal(cp)
-        if s.get("identity")!=identity or s.get("total")!=total or type(s.get("cursor")) is not int or not 0<=s["cursor"]<=total:
+        if "messages_refs" in w:
+            if self.factor_store is None or w.get("store_identity")!=self.identity:
+                raise ValueError("foreign factor page store")
+            refs=w["messages_refs"]
+            def load_alt(g,i):
+                guard();item=self.factor_store.get(refs[g][i])
+                if not isinstance(item,dict):raise ValueError("translation page block")
+                return item
+        else:
+            messages=w.get("messages")
+            if not isinstance(messages,list) or len(messages)!=len(self.groups):raise ValueError("association messages")
+        if cp is None:
+            counts=[]
+            if "messages_refs" in w:
+                for g,group_refs in enumerate(refs):
+                    if not isinstance(group_refs,list) or not group_refs:raise ValueError("empty translation page")
+                    prefix=[];n=0
+                    for i in range(len(group_refs)):
+                        item=load_alt(g,i);fibers=item.get("fibers")
+                        if not isinstance(fibers,list) or len(fibers)!=len(self.groups[g]):raise ValueError("translation fiber index")
+                        present=sum(desc is not None for code,desc in fibers)
+                        n+=1+(present if item.get("optional_omissions") else 0);prefix.append(n)
+                    counts.append(prefix)
+            else:
+                for ms in messages:
+                    prefix=[];n=0
+                    for item in ms:
+                        guard();present=sum(bool(points) for code,points in item["fibers"])
+                        n+=1+(present if item["optional_omissions"] else 0);prefix.append(n)
+                    counts.append(prefix)
+            total=1
+            for prefix in counts:total*=prefix[-1]
+            s=dict(identity=identity,cursor=0,total=total,prefixes=counts)
+        else:s=unseal(cp)
+        prefixes=s.get("prefixes");total=1
+        if not isinstance(prefixes,list) or len(prefixes)!=len(self.groups):raise ValueError("association radix shape")
+        for prefix in prefixes:
+            if not isinstance(prefix,list) or not prefix or any(type(x) is not int or x<1 for x in prefix) or any(a>=b for a,b in zip(prefix,prefix[1:])):
+                raise ValueError("association radix values")
+            total*=prefix[-1]
+        if (s.get("identity")!=identity or s.get("total")!=total or
+                type(s.get("cursor")) is not int or not 0<=s["cursor"]<=total):
             raise ValueError("foreign or invalid association cursor")
+        def selected(g,j):
+            prefix=prefixes[g];i=bisect_right(prefix,j);base=0 if i==0 else prefix[i-1]
+            option=j-base
+            item=load_alt(g,i) if "messages_refs" in w else w["messages"][g][i]
+            fibers=item["fibers"]
+            missing=[x for x,desc in fibers if not desc]
+            present=[x for x,desc in fibers if desc]
+            extra=None if option==0 else present[option-1]
+            if option>len(present) or (option and not item["optional_omissions"]):
+                raise ValueError("association omission radix")
+            return item,sorted(missing+([] if extra is None else [extra]))
+        def points_for(desc):
+            if "messages_refs" not in w:return desc
+            if desc is None:return []
+            points=self.factor_store.get(desc[0])
+            if not isinstance(points,list) or len(points)!=desc[1]:raise ValueError("fiber page block count")
+            return points
         out=[]
         for ordinal in range(s["cursor"],min(total,s["cursor"]+units)):
             guard();n=ordinal;indices=[]
-            for local in reversed(choices):
-                n,j=divmod(n,len(local));indices.append(j)
+            for prefix in reversed(prefixes):
+                n,j=divmod(n,prefix[-1]);indices.append(j)
             domains={};translations=[];omissions=[];ok=True
-            for local,j in zip(choices,reversed(indices)):
-                guard();m,omit=local[j]
+            for g,j in enumerate(reversed(indices)):
+                guard();m,omit=selected(g,j)
                 translations.append(m["C"]);omissions.append(omit)
-                for x,p in m["fibers"]:
+                for x,desc in m["fibers"]:
                     guard()
                     if x in omit:continue
-                    pts=set(map(tuple,p))
+                    pts=set(map(tuple,points_for(desc)))
                     if x in domains:pts &= domains[x]
                     if not pts:ok=False;break
                     domains[x]=pts

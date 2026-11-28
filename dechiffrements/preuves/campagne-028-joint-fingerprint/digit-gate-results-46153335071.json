@@ -1,0 +1,291 @@
+{
+  "by_year": {
+    "1879": {
+      "all_have_zero": 55,
+      "announcements": 9,
+      "distinct_codes": 79,
+      "leading_zero_padded": 11,
+      "nonleading_zero_tokens": 49,
+      "tokens": 95,
+      "unmodified_brachet_compatible_tokens": 46,
+      "zero_distinct_codes": 40
+    },
+    "1886": {
+      "all_have_zero": 102,
+      "announcements": 23,
+      "distinct_codes": 168,
+      "leading_zero_padded": 0,
+      "nonleading_zero_tokens": 102,
+      "tokens": 221,
+      "unmodified_brachet_compatible_tokens": 119,
+      "zero_distinct_codes": 75
+    }
+  },
+  "examples": [
+    {
+      "image": "18790703-5225",
+      "normalized": "65902",
+      "printed": "65902"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "1026",
+      "printed": "01026"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "19609",
+      "printed": "19609"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "25230",
+      "printed": "25230"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "41005",
+      "printed": "41005"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "22805",
+      "printed": "22805"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "54030",
+      "printed": "54030"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "70612",
+      "printed": "70612"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "38206",
+      "printed": "38206"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "60911",
+      "printed": "60911"
+    },
+    {
+      "image": "18790703-5225",
+      "normalized": "40528",
+      "printed": "40528"
+    },
+    {
+      "image": "18790710-5225",
+      "normalized": "50506",
+      "printed": "50506"
+    },
+    {
+      "image": "18790710-5225",
+      "normalized": "1026",
+      "printed": "01026"
+    },
+    {
+      "image": "18790710-5225",
+      "normalized": "29705",
+      "printed": "29705"
+    },
+    {
+      "image": "18790717-5225",
+      "normalized": "51110",
+      "printed": "51110"
+    },
+    {
+      "image": "18790717-5225",
+      "normalized": "66013",
+      "printed": "66013"
+    },
+    {
+      "image": "18790717-5225",
+      "normalized": "15210",
+      "printed": "15210"
+    },
+    {
+      "image": "18790717-5225",
+      "normalized": "7602",
+      "printed": "07602"
+    },
+    {
+      "image": "18790717-5225",
+      "normalized": "70119",
+      "printed": "70119"
+    },
+    {
+      "image": "18790724-5225",
+      "normalized": "53901",
+      "printed": "53901"
+    },
+    {
+      "image": "18790724-5225",
+      "normalized": "24309",
+      "printed": "24309"
+    },
+    {
+      "image": "18790724-5225",
+      "normalized": "60911",
+      "printed": "60911"
+    },
+    {
+      "image": "18790724-5225",
+      "normalized": "13010",
+      "printed": "13010"
+    },
+    {
+      "image": "18790724-5225",
+      "normalized": "33808",
+      "printed": "33808"
+    },
+    {
+      "image": "18790724-5225",
+      "normalized": "52220",
+      "printed": "52220"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "18037",
+      "printed": "18037"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "24017",
+      "printed": "24017"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "24017",
+      "printed": "24017"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "30933",
+      "printed": "30933"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "13720",
+      "printed": "13720"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "11501",
+      "printed": "11501"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "63607",
+      "printed": "63607"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "51110",
+      "printed": "51110"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "70130",
+      "printed": "70130"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "30020",
+      "printed": "30020"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "70524",
+      "printed": "70524"
+    },
+    {
+      "image": "18790731-5225",
+      "normalized": "42802",
+      "printed": "42802"
+    },
+    {
+      "image": "18790904-444",
+      "normalized": "1026",
+      "printed": "01026"
+    },
+    {
+      "image": "18790904-444",
+      "normalized": "70326",
+      "printed": "70326"
+    },
+    {
+      "image": "18790911-444",
+      "normalized": "40216",
+      "printed": "40216"
+    }
+  ],
+  "inputs": {
+    "5225-444-transcriptions.tsv": {
+      "bytes": 2572,
+      "sha256": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a"
+    },
+    "77-90-transcriptions.tsv": {
+      "bytes": 6300,
+      "sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68"
+    }
+  },
+  "limits": "Only direct identity of decimal tokens with original Brachet numbered labels is excluded when a zero occurs. Book-derived rank mapping, digit permutation, 9-digit coding and private replacements remain untested. No lexical discoveries.",
+  "mechanism": "direct untransformed Brachet 1851 number labels (digits 1..9 only)",
+  "rss_kib": 17200,
+  "specific_pair": {
+    "5521": {
+      "has_zero": false,
+      "observed_in": [
+        "18790703-5225",
+        "18790918-444",
+        "18860804-90",
+        "18860907-77"
+      ]
+    },
+    "22805": {
+      "has_zero": true,
+      "observed_in": [
+        "18790703-5225",
+        "18860907-77"
+      ]
+    },
+    "41005": {
+      "has_zero": true,
+      "observed_in": [
+        "18790703-5225",
+        "18860907-77"
+      ]
+    },
+    "64814": {
+      "has_zero": false,
+      "observed_in": [
+        "18790703-5225",
+        "18790731-5225"
+      ]
+    },
+    "64835": {
+      "has_zero": false,
+      "observed_in": [
+        "18860717-90",
+        "18860721-90",
+        "18860808-90"
+      ]
+    },
+    "69536": {
+      "has_zero": false,
+      "observed_in": [
+        "18790703-5225",
+        "18790724-5225",
+        "18860721-90",
+        "18860731-90"
+      ]
+    }
+  },
+  "total_tokens": 316,
+  "unmodified_brachet_incompatible_distinct": 103,
+  "unmodified_brachet_incompatible_tokens": 151
+}

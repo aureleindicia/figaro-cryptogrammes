@@ -1,0 +1,13 @@
+name: Y7 November 1889 transfer
+on:
+  push:
+    branches: [figaro-y7-nov-20261128]
+    paths:
+      - '.github/workflows/figaro-y7-nov.yml'
+      - 'dechiffrements/preuves/campagne-031-y7-nov/screen.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-031-y7-nov/screen.py

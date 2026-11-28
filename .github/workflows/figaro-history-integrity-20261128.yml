@@ -21,15 +21,15 @@ jobs:
             pathlib.Path("dechiffrements/preuves/m1-moc-1889"),
           ]
           paths=sorted(p for r in roots for p in r.rglob("*") if p.is_file())
-          assert len(paths)>=35,len(paths)
+          assert len(paths)>=41,len(paths)
           rows=[{"path":str(p),"bytes":p.stat().st_size,"sha256":hashlib.sha256(p.read_bytes()).hexdigest()} for p in paths]
-          target=pathlib.Path("published-figaro-20261128-manifest-v2.json")
+          target=pathlib.Path("published-figaro-20261128-manifest-v3.json")
           target.write_text(json.dumps({"scope":"published historical evidence only","files":rows},indent=2,ensure_ascii=False)+"\n")
           print("HASHED",len(rows),"FILES",sum(x["bytes"] for x in rows),"BYTES")
           print(target.read_text())
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: figaro-published-historical-sha256-v2
-          path: published-figaro-20261128-manifest-v2.json
+          name: figaro-published-historical-sha256-v3
+          path: published-figaro-20261128-manifest-v3.json
           if-no-files-found: error

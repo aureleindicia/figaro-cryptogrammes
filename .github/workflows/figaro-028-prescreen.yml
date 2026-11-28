@@ -1,0 +1,16 @@
+name: Historical source prescreen
+on:
+  push:
+    branches: [figaro-028-physical-ranks-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/source_prescreen.py'
+      - 'dechiffrements/preuves/campagne-028-joint-fingerprint/source-profiles.json'
+      - '.github/workflows/figaro-028-prescreen.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/source_prescreen.py

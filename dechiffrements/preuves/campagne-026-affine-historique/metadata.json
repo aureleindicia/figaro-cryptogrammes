@@ -1,0 +1,19 @@
+{
+  "index_original_sha256": "628272ec6efb8ab2657d89393c3f2f134cd21da4c438b0284b79c3393edf6caf",
+  "source_counts": {
+    "no1": 49,
+    "other": 32,
+    "v": 55
+  },
+  "source_hashes": {
+    "livre-1892-1893.tsv": "5e07850636468da26379bc3e56e657846e724f27bd3ac100bfe1e0ae77541cbd",
+    "5225-444-transcriptions.tsv": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a",
+    "77-90-transcriptions.tsv": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68",
+    "v-corps.tsv": "3466f9ad3e50ccf51780aee34e8e576bd776e72cb0e384be519b7c14e64d83b8"
+  },
+  "witness": {
+    "image": "18961016-A",
+    "literal": "fa [driko?] mijo pend tous ces larco frada erto enc env [frasa?] frata att ago mivo.",
+    "sha256": "33f0fb1b3b2b39f73a386ff5c34779a2fc8c9016c1ddda2dc9dccd777d17c491"
+  }
+}

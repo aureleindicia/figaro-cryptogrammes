@@ -1,0 +1,19 @@
+name: Historical affine transfer — real Figaro families
+on:
+  push:
+    branches: [figaro-historical-affine-20261128]
+    paths:
+      - 'dechiffrements/preuves/campagne-026-affine-historique/**'
+      - '.github/workflows/figaro-historical-affine.yml'
+jobs:
+  historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate historical affine hypotheses, independent exact oracle
+        working-directory: dechiffrements/preuves/campagne-026-affine-historique/
+        run: /usr/bin/time -v python -B historical_affine.py

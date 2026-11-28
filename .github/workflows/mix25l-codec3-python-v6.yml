@@ -1,0 +1,22 @@
+name: MIX25l codec3 integrated v6 candidate
+on:
+  push:
+    branches: [mix25l-v6-integrated-20261128]
+    paths:
+      - "dechiffrements/preuves/mix25l-codec3-python-v6/**"
+      - ".github/workflows/mix25l-codec3-python-v6.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite-domain-certification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run integrated MIX25j/k/l independent suites
+        working-directory: dechiffrements/preuves/mix25l-codec3-python-v6
+        run: python -B run_tests.py

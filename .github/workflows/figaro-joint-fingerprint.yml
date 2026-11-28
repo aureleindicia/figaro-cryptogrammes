@@ -1,0 +1,15 @@
+name: Historical joint fingerprint
+on:
+  push:
+    branches: [figaro-joint-fingerprint-20261128]
+    paths: ['dechiffrements/preuves/campagne-028-joint-fingerprint/fingerprint.py','.github/workflows/figaro-joint-fingerprint.yml']
+jobs:
+  fingerprint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-028-joint-fingerprint/fingerprint.py

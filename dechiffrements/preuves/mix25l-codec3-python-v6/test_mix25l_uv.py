@@ -256,6 +256,17 @@ def anchor_guard_main():
     pending=unseal(join.initial());pending["pending"]={"factors":factors,"page":None}
     join.oracle_physical=lambda *args:(_ for _ in ()).throw(AssertionError("pending factors rebuilt"))
     join.validate(seal(pending),guard)
+    # Previously accepted physical candidates are also structurally checked
+    # while a search is running; the full independent oracle belongs to the
+    # one terminal certification, not every subsequent checkpoint.
+    accepted_solver=EnumeratedUV(scope,join_rows,points,bound=3,miss=0,physical=True)
+    accepted=accepted_solver.oracle_physical(2,3,guard)
+    axis=accepted_solver.axis
+    ordinal=axis.index(2)*len(axis)+axis.index(3)
+    running=unseal(accepted_solver.initial())
+    running.update(cursor=ordinal+1,geometry=ordinal,accepted=[[ordinal,accepted]])
+    accepted_solver.oracle_physical=lambda *args:(_ for _ in ()).throw(AssertionError("accepted prefix replayed"))
+    accepted_solver.validate(seal(running),guard)
     # Directly enumerate every valid offset and verify one of the first
     # miss+1 distinct codes must be retained.
     for miss in (0,1):

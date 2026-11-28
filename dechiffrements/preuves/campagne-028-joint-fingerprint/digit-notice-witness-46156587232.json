@@ -1,0 +1,111 @@
+{
+  "image_evidence": {
+    "18860717-90": {
+      "bytes": 117244,
+      "sha256": "4efe7697e205d97819a6732ca718babc1d1a265208e5cd3bf2b6f91bd1a3efcf"
+    },
+    "18860828-77": {
+      "bytes": 78552,
+      "sha256": "a224a3c6ef2aed52d5480a824b224f672048b66141a7edda7814cc98e26d3324"
+    }
+  },
+  "limitations": "Witness codes copied from historic TSV, visually compared to two facsimiles on 2026-11-28. This certifies only ten observed decimal glyphs at output positions in these announcements, and refutes 9-input fixed one-symbol-per-position transforms for each announcement. It is not a plaintext discovery.",
+  "rss_kib": 17240,
+  "source_sha256": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68",
+  "targets": {
+    "18860717-90": {
+      "corrected_per_18860719_erratum": {
+        "total_five_digit_tokens": 25,
+        "witnesses": {
+          "3": {
+            "observed_symbols": "0123456789",
+            "one_code_per_symbol": {
+              "0": "40020",
+              "1": "15105",
+              "2": "12210",
+              "3": "46307",
+              "4": "62425",
+              "5": "36526",
+              "6": "50622",
+              "7": "15704",
+              "8": "43802",
+              "9": "14923"
+            }
+          },
+          "5": {
+            "observed_symbols": "0123456789",
+            "one_code_per_symbol": {
+              "0": "12210",
+              "1": "50831",
+              "2": "26722",
+              "3": "14923",
+              "4": "15704",
+              "5": "15105",
+              "6": "36116",
+              "7": "46307",
+              "8": "62528",
+              "9": "51809"
+            }
+          }
+        }
+      },
+      "printed_unchanged": {
+        "total_five_digit_tokens": 25,
+        "witnesses": {
+          "3": {
+            "observed_symbols": "0123456789",
+            "one_code_per_symbol": {
+              "0": "40020",
+              "1": "15105",
+              "2": "12210",
+              "3": "46307",
+              "4": "62425",
+              "5": "36526",
+              "6": "50622",
+              "7": "15704",
+              "8": "43802",
+              "9": "14923"
+            }
+          },
+          "5": {
+            "observed_symbols": "0123456789",
+            "one_code_per_symbol": {
+              "0": "12210",
+              "1": "50831",
+              "2": "26722",
+              "3": "14923",
+              "4": "15704",
+              "5": "15105",
+              "6": "36116",
+              "7": "46307",
+              "8": "62528",
+              "9": "51809"
+            }
+          }
+        }
+      }
+    },
+    "18860828-77": {
+      "printed_unchanged": {
+        "total_five_digit_tokens": 17,
+        "witnesses": {
+          "3": {
+            "observed_symbols": "0123456789",
+            "one_code_per_symbol": {
+              "0": "23033",
+              "1": "49126",
+              "2": "43216",
+              "3": "48309",
+              "4": "63421",
+              "5": "12509",
+              "6": "25618",
+              "7": "13720",
+              "8": "51811",
+              "9": "32918"
+            }
+          }
+        }
+      }
+    }
+  }
+}

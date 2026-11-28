@@ -131,3 +131,18 @@ Le contrôle froid réénumère le préfixe des associations, pas la recherche c
 
 ---
 
+
+## Interruptions de garde et reprise exacte — validation distante
+
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46119804063
+- Run : `46119804063`
+- Job : `140901597316`
+- Commit exact testé : `8de9a19be135dcfb0d2fb748cd9fd20bfab0e3da`
+- Conclusion : `success`
+
+Les tests interrompent volontairement `factor_page()` pendant la progression des ancres et la certification terminale pendant la vérification d'un couple. Dans les deux cas, le checkpoint d'entrée reste strictement inchangé ; la reprise à partir de ce checkpoint aboutit ensuite au même résultat certifié. Les tests de reprise froide et de curseurs re-scellés précédemment décrits restent PASS.
+
+SHA-256 du moteur : `40c531b0e45b0d1653e233f50b4c04ba30ad5597399fc322eba17edb4c7c6daa` (59 966 octets). SHA-256 des tests : `1461496bee2713c545926f6f79f073b5ddd28965541282c319cc448f34d07933` (27 434 octets).
+
+---
+

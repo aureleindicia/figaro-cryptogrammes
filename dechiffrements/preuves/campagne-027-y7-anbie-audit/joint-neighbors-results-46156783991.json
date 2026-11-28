@@ -1,0 +1,608 @@
+{
+  "anchor_pair": [
+    "DRANCS",
+    "LIGNE"
+  ],
+  "frozen_sha256": "4dcf86157197e9d69ecb231bd43d0e255c30b40781a14b426f4efb0d9270f90c",
+  "limitations": "No plaintext candidate is independently established. Exact CSP feasibility is conditional on previous training labels; one-edit sensitivity does not validate any key or decipher historical text. Scope is the two previously surviving models and selected local neighbourhoods only.",
+  "original_run": 46150425709,
+  "rss_max_kib": 23732,
+  "seconds": 0.431,
+  "selected_a": [
+    "GRANCS",
+    "ZRANCS",
+    "DRGNCS",
+    "DRZNCS",
+    "DRAYCS",
+    "DRAZCS",
+    "DRANJS",
+    "DRANZS"
+  ],
+  "selected_b": [
+    "OIGNE",
+    "ZIGNE",
+    "LBGNE",
+    "LZGNE",
+    "LIBNE",
+    "LIZNE",
+    "LIGYE",
+    "LIGZE",
+    "LIGNB",
+    "LIGNZ"
+  ],
+  "selection_rule": "first and last lexicographic one-character neighbour of each anchor letter position, no language or score filtering",
+  "summary": {
+    "leave_conflict_unlabelled": {
+      "by_axis": {
+        "CNAOIT_one_edit": {
+          "feasible": 6,
+          "tests": 8
+        },
+        "NBSOE_one_edit": {
+          "feasible": 7,
+          "tests": 10
+        }
+      },
+      "feasible": 13,
+      "impossible": 5,
+      "tests": 18
+    },
+    "single_N_alias": {
+      "by_axis": {
+        "CNAOIT_one_edit": {
+          "feasible": 6,
+          "tests": 8
+        },
+        "NBSOE_one_edit": {
+          "feasible": 7,
+          "tests": 10
+        }
+      },
+      "feasible": 13,
+      "impossible": 5,
+      "tests": 18
+    }
+  },
+  "tests": [
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "GRANCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 52496,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "ZRANCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRGNCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 938,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRZNCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 16588,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRAYCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 938,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRAZCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 16588,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANJS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 938,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANZS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 16588,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "OIGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 938,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "ZIGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LBGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 938,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LZGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIBNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 69512,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIZNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 16588,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIGYE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 938,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIGZE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIGNB"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 938,
+      "feasible": true,
+      "mode": "leave_conflict_unlabelled",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIGNZ"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "GRANCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 158976,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "ZRANCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRGNCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 4394,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRZNCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 61516,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRAYCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 4394,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRAZCS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 61516,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANJS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "CNAOIT_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 4394,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANZS",
+        "LIGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 61516,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "OIGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 4394,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "ZIGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LBGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 4394,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LZGNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIBNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 228488,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIZNE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 61516,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIGYE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 4394,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIGZE"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 0,
+      "feasible": false,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIGNB"
+      ]
+    },
+    {
+      "axis": "NBSOE_one_edit",
+      "cipher_pair": [
+        "CNAOIT",
+        "NBSOE"
+      ],
+      "exact_joint_class_completions": 4394,
+      "feasible": true,
+      "mode": "single_N_alias",
+      "one_character_difference_from_anchor": true,
+      "plain_pair": [
+        "DRANCS",
+        "LIGNZ"
+      ]
+    }
+  ]
+}

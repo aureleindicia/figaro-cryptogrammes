@@ -1,0 +1,49 @@
+{
+  "elapsed_seconds": 161.616,
+  "limitations": "Necessary global class constraints, not sufficient for alphabetic ordinal order or an exact joint witness. Both reserved ciphertexts were known when hypotheses were formulated. Do not promote examples as plaintext.",
+  "results": [
+    {
+      "a_with_any_partner": 1337,
+      "auxiliary_examples": {
+        "GRANCS/LIGNE": false
+      },
+      "b_with_any_partner": 10718,
+      "candidates_a": 1337,
+      "candidates_b": 10718,
+      "direction": 1,
+      "independent_pair_product": 14329966,
+      "mode": "leave_conflict_unlabelled",
+      "necessarily_excluded_pairs": 9939100,
+      "necessary_global_pairs": 4390866,
+      "remaining_ratio": 0.3064114736908657,
+      "unmarked_first": false,
+      "witness_pair_first": [
+        "DRANCS",
+        "LBGNE"
+      ]
+    },
+    {
+      "a_with_any_partner": 1337,
+      "auxiliary_examples": {
+        "GRANCS/LIGNE": false
+      },
+      "b_with_any_partner": 10718,
+      "candidates_a": 1337,
+      "candidates_b": 10718,
+      "direction": 1,
+      "independent_pair_product": 14329966,
+      "mode": "single_N_alias",
+      "necessarily_excluded_pairs": 9939100,
+      "necessary_global_pairs": 4390866,
+      "remaining_ratio": 0.3064114736908657,
+      "unmarked_first": false,
+      "witness_pair_first": [
+        "DRANCS",
+        "LBGNE"
+      ]
+    }
+  ],
+  "ru_maxrss_kib": 19176,
+  "source": "46150425709",
+  "source_sha256": "4dcf86157197e9d69ecb231bd43d0e255c30b40781a14b426f4efb0d9270f90c"
+}

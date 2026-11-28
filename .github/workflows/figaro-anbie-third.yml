@@ -1,0 +1,18 @@
+name: Anbie independent April 1882 witness screen
+on:
+  push:
+    branches: [figaro-anbie-phrase-key-20261128]
+    paths:
+      - '.github/workflows/figaro-anbie-third.yml'
+      - 'dechiffrements/preuves/campagne-029-anbie-phrase/third_witness.py'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: /usr/bin/time -v python -B dechiffrements/preuves/campagne-029-anbie-phrase/third_witness.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: anbie-third-witness-exact
+          path: dechiffrements/preuves/campagne-029-anbie-phrase/third-witness-results.json

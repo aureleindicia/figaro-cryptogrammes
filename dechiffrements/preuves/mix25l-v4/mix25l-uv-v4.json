@@ -1,0 +1,48 @@
+{
+  "limits": "Synthetic tests only, Linux cloud, no Android sensor or shared storage validation. No real corpus, secrets or network.",
+  "passed": 1,
+  "protocol": "MIX25l-uv-validation-v4",
+  "results": [
+    {
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "MIX25l codec3 JSON paging: 12 cases; 1448 solutions; 68 pending checkpoints\n",
+      "test": "test_mix25l_uv",
+      "wall_seconds": 1.8206541880000486
+    }
+  ],
+  "source_hashes": {
+    "chatgpt_mix24_scope": "c3c080c8d2b97cc3eed32e4660c9d1bb92d6845bae7e24b3fb36a5ae111217ff",
+    "chatgpt_mix25_engine": "dac7e55b70b4533cc19df5641cb2db9861c19224bda3eadffda614831db4a9cb",
+    "chatgpt_mix25_factor": "17596abce072cc621fc77fe8f041017010287e755b6d8fc2f49a802e33a4ce54",
+    "chatgpt_mix25_lm": "027e8a619c4d98d43f99634820d20bb2786199548dcb351bdc3190825cd1cb1a",
+    "chatgpt_mix25_scope": "5b721b192c833734c5a4680a80fa4f3db3bfc117cd776b7af40282eff028b614",
+    "chatgpt_mix25_words": "eb615e6880aa91f70f714c87ccb5e229d21e676dcf687191a28b34b9396309c3",
+    "chatgpt_mix25b_engine": "15f45e9c69c191728fe52d55bfe461b3d028fa2b5554cfbeedd9267c21489fa3",
+    "chatgpt_mix25b_exact": "d5cf980b32928c46f0becd447e7dc6ef1b9e6b2c52f5b0f082fcddc9df1d69dd",
+    "chatgpt_mix25c_resume": "d56297dea0751ff81e6f1dc5126666df870ec9f5fc78802b7a5052c2fe8d7f45",
+    "chatgpt_mix25d_gateway": "35ba561c17afe3f3ca5eb1d8444ca0d80f879c91f6ad241894ef39e37257eab5",
+    "chatgpt_mix25d_lm": "1b5cdcba400b904b17ebc32214270d7ab8c2cd5073aee2e2d191203e8c6fccd1",
+    "chatgpt_mix25d_store": "10795a1e6410899343a8fcc1e38e440743d5567220559831d33e3ed8aa9d2638",
+    "chatgpt_mix25e_fusion": "416ebbc6f0b1ede4d37b47e421cfd3481f3f8be56022f1d448e237d14b9b619a",
+    "chatgpt_mix25e_gateway": "34c948de98f5867099d6570807557425d0edeb14d86c80fadf23c25284e4730f",
+    "chatgpt_mix25f_gateway": "da2d2e880d9d2149ca510586fd3f4d2d238f3c5a238765212fff0530842c836d",
+    "chatgpt_mix25f_pages": "0eaffb419cffdccc3fd01e78fc95d4716d6143f8a93097c784535f63142128d0",
+    "chatgpt_mix25h_radix": "866ff0f11c5ea199e0b888242e021ffd5c58c95c49eaf8d9bf48b273e1adff42",
+    "chatgpt_mix25i_gateway": "827d85db347cc9b0dcb407017286cd9040477351273115929939d4f95851b717",
+    "chatgpt_mix25j_capacity": "de98dbb0c1ee589e15dc6cb1a117fe987096c919bf4c69e831da0ac03f4bdcc9",
+    "chatgpt_mix25j_physical": "85ec91516a671d8e54b8dd262b208b50fe92f983a6aa022efc9ff2b4dcaf6d3d",
+    "chatgpt_mix25k_numeric": "a23f1fd940f7f1725e1a40860933f475827c4912ddc2f9e73476df5fb21ce91b",
+    "chatgpt_mix25l_uv": "2d7d53cb60de84d2729bc4922afc97314b3d9e69a991e0f2705973c268f97b9f",
+    "native_battery": "afc24f3497f3fbd380e379d4bcda3b780a01966ca848e79c282bb461d8aadc62",
+    "scheduler": "dee991670a13f1d690ec3453ad3cfaa66a94241475bc4aa0515322df33ecaf35",
+    "test_mix25h_radix": "372434c09e3543a7cfbccd6cfcd9a63ffd6001f358f9978521c3af689ffa7d58",
+    "test_mix25i_gateway": "4dca6a0f337355495e74c27b6be6c898b7ec3b949e8e1aa82af41332c1f78556",
+    "test_mix25j_capacity": "168fbc12f16558df6b14d8e00adcbf76b4586098d67a1aa3f4d373d36416b7e6",
+    "test_mix25j_physical": "86ca6b86f26ef31d143c059bc4c0f9f08a1001bc89802a25b9ed702f60e62d62",
+    "test_mix25k_numeric": "88ff55d4ad311d0483dc9f36dd09059c8dcd78833c7f44c0f71c83503f26566e",
+    "test_mix25l_uv": "69a30b9386cb24776b07491050f6df05f9d183e52f2bd858f124f548a1ceae6e",
+    "test_native_battery": "94a31e8f2bebe8179095d295fede35e4267c9431fbdf567ddc6d8956abdfe6ba"
+  },
+  "total": 1
+}

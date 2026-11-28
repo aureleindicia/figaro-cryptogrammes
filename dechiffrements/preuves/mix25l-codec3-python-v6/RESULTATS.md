@@ -1,3 +1,40 @@
+# Addendum — certification persistante incrémentale (28 novembre 2026)
+
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46118563040
+- Run : `46118563040`
+- Job : `140897753795`
+- Commit exact testé : `865022c0a1a88036169f8a6a776ab3a214e8ee93`
+- Branche isolée : `mix25l-v6-certification-20261128`
+- Environnement : GitHub Actions, Ubuntu, CPython 3.12.16
+- Conclusion observée : `success`
+
+Cette itération reprend les modifications locales postérieures au commit v6 précédent, les isole sur une nouvelle branche et ajoute la certification terminale persistante. Le chemin `EnumeratedUV.batch()` traite maintenant explicitement l'état `certifying` et ne signale la fin qu'après la dernière page du certificat. Les pages de certificat sont lues en flux, sans concaténation en une liste globale. La validation indépendante distingue l'existence d'un témoin numérique de son choix concret par le solveur ; elle vérifie ensuite l'arithmétique et la couverture du témoin conservé. Les témoins physiques restent comparés exactement à l'oracle indépendant.
+
+## Suites exécutées sur le commit ci-dessus
+
+- MIX25j : 1 260 cas.
+- MIX25k : 140 cas.
+- MIX25l coefficientiel : 72 cas.
+- MIX25l translations/fibres physiques : 96 cas.
+- Associations physiques partagées : 72 cas, 1 587 solutions.
+- Pagination JSON : 12 cas, 1 448 solutions, 6 998 checkpoints intermédiaires.
+- `miss + 1`, répétitions de codes, budget d'omissions, association globale négative et rejet de faux terminaux re-scellés : PASS.
+- Reprise froide au milieu de la certification terminale avec un nouveau solver/store, puis vérification des pages et matérialisation du résultat : PASS.
+- Lecture des pages de certificat en flux : PASS dans la suite intégrée.
+
+## Empreintes du code exact testé
+
+| Fichier | SHA-256 | Octets |
+|---|---|---:|
+| `chatgpt_mix25l_uv.py` | `9ece85afee031cb8c4bdf24ce77e15bfdcd1bfee229432c215643c163d805225` | 57577 |
+| `test_mix25l_uv.py` | `cab8a25b0be49146255c4384daf67da920cc800489c302296f5c61a2c8a31ec7` | 23067 |
+
+## Limites restantes
+
+Ce PASS est limité aux suites synthétiques du workflow. Il ne certifie pas encore la pagination à échelle corpus de tous les catalogues/références et métadonnées, les budgets cumulatifs globaux, la résistance exhaustive aux curseurs arbitrairement re-scellés dans toutes les phases, toutes les transformations adversariales, la migration/reprise de checkpoints émis par les codecs antérieurs, ni l'intégration des gateways et du scheduler. Le stockage des index de pages et certains catalogues de références restent des métadonnées en mémoire. Aucun calcul scientifique Android n'a été exécuté. `main` et le catalogue des 295 déchiffrements confirmés restent inchangés.
+
+---
+
 # MIX25l / MIX25k — résultats distants v6
 
 - Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46117326826

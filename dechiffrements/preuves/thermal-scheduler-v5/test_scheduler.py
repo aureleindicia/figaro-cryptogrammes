@@ -24,10 +24,12 @@ def main():
             raise AssertionError("unexpected authorization")
         (root/"PAUSE").touch()
         blocked(run);assert calls[0]==0
+        assert read_json(s.state,None) is None  # preflight PAUSE is not a worker error
         (root/"PAUSE").unlink()
         blocked(lambda:Scheduler(root,clock=clock).run_one("job",manifest,0,worker))
-        assert run()["status"]=="checkpointed"
+        first=run();assert first["status"]=="checkpointed" and first["state"]=="pending"
         assert read_json(cp,None)["checkpoint"]==1
+        assert read_json(s.state,None)["job_state"]=="pending"
         blocked(run)
         now[0]+=21;temp[0]=39.5;blocked(run)
         now[0]+=21;temp[0]=37.6;age[0]=4;blocked(run)
@@ -36,6 +38,7 @@ def main():
             temp[0]=40.;guard();raise AssertionError()
         blocked(lambda:s.run_one("job",manifest,0,hot))
         assert read_json(cp,None)["checkpoint"]==1
+        assert read_json(s.state,None)["job_state"]=="error"
         now[0]+=21;temp[0]=37.6
         blocked(lambda:s.run_one("job","b"*64,0,worker))
         with s.lock():blocked(run)
@@ -49,7 +52,8 @@ def main():
         now[0]+=21;atomic_json(s.state,{"phase":"in_flight","last_end":now[0]})
         blocked(run);now[0]+=21
         finished=run()
-        assert finished["status"]=="finished"
+        assert finished["status"]=="finished" and finished["state"]=="finished"
+        assert read_json(s.state,None)["job_state"]=="finished"
         assert read_json(cp,None)["checkpoint"]==2
         assert finished["batches"]==2
         assert samples[0]>=3

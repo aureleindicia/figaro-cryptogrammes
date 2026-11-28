@@ -222,3 +222,20 @@ Ce run certifie les suites présentes, pas l'intégralité des exigences adversa
 
 ---
 
+
+## Validation des témoins acceptés sans copie intégrale par batch — validation distante
+
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46120380241
+- Run : `46120380241`
+- Job : `140903359693`
+- Commit exact testé : `5bf63e46c1abda0c7e27643b9812954918bf2587`
+- Conclusion : `success`
+
+La certification utilise désormais une recherche dichotomique dans la liste acceptée ordonnée, au lieu de reconstruire un dictionnaire de tous les témoins à chaque tranche. Le contrôle de checkpoint rejette aussi explicitement les enregistrements acceptés dont la forme n'est pas une paire valide ou dont le témoin n'est pas un objet. Les attaques de re-scellement couvertes dans les suites restent rejetées.
+
+SHA-256 du moteur : `79fb0b7a23a982e23af0126b8919be3feb06a9d598ceb4e375781ccc944132dc` (61 342 octets). SHA-256 des tests : `9526a8489b61c5a2bcb0fada143f038bfaae968348e5c05a65d5a0b77cdebe3b` (29 113 octets).
+
+La liste acceptée demeure intégrée au checkpoint ; sa pagination persistante reste une limite ouverte.
+
+---
+

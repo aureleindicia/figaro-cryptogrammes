@@ -1,0 +1,258 @@
+{
+  "controls": {
+    "1889/18891108-Y7.jpg": {
+      "diplomatic": {
+        "best": {
+          "cipher": "HPZ B BBX SAD F J ELH C 3AT",
+          "decoded": "VEN P PPL HOR T Y SAV Q MOI",
+          "margin": 0.9961588951345095,
+          "runnerup": "25/20",
+          "score": -2.4037450466969292
+        },
+        "hits": [
+          {
+            "cipher": "F J ELH C 3AT F LOA",
+            "decoded": "T Y SAV Q MOI T ADO",
+            "margin": 0.8429272324844179,
+            "runnerup": "25/0",
+            "score": -2.1018088756551085
+          },
+          {
+            "cipher": "J ELH C 3AT F LOA",
+            "decoded": "Y SAV Q MOI T ADO",
+            "margin": 0.8324770053589492,
+            "runnerup": "25/0",
+            "score": -2.1571047704884805
+          }
+        ],
+        "qualifying": 2,
+        "windows": 29
+      },
+      "ocr": {
+        "best": {
+          "cipher": "J ELH E 3AT T LOA",
+          "decoded": "Y SAV S MOI I ADO",
+          "margin": 0.5693793818819808,
+          "runnerup": "25/0",
+          "score": -2.2110243570696713
+        },
+        "hits": [],
+        "qualifying": 0,
+        "windows": 1
+      }
+    },
+    "1889/18891111-Y7.jpg": {
+      "diplomatic": {
+        "best": {
+          "cipher": "BLDFTD LBDPE HAPG LDO FDTE",
+          "decoded": "PARTIR APRES VOEU ARD TRIS",
+          "margin": 2.1957945828741687,
+          "runnerup": "26/15",
+          "score": -1.8147122761588719
+        },
+        "hits": [
+          {
+            "cipher": "BLDFTD LBDPE HAPG LDO FDTE",
+            "decoded": "PARTIR APRES VOEU ARD TRIS",
+            "margin": 2.1957945828741687,
+            "runnerup": "26/15",
+            "score": -1.8147122761588719
+          },
+          {
+            "cipher": "AZ BLDFTD LBDPE HAPG LDO FDTE",
+            "decoded": "ON PARTIR APRES VOEU ARD TRIS",
+            "margin": 2.129949574248944,
+            "runnerup": "26/15",
+            "score": -1.799692346885331
+          },
+          {
+            "cipher": "BLDFTD LBDPE HAPG LDO",
+            "decoded": "PARTIR APRES VOEU ARD",
+            "margin": 2.105311924492854,
+            "runnerup": "26/19",
+            "score": -1.8564483179452689
+          },
+          {
+            "cipher": "LBDPE HAPG LDO FDTE",
+            "decoded": "APRES VOEU ARD TRIS",
+            "margin": 2.063723688870726,
+            "runnerup": "25/22",
+            "score": -1.8709519740009
+          },
+          {
+            "cipher": "AZ BLDFTD LBDPE HAPG LDO",
+            "decoded": "ON PARTIR APRES VOEU ARD",
+            "margin": 2.021838705693754,
+            "runnerup": "26/19",
+            "score": -1.8334160778026523
+          },
+          {
+            "cipher": "BD AZ BLDFTD LBDPE HAPG LDO FDTE",
+            "decoded": "PR ON PARTIR APRES VOEU ARD TRIS",
+            "margin": 1.9549009468784564,
+            "runnerup": "26/14",
+            "score": -1.8691497531290913
+          },
+          {
+            "cipher": "BD AZ BLDFTD LBDPE HAPG LDO",
+            "decoded": "PR ON PARTIR APRES VOEU ARD",
+            "margin": 1.866684187171247,
+            "runnerup": "26/14",
+            "score": -1.9116633354202281
+          },
+          {
+            "cipher": "AZ BLDFTD LBDPE HAPG",
+            "decoded": "ON PARTIR APRES VOEU",
+            "margin": 1.8649576490665905,
+            "runnerup": "26/19",
+            "score": -1.8128043882027904
+          },
+          {
+            "cipher": "TYBDG BD AZ BLDFTD LBDPE HAPG LDO FDTE",
+            "decoded": "IMPRU PR ON PARTIR APRES VOEU ARD TRIS",
+            "margin": 1.8296836999520287,
+            "runnerup": "26/14",
+            "score": -1.96802894630986
+          },
+          {
+            "cipher": "TYBDG BD AZ BLDFTD LBDPE HAPG LDO FDTE LZZTH",
+            "decoded": "IMPRU PR ON PARTIR APRES VOEU ARD TRIS ANNIV",
+            "margin": 1.8196620372226553,
+            "runnerup": "26/19",
+            "score": -2.138896783232704
+          }
+        ],
+        "qualifying": 42,
+        "windows": 140
+      },
+      "ocr": {
+        "best": {
+          "cipher": "AZ BLDFTD LBDPE HAPG",
+          "decoded": "ON PARTIR APRES VOEU",
+          "margin": 1.864957649066593,
+          "runnerup": "26/19",
+          "score": -1.8128043882027907
+        },
+        "hits": [
+          {
+            "cipher": "AZ BLDFTD LBDPE HAPG",
+            "decoded": "ON PARTIR APRES VOEU",
+            "margin": 1.864957649066593,
+            "runnerup": "26/19",
+            "score": -1.8128043882027907
+          },
+          {
+            "cipher": "TYBDG BD AZ BLDFTD LBDPE",
+            "decoded": "IMPRU PR ON PARTIR APRES",
+            "margin": 1.7482285868540355,
+            "runnerup": "26/14",
+            "score": -1.9994968789963214
+          },
+          {
+            "cipher": "BD AZ BLDFTD LBDPE HAPG",
+            "decoded": "PR ON PARTIR APRES VOEU",
+            "margin": 1.7427381339663968,
+            "runnerup": "26/14",
+            "score": -1.9066693166232787
+          },
+          {
+            "cipher": "TYBDG BD AZ BLDFTD LBDPE HAPG",
+            "decoded": "IMPRU PR ON PARTIR APRES VOEU",
+            "margin": 1.622388275544452,
+            "runnerup": "26/14",
+            "score": -2.0277083550594406
+          },
+          {
+            "cipher": "NAYBDA TYBDG BD AZ BLDFTD LBDPE",
+            "decoded": "COMPRO IMPRU PR ON PARTIR APRES",
+            "margin": 1.588946229630298,
+            "runnerup": "26/14",
+            "score": -1.94478980460403
+          },
+          {
+            "cipher": "NAYBDA TYBDG BD AZ BLDFTD LBDPE HAPG",
+            "decoded": "COMPRO IMPRU PR ON PARTIR APRES VOEU",
+            "margin": 1.5084381876527633,
+            "runnerup": "26/14",
+            "score": -1.9750568222757876
+          },
+          {
+            "cipher": "PZH QX YTX FPZO 3LT",
+            "decoded": "ENV FL MIL TEND MAI",
+            "margin": 1.4486989502929193,
+            "runnerup": "25/3",
+            "score": -2.1346060265050593
+          },
+          {
+            "cipher": "PZH QX YTX FPZO 3LT E",
+            "decoded": "ENV FL MIL TEND MAI S",
+            "margin": 1.426320092922587,
+            "runnerup": "25/3",
+            "score": -2.1169356285438474
+          },
+          {
+            "cipher": "AEP PZH QX YTX FPZO 3LT E",
+            "decoded": "OSE ENV FL MIL TEND MAI S",
+            "margin": 1.3493878005505469,
+            "runnerup": "26/15",
+            "score": -2.1718399415654885
+          },
+          {
+            "cipher": "QX YTX FPZO 3LT",
+            "decoded": "FL MIL TEND MAI",
+            "margin": 1.313995052281458,
+            "runnerup": "26/15",
+            "score": -2.124900818887174
+          }
+        ],
+        "qualifying": 12,
+        "windows": 44
+      }
+    },
+    "1889/18891115-Y7.jpg": {
+      "diplomatic": {
+        "best": {
+          "cipher": "LT ND F NAZF F AMP QGDT BXLTZE",
+          "decoded": "AI CR T CONT T OBE FURI PLAINS",
+          "margin": 0.8136012085879218,
+          "runnerup": "26/14",
+          "score": -2.32328774822266
+        },
+        "hits": [],
+        "qualifying": 0,
+        "windows": 9
+      },
+      "ocr": {
+        "best": {
+          "cipher": "F AMP QGDT BXLTZE",
+          "decoded": "T OBE FURI PLAINS",
+          "margin": 0.7580357772005377,
+          "runnerup": "26/14",
+          "score": -2.5830675092625706
+        },
+        "hits": [],
+        "qualifying": 0,
+        "windows": 7
+      }
+    }
+  },
+  "counts": {
+    "excluded": 22,
+    "unlabelled": 773,
+    "unlabelled_windows": 8548
+  },
+  "input_sha256": {
+    "annonces.jsonl": "a8cbafcf2f8eae2cc6550e1b0116c88951ddf98900bb7cce96389a6055742bdc",
+    "lectures.jsonl": "291840521a2d2cce124fe53f187c248cf777900a7fd630ee8110343e44b5593e",
+    "ocr.jsonl": "e2fc9c374f6179c9f9fdcacbefc56a0298c9270501ba752b4e2db95517b8ff6e"
+  },
+  "limits": "Corpus-derived language model, not an independent cipher key. Controls known before this test. All windows overlap; no OCR proof.",
+  "negative_examples": [],
+  "negative_hit_images": 0,
+  "records": [],
+  "rss_kib": 118760,
+  "threshold": -2.1784260687691837,
+  "training_windows": 70803,
+  "training_words": 70932,
+  "unlabelled_hit_images": 0
+}

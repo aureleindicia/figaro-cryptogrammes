@@ -1,0 +1,292 @@
+{
+  "conclusion_scope": "Only a strict one-offset full notice, original Brachet 1851 labels and no-zero code-number model. Not a refutation of changing keys, reblocking, different dictionary or historical word meanings.",
+  "distinct_token_survivors": [
+    {
+      "cipher": 38101,
+      "survivors": 264
+    },
+    {
+      "cipher": 34202,
+      "survivors": 132
+    },
+    {
+      "cipher": 69536,
+      "survivors": 132
+    },
+    {
+      "cipher": 69521,
+      "survivors": 132
+    },
+    {
+      "cipher": 12128,
+      "survivors": 0
+    },
+    {
+      "cipher": 67921,
+      "survivors": 0
+    },
+    {
+      "cipher": 42731,
+      "survivors": 0
+    },
+    {
+      "cipher": 42802,
+      "survivors": 0
+    },
+    {
+      "cipher": 17129,
+      "survivors": 0
+    },
+    {
+      "cipher": 64529,
+      "survivors": 0
+    },
+    {
+      "cipher": 12318,
+      "survivors": 0
+    }
+  ],
+  "four_preregistered_keys": [
+    {
+      "first_counterexample": {
+        "code": 12128,
+        "position": 5,
+        "source": 90585
+      },
+      "heldout_sources": [
+        16558,
+        12659,
+        47993,
+        16558,
+        47978,
+        90585,
+        12659,
+        46378,
+        90585,
+        21188,
+        21259,
+        95586,
+        42986,
+        90775,
+        12659
+      ],
+      "key": 21543,
+      "total_codes": 15,
+      "valid_codes": 11
+    },
+    {
+      "first_counterexample": {
+        "code": 12128,
+        "position": 5,
+        "source": 90584
+      },
+      "heldout_sources": [
+        16557,
+        12658,
+        47992,
+        16557,
+        47977,
+        90584,
+        12658,
+        46377,
+        90584,
+        21187,
+        21258,
+        95585,
+        42985,
+        90774,
+        12658
+      ],
+      "key": 21544,
+      "total_codes": 15,
+      "valid_codes": 11
+    },
+    {
+      "first_counterexample": {
+        "code": 12128,
+        "position": 5,
+        "source": 90581
+      },
+      "heldout_sources": [
+        16554,
+        12655,
+        47989,
+        16554,
+        47974,
+        90581,
+        12655,
+        46374,
+        90581,
+        21184,
+        21255,
+        95582,
+        42982,
+        90771,
+        12655
+      ],
+      "key": 21547,
+      "total_codes": 15,
+      "valid_codes": 11
+    },
+    {
+      "first_counterexample": {
+        "code": 12128,
+        "position": 5,
+        "source": 90578
+      },
+      "heldout_sources": [
+        16551,
+        12652,
+        47986,
+        16551,
+        47971,
+        90578,
+        12652,
+        46371,
+        90578,
+        21181,
+        21252,
+        95579,
+        42979,
+        90768,
+        12652
+      ],
+      "key": 21550,
+      "total_codes": 15,
+      "valid_codes": 11
+    }
+  ],
+  "full_holdout_surviving_offsets": [],
+  "full_holdout_survivor_count": 0,
+  "heldout": "18860731-90",
+  "heldout_cipher_tokens": [
+    38101,
+    34202,
+    69536,
+    38101,
+    69521,
+    12128,
+    34202,
+    67921,
+    12128,
+    42731,
+    42802,
+    17129,
+    64529,
+    12318,
+    34202
+  ],
+  "heldout_distinct_tokens": 11,
+  "heldout_total_tokens": 15,
+  "negative_control": {
+    "complete_survivors": 0,
+    "image": "18790724-5225",
+    "meaning": "different historical notice, no shared-key hypothesis assumed",
+    "total_tokens": 10
+  },
+  "precommit": "01c512481297c72a825d473f320e5b968ef8408e",
+  "prefix_survivors": [
+    {
+      "cipher": 38101,
+      "new_exclusions": 0,
+      "surviving_keys": 264,
+      "token_index": 0
+    },
+    {
+      "cipher": 34202,
+      "new_exclusions": 132,
+      "surviving_keys": 132,
+      "token_index": 1
+    },
+    {
+      "cipher": 69536,
+      "new_exclusions": 0,
+      "surviving_keys": 132,
+      "token_index": 2
+    },
+    {
+      "cipher": 38101,
+      "new_exclusions": 0,
+      "surviving_keys": 132,
+      "token_index": 3
+    },
+    {
+      "cipher": 69521,
+      "new_exclusions": 0,
+      "surviving_keys": 132,
+      "token_index": 4
+    },
+    {
+      "cipher": 12128,
+      "new_exclusions": 132,
+      "surviving_keys": 0,
+      "token_index": 5
+    },
+    {
+      "cipher": 34202,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 6
+    },
+    {
+      "cipher": 67921,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 7
+    },
+    {
+      "cipher": 12128,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 8
+    },
+    {
+      "cipher": 42731,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 9
+    },
+    {
+      "cipher": 42802,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 10
+    },
+    {
+      "cipher": 17129,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 11
+    },
+    {
+      "cipher": 64529,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 12
+    },
+    {
+      "cipher": 12318,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 13
+    },
+    {
+      "cipher": 34202,
+      "new_exclusions": 0,
+      "surviving_keys": 0,
+      "token_index": 14
+    }
+  ],
+  "rss_kib": 20440,
+  "sha256_inputs": {
+    "5225-444": "07acaca7a9dee6561a45f7466d2677ff261a720385e586d6c8e5506d18b6986a",
+    "77-90": "910b827bfbbffc65bf42e66ed15015fd9afe99f4e02a8931f98477a59afe3a68"
+  },
+  "source": {
+    "candidate_keys": 264,
+    "main": "numeric-segment-transfer-results-46160212338.json",
+    "range_max": 51851,
+    "range_min": 12111,
+    "source_capacity": 26119
+  }
+}

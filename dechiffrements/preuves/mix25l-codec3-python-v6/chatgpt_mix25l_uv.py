@@ -1000,7 +1000,7 @@ class EnumeratedUV(ResumableUV):
         n=s["cursor"]
         if n==self.total:s["final_status"]="exhaustive_in_box" if s["accepted"] else "impossible_in_box";s["status"]="certifying"
         elif n==self.limit:s["final_status"]="truncated";s["status"]="certifying"
-        guard();return seal(s),s["status"]!="running"
+        guard();return seal(s),s["status"] not in ("running","certifying")
 
     def result(self,cp):
         s=deepcopy(self.validate(cp))

@@ -112,3 +112,22 @@ Cette vérification couvre le curseur d'ancres de la pagination des facteurs. El
 
 ---
 
+
+## Curseur global d'associations vérifiable à froid — validation distante
+
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46119692723
+- Run : `46119692723`
+- Job : `140901248614`
+- Commit exact testé : `e16cf3c92733ca859eb46c0804629f6cd29d68ae`
+- Conclusion : `success`
+
+Le curseur mixed-radix de `shared_page()` est lié à un hash roulant de chaque ordinal traité, y compris les ordinals sans association valide. Une reprise froide recalcule ce préfixe une fois et le compare ; une instance chaude conserve uniquement le dernier état vérifié, en mémoire bornée. Les radices sont recalculés depuis les alternatives/fibres référencées puis comparés exactement au checkpoint. La validation des checkpoints pending appelle aussi ce contrôle sans avancer le curseur.
+
+Les tests re-scellent volontairement un curseur avancé et un répertoire de radices modifié, puis vérifient leur rejet par une instance chaude et une instance froide. Les suites d'égalité oracle/pagination/reprise restent PASS.
+
+SHA-256 du moteur : `40c531b0e45b0d1653e233f50b4c04ba30ad5597399fc322eba17edb4c7c6daa` (59 966 octets). SHA-256 des tests : `b9372e6378d1e5aea2514d42578c56f893ece151a965d25b5f46cee83a387614` (26 179 octets).
+
+Le contrôle froid réénumère le préfixe des associations, pas la recherche coefficientielle. Il ne prouve toujours pas la pagination à échelle corpus de toutes les métadonnées ni les budgets globaux.
+
+---
+

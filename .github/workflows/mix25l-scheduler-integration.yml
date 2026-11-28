@@ -4,6 +4,8 @@ on:
     branches: [mix25l-v6-scheduler-integration-20261128]
     paths:
       - "dechiffrements/preuves/mix25l-codec3-python-v6/test_scheduler_codec3.py"
+      - "dechiffrements/preuves/mix25l-codec3-python-v6/chatgpt_mix25l_uv.py"
+      - "dechiffrements/preuves/thermal-scheduler-v5/scheduler.py"
       - ".github/workflows/mix25l-scheduler-integration.yml"
   workflow_dispatch:
 permissions:

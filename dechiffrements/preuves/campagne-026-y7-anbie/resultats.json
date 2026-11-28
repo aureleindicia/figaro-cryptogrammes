@@ -1,0 +1,818 @@
+{
+  "anbie": {
+    "conditional_cribs": {
+      "0": "PAS",
+      "1": "MOYEN",
+      "2": "ECRIRE",
+      "3": "TOUTE",
+      "4": "SUIT",
+      "7": "ALICE"
+    },
+    "conditional_labelled_values": [
+      {
+        "cipher": "A",
+        "mark": 0,
+        "plain": [
+          "A"
+        ]
+      },
+      {
+        "cipher": "B",
+        "mark": 0,
+        "plain": [
+          "I"
+        ]
+      },
+      {
+        "cipher": "B",
+        "mark": 2,
+        "plain": [
+          "I"
+        ]
+      },
+      {
+        "cipher": "E",
+        "mark": 0,
+        "plain": [
+          "E"
+        ]
+      },
+      {
+        "cipher": "G",
+        "mark": 0,
+        "plain": [
+          "P"
+        ]
+      },
+      {
+        "cipher": "I",
+        "mark": 0,
+        "plain": [
+          "C",
+          "T"
+        ]
+      },
+      {
+        "cipher": "I",
+        "mark": 3,
+        "plain": [
+          "T"
+        ]
+      },
+      {
+        "cipher": "L",
+        "mark": 0,
+        "plain": [
+          "U"
+        ]
+      },
+      {
+        "cipher": "L",
+        "mark": 2,
+        "plain": [
+          "U"
+        ]
+      },
+      {
+        "cipher": "M",
+        "mark": 0,
+        "plain": [
+          "M"
+        ]
+      },
+      {
+        "cipher": "N",
+        "mark": 0,
+        "plain": [
+          "L"
+        ]
+      },
+      {
+        "cipher": "N",
+        "mark": 2,
+        "plain": [
+          "O"
+        ]
+      },
+      {
+        "cipher": "N",
+        "mark": 3,
+        "plain": [
+          "R"
+        ]
+      },
+      {
+        "cipher": "O",
+        "mark": 2,
+        "plain": [
+          "Y"
+        ]
+      },
+      {
+        "cipher": "T",
+        "mark": 0,
+        "plain": [
+          "S"
+        ]
+      },
+      {
+        "cipher": "T",
+        "mark": 2,
+        "plain": [
+          "S"
+        ]
+      },
+      {
+        "cipher": "V",
+        "mark": 0,
+        "plain": [
+          "N"
+        ]
+      }
+    ],
+    "conditional_same_label_conflicts": [
+      {
+        "cipher": "I",
+        "mark": 0,
+        "plain": [
+          "C",
+          "T"
+        ]
+      }
+    ],
+    "conflicts": [
+      {
+        "cipher": "V",
+        "expected": "O",
+        "mark": 0,
+        "plain": "N",
+        "pos": 4,
+        "word": 1
+      }
+    ],
+    "known_covered": 25,
+    "known_matched": 24,
+    "marks": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "observations": [
+      [
+        {
+          "cipher": "G",
+          "consistent": true,
+          "frozen_inverse": [
+            "P"
+          ],
+          "hypothesis": "P",
+          "mark": 0
+        },
+        {
+          "cipher": "A",
+          "consistent": true,
+          "frozen_inverse": [
+            "A"
+          ],
+          "hypothesis": "A",
+          "mark": 0
+        },
+        {
+          "cipher": "T",
+          "consistent": true,
+          "frozen_inverse": [
+            "S"
+          ],
+          "hypothesis": "S",
+          "mark": 2
+        }
+      ],
+      [
+        {
+          "cipher": "M",
+          "consistent": true,
+          "frozen_inverse": [
+            "M"
+          ],
+          "hypothesis": "M",
+          "mark": 0
+        },
+        {
+          "cipher": "N",
+          "consistent": true,
+          "frozen_inverse": [
+            "L",
+            "O",
+            "R"
+          ],
+          "hypothesis": "O",
+          "mark": 2
+        },
+        {
+          "cipher": "O",
+          "consistent": false,
+          "frozen_inverse": [
+            "N"
+          ],
+          "hypothesis": "Y",
+          "mark": 2
+        },
+        {
+          "cipher": "E",
+          "consistent": true,
+          "frozen_inverse": [
+            "E",
+            "F"
+          ],
+          "hypothesis": "E",
+          "mark": 0
+        },
+        {
+          "cipher": "V",
+          "consistent": false,
+          "frozen_inverse": [],
+          "hypothesis": "N",
+          "mark": 0
+        }
+      ],
+      [
+        {
+          "cipher": "E",
+          "consistent": true,
+          "frozen_inverse": [
+            "E",
+            "F"
+          ],
+          "hypothesis": "E",
+          "mark": 0
+        },
+        {
+          "cipher": "I",
+          "consistent": false,
+          "frozen_inverse": [
+            "J",
+            "T"
+          ],
+          "hypothesis": "C",
+          "mark": 0
+        },
+        {
+          "cipher": "N",
+          "consistent": true,
+          "frozen_inverse": [
+            "L",
+            "O",
+            "R"
+          ],
+          "hypothesis": "R",
+          "mark": 3
+        },
+        {
+          "cipher": "B",
+          "consistent": true,
+          "frozen_inverse": [
+            "I"
+          ],
+          "hypothesis": "I",
+          "mark": 0
+        },
+        {
+          "cipher": "N",
+          "consistent": true,
+          "frozen_inverse": [
+            "L",
+            "O",
+            "R"
+          ],
+          "hypothesis": "R",
+          "mark": 3
+        },
+        {
+          "cipher": "E",
+          "consistent": true,
+          "frozen_inverse": [
+            "E",
+            "F"
+          ],
+          "hypothesis": "E",
+          "mark": 0
+        }
+      ],
+      [
+        {
+          "cipher": "I",
+          "consistent": true,
+          "frozen_inverse": [
+            "J",
+            "T"
+          ],
+          "hypothesis": "T",
+          "mark": 0
+        },
+        {
+          "cipher": "N",
+          "consistent": true,
+          "frozen_inverse": [
+            "L",
+            "O",
+            "R"
+          ],
+          "hypothesis": "O",
+          "mark": 2
+        },
+        {
+          "cipher": "L",
+          "consistent": true,
+          "frozen_inverse": [
+            "U"
+          ],
+          "hypothesis": "U",
+          "mark": 2
+        },
+        {
+          "cipher": "I",
+          "consistent": true,
+          "frozen_inverse": [
+            "J",
+            "T"
+          ],
+          "hypothesis": "T",
+          "mark": 3
+        },
+        {
+          "cipher": "E",
+          "consistent": true,
+          "frozen_inverse": [
+            "E",
+            "F"
+          ],
+          "hypothesis": "E",
+          "mark": 0
+        }
+      ],
+      [
+        {
+          "cipher": "T",
+          "consistent": true,
+          "frozen_inverse": [
+            "S"
+          ],
+          "hypothesis": "S",
+          "mark": 0
+        },
+        {
+          "cipher": "L",
+          "consistent": true,
+          "frozen_inverse": [
+            "U"
+          ],
+          "hypothesis": "U",
+          "mark": 0
+        },
+        {
+          "cipher": "B",
+          "consistent": true,
+          "frozen_inverse": [
+            "I"
+          ],
+          "hypothesis": "I",
+          "mark": 2
+        },
+        {
+          "cipher": "I",
+          "consistent": true,
+          "frozen_inverse": [
+            "J",
+            "T"
+          ],
+          "hypothesis": "T",
+          "mark": 3
+        }
+      ],
+      [
+        {
+          "cipher": "C",
+          "consistent": false,
+          "frozen_inverse": [
+            "D"
+          ],
+          "hypothesis": null,
+          "mark": 2
+        },
+        {
+          "cipher": "N",
+          "consistent": false,
+          "frozen_inverse": [
+            "L",
+            "O",
+            "R"
+          ],
+          "hypothesis": null,
+          "mark": 3
+        },
+        {
+          "cipher": "A",
+          "consistent": false,
+          "frozen_inverse": [
+            "A"
+          ],
+          "hypothesis": null,
+          "mark": 0
+        },
+        {
+          "cipher": "O",
+          "consistent": false,
+          "frozen_inverse": [
+            "N"
+          ],
+          "hypothesis": null,
+          "mark": 0
+        },
+        {
+          "cipher": "I",
+          "consistent": false,
+          "frozen_inverse": [
+            "J",
+            "T"
+          ],
+          "hypothesis": null,
+          "mark": 0
+        },
+        {
+          "cipher": "T",
+          "consistent": false,
+          "frozen_inverse": [
+            "S"
+          ],
+          "hypothesis": null,
+          "mark": 2
+        }
+      ],
+      [
+        {
+          "cipher": "N",
+          "consistent": false,
+          "frozen_inverse": [
+            "L",
+            "O",
+            "R"
+          ],
+          "hypothesis": null,
+          "mark": 0
+        },
+        {
+          "cipher": "B",
+          "consistent": false,
+          "frozen_inverse": [
+            "I"
+          ],
+          "hypothesis": null,
+          "mark": 0
+        },
+        {
+          "cipher": "S",
+          "consistent": false,
+          "frozen_inverse": [],
+          "hypothesis": null,
+          "mark": 0
+        },
+        {
+          "cipher": "O",
+          "consistent": false,
+          "frozen_inverse": [
+            "N"
+          ],
+          "hypothesis": null,
+          "mark": 0
+        },
+        {
+          "cipher": "E",
+          "consistent": false,
+          "frozen_inverse": [
+            "E",
+            "F"
+          ],
+          "hypothesis": null,
+          "mark": 0
+        }
+      ],
+      [
+        {
+          "cipher": "A",
+          "consistent": true,
+          "frozen_inverse": [
+            "A"
+          ],
+          "hypothesis": "A",
+          "mark": 0
+        },
+        {
+          "cipher": "N",
+          "consistent": true,
+          "frozen_inverse": [
+            "L",
+            "O",
+            "R"
+          ],
+          "hypothesis": "L",
+          "mark": 0
+        },
+        {
+          "cipher": "B",
+          "consistent": true,
+          "frozen_inverse": [
+            "I"
+          ],
+          "hypothesis": "I",
+          "mark": 0
+        },
+        {
+          "cipher": "I",
+          "consistent": false,
+          "frozen_inverse": [
+            "J",
+            "T"
+          ],
+          "hypothesis": "C",
+          "mark": 0
+        },
+        {
+          "cipher": "E",
+          "consistent": true,
+          "frozen_inverse": [
+            "E",
+            "F"
+          ],
+          "hypothesis": "E",
+          "mark": 0
+        }
+      ]
+    ],
+    "prior": "18820402.jpg",
+    "prior_sha256": "19e76556c7fb22a491faa70925d56fd8c9c5178850f588a93131397b19258db2",
+    "sha256": "b52fd886a5d7601fab018681e4c23e7f481043c9dce0fd636077a506d5c6cfc1",
+    "source": "18820407-G.jpg",
+    "status": "New documentary relation: identical terminal ANBIE and strong core correspondence; superscript interpretation conjectural, no catalogue promotion.",
+    "unresolved": [
+      "CNAOIT",
+      "NBSOE"
+    ],
+    "words": [
+      "GAT",
+      "MNOEV",
+      "EINBNE",
+      "INLIE",
+      "TLBI",
+      "CNAOIT",
+      "NBSOE",
+      "ANBIE"
+    ]
+  },
+  "mixed_literal": "21 OU 28 PA 5 NI 12 PLUTO AVAN 5 rue. A. X.",
+  "mixed_original": "21 KE 28 JZ 5 LQ 12 JNEFK ZDZL 5 rue. A. X.",
+  "y7_results": [
+    {
+      "cipher": "KEYNQUA JNZQSLNA MKQ ZBNA JQFQU LUXHQDUA JNEG",
+      "clear_literal": "OUBLIEZ PLAIGNLZ MOI AYLZ PITIE NECRIVEZ PLUS",
+      "id": "18820112-SOUCI",
+      "letters": 39,
+      "negative_controls": {
+        "25:-1": "NTAKHDY OKZHFMKY LNH ZXKY OHSHD MDBQHUDY OKTR",
+        "25:0": "OUBLIEZ PLAIGNLZ MOI AYLZ PITIE NECRIVEZ PLUS",
+        "25:1": "PVCMJFA QMBJHOMA NPJ BZMA QJUJF OFDSJXFA QMVT",
+        "26:-1": "OUALIEY PLZIGNLY MOI ZXLY PITIE NEBRIVEY PLUS",
+        "26:0": "PVBMJFZ QMAJHOMZ NPJ AYMZ QJUJF OFCSJWFZ QMVT",
+        "26:1": "QWCNKGA RNBKIPNA OQK BZNA RKVKG PGDTKXGA RNWU"
+      },
+      "sha256": "2b99d04f2dff8706ce4d9296fd9ef1ad284ec79c50c42529bd368bcb39888164",
+      "status": "published reproduction"
+    },
+    {
+      "cipher": "JQFQU LUX",
+      "clear_literal": "PITIE NEC",
+      "id": "18820406",
+      "letters": 8,
+      "negative_controls": {
+        "25:-1": "OHSHD MDB",
+        "25:0": "PITIE NEC",
+        "25:1": "QJUJF OFD",
+        "26:-1": "PITIE NEB",
+        "26:0": "QJUJF OFC",
+        "26:1": "RKVKG PGD"
+      },
+      "sha256": "6e8f1d4637f1f45c62856f3de634393eb0ab4c3fce59d4f7aa34fa5838d04964",
+      "status": "unpublished clear per metadata"
+    },
+    {
+      "cipher": "QLEF UXHQH",
+      "clear_literal": "INUT ECRIR",
+      "id": "18820413",
+      "letters": 9,
+      "negative_controls": {
+        "25:-1": "HMTS DBQHQ",
+        "25:0": "INUT ECRIR",
+        "25:1": "JOVU FDSJS",
+        "26:-1": "INUT EBRIR",
+        "26:0": "JOVU FCSJS",
+        "26:1": "KPWV GDTKT"
+      },
+      "sha256": "de10159f0b9df1263fd7ca9f110620dfe36a155e5f8ecfa21e7e58cad2ca23d8",
+      "status": "unpublished clear per metadata"
+    },
+    {
+      "cipher": "KE JZ LQ JNEFK ZDZL",
+      "clear_literal": "OU PA NI PLUTO AVAN",
+      "id": "18820418",
+      "letters": 15,
+      "negative_controls": {
+        "25:-1": "NT OZ MH OKTSN ZUZM",
+        "25:0": "OU PA NI PLUTO AVAN",
+        "25:1": "PV QB OJ QMVUP BXBO",
+        "26:-1": "OU PZ NI PLUTO ZVZN",
+        "26:0": "PV QA OJ QMVUP AWAO",
+        "26:1": "QW RB PK RNWVQ BXBP"
+      },
+      "sha256": "36d6332129e3077a8b27c06b86e2d4f1057cf9e6d53816c5c5bc94c2e47cc1c8",
+      "status": "unpublished clear per metadata"
+    }
+  ],
+  "y7_source": {
+    "name": "Y7",
+    "rows": [
+      [
+        "chiffré",
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m/3",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "x",
+        "y",
+        "z"
+      ],
+      [
+        "clair",
+        "z",
+        "y",
+        "x",
+        "v",
+        "u",
+        "t",
+        "s",
+        "r",
+        "q",
+        "p",
+        "o",
+        "n",
+        "m",
+        "l",
+        "k",
+        "j",
+        "i",
+        "h",
+        "g",
+        "f",
+        "e",
+        "d",
+        "c",
+        "b",
+        "a"
+      ]
+    ],
+    "source": "Müller 1882/18820112-SOUCI.jpg",
+    "source_hashes": [
+      "a8cbafcf2f8eae2cc6550e1b0116c88951ddf98900bb7cce96389a6055742bdc  /sdcard/Download/Figaro/Audit/donnees/annonces.jsonl",
+      "e6946a386667f4c480fb76fd0ab83fcc3fe26eef5063f6345d7ab8e191d1339e  /sdcard/Download/Figaro/Audit/donnees/systemes.json"
+    ],
+    "source_refs": [
+      {
+        "credit": "ae/dm",
+        "has_clear": true,
+        "image": "1882/18820112-SOUCI.jpg",
+        "source_archive": "sources/muller/resolus/1882.html",
+        "status": "resolu_selon_source",
+        "systemes": [
+          {
+            "libelle": "Y7",
+            "valeur": "Y7"
+          }
+        ],
+        "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820112-SOUCI.jpg"
+      },
+      {
+        "credit": null,
+        "has_clear": false,
+        "image": "1882/18820402.jpg",
+        "source_archive": "sources/muller/non-resolus/1882.html",
+        "status": "sans_texte_clair_publie",
+        "systemes": [],
+        "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820402.jpg"
+      },
+      {
+        "credit": null,
+        "has_clear": false,
+        "image": "1882/18820406.jpg",
+        "source_archive": "sources/muller/non-resolus/1882.html",
+        "status": "sans_texte_clair_publie",
+        "systemes": [],
+        "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820406.jpg"
+      },
+      {
+        "credit": null,
+        "has_clear": false,
+        "image": "1882/18820407-G.jpg",
+        "source_archive": "sources/muller/non-resolus/1882.html",
+        "status": "sans_texte_clair_publie",
+        "systemes": [],
+        "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820407-G.jpg"
+      },
+      {
+        "credit": null,
+        "has_clear": false,
+        "image": "1882/18820413.jpg",
+        "source_archive": "sources/muller/non-resolus/1882.html",
+        "status": "sans_texte_clair_publie",
+        "systemes": [],
+        "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820413.jpg"
+      },
+      {
+        "credit": null,
+        "has_clear": false,
+        "image": "1882/18820418.jpg",
+        "source_archive": "sources/muller/non-resolus/1882.html",
+        "status": "sans_texte_clair_publie",
+        "systemes": [],
+        "url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820418.jpg"
+      }
+    ]
+  }
+}

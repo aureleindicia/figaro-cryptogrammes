@@ -571,7 +571,8 @@ class EnumeratedUV(ResumableUV):
                     raise ValueError("physical factor page references")
             return True
         w=self._materialize_factor_witness(w,guard)
-        if not isinstance(w,dict) or (w.get("U"),w.get("V"))!=(u,v):
+        if (not isinstance(w,dict) or type(w.get("U")) is not int or type(w.get("V")) is not int or
+                (w.get("U"),w.get("V"))!=(u,v)):
             raise ValueError("physical factor identity")
         messages=w.get("messages")
         if not isinstance(messages,list) or len(messages)!=len(self.groups):
@@ -591,16 +592,18 @@ class EnumeratedUV(ResumableUV):
                     raise ValueError("physical fiber coverage")
                 missing=0
                 for code,fiber in zip(group,fibers):
-                    if not isinstance(fiber,list) or len(fiber)!=2 or fiber[0]!=code or not isinstance(fiber[1],list):
+                    if (not isinstance(fiber,list) or len(fiber)!=2 or type(fiber[0]) is not int or
+                            fiber[0]!=code or not isinstance(fiber[1],list)):
                         raise ValueError("physical fiber shape")
                     if not fiber[1]:missing+=1
                     for point in fiber[1]:
                         guard()
-                        if (not isinstance(point,list) or len(point)!=2 or
+                        if (not isinstance(point,list) or len(point)!=2 or any(type(x) is not int for x in point) or
                                 tuple(point) not in self.rows or
                                 code!=item["C"]+u*point[0]+v*point[1]):
                             raise ValueError("physical fiber arithmetic")
-                if missing>self.miss or item.get("optional_omissions")!=self.miss-missing:
+                if (missing>self.miss or type(item.get("optional_omissions")) is not int or
+                        item.get("optional_omissions")!=self.miss-missing):
                     raise ValueError("physical omission budget")
         return True
 
@@ -825,7 +828,8 @@ class EnumeratedUV(ResumableUV):
             if self.physical:
                 if witness!=stored:raise ValueError("independent physical factor mismatch")
             else:
-                if ((stored.get("U"),stored.get("V"))!=(u,v) or
+                if (type(stored.get("U")) is not int or type(stored.get("V")) is not int or
+                        (stored.get("U"),stored.get("V"))!=(u,v) or
                         not isinstance(stored.get("messages"),list) or len(stored["messages"])!=len(self.groups)):
                     raise ValueError("stored numeric witness identity")
                 for group,message in zip(self.groups,stored["messages"]):
@@ -833,6 +837,9 @@ class EnumeratedUV(ResumableUV):
                     if (not isinstance(message,dict) or type(message.get("C")) is not int or
                             not isinstance(message.get("coordinates"),list) or
                             not isinstance(message.get("omitted"),list) or
+                            any(type(x) is not int for x in message["omitted"]) or
+                            any(not isinstance(point,list) or len(point)!=3 or any(type(x) is not int for x in point)
+                                for point in message["coordinates"]) or
                             sorted([x for x,q,r in message["coordinates"]]+message["omitted"])!=group or
                             len(message["omitted"])>self.miss or any(
                                 (q,r) not in self.rows or x!=message["C"]+u*q+v*r

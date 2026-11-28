@@ -71,7 +71,9 @@ def main():
                     old.oracle_fit=lambda *args:(_ for _ in ()).throw(AssertionError("legacy terminal prefix replayed"))
                     old.validate(legacy)
                     short=EnumeratedUV(scope,rows,points,bound=3,miss=miss,pair_limit=3)
-                    partial,_=short.batch(short.initial(),guard,100)
+                    partial,partial_done=short.batch(short.initial(),guard,100)
+                    while not partial_done:
+                        partial,partial_done=short.batch(partial,guard,100)
                     p=short.result(partial)
                     assert p["status"]=="truncated" and p["cursor"]==3
                     assert {(w["U"],w["V"]) for i,w in p["accepted"]}==set(expected)&{short.pair(i) for i in range(3)}

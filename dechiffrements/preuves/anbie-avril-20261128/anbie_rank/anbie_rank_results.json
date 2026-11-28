@@ -1,0 +1,1351 @@
+{
+  "assumption": "all known proposed words conditional; JE is a separate sensitivity case; rank objective counts mismatches on printed glyph and ordinal",
+  "results": [
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "francs": true,
+      "order": "asc",
+      "ic": null,
+      "glyph_errors": 2,
+      "rank_errors": 0,
+      "optimal_key_count": 682500,
+      "nearest_ref_distance": 3,
+      "nearest_key": "ABICECSTBIENMONGLNTILCHOU",
+      "changes": {
+        "B": [
+          "L",
+          "B"
+        ],
+        "F": [
+          "E",
+          "C"
+        ],
+        "Q": [
+          "E",
+          "L"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 7,
+          "pos": 1,
+          "plain": "F",
+          "printed": "E",
+          "encoded": "C",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 1
+        }
+      ],
+      "states": 676,
+      "seconds": 0.0038209060000156114
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "francs": true,
+      "order": "asc",
+      "ic": "JE",
+      "glyph_errors": 3,
+      "rank_errors": 0,
+      "optimal_key_count": 682500,
+      "nearest_ref_distance": 3,
+      "nearest_key": "ABICECSTBIENMONGLNTILCHOU",
+      "changes": {
+        "B": [
+          "L",
+          "B"
+        ],
+        "F": [
+          "E",
+          "C"
+        ],
+        "Q": [
+          "E",
+          "L"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 1,
+          "pos": 2,
+          "plain": "E",
+          "printed": "C",
+          "encoded": "E",
+          "mark": 0,
+          "rank": 1
+        },
+        {
+          "ad": 1,
+          "word": 7,
+          "pos": 1,
+          "plain": "F",
+          "printed": "E",
+          "encoded": "C",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 1
+        }
+      ],
+      "states": 676,
+      "seconds": 0.00371901299999422
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "francs": true,
+      "order": "desc",
+      "ic": null,
+      "glyph_errors": 2,
+      "rank_errors": 5,
+      "optimal_key_count": 260,
+      "nearest_ref_distance": 6,
+      "nearest_key": "ALICECSTBICNMONGBNTILTIOI",
+      "changes": {
+        "F": [
+          "E",
+          "C"
+        ],
+        "K": [
+          "E",
+          "C"
+        ],
+        "Q": [
+          "E",
+          "B"
+        ],
+        "V": [
+          "C",
+          "T"
+        ],
+        "X": [
+          "H",
+          "I"
+        ],
+        "Z": [
+          "U",
+          "I"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 7,
+          "pos": 1,
+          "plain": "F",
+          "printed": "E",
+          "encoded": "C",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 3,
+          "plain": "Y",
+          "printed": "O",
+          "encoded": "O",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 3,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 5,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 3,
+          "pos": 3,
+          "plain": "U",
+          "printed": "L",
+          "encoded": "L",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 5,
+          "pos": 2,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        }
+      ],
+      "states": 1721,
+      "seconds": 0.00811526200001822
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "francs": true,
+      "order": "desc",
+      "ic": "JE",
+      "glyph_errors": 3,
+      "rank_errors": 5,
+      "optimal_key_count": 260,
+      "nearest_ref_distance": 6,
+      "nearest_key": "ALICECSTBICNMONGBNTILTIOI",
+      "changes": {
+        "F": [
+          "E",
+          "C"
+        ],
+        "K": [
+          "E",
+          "C"
+        ],
+        "Q": [
+          "E",
+          "B"
+        ],
+        "V": [
+          "C",
+          "T"
+        ],
+        "X": [
+          "H",
+          "I"
+        ],
+        "Z": [
+          "U",
+          "I"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 1,
+          "pos": 2,
+          "plain": "E",
+          "printed": "C",
+          "encoded": "E",
+          "mark": 0,
+          "rank": 1
+        },
+        {
+          "ad": 1,
+          "word": 7,
+          "pos": 1,
+          "plain": "F",
+          "printed": "E",
+          "encoded": "C",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 3,
+          "plain": "Y",
+          "printed": "O",
+          "encoded": "O",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 3,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 5,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 3,
+          "pos": 3,
+          "plain": "U",
+          "printed": "L",
+          "encoded": "L",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 5,
+          "pos": 2,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        }
+      ],
+      "states": 1721,
+      "seconds": 0.010362347000011596
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "francs": false,
+      "order": "asc",
+      "ic": null,
+      "glyph_errors": 1,
+      "rank_errors": 0,
+      "optimal_key_count": 26000,
+      "nearest_ref_distance": 2,
+      "nearest_key": "ABICEESTBIENMONGLNTILCHOU",
+      "changes": {
+        "B": [
+          "L",
+          "B"
+        ],
+        "Q": [
+          "E",
+          "L"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 1
+        }
+      ],
+      "states": 469,
+      "seconds": 0.0026033130000087112
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "francs": false,
+      "order": "asc",
+      "ic": "JE",
+      "glyph_errors": 2,
+      "rank_errors": 0,
+      "optimal_key_count": 26000,
+      "nearest_ref_distance": 2,
+      "nearest_key": "ABICEESTBIENMONGLNTILCHOU",
+      "changes": {
+        "B": [
+          "L",
+          "B"
+        ],
+        "Q": [
+          "E",
+          "L"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 1,
+          "pos": 2,
+          "plain": "E",
+          "printed": "C",
+          "encoded": "E",
+          "mark": 0,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 1
+        }
+      ],
+      "states": 469,
+      "seconds": 0.002007600000013099
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "francs": false,
+      "order": "desc",
+      "ic": null,
+      "glyph_errors": 1,
+      "rank_errors": 7,
+      "optimal_key_count": 6370,
+      "nearest_ref_distance": 3,
+      "nearest_key": "ALICEESTBIENMONGBNTILCTOC",
+      "changes": {
+        "Q": [
+          "E",
+          "B"
+        ],
+        "X": [
+          "H",
+          "T"
+        ],
+        "Z": [
+          "U",
+          "C"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 3,
+          "plain": "Y",
+          "printed": "O",
+          "encoded": "O",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 3,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 5,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 3,
+          "pos": 3,
+          "plain": "U",
+          "printed": "L",
+          "encoded": "L",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 3,
+          "pos": 4,
+          "plain": "T",
+          "printed": "I",
+          "encoded": "I",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 4,
+          "pos": 4,
+          "plain": "T",
+          "printed": "I",
+          "encoded": "I",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 5,
+          "pos": 2,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        }
+      ],
+      "states": 819,
+      "seconds": 0.0033023940000020957
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVXYZ",
+      "francs": false,
+      "order": "desc",
+      "ic": "JE",
+      "glyph_errors": 2,
+      "rank_errors": 7,
+      "optimal_key_count": 6370,
+      "nearest_ref_distance": 3,
+      "nearest_key": "ALICEESTBIENMONGBNTILCTOC",
+      "changes": {
+        "Q": [
+          "E",
+          "B"
+        ],
+        "X": [
+          "H",
+          "T"
+        ],
+        "Z": [
+          "U",
+          "C"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 1,
+          "pos": 2,
+          "plain": "E",
+          "printed": "C",
+          "encoded": "E",
+          "mark": 0,
+          "rank": 3
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 3,
+          "plain": "Y",
+          "printed": "O",
+          "encoded": "O",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 3,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 5,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 3,
+          "pos": 3,
+          "plain": "U",
+          "printed": "L",
+          "encoded": "L",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 3,
+          "pos": 4,
+          "plain": "T",
+          "printed": "I",
+          "encoded": "I",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 4,
+          "pos": 4,
+          "plain": "T",
+          "printed": "I",
+          "encoded": "I",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 5,
+          "pos": 2,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        }
+      ],
+      "states": 819,
+      "seconds": 0.004436171000008926
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "francs": true,
+      "order": "asc",
+      "ic": null,
+      "glyph_errors": 2,
+      "rank_errors": 0,
+      "optimal_key_count": 17062500,
+      "nearest_ref_distance": 4,
+      "nearest_key": "ABICECSTBIENMONGLNTILCAHOU",
+      "changes": {
+        "B": [
+          "L",
+          "B"
+        ],
+        "F": [
+          "E",
+          "C"
+        ],
+        "Q": [
+          "E",
+          "L"
+        ],
+        "W": [
+          null,
+          "A"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 7,
+          "pos": 1,
+          "plain": "F",
+          "printed": "E",
+          "encoded": "C",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 1
+        }
+      ],
+      "states": 692,
+      "seconds": 0.003864483999990398
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "francs": true,
+      "order": "asc",
+      "ic": "JE",
+      "glyph_errors": 3,
+      "rank_errors": 0,
+      "optimal_key_count": 17062500,
+      "nearest_ref_distance": 4,
+      "nearest_key": "ABICECSTBIENMONGLNTILCAHOU",
+      "changes": {
+        "B": [
+          "L",
+          "B"
+        ],
+        "F": [
+          "E",
+          "C"
+        ],
+        "Q": [
+          "E",
+          "L"
+        ],
+        "W": [
+          null,
+          "A"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 1,
+          "pos": 2,
+          "plain": "E",
+          "printed": "C",
+          "encoded": "E",
+          "mark": 0,
+          "rank": 1
+        },
+        {
+          "ad": 1,
+          "word": 7,
+          "pos": 1,
+          "plain": "F",
+          "printed": "E",
+          "encoded": "C",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 1
+        }
+      ],
+      "states": 692,
+      "seconds": 0.003857858000003489
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "francs": true,
+      "order": "desc",
+      "ic": null,
+      "glyph_errors": 2,
+      "rank_errors": 4,
+      "optimal_key_count": 780,
+      "nearest_ref_distance": 7,
+      "nearest_key": "ALICECSTBICNMONGBNTILTLIOI",
+      "changes": {
+        "F": [
+          "E",
+          "C"
+        ],
+        "K": [
+          "E",
+          "C"
+        ],
+        "Q": [
+          "E",
+          "B"
+        ],
+        "V": [
+          "C",
+          "T"
+        ],
+        "W": [
+          null,
+          "L"
+        ],
+        "X": [
+          "H",
+          "I"
+        ],
+        "Z": [
+          "U",
+          "I"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 7,
+          "pos": 1,
+          "plain": "F",
+          "printed": "E",
+          "encoded": "C",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 3,
+          "plain": "Y",
+          "printed": "O",
+          "encoded": "O",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 3,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 5,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 5,
+          "pos": 2,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        }
+      ],
+      "states": 2942,
+      "seconds": 0.0165905700000053
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "francs": true,
+      "order": "desc",
+      "ic": "JE",
+      "glyph_errors": 3,
+      "rank_errors": 4,
+      "optimal_key_count": 780,
+      "nearest_ref_distance": 7,
+      "nearest_key": "ALICECSTBICNMONGBNTILTLIOI",
+      "changes": {
+        "F": [
+          "E",
+          "C"
+        ],
+        "K": [
+          "E",
+          "C"
+        ],
+        "Q": [
+          "E",
+          "B"
+        ],
+        "V": [
+          "C",
+          "T"
+        ],
+        "W": [
+          null,
+          "L"
+        ],
+        "X": [
+          "H",
+          "I"
+        ],
+        "Z": [
+          "U",
+          "I"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 1,
+          "pos": 2,
+          "plain": "E",
+          "printed": "C",
+          "encoded": "E",
+          "mark": 0,
+          "rank": 1
+        },
+        {
+          "ad": 1,
+          "word": 7,
+          "pos": 1,
+          "plain": "F",
+          "printed": "E",
+          "encoded": "C",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 3,
+          "plain": "Y",
+          "printed": "O",
+          "encoded": "O",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 3,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 5,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 5,
+          "pos": 2,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        }
+      ],
+      "states": 2942,
+      "seconds": 0.016019631999995454
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "francs": false,
+      "order": "asc",
+      "ic": null,
+      "glyph_errors": 1,
+      "rank_errors": 0,
+      "optimal_key_count": 650000,
+      "nearest_ref_distance": 3,
+      "nearest_key": "ABICEESTBIENMONGLNTILCAHOU",
+      "changes": {
+        "B": [
+          "L",
+          "B"
+        ],
+        "Q": [
+          "E",
+          "L"
+        ],
+        "W": [
+          null,
+          "A"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 1
+        }
+      ],
+      "states": 477,
+      "seconds": 0.0030137279999848943
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "francs": false,
+      "order": "asc",
+      "ic": "JE",
+      "glyph_errors": 2,
+      "rank_errors": 0,
+      "optimal_key_count": 650000,
+      "nearest_ref_distance": 3,
+      "nearest_key": "ABICEESTBIENMONGLNTILCAHOU",
+      "changes": {
+        "B": [
+          "L",
+          "B"
+        ],
+        "Q": [
+          "E",
+          "L"
+        ],
+        "W": [
+          null,
+          "A"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 1,
+          "pos": 2,
+          "plain": "E",
+          "printed": "C",
+          "encoded": "E",
+          "mark": 0,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 1
+        }
+      ],
+      "states": 477,
+      "seconds": 0.0024556349999897975
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "francs": false,
+      "order": "desc",
+      "ic": null,
+      "glyph_errors": 1,
+      "rank_errors": 6,
+      "optimal_key_count": 16562,
+      "nearest_ref_distance": 4,
+      "nearest_key": "ALICEESTBIENMONGBNTILCTLOC",
+      "changes": {
+        "Q": [
+          "E",
+          "B"
+        ],
+        "W": [
+          null,
+          "T"
+        ],
+        "X": [
+          "H",
+          "L"
+        ],
+        "Z": [
+          "U",
+          "C"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 3,
+          "plain": "Y",
+          "printed": "O",
+          "encoded": "O",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 3,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 5,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 3,
+          "pos": 4,
+          "plain": "T",
+          "printed": "I",
+          "encoded": "I",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 4,
+          "pos": 4,
+          "plain": "T",
+          "printed": "I",
+          "encoded": "I",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 5,
+          "pos": 2,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        }
+      ],
+      "states": 1562,
+      "seconds": 0.007368218999999954
+    },
+    {
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "francs": false,
+      "order": "desc",
+      "ic": "JE",
+      "glyph_errors": 2,
+      "rank_errors": 6,
+      "optimal_key_count": 16562,
+      "nearest_ref_distance": 4,
+      "nearest_key": "ALICEESTBIENMONGBNTILCTLOC",
+      "changes": {
+        "Q": [
+          "E",
+          "B"
+        ],
+        "W": [
+          null,
+          "T"
+        ],
+        "X": [
+          "H",
+          "L"
+        ],
+        "Z": [
+          "U",
+          "C"
+        ]
+      },
+      "errors": [
+        {
+          "ad": 1,
+          "word": 1,
+          "pos": 2,
+          "plain": "E",
+          "printed": "C",
+          "encoded": "E",
+          "mark": 0,
+          "rank": 3
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 3,
+          "plain": "Y",
+          "printed": "O",
+          "encoded": "O",
+          "mark": 2,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 1,
+          "pos": 5,
+          "plain": "N",
+          "printed": "V",
+          "encoded": "O",
+          "mark": 0,
+          "rank": 2
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 3,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 2,
+          "pos": 5,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 3,
+          "pos": 4,
+          "plain": "T",
+          "printed": "I",
+          "encoded": "I",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 4,
+          "pos": 4,
+          "plain": "T",
+          "printed": "I",
+          "encoded": "I",
+          "mark": 3,
+          "rank": 1
+        },
+        {
+          "ad": 2,
+          "word": 5,
+          "pos": 2,
+          "plain": "R",
+          "printed": "N",
+          "encoded": "N",
+          "mark": 3,
+          "rank": 1
+        }
+      ],
+      "states": 1562,
+      "seconds": 0.0067679579999833095
+    }
+  ],
+  "context_rules": {
+    "ad": {
+      "errors": 1,
+      "groups": 33,
+      "loo_tested": 123,
+      "loo_correct": 122,
+      "loo_wrong": 1
+    },
+    "word_position_mod2": {
+      "errors": 2,
+      "groups": 33,
+      "loo_tested": 122,
+      "loo_correct": 119,
+      "loo_wrong": 3
+    },
+    "word_position_mod3": {
+      "errors": 2,
+      "groups": 41,
+      "loo_tested": 117,
+      "loo_correct": 114,
+      "loo_wrong": 3
+    },
+    "word_final": {
+      "errors": 2,
+      "groups": 25,
+      "loo_tested": 129,
+      "loo_correct": 125,
+      "loo_wrong": 4
+    },
+    "marked": {
+      "errors": 1,
+      "groups": 26,
+      "loo_tested": 119,
+      "loo_correct": 118,
+      "loo_wrong": 1
+    },
+    "ordinal": {
+      "errors": 1,
+      "groups": 26,
+      "loo_tested": 119,
+      "loo_correct": 118,
+      "loo_wrong": 1
+    },
+    "previous_plain": {
+      "errors": 2,
+      "groups": 77,
+      "loo_tested": 91,
+      "loo_correct": 88,
+      "loo_wrong": 3
+    },
+    "next_plain": {
+      "errors": 1,
+      "groups": 70,
+      "loo_tested": 95,
+      "loo_correct": 93,
+      "loo_wrong": 2
+    }
+  }
+}

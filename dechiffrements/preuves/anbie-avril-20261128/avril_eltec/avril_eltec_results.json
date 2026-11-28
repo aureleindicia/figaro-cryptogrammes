@@ -1,0 +1,789 @@
+{
+  "source": "https://codeload.github.com/COST-ELTeC/ELTeC-fra/zip/refs/tags/v1.0.1",
+  "sha256": "12a719d53c4f8ebd2453d08d0437c80df87983781f43fd986f5d73da80704895",
+  "novels": 69,
+  "word_tokens": 5809503,
+  "templates": {
+    "18870331": [
+      "souvenir",
+      "j",
+      "v",
+      "e",
+      "u",
+      "b",
+      "d",
+      "a"
+    ],
+    "18870418": [
+      "les",
+      "jours",
+      "s",
+      "l",
+      "l",
+      "d",
+      "v"
+    ],
+    "18870519": [
+      "m",
+      "p",
+      "e",
+      "t",
+      "a",
+      "v"
+    ],
+    "18870805": [
+      "souvenir",
+      "m",
+      "v",
+      "n",
+      "est",
+      "p",
+      "h",
+      "l",
+      "d",
+      "v"
+    ],
+    "18920410": [
+      "t",
+      "s",
+      "ne",
+      "m",
+      "q",
+      "j"
+    ],
+    "18891120": [
+      "m",
+      "c",
+      "m",
+      "m",
+      "c",
+      "est",
+      "t",
+      "a",
+      "t"
+    ],
+    "18921025": [
+      "j",
+      "c",
+      "que",
+      "t",
+      "n",
+      "m",
+      "a",
+      "p"
+    ],
+    "18930101": [
+      "m",
+      "c",
+      "e",
+      "t",
+      "a",
+      "t"
+    ]
+  },
+  "candidates": {
+    "18870331": [
+      "souvenir je vous envoie un baiser d amour",
+      "souvenir je vous envoie un bouquet d amitie"
+    ],
+    "18870418": [
+      "les jours sont longs loin de vous"
+    ],
+    "18870519": [
+      "ma pensee est toute a vous",
+      "ma pensee est tout a vous"
+    ],
+    "18920410": [
+      "ton souvenir ne me quitte jamais",
+      "ta souvenir ne me quitte jamais",
+      "ta pensee ne me quitte jamais"
+    ],
+    "18870805": [
+      "loin de vous",
+      "pas heureux loin de vous"
+    ],
+    "18891120": [
+      "mon coeur est tout a toi"
+    ],
+    "18921025": [
+      "je crois que tu ne m aimes plus",
+      "je crains que tu ne m aimes plus"
+    ],
+    "18930101": [
+      "mon coeur est tout a toi"
+    ]
+  },
+  "template_results": {
+    "18870331": {
+      "total": 0,
+      "distinct": 0,
+      "top": []
+    },
+    "18870418": {
+      "total": 0,
+      "distinct": 0,
+      "top": []
+    },
+    "18870519": {
+      "total": 0,
+      "distinct": 0,
+      "top": []
+    },
+    "18870805": {
+      "total": 0,
+      "distinct": 0,
+      "top": []
+    },
+    "18920410": {
+      "total": 0,
+      "distinct": 0,
+      "top": []
+    },
+    "18891120": {
+      "total": 0,
+      "distinct": 0,
+      "top": []
+    },
+    "18921025": {
+      "total": 0,
+      "distinct": 0,
+      "top": []
+    },
+    "18930101": {
+      "total": 0,
+      "distinct": 0,
+      "top": []
+    },
+    "shared_ldv": {
+      "total": 613,
+      "distinct": 405,
+      "top": [
+        {
+          "phrase": "loin de vous",
+          "count": 20,
+          "docs": 14
+        },
+        {
+          "phrase": "lieu de vous",
+          "count": 16,
+          "docs": 12
+        },
+        {
+          "phrase": "les deux voyageurs",
+          "count": 13,
+          "docs": 9
+        },
+        {
+          "phrase": "les deux valets",
+          "count": 12,
+          "docs": 2
+        },
+        {
+          "phrase": "la dame voilee",
+          "count": 11,
+          "docs": 2
+        },
+        {
+          "phrase": "les deux vieillards",
+          "count": 10,
+          "docs": 5
+        },
+        {
+          "phrase": "lequel de vous",
+          "count": 9,
+          "docs": 7
+        },
+        {
+          "phrase": "les deux vieux",
+          "count": 9,
+          "docs": 7
+        },
+        {
+          "phrase": "les des vanneaulx",
+          "count": 8,
+          "docs": 1
+        },
+        {
+          "phrase": "lui dit vivement",
+          "count": 7,
+          "docs": 7
+        },
+        {
+          "phrase": "legende du veneur",
+          "count": 6,
+          "docs": 1
+        },
+        {
+          "phrase": "lieu de venir",
+          "count": 5,
+          "docs": 3
+        },
+        {
+          "phrase": "la douce voix",
+          "count": 5,
+          "docs": 5
+        },
+        {
+          "phrase": "le doux visage",
+          "count": 5,
+          "docs": 5
+        },
+        {
+          "phrase": "lettre de votre",
+          "count": 5,
+          "docs": 4
+        },
+        {
+          "phrase": "les de vrieres",
+          "count": 5,
+          "docs": 1
+        },
+        {
+          "phrase": "les deux voitures",
+          "count": 5,
+          "docs": 3
+        },
+        {
+          "phrase": "liqueur de verite",
+          "count": 5,
+          "docs": 1
+        },
+        {
+          "phrase": "le diable vous",
+          "count": 4,
+          "docs": 3
+        },
+        {
+          "phrase": "liberte de vous",
+          "count": 4,
+          "docs": 4
+        },
+        {
+          "phrase": "loin de vouloir",
+          "count": 4,
+          "docs": 4
+        },
+        {
+          "phrase": "le dernier venu",
+          "count": 4,
+          "docs": 3
+        },
+        {
+          "phrase": "le dernier voeu",
+          "count": 3,
+          "docs": 3
+        },
+        {
+          "phrase": "les derniers venus",
+          "count": 3,
+          "docs": 3
+        },
+        {
+          "phrase": "liberte de vos",
+          "count": 3,
+          "docs": 2
+        },
+        {
+          "phrase": "lecture de votre",
+          "count": 3,
+          "docs": 3
+        },
+        {
+          "phrase": "les deux vergues",
+          "count": 3,
+          "docs": 1
+        },
+        {
+          "phrase": "la derniere voiture",
+          "count": 3,
+          "docs": 3
+        },
+        {
+          "phrase": "las de vivre",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "la derniere volonte",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lieu de veiller",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "la duchesse venait",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lieu de votre",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "les deux veilleurs",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "lettres de votre",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "le dit votre",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lui de votre",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "livre de venerie",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "la deroute vit",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "lui dit victor",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "loin du village",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lu dans vos",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "loup de velours",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "les deux vallees",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lui dit veronique",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "la derniere venue",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "leonard de vinci",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "lui demanda veronique",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "long de vous",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lasse de voir",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "la destinee vous",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lire des vers",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "laisse dans votre",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "les deux voyageuses",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "les dernieres volontes",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lui donner vos",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "le dos voute",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "le duc vient",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "la devanture vitree",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "le dernier vers",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "le duc va",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "loueurs de voitures",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lutter de vitesse",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "la double vue",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "larmes de valerie",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "le dernier voyage",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lors des visites",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "la derniere visite",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "lecons de vitalis",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "la douce vie",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "leur douce vie",
+          "count": 2,
+          "docs": 2
+        },
+        {
+          "phrase": "le domestique vint",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "laveuse de vaisselle",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "loueur de voitures",
+          "count": 2,
+          "docs": 1
+        },
+        {
+          "phrase": "le devouement va",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "loyer dans votre",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lachete de votre",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "liaison dont vous",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lui donnaient veritablement",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lutter dans votre",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "les dandys vanter",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lieu de vingt",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "le devenir vous",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "laquelle de vous",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lameth disait vrai",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "les domestiques veilleront",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "la duchesse veut",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "les discussions violentes",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lieu de vertu",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "le duc vous",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lieu de vieillesse",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "la de votre",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "la de vivre",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lit du vicomte",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lettre de vous",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "leurs democrates vainqueurs",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lettre du vicomte",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "lycees des vers",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "la derniere voix",
+          "count": 1,
+          "docs": 1
+        },
+        {
+          "phrase": "les debris vermoulus",
+          "count": 1,
+          "docs": 1
+        }
+      ]
+    },
+    "shared_ne_mqj": {
+      "total": 3,
+      "distinct": 1,
+      "top": [
+        {
+          "phrase": "ne me quitte jamais",
+          "count": 3,
+          "docs": 3
+        }
+      ]
+    }
+  },
+  "exact_results": {
+    "souvenir je vous envoie un baiser d amour": {
+      "count": 0,
+      "docs": []
+    },
+    "souvenir je vous envoie un bouquet d amitie": {
+      "count": 0,
+      "docs": []
+    },
+    "les jours sont longs loin de vous": {
+      "count": 0,
+      "docs": []
+    },
+    "ma pensee est toute a vous": {
+      "count": 0,
+      "docs": []
+    },
+    "ma pensee est tout a vous": {
+      "count": 0,
+      "docs": []
+    },
+    "ton souvenir ne me quitte jamais": {
+      "count": 0,
+      "docs": []
+    },
+    "ta souvenir ne me quitte jamais": {
+      "count": 0,
+      "docs": []
+    },
+    "ta pensee ne me quitte jamais": {
+      "count": 0,
+      "docs": []
+    },
+    "loin de vous": {
+      "count": 20,
+      "docs": [
+        "FRA00102_Adam",
+        "FRA00301_Aimard",
+        "FRA00801_Dash",
+        "FRA01801_Gay",
+        "FRA01902_Gaboriau",
+        "FRA02302_Greville",
+        "FRA03101_Ponson",
+        "FRA03201_Blandy",
+        "FRA03704_Sand",
+        "FRA03802_Stern",
+        "FRA04901_Dumas",
+        "FRA06101_Sandeau",
+        "FRA07201_Montagne",
+        "FRA07301_Valgand"
+      ]
+    },
+    "pas heureux loin de vous": {
+      "count": 0,
+      "docs": []
+    },
+    "mon coeur est tout a toi": {
+      "count": 0,
+      "docs": []
+    },
+    "je crois que tu ne m aimes plus": {
+      "count": 0,
+      "docs": []
+    },
+    "je crains que tu ne m aimes plus": {
+      "count": 0,
+      "docs": []
+    }
+  },
+  "jn22_frame": {
+    "porte n": {
+      "count": 1,
+      "docs": [
+        "FRA01801_Gay"
+      ]
+    },
+    "novia etait": {
+      "count": 1,
+      "docs": [
+        "FRA01701_GautierT"
+      ]
+    },
+    "fille renoncait": {
+      "count": 1,
+      "docs": [
+        "FRA06801_Vaillant"
+      ]
+    },
+    "fille s": {
+      "count": 1,
+      "docs": [
+        "FRA01902_Gaboriau"
+      ]
+    },
+    "fille aimait": {
+      "count": 1,
+      "docs": [
+        "FRA06301_Montepin"
+      ]
+    },
+    "mere se": {
+      "count": 1,
+      "docs": [
+        "FRA00602_Boisgobey"
+      ]
+    },
+    "montre etait": {
+      "count": 1,
+      "docs": [
+        "FRA03201_Blandy"
+      ]
+    }
+  },
+  "limits": "Literary usage validates linguistic plausibility, not historical cipher plaintext. No held-out ciphertext prediction."
+}

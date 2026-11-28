@@ -1,0 +1,1411 @@
+{
+  "scope": "CHOU fixed before lexical search; surname dataset starts in 1891, not evidence of identity or 1882 presence",
+  "littre": {
+    "sha256": "15a0ab63de23743e3071a25428b9dd715bcfbde9778f8bbeed9eb9417a314aa4",
+    "entry_count": 78599,
+    "words": 59103,
+    "hits": {
+      "IC": [
+        {
+          "word": "CA",
+          "encoded": "IA",
+          "diffs": [
+            [
+              2,
+              "C",
+              "A"
+            ]
+          ]
+        },
+        {
+          "word": "CE",
+          "encoded": "IE",
+          "diffs": [
+            [
+              2,
+              "C",
+              "E"
+            ]
+          ]
+        },
+        {
+          "word": "CI",
+          "encoded": "IB",
+          "diffs": [
+            [
+              2,
+              "C",
+              "B"
+            ]
+          ]
+        },
+        {
+          "word": "JA",
+          "encoded": "IA",
+          "diffs": [
+            [
+              2,
+              "C",
+              "A"
+            ]
+          ]
+        },
+        {
+          "word": "JE",
+          "encoded": "IE",
+          "diffs": [
+            [
+              2,
+              "C",
+              "E"
+            ]
+          ]
+        },
+        {
+          "word": "TA",
+          "encoded": "IA",
+          "diffs": [
+            [
+              2,
+              "C",
+              "A"
+            ]
+          ]
+        },
+        {
+          "word": "TE",
+          "encoded": "IE",
+          "diffs": [
+            [
+              2,
+              "C",
+              "E"
+            ]
+          ]
+        },
+        {
+          "word": "TU",
+          "encoded": "IL",
+          "diffs": [
+            [
+              2,
+              "C",
+              "L"
+            ]
+          ]
+        }
+      ],
+      "LNACI": [
+        {
+          "word": "BLANC",
+          "encoded": "LNAOI",
+          "diffs": [
+            [
+              4,
+              "C",
+              "O"
+            ]
+          ]
+        },
+        {
+          "word": "BRAVA",
+          "encoded": "LNACA",
+          "diffs": [
+            [
+              5,
+              "I",
+              "A"
+            ]
+          ]
+        },
+        {
+          "word": "BRAVE",
+          "encoded": "LNACE",
+          "diffs": [
+            [
+              5,
+              "I",
+              "E"
+            ]
+          ]
+        },
+        {
+          "word": "BRAVI",
+          "encoded": "LNACB",
+          "diffs": [
+            [
+              5,
+              "I",
+              "B"
+            ]
+          ]
+        },
+        {
+          "word": "BRAVO",
+          "encoded": "LNACN",
+          "diffs": [
+            [
+              5,
+              "I",
+              "N"
+            ]
+          ]
+        }
+      ],
+      "TEONB": [
+        {
+          "word": "HENRI",
+          "encoded": "TEONB",
+          "diffs": []
+        }
+      ],
+      "ANBIE": [
+        {
+          "word": "ALISE",
+          "encoded": "ANBTE",
+          "diffs": [
+            [
+              4,
+              "I",
+              "T"
+            ]
+          ]
+        },
+        {
+          "word": "ALIZE",
+          "encoded": "ANBUE",
+          "diffs": [
+            [
+              4,
+              "I",
+              "U"
+            ]
+          ]
+        },
+        {
+          "word": "AORTE",
+          "encoded": "ANNIE",
+          "diffs": [
+            [
+              3,
+              "B",
+              "N"
+            ]
+          ]
+        },
+        {
+          "word": "ARACK",
+          "encoded": "ANAIE",
+          "diffs": [
+            [
+              3,
+              "B",
+              "A"
+            ]
+          ]
+        },
+        {
+          "word": "ARETE",
+          "encoded": "ANEIE",
+          "diffs": [
+            [
+              3,
+              "B",
+              "E"
+            ]
+          ]
+        },
+        {
+          "word": "ARIDE",
+          "encoded": "ANBCE",
+          "diffs": [
+            [
+              4,
+              "I",
+              "C"
+            ]
+          ]
+        },
+        {
+          "word": "BOITE",
+          "encoded": "LNBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "L"
+            ]
+          ]
+        },
+        {
+          "word": "BRICK",
+          "encoded": "LNBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "L"
+            ]
+          ]
+        },
+        {
+          "word": "COITE",
+          "encoded": "INBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "I"
+            ]
+          ]
+        },
+        {
+          "word": "CRICK",
+          "encoded": "INBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "I"
+            ]
+          ]
+        },
+        {
+          "word": "DOITE",
+          "encoded": "CNBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "C"
+            ]
+          ]
+        },
+        {
+          "word": "ELITE",
+          "encoded": "ENBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "E"
+            ]
+          ]
+        },
+        {
+          "word": "ERICE",
+          "encoded": "ENBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "E"
+            ]
+          ]
+        },
+        {
+          "word": "MOITE",
+          "encoded": "MNBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "M"
+            ]
+          ]
+        },
+        {
+          "word": "ULITE",
+          "encoded": "LNBIE",
+          "diffs": [
+            [
+              1,
+              "A",
+              "L"
+            ]
+          ]
+        }
+      ],
+      "CNAOIT": [],
+      "NBSOE": [
+        {
+          "word": "BIGNE",
+          "encoded": "LBSOE",
+          "diffs": [
+            [
+              1,
+              "N",
+              "L"
+            ]
+          ]
+        },
+        {
+          "word": "DIGNE",
+          "encoded": "CBSOE",
+          "diffs": [
+            [
+              1,
+              "N",
+              "C"
+            ]
+          ]
+        },
+        {
+          "word": "LIANE",
+          "encoded": "NBAOE",
+          "diffs": [
+            [
+              3,
+              "S",
+              "A"
+            ]
+          ]
+        },
+        {
+          "word": "LIGNE",
+          "encoded": "NBSOE",
+          "diffs": []
+        },
+        {
+          "word": "LIGUE",
+          "encoded": "NBSLE",
+          "diffs": [
+            [
+              4,
+              "O",
+              "L"
+            ]
+          ]
+        },
+        {
+          "word": "ORGNE",
+          "encoded": "NNSOE",
+          "diffs": [
+            [
+              2,
+              "B",
+              "N"
+            ]
+          ]
+        },
+        {
+          "word": "PIGNE",
+          "encoded": "GBSOE",
+          "diffs": [
+            [
+              1,
+              "N",
+              "G"
+            ]
+          ]
+        },
+        {
+          "word": "REGNE",
+          "encoded": "NESOE",
+          "diffs": [
+            [
+              2,
+              "B",
+              "E"
+            ]
+          ]
+        },
+        {
+          "word": "ROGNE",
+          "encoded": "NNSOE",
+          "diffs": [
+            [
+              2,
+              "B",
+              "N"
+            ]
+          ]
+        },
+        {
+          "word": "SIGNE",
+          "encoded": "TBSOE",
+          "diffs": [
+            [
+              1,
+              "N",
+              "T"
+            ]
+          ]
+        },
+        {
+          "word": "VIGNE",
+          "encoded": "CBSOE",
+          "diffs": [
+            [
+              1,
+              "N",
+              "C"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "insee": {
+    "sha256": "c8693ff69bed32621250f1fc06e71b686e72bba1dbd771055e431d305527cfba",
+    "archive": [
+      "noms2008nat_txt.txt"
+    ],
+    "header": [
+      "NOM",
+      "_1891_1900",
+      "_1901_1910",
+      "_1911_1920",
+      "_1921_1930",
+      "_1931_1940",
+      "_1941_1950",
+      "_1951_1960",
+      "_1961_1970",
+      "_1971_1980",
+      "_1981_1990",
+      "_1991_2000"
+    ],
+    "records_5": 23099,
+    "hits": [
+      {
+        "name": "BLADT",
+        "encoded": "LNACI",
+        "diffs": [],
+        "early": {
+          "_1891_1900": "4"
+        },
+        "row": [
+          "BLADT",
+          "4",
+          "3",
+          "5",
+          "8",
+          "7",
+          "9",
+          "12",
+          "8",
+          "6",
+          "9",
+          "7"
+        ]
+      },
+      {
+        "name": "BRADT",
+        "encoded": "LNACI",
+        "diffs": [],
+        "early": {
+          "_1891_1900": "1"
+        },
+        "row": [
+          "BRADT",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "12",
+          "13",
+          "0",
+          "11",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "name": "ARADJ",
+        "encoded": "ANACI",
+        "diffs": [
+          [
+            1,
+            "L",
+            "A"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "0"
+        },
+        "row": [
+          "ARADJ",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "5",
+          "14",
+          "14",
+          "14",
+          "13"
+        ]
+      },
+      {
+        "name": "BAADJ",
+        "encoded": "LAACI",
+        "diffs": [
+          [
+            2,
+            "N",
+            "A"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "0"
+        },
+        "row": [
+          "BAADJ",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3",
+          "3",
+          "7",
+          "9",
+          "15",
+          "21"
+        ]
+      },
+      {
+        "name": "BLADE",
+        "encoded": "LNACE",
+        "diffs": [
+          [
+            5,
+            "I",
+            "E"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "2"
+        },
+        "row": [
+          "BLADE",
+          "2",
+          "8",
+          "1",
+          "8",
+          "10",
+          "5",
+          "13",
+          "13",
+          "4",
+          "8",
+          "4"
+        ]
+      },
+      {
+        "name": "BLADY",
+        "encoded": "LNACO",
+        "diffs": [
+          [
+            5,
+            "I",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "0"
+        },
+        "row": [
+          "BLADY",
+          "0",
+          "0",
+          "0",
+          "8",
+          "6",
+          "3",
+          "9",
+          "5",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "name": "BLANC",
+        "encoded": "LNAOI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "3916"
+        },
+        "row": [
+          "BLANC",
+          "3916",
+          "5514",
+          "4779",
+          "6346",
+          "5340",
+          "6780",
+          "6778",
+          "6560",
+          "5761",
+          "5237",
+          "4732"
+        ]
+      },
+      {
+        "name": "BLANT",
+        "encoded": "LNAOI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "1"
+        },
+        "row": [
+          "BLANT",
+          "1",
+          "5",
+          "4",
+          "8",
+          "7",
+          "4",
+          "20",
+          "11",
+          "1",
+          "9",
+          "5"
+        ]
+      },
+      {
+        "name": "BLART",
+        "encoded": "LNANI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "N"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "12"
+        },
+        "row": [
+          "BLART",
+          "12",
+          "12",
+          "10",
+          "21",
+          "16",
+          "27",
+          "25",
+          "22",
+          "11",
+          "19",
+          "29"
+        ]
+      },
+      {
+        "name": "BLATT",
+        "encoded": "LNAII",
+        "diffs": [
+          [
+            4,
+            "C",
+            "I"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "17"
+        },
+        "row": [
+          "BLATT",
+          "17",
+          "22",
+          "18",
+          "17",
+          "17",
+          "24",
+          "24",
+          "33",
+          "35",
+          "28",
+          "35"
+        ]
+      },
+      {
+        "name": "BLAUT",
+        "encoded": "LNALI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "L"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "2"
+        },
+        "row": [
+          "BLAUT",
+          "2",
+          "5",
+          "0",
+          "2",
+          "4",
+          "8",
+          "5",
+          "7",
+          "3",
+          "1",
+          "6"
+        ]
+      },
+      {
+        "name": "BLAVY",
+        "encoded": "LNACO",
+        "diffs": [
+          [
+            5,
+            "I",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "19"
+        },
+        "row": [
+          "BLAVY",
+          "19",
+          "29",
+          "15",
+          "36",
+          "14",
+          "20",
+          "36",
+          "14",
+          "26",
+          "17",
+          "12"
+        ]
+      },
+      {
+        "name": "BOADA",
+        "encoded": "LNACA",
+        "diffs": [
+          [
+            5,
+            "I",
+            "A"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "2"
+        },
+        "row": [
+          "BOADA",
+          "2",
+          "2",
+          "5",
+          "21",
+          "22",
+          "21",
+          "30",
+          "27",
+          "18",
+          "20",
+          "16"
+        ]
+      },
+      {
+        "name": "BOADY",
+        "encoded": "LNACO",
+        "diffs": [
+          [
+            5,
+            "I",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "1"
+        },
+        "row": [
+          "BOADY",
+          "1",
+          "4",
+          "0",
+          "6",
+          "4",
+          "3",
+          "8",
+          "4",
+          "10",
+          "7",
+          "1"
+        ]
+      },
+      {
+        "name": "BONDT",
+        "encoded": "LNOCI",
+        "diffs": [
+          [
+            3,
+            "A",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "4"
+        },
+        "row": [
+          "BONDT",
+          "4",
+          "4",
+          "5",
+          "4",
+          "6",
+          "2",
+          "2",
+          "5",
+          "4",
+          "5",
+          "5"
+        ]
+      },
+      {
+        "name": "BOUDT",
+        "encoded": "LNLCI",
+        "diffs": [
+          [
+            3,
+            "A",
+            "L"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "1"
+        },
+        "row": [
+          "BOUDT",
+          "1",
+          "1",
+          "5",
+          "4",
+          "4",
+          "2",
+          "7",
+          "4",
+          "6",
+          "11",
+          "7"
+        ]
+      },
+      {
+        "name": "BRADE",
+        "encoded": "LNACE",
+        "diffs": [
+          [
+            5,
+            "I",
+            "E"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "1"
+        },
+        "row": [
+          "BRADE",
+          "1",
+          "9",
+          "6",
+          "2",
+          "2",
+          "1",
+          "6",
+          "8",
+          "2",
+          "10",
+          "1"
+        ]
+      },
+      {
+        "name": "BRADU",
+        "encoded": "LNACL",
+        "diffs": [
+          [
+            5,
+            "I",
+            "L"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "15"
+        },
+        "row": [
+          "BRADU",
+          "15",
+          "11",
+          "12",
+          "18",
+          "20",
+          "13",
+          "19",
+          "25",
+          "13",
+          "11",
+          "15"
+        ]
+      },
+      {
+        "name": "BRADY",
+        "encoded": "LNACO",
+        "diffs": [
+          [
+            5,
+            "I",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "9"
+        },
+        "row": [
+          "BRADY",
+          "9",
+          "10",
+          "12",
+          "16",
+          "13",
+          "25",
+          "38",
+          "26",
+          "13",
+          "26",
+          "25"
+        ]
+      },
+      {
+        "name": "BRAET",
+        "encoded": "LNAEI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "E"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "5"
+        },
+        "row": [
+          "BRAET",
+          "5",
+          "4",
+          "6",
+          "14",
+          "6",
+          "8",
+          "20",
+          "17",
+          "16",
+          "18",
+          "14"
+        ]
+      },
+      {
+        "name": "BRAIT",
+        "encoded": "LNABI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "B"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "1"
+        },
+        "row": [
+          "BRAIT",
+          "1",
+          "3",
+          "5",
+          "1",
+          "6",
+          "9",
+          "13",
+          "16",
+          "6",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "name": "BRANT",
+        "encoded": "LNAOI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "3"
+        },
+        "row": [
+          "BRANT",
+          "3",
+          "3",
+          "6",
+          "7",
+          "0",
+          "5",
+          "11",
+          "14",
+          "14",
+          "7",
+          "6"
+        ]
+      },
+      {
+        "name": "BRAUT",
+        "encoded": "LNALI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "L"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "18"
+        },
+        "row": [
+          "BRAUT",
+          "18",
+          "28",
+          "22",
+          "21",
+          "37",
+          "40",
+          "43",
+          "54",
+          "27",
+          "34",
+          "49"
+        ]
+      },
+      {
+        "name": "BRAVE",
+        "encoded": "LNACE",
+        "diffs": [
+          [
+            5,
+            "I",
+            "E"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "8"
+        },
+        "row": [
+          "BRAVE",
+          "8",
+          "10",
+          "6",
+          "8",
+          "6",
+          "6",
+          "6",
+          "9",
+          "3",
+          "6",
+          "3"
+        ]
+      },
+      {
+        "name": "BRAVI",
+        "encoded": "LNACB",
+        "diffs": [
+          [
+            5,
+            "I",
+            "B"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "1"
+        },
+        "row": [
+          "BRAVI",
+          "1",
+          "9",
+          "16",
+          "30",
+          "24",
+          "24",
+          "37",
+          "34",
+          "34",
+          "22",
+          "17"
+        ]
+      },
+      {
+        "name": "BRAVO",
+        "encoded": "LNACN",
+        "diffs": [
+          [
+            5,
+            "I",
+            "N"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "8"
+        },
+        "row": [
+          "BRAVO",
+          "8",
+          "20",
+          "36",
+          "94",
+          "87",
+          "138",
+          "224",
+          "406",
+          "314",
+          "289",
+          "282"
+        ]
+      },
+      {
+        "name": "BRAVY",
+        "encoded": "LNACO",
+        "diffs": [
+          [
+            5,
+            "I",
+            "O"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "12"
+        },
+        "row": [
+          "BRAVY",
+          "12",
+          "28",
+          "15",
+          "17",
+          "19",
+          "13",
+          "13",
+          "22",
+          "10",
+          "11",
+          "12"
+        ]
+      },
+      {
+        "name": "CLADT",
+        "encoded": "INACI",
+        "diffs": [
+          [
+            1,
+            "L",
+            "I"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "4"
+        },
+        "row": [
+          "CLADT",
+          "4",
+          "7",
+          "4",
+          "13",
+          "3",
+          "4",
+          "12",
+          "8",
+          "2",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "name": "FRADJ",
+        "encoded": "ENACI",
+        "diffs": [
+          [
+            1,
+            "L",
+            "E"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "0"
+        },
+        "row": [
+          "FRADJ",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "3",
+          "17",
+          "27",
+          "32",
+          "32"
+        ]
+      },
+      {
+        "name": "GRADT",
+        "encoded": "SNACI",
+        "diffs": [
+          [
+            1,
+            "L",
+            "S"
+          ]
+        ],
+        "early": {
+          "_1891_1900": "18"
+        },
+        "row": [
+          "GRADT",
+          "18",
+          "29",
+          "19",
+          "31",
+          "35",
+          "35",
+          "32",
+          "42",
+          "19",
+          "14",
+          "20"
+        ]
+      }
+    ]
+  },
+  "explicit_candidates": {
+    "IC": [
+      {
+        "plain": "JE",
+        "encoded": "IE",
+        "diffs": [
+          [
+            2,
+            "C",
+            "E"
+          ]
+        ]
+      },
+      {
+        "plain": "TU",
+        "encoded": "IL",
+        "diffs": [
+          [
+            2,
+            "C",
+            "L"
+          ]
+        ]
+      },
+      {
+        "plain": "TE",
+        "encoded": "IE",
+        "diffs": [
+          [
+            2,
+            "C",
+            "E"
+          ]
+        ]
+      },
+      {
+        "plain": "CE",
+        "encoded": "IE",
+        "diffs": [
+          [
+            2,
+            "C",
+            "E"
+          ]
+        ]
+      }
+    ],
+    "LNACI": [
+      {
+        "plain": "BLANC",
+        "encoded": "LNAOI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "O"
+          ]
+        ]
+      },
+      {
+        "plain": "BRANC",
+        "encoded": "LNAOI",
+        "diffs": [
+          [
+            4,
+            "C",
+            "O"
+          ]
+        ]
+      },
+      {
+        "plain": "BRADT",
+        "encoded": "LNACI",
+        "diffs": []
+      }
+    ],
+    "CNAOIT": [
+      {
+        "plain": "FRANCS",
+        "encoded": "ENAOIT",
+        "diffs": [
+          [
+            1,
+            "C",
+            "E"
+          ]
+        ]
+      },
+      {
+        "plain": "VRANCS",
+        "encoded": "CNAOIT",
+        "diffs": []
+      },
+      {
+        "plain": "GRANDS",
+        "encoded": "SNAOCT",
+        "diffs": [
+          [
+            1,
+            "C",
+            "S"
+          ],
+          [
+            5,
+            "I",
+            "C"
+          ]
+        ]
+      }
+    ]
+  }
+}

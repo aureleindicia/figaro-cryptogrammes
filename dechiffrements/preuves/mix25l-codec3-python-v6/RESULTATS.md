@@ -146,3 +146,18 @@ SHA-256 du moteur : `40c531b0e45b0d1653e233f50b4c04ba30ad5597399fc322eba17edb4c7
 
 ---
 
+
+## Schémas stricts des témoins — validation distante
+
+- Workflow : https://github.com/aureleindicia/figaro-cryptogrammes/actions/runs/46120002975
+- Run : `46120002975`
+- Job : `140902215311`
+- Commit exact testé : `63d3f8c69e8ef3adb647a9746d5b94aa6d114c7c`
+- Conclusion : `success`
+
+Les certificats numériques imposent maintenant des entiers stricts pour `U,V,C`, coordonnées et omissions ; les témoins physiques imposent également des coefficients, codes de fibre et coordonnées entiers. Des témoins contenant des flottants numériquement égaux à des entiers sont rejetés après re-scellement. Les tests d'interruption de garde sur les facteurs et la certification restent PASS.
+
+SHA-256 du moteur : `6d5ac69529408b0b0c3c99f6006986c8191e0573e5f4e2bdae04d4ef11f31f21` (60 593 octets). SHA-256 des tests : `fc3aa2e9d8cc069cf18abfc7b9ae8528df3d0fb7687383a2fa1a5e9cbdc26833` (28 527 octets).
+
+---
+

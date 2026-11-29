@@ -1,0 +1,21 @@
+{
+  "targets": 621,
+  "closed_excluded": 8,
+  "completed": 621,
+  "errors": [],
+  "tests": 3763414,
+  "ranked": 791,
+  "by_mode": {
+    "aucun_examen_individuel_documente": 333,
+    "revue_visuelle_seule": 3,
+    "attaque_individuelle_documentee": 4,
+    "attaque_familiale_transcrite": 281
+  },
+  "by_priority": {
+    "P2_a_verifier": 38,
+    "P3_non_etabli": 302,
+    "P4_difficile_differe": 281
+  },
+  "seconds": 497.7177963256836,
+  "limits": "OCR projections and source table transfers are candidate generation only. No automatic promotion. Complex family codebooks not reconstructed by this bounded first pass."
+}

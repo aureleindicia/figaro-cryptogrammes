@@ -1,0 +1,13 @@
+image	transcription	observation
+1875/18750103-J.jpg	J. A. B. 19. X. W. 4. D. 11. Z. 13.	Mixed short code; insufficient context.
+1875/18750328.jpg	X. B. J. U. M. N. 3. B. T. 429. Z.	Mixed short code; B repeated.
+1879/18790225.jpg	O. 19. 24. 108. 6. 4. 2. 22. 48. 64. 99. 10. 8. 7. 1. 88. — P.	Numeric range exceeds direct alphabet; all groups distinct.
+1879/18790413c.jpg	A + B = X — Z = 23.	Formula; no uniquely supported plaintext.
+1879/18790415.jpg	B; 9. 4. 26. 30. 109. 28. 77. 9. 14.	Numeric, 9 repeated; possible shared range with 18790225, not established.
+1879/18790512-XZ.jpg	X. Z. — Non. 23. 1. 42. N. 21 X.	Mixed short code after clear refusal.
+1879/18790718-333.jpg	333 — 18 — 4 — B. — 194.	Too short without a transferable key.
+1879/18790816-DX.jpg	D. X. — Cert. p. rev. f. j. j. j. f. p. a. 4.	Initials and repetition; expansions not unique.
+1879/18791005-LRG.jpg	L. R. G. — 76c90611763v42b2656c72p4723m200b42367.	Long mixed stream suitable for further transfer tests, not yet read.
+1884/18840425.jpg	P-t-m, p-d-a, B-n-d-g-t, Amt.	Initials or abbreviations; no unique expansion.
+1885/18850716-KSV.jpg	KSV. Pndbofpsvvtvkcrvtwqnvdffipskcufgfguvupgtftffqtofft.	Alphabetic stream suitable for substitution/periodic tests; transcription provisional.
+1896/18960625-Jaj.jpg	J à j. — 30gh9 — 399db8 — 185gb14 — 124gh14 — 223gb2.	Structured mixed groups, repeated gh/gb and 14; codebook possible.

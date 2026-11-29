@@ -1,0 +1,52 @@
+{
+  "rows": 621,
+  "closed": 19,
+  "tests": 3087184,
+  "span_candidates": 7,
+  "annealed": 2,
+  "errors": [
+    {
+      "image": "1879/18790808-LGR.jpg",
+      "error": "IndexError('string index out of range')",
+      "tests": 0,
+      "spans": [],
+      "anneal": []
+    },
+    {
+      "image": "1879/18790816-LRG.jpg",
+      "error": "IndexError('string index out of range')",
+      "tests": 0,
+      "spans": [],
+      "anneal": []
+    },
+    {
+      "image": "1879/18790829-LRG.jpg",
+      "error": "IndexError('string index out of range')",
+      "tests": 0,
+      "spans": [],
+      "anneal": []
+    },
+    {
+      "image": "1879/18790902-LRG.jpg",
+      "error": "IndexError('string index out of range')",
+      "tests": 0,
+      "spans": [],
+      "anneal": []
+    },
+    {
+      "image": "1879/18790925-LRG.jpg",
+      "error": "IndexError('string index out of range')",
+      "tests": 0,
+      "spans": [],
+      "anneal": []
+    },
+    {
+      "image": "1882/18820702-LC15.jpg",
+      "error": "IndexError('string index out of range')",
+      "tests": 0,
+      "spans": [],
+      "anneal": []
+    }
+  ],
+  "seconds": 13.407322406768799
+}

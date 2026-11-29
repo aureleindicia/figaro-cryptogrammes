@@ -38,9 +38,9 @@ Fac-similés : https://www.apprendre-en-ligne.net/crypto/Figaro/1886/18860815-77
 
 Fac-similés : https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930127.jpg ; https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930122.jpg.
 
-## P/C : contrainte nouvelle sur A+BALO
+## P/C : rapprochement déjà documenté sur A+BALO
 
-Le 7 juillet, second encart, imprime `Merci deux lettres reçues abalo t'envoie plus tendres amit.`. En gelant l'origine 27 juin et les rangs de consonnes déjà établis (BAJO=2 juillet et BALO=4 juillet), ABALO peut désigner « du 4 juillet » ou « le 4 juillet ». La date est antérieure à l'annonce et la même forme est imprimée le 4 juillet. Cette compatibilité externe au choix des deux ancres de date est un argument pour A préposition/indicateur et BALO repère de date ; elle ne distingue pas date d'expédition, de réception ou numéro de lettre. ABAGO correspondrait au 1er juillet et ABADO au 29 juin. L'image du 7 juillet contient aussi un premier encart opaque : ne pas clore l'image complète ni créer de doublon par encart. Pas de nouveau répertoire démontré.
+Le 7 juillet, second encart, imprime `Merci deux lettres reçues abalo t'envoie plus tendres amit.`. En gelant l'origine 27 juin et les rangs de consonnes déjà établis (BAJO=2 juillet et BALO=4 juillet), ABALO peut désigner « du 4 juillet » ou « le 4 juillet ». La date est antérieure à l'annonce et la même forme est imprimée le 4 juillet. Le calcul antérieur `experiments/chatgpt_pc_date_prefix.py` et son résultat JSON contenaient déjà ce test, y compris le témoin du 7 juillet ; la présente relecture ne constitue donc pas une nouvelle découverte. Cette compatibilité externe au choix des deux ancres de date reste un argument pour A préposition/indicateur et BALO repère de date ; elle ne distingue pas date d'expédition, de réception ou numéro de lettre. ABAGO correspondrait au 1er juillet et ABADO au 29 juin. L'image du 7 juillet contient aussi un premier encart opaque : ne pas clore l'image complète ni créer de doublon par encart. Pas de nouveau répertoire démontré.
 
 Fac-similés : https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960707-Jean.jpg ; https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960702-P.jpg ; https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960704-P.jpg ; https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960630-P.jpg.
 
